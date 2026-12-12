@@ -1,0 +1,13 @@
+# 集める元（一般の公開フィードだけ）
+sources:
+  - {id: arxiv-cs-ro, url: https://rss.arxiv.org/rss/cs.RO}
+  - {id: arxiv-cs-ai, url: https://rss.arxiv.org/rss/cs.AI}
+  - {id: arxiv-cs-ma, url: https://rss.arxiv.org/rss/cs.MA}
+  - {id: arxiv-cs-se, url: https://rss.arxiv.org/rss/cs.SE}
+  - {id: arxiv-eess-sy, url: https://rss.arxiv.org/rss/eess.SY}
+  - {id: gcaptain, url: https://gcaptain.com/feed/}
+  - {id: offshore-energy, url: https://www.offshore-energy.biz/feed/}
+  - {id: techcrunch-robotics, url: https://techcrunch.com/category/robotics/feed/}
+  - {id: the-new-stack, url: https://thenewstack.io/feed/}
+  - {id: mit-tech-review, url: https://www.technologyreview.com/feed/}
+  - {id: engineering-com, url: https://www.engineering.com/feed/}
