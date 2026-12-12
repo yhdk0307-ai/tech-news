@@ -11,3 +11,15 @@ sources:
   - {id: the-new-stack, url: https://thenewstack.io/feed/}
   - {id: mit-tech-review, url: https://www.technologyreview.com/feed/}
   - {id: engineering-com, url: https://www.engineering.com/feed/}
+  - {id: arxiv-cs-cl, url: https://rss.arxiv.org/rss/cs.CL}
+  - {id: arxiv-cs-hc, url: https://rss.arxiv.org/rss/cs.HC}
+  - {id: arxiv-cs-ar, url: https://rss.arxiv.org/rss/cs.AR}
+  - {id: arxiv-cs-ce, url: https://rss.arxiv.org/rss/cs.CE}
+  - {id: arxiv-physics-flu-dyn, url: https://rss.arxiv.org/rss/physics.flu-dyn}
+  - {id: ieee-spectrum, url: https://spectrum.ieee.org/feeds/feed.rss}
+  - {id: semiengineering, url: https://semiengineering.com/feed/}
+  - {id: 3dprinting-industry, url: https://3dprintingindustry.com/feed/}
+  - {id: dronelife, url: https://dronelife.com/feed/}
+  - {id: pv-magazine, url: https://www.pv-magazine.com/feed/}
+  - {id: fuelcellsworks, url: https://fuelcellsworks.com/feed/}
+  - {id: hf-blog, url: https://huggingface.co/blog/feed.xml}
