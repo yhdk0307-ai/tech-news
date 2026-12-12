@@ -13,11 +13,20 @@ const today = new Date().toISOString().slice(0, 10);
 const seen = new Set();
 if (existsSync('data')) for (const f of readdirSync('data').filter((f) => /^\d{4}-\d\d-\d\d\.json$/.test(f) && f !== `${today}.json`).sort().slice(-KEEP_DAYS)) for (const it of JSON.parse(readFileSync(`data/${f}`, 'utf8')).items) seen.add(it.id);
 const items = [], errors = [];
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+async function get(url) {
+  for (let i = 0; i < 3; i++) {
+    const r = await fetch(url, { headers: { 'user-agent': 'tech-news/1.0 (+github actions)' }, signal: AbortSignal.timeout(30000) });
+    if (r.ok) { const t = await r.text(); if (/<(item|entry)[\s>]/i.test(t) || i === 2) return t; }
+    else if (![429, 503].includes(r.status) || i === 2) throw new Error(`HTTP ${r.status}`);
+    await sleep(15000 * (i + 1)); // 断られた・空だったら間を置いて取り直す
+  }
+}
+let prevHost = '';
 for (const s of srcs) {
   try {
-    const r = await fetch(s.url, { headers: { 'user-agent': 'tech-news/1.0 (+github actions)' }, signal: AbortSignal.timeout(30000) });
-    if (!r.ok) throw new Error(`HTTP ${r.status}`);
-    const xml = await r.text();
+    const host = new URL(s.url).host; if (host === prevHost) await sleep(5000); prevHost = host; // 同じサイトへは間を空ける
+    const xml = await get(s.url);
     const blocks = xml.match(/<item[\s>][\s\S]*?<\/item>|<entry[\s>][\s\S]*?<\/entry>/gi) || [];
     for (const b of blocks) {
       const url = norm(link(b)); if (!url) continue;
@@ -25,7 +34,7 @@ for (const s of srcs) {
       if (seen.has(id)) continue; seen.add(id);
       const d = dec(tag(b, 'pubDate') || tag(b, 'published') || tag(b, 'updated') || tag(b, 'dc:date'));
       const t = Date.parse(d);
-      items.push({ id, title: dec(tag(b, 'title')), url, source: s.id, published: Number.isNaN(t) ? null : new Date(t).toISOString(), excerpt: cut(tag(b, 'description') || tag(b, 'summary') || tag(b, 'content')) });
+      items.push({ id, title: dec(tag(b, 'title')), url, source: s.id, published: Number.isNaN(t) ? null : new Date(t).toISOString(), excerpt: cut((tag(b, 'description') || tag(b, 'summary') || tag(b, 'content')).replace(/^[\s\S]*?Abstract:\s*/, (m) => (/arXiv:\S+ Announce Type/.test(m) ? '' : m))) });
     }
   } catch (e) { errors.push({ source: s.id, error: String(e.message || e).slice(0, 200) }); }
 }
