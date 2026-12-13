@@ -23,7 +23,7 @@ sources:
   - {id: pv-magazine, url: https://www.pv-magazine.com/feed/}
   - {id: fuelcellsworks, url: https://fuelcellsworks.com/feed/}
   - {id: hf-blog, url: https://huggingface.co/blog/feed.xml}
-  - {id: hacker-news, url: https://hnrss.org/frontpage?points=100}
+  - {id: hacker-news, url: https://hnrss.org/frontpage}
   - {id: mit-tech-review-jp, url: https://www.technologyreview.jp/feed/}
   - {id: zenn, url: https://zenn.dev/feed}
   - {id: qiita-popular, url: https://qiita.com/popular-items/feed}
