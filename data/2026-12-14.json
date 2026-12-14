@@ -1,14 +1,10 @@
 {
  "date": "2026-12-14",
- "fetched_at": "2026-12-14T07:48:25.702Z",
+ "fetched_at": "2026-12-14T19:51:25.977Z",
  "errors": [
   {
    "source": "offshore-energy",
    "error": "HTTP 429"
-  },
-  {
-   "source": "forbes-japan",
-   "error": "HTTP 404"
   }
  ],
  "items": [
@@ -4573,12 +4569,148 @@
    "excerpt": "A controller that learns an unknown scalar causal effect while it acts on it may be able to identify the effect only through injected random probes. This happens, for example, when its planned actions are predictable from a history that also confounds the outcome. Every probe is then a control error. We study this trade-off in a repeated decision with quadratic excess cost.…"
   },
   {
+   "id": "d19b4c64110a",
+   "title": "Hapag-Lloyd Expands Israeli Fleet Pledge in Push to Secure ZIM Takeover",
+   "url": "https://gcaptain.com/hapag-lloyd-expands-israeli-fleet-pledge-in-push-to-secure-zim-takeover/",
+   "source": "gcaptain",
+   "published": "2026-12-14T18:21:46.000Z",
+   "excerpt": "Hapag-Lloyd and Israeli investment fund FIMI submitted a revised proposal to Israel’s government Monday, offering a larger independent Israeli carrier and stronger security safeguards as they seek approval for Hapag-Lloyd’s..."
+  },
+  {
+   "id": "4df319070684",
+   "title": "Grimaldi’s Car Carrier Spending Hits $1.2 Billion With Latest China Order",
+   "url": "https://gcaptain.com/grimaldis-car-carrier-spending-hits-1-2-billion-with-latest-china-order/",
+   "source": "gcaptain",
+   "published": "2026-12-14T18:08:20.000Z",
+   "excerpt": "Grimaldi Group has ordered five more car carriers from China in a deal worth approximately $600 million, following another five-ship order announced a week earlier. The latest contract, announced December..."
+  },
+  {
+   "id": "7c0acbd8bb3b",
+   "title": "A Shark in the Panama Canal Shows the Threat of Salty Waters to the Trade Hub",
+   "url": "https://gcaptain.com/a-shark-in-the-panama-canal-shows-the-threat-of-salty-waters-to-the-trade-hub/",
+   "source": "gcaptain",
+   "published": "2026-12-14T16:43:21.000Z",
+   "excerpt": "It was still dark when Jose Quintero started pulling in his catch at an artificial lake that forms part of the Panama Canal, when all of a sudden something big started yanking hard on his gill net."
+  },
+  {
+   "id": "548bb5acdbc9",
+   "title": "BP Strikes North Sea Sale After Six Decades in the Basin",
+   "url": "https://gcaptain.com/bp-strikes-north-sea-sale-after-six-decades-in-the-basin/",
+   "source": "gcaptain",
+   "published": "2026-12-14T16:41:53.000Z",
+   "excerpt": "BP has agreed to sell its North Sea business to Serica Energy for up to $3.6 billion, transferring major offshore production assets as the company redirects investment elsewhere. The deal..."
+  },
+  {
+   "id": "ef43e1d28959",
+   "title": "MARAD Tightens Tanker Security Rules, Bars New Entries Built in Arms-Embargoed Countries",
+   "url": "https://gcaptain.com/marad-tightens-tanker-security-rules-bars-new-entries-built-in-arms-embargoed-countries/",
+   "source": "gcaptain",
+   "published": "2026-12-14T16:39:44.000Z",
+   "excerpt": "The U.S. Maritime Administration is barring product tankers built in arms-embargoed countries from entering key U.S. defense sealift programs, arguing that American ownership, flagging and crews do not eliminate dependence..."
+  },
+  {
+   "id": "398bba4357df",
+   "title": "UN Establishes New Group to Protect Seafarers Caught in Armed Conflicts",
+   "url": "https://gcaptain.com/un-establishes-new-group-to-protect-seafarers-caught-in-armed-conflicts/",
+   "source": "gcaptain",
+   "published": "2026-12-14T16:20:29.000Z",
+   "excerpt": "The International Maritime Organization (IMO) has announced the establishment of a new United Nations coordination group to assist seafarers caught in geopolitical conflicts, as attacks on commercial shipping continue to..."
+  },
+  {
+   "id": "22d930df5074",
+   "title": "Russia Sends Nuclear Icebreaker to Free Four Cargo Ships Trapped in Arctic Ice for Two Weeks",
+   "url": "https://gcaptain.com/russia-sends-nuclear-icebreaker-to-free-four-cargo-ships-trapped-in-arctic-ice-for-two-weeks/",
+   "source": "gcaptain",
+   "published": "2026-12-14T09:34:54.000Z",
+   "excerpt": "Russia's nuclear-powered icebreaker Sibir has reached four cargo ships trapped in the East Siberian Sea and is forming a westbound convoy, ending a nearly two-week wait for assistance through one of the most challenging sections of the Northern Sea Route."
+  },
+  {
+   "id": "137ce8e881fc",
+   "title": "BP Ends Six Decades in UK North Sea With $3.6 Billion Sale",
+   "url": "https://gcaptain.com/bp-ends-six-decades-in-uk-north-sea-with-3-6-billion-sale/",
+   "source": "gcaptain",
+   "published": "2026-12-14T09:26:35.000Z",
+   "excerpt": "BP Plc agreed to sell its UK North Sea operations for as much as $3.6 billion to Serica Energy Plc, becoming the last global energy giant to dismantle its standalone business in the aging basin."
+  },
+  {
    "id": "9c2b4c6d2fb1",
    "title": "SpaceX, Blue Origin Are Tapping Supercooled LNG For Rocket Fuel",
    "url": "https://gcaptain.com/spacex-blue-origin-are-tapping-supercooled-lng-for-rocket-fuel/",
    "source": "gcaptain",
    "published": "2026-12-13T18:30:24.000Z",
    "excerpt": "By Ruth Liao Dec 13, 2026 (Bloomberg) –America’s fast-growing space industry has a new fuel — and will need an entirely new supply chain to make it work. Rockets from SpaceX and..."
+  },
+  {
+   "id": "2ea66d176b01",
+   "title": "DeepSeek’s cheapest AI model just beat GPT-6.2 Sol and Claude Opus 5.5 on a coding benchmark",
+   "url": "https://thenewstack.io/deepseek-flash-parallel-calls/",
+   "source": "the-new-stack",
+   "published": "2026-12-14T17:51:19.000Z",
+   "excerpt": "Developers running coding agents through DeepSeek’s API are getting a substantial performance upgrade today without having to change a line The post DeepSeek’s cheapest AI model just beat GPT-6.2 Sol and Claude Opus 5.5 on a coding benchmark appeared first on The New Stack ."
+  },
+  {
+   "id": "ac01749c2f5f",
+   "title": "“Mainstream harnesses have grown heavy”: Microsoft open-sourced a Bash-only agent that outscores Claude Code and Codex",
+   "url": "https://thenewstack.io/microsoft-freehand-agent-harness/",
+   "source": "the-new-stack",
+   "published": "2026-12-14T16:02:30.000Z",
+   "excerpt": "Who should decide how an AI agent tackles a task: the people who built the harness, or the model itself? The post “Mainstream harnesses have grown heavy”: Microsoft open-sourced a Bash-only agent that outscores Claude Code and Codex appeared first on The New Stack ."
+  },
+  {
+   "id": "65e50c62e702",
+   "title": "How Webflow built a multi-agent system in Source",
+   "url": "https://thenewstack.io/webflow-multi-agent-system/",
+   "source": "the-new-stack",
+   "published": "2026-12-14T15:00:00.000Z",
+   "excerpt": "When one agent hands work to another, the task can get passed along, and a user decision can get left The post How Webflow built a multi-agent system in Source appeared first on The New Stack ."
+  },
+  {
+   "id": "f87c9385f8d3",
+   "title": "The AI clone economy",
+   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+   "source": "mit-tech-review",
+   "published": "2026-12-14T18:07:49.000Z",
+   "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…"
+  },
+  {
+   "id": "f3044d45cd4b",
+   "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+   "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+   "source": "mit-tech-review",
+   "published": "2026-12-14T13:10:00.000Z",
+   "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is…"
+  },
+  {
+   "id": "8dac99fb3516",
+   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+   "source": "mit-tech-review",
+   "published": "2026-12-14T10:00:00.000Z",
+   "excerpt": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…"
+  },
+  {
+   "id": "00a36e0a56ad",
+   "title": "Advantech launches UNO-137 V3 automation controller",
+   "url": "https://www.engineering.com/advantech-launches-uno-137-v3-automation-controller/",
+   "source": "engineering-com",
+   "published": "2026-12-14T12:40:50.000Z",
+   "excerpt": "The compact DIN-rail system features three M.2 slots, isolated industrial I/O and optional iDoor expansion. The post Advantech launches UNO-137 V3 automation controller appeared first on Engineering.com ."
+  },
+  {
+   "id": "70cbc9efdc27",
+   "title": "Nemetschek opens first Authorized Training Center in Indonesia",
+   "url": "https://www.engineering.com/nemetschek-opens-first-authorized-training-center-in-indonesia/",
+   "source": "engineering-com",
+   "published": "2026-12-14T12:13:09.000Z",
+   "excerpt": "Neosia will train and certify around 400 engineering professionals annually across five Nemetschek software brands. The post Nemetschek opens first Authorized Training Center in Indonesia appeared first on Engineering.com ."
+  },
+  {
+   "id": "cb65bd058130",
+   "title": "Mouser stocks TE Connectivity high-precision GNSS antennas",
+   "url": "https://www.engineering.com/mouser-stocks-te-connectivity-high-precision-gnss-antennas/",
+   "source": "engineering-com",
+   "published": "2026-12-14T10:13:29.000Z",
+   "excerpt": "Multi-band options support GPS, Galileo, BeiDou and other satellite systems for accurate positioning and tracking. The post Mouser stocks TE Connectivity high-precision GNSS antennas appeared first on Engineering.com ."
   },
   {
    "id": "51ff62f5e12c",
@@ -5877,6 +6009,22 @@
    "excerpt": "The response of a laminar premixed methane-air conical flame (equivalence ratio 1.12), stabilised on a long tube with fully developed flow, was measured under single- and dual-frequency acoustic forcing at 20 to 160 Hz (Strouhal number St = 0.66 to 5.25), with velocity amplitudes of 6 to 16 percent of the bulk velocity.…"
   },
   {
+   "id": "baed5be0f276",
+   "title": "Architecting AI Factories: What The Next AI Stack Makes Possible",
+   "url": "https://semiengineering.com/architecting-ai-factories-what-the-next-ai-stack-makes-possible/",
+   "source": "semiengineering",
+   "published": "2026-12-14T08:01:43.000Z",
+   "excerpt": "As racks march toward one megawatt, token per dollar, performance per watt, and total cost of ownership depend on how well the whole system works together. The post Architecting AI Factories: What The Next AI Stack Makes Possible appeared first on Semiconductor Engineering ."
+  },
+  {
+   "id": "8d50f4ade779",
+   "title": "New Approaches Open The Door To Mass-Market Chiplets",
+   "url": "https://semiengineering.com/new-approaches-open-the-door-to-mass-market-chiplets/",
+   "source": "semiengineering",
+   "published": "2026-12-14T08:01:03.000Z",
+   "excerpt": "Standardized interfaces, packaging advances, and better visibility into multi-die systems are making reusable chiplets more commercially viable. The post New Approaches Open The Door To Mass-Market Chiplets appeared first on Semiconductor Engineering ."
+  },
+  {
    "id": "69c51e8cac6f",
    "title": "Integration Of MicroLED Chiplets Using Fluidic Self-Assembly",
    "url": "https://semiengineering.com/integration-of-microled-chiplets-using-fluidic-self-assembly/",
@@ -5917,6 +6065,46 @@
    "excerpt": "Researchers at the University of Oxford published “Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU.” Abstract excerpt “Large Language Models (LLMs) have outgrown the memory of the GPUs that serve them, with recent Mixture-of-Experts (MoE) models requiring up to 5.8x the memory capacity of state-of-the-art GPUs.…"
   },
   {
+   "id": "5834727af793",
+   "title": "Co Print Quadro Raises $635K on Kickstarter With Four-Toolhead Farm Mode",
+   "url": "https://3dprintingindustry.com/news/co-print-quadro-raises-635k-on-kickstarter-with-four-toolhead-farm-mode-290356/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-14T11:09:03.000Z",
+   "excerpt": "Co Print‘s Quadro, a 3D printer with four independent toolheads, closed its Kickstarter campaign on December 7. It raised US$635,000 from 838 backers in 61 countries over 25 days. According to the company, pledges passed US$200,000 in the first hour and US$300,000 on the first day, and Kickstarter selected the project as a Project We […]"
+  },
+  {
+   "id": "0e0cc5235d8d",
+   "title": "KIT’s “Printing the Unprintable” wins Carl Zeiss Foundation backing for holographic infrared 3D printing",
+   "url": "https://3dprintingindustry.com/news/kits-printing-the-unprintable-wins-carl-zeiss-foundation-backing-for-holographic-infrared-3d-printing-290262/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-14T10:57:18.000Z",
+   "excerpt": "The Carl Zeiss Foundation is giving about €1.8 million to two research projects at the Karlsruhe Institute of Technology (KIT) through its CZS Wildcard program, which backs unconventional, high-potential ideas. Each project receives about €900,000, with funding starting in March 2027. The first, “Printing the Unprintable,” is developing a holographic infrared 3D printing process for […]"
+  },
+  {
+   "id": "80db0cd7dac4",
+   "title": "MIT 3D prints a drug channel onto an ultrasound array to treat brain tumors",
+   "url": "https://3dprintingindustry.com/news/mit-3d-prints-a-drug-channel-onto-an-ultrasound-array-to-treat-brain-tumors-290256/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-14T10:50:02.000Z",
+   "excerpt": "MIT engineers have built a flexible brain implant by 3D printing a drug-delivery cannula directly onto an array of 24 miniature ultrasound transducers. The device, called LUCID (Long-term Ultrasound-enhanced Convective Injection Device), is about as thin as a sheet of cardstock. It is designed to be placed in the brain during glioblastoma surgery and then […]"
+  },
+  {
+   "id": "cdf9c063f171",
+   "title": "Haddy 3D prints furniture for St. Petersburg College’s new Industry 4.0 lab",
+   "url": "https://3dprintingindustry.com/news/haddy-3d-prints-furniture-for-st-petersburg-colleges-new-industry-4-0-lab-290247/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-14T10:06:27.000Z",
+   "excerpt": "Haddy, a St. Petersburg company that makes 3D printed furniture, is producing custom pieces for St. Petersburg College‘s (SPC) new Industry 4.0 lab at its Midtown Center. The lab opens in January. The order includes a 3D printed feature for the reception desk, plus lobby seating and tables. The furniture will be on display in […]"
+  },
+  {
+   "id": "171dbd8e4af5",
+   "title": "Tripo AI’s H3.5 model turns single images into slicer-ready 3D printable meshes",
+   "url": "https://3dprintingindustry.com/news/tripo-ais-h3-5-model-turns-single-images-into-slicer-ready-3d-printable-meshes-290243/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-14T09:53:05.000Z",
+   "excerpt": "San Francisco company Tripo AI has launched H3.5, an image-to-3D foundation model that the company says produces watertight, manifold meshes that can go straight into 3D printer slicers. It aims to remove the hole-patching, surface repair and manual smoothing that AI-generated models usually need before printing. H3.5 was previewed in Tripo Studio on November 25, […]"
+  },
+  {
    "id": "ee5aa3980dca",
    "title": "Elastic Interface Updates N3X Line with 3D Printed Seat Pads for Rides Over Eight Hours",
    "url": "https://3dprintingindustry.com/news/elastic-interface-updates-n3x-line-with-3d-printed-seat-pads-for-rides-over-eight-hours-290278/",
@@ -5933,52 +6121,108 @@
    "excerpt": "Tasmania Mines, the Commonwealth Scientific and Industrial Research Organisation (CSIRO), and the Additive Manufacturing Cooperative Research Centre (AMCRC) have started a two-year, $1.5 million project to produce tungsten metal powder in Australia. Advanced manufacturing, energy, and defense all rely on tungsten. Australian manufacturers currently buy tungsten powder from overseas suppliers.…"
   },
   {
-   "id": "a0ab756e9ed7",
-   "title": "UK residential batteries are on a charge",
-   "url": "https://www.pv-magazine.com/2026/12/14/uk-residential-batteries-are-on-a-charge/",
-   "source": "pv-magazine",
-   "published": "2026-12-14T07:40:01.000Z",
-   "excerpt": "Monthly records continue to tumble for UK small-scale battery installations. Leading distributors, manufacturers and utilities all expect further growth for a segment that may finally be taking flight, amid volatile energy prices, planned government policy support and a growing range of products. The post UK residential batteries are on a charge appeared first on pv magazine Global ."
+   "id": "219f094594ce",
+   "title": "Protecting the Power Grid: The Cybersecurity Challenge of Drone Inspection Data",
+   "url": "https://dronelife.com/2026/12/14/drone-inspection-data-power-grid-cybersecurity/",
+   "source": "dronelife",
+   "published": "2026-12-14T18:01:54.000Z",
+   "excerpt": "Buzz Solutions explains how it secures sensitive infrastructure data while using AI to identify equipment failures and wildfire risks.…"
   },
   {
-   "id": "3a8ddf10d2ad",
-   "title": "US heat pump startup raises $320 million in funding round",
-   "url": "https://www.pv-magazine.com/2026/12/14/us-heat-pump-startup-raises-320-million-in-funding-round/",
-   "source": "pv-magazine",
-   "published": "2026-12-14T07:33:52.000Z",
-   "excerpt": "Karman Industries has raised $320 million to scale its heat pump-based cooling technology for data centers. Its system uses CO2 as a refrigerant and incorporates turbomachinery derived from rocket engineering. The post US heat pump startup raises $320 million in funding round appeared first on pv magazine Global ."
+   "id": "cd1ca3defe82",
+   "title": "Michigan’s Drone Manufacturing Boom: Is Federal Policy Paying Off?",
+   "url": "https://dronelife.com/2026/12/14/michigan-drone-manufacturing-growth/",
+   "source": "dronelife",
+   "published": "2026-12-14T17:46:36.000Z",
+   "excerpt": "New state report shows 77% growth in drone and component manufacturers as Michigan positions its industrial base to meet rising demand for American-made drones. Federal efforts to build a stronger domestic drone industry may be starting to deliver economic benefits at the state level.…"
   },
   {
-   "id": "83b4889ff8a9",
-   "title": "Gopin Semicon to expand into solar ingot and wafer manufacturing",
-   "url": "https://www.pv-magazine.com/2026/12/14/gopin-semicon-to-expand-into-solar-ingot-and-wafer-manufacturing/",
-   "source": "pv-magazine",
-   "published": "2026-12-14T07:19:34.000Z",
-   "excerpt": "India’s Gopin Semicon plans to invest INR 100 billion ($1.09 billion) in Gujarat to expand its solar manufacturing and energy storage operations. The proposed investment will cover advanced solar cell manufacturing, silicon ingot and wafer production, and energy storage systems. The post Gopin Semicon to expand into solar ingot and wafer manufacturing appeared first on pv magazine Global ."
+   "id": "b032cdfe6c41",
+   "title": "Portland Halts New Drone Delivery Hubs, Highlighting a Growing Challenge for the Industry",
+   "url": "https://dronelife.com/2026/12/14/portland-drone-delivery-moratorium/",
+   "source": "dronelife",
+   "published": "2026-12-14T17:12:56.000Z",
+   "excerpt": "The city’s 120-day moratorium highlights the role of local zoning regulations in the expansion of commercial drone delivery. As commercial drone delivery expands across the United States, a new regulatory challenge is emerging on the ground.…"
   },
   {
-   "id": "5f3c8540f9e5",
-   "title": "Vertis and Origin target AUD 400 million in Australian C&I energy projects",
-   "url": "https://www.pv-magazine.com/2026/12/14/vertis-origin-australian-ci-energy-partnership/",
+   "id": "bb8e9b9343b5",
+   "title": "Japan tests faster way to mount flexible solar on weak factory roofs",
+   "url": "https://www.pv-magazine.com/2026/12/14/http-japan-tests-faster-way-to-mount-flexible-solar-on-weak-roofs/",
    "source": "pv-magazine",
-   "published": "2026-12-14T07:00:00.000Z",
-   "excerpt": "Australian energy companies Vertis Energy and Origin Energy are targeting AUD 400 million ($261 million) of behind-the-meter solar, battery storage and electrification projects for commercial and industrial customers over five years, with initial projects expected from early 2027.…"
+   "published": "2026-12-14T16:00:00.000Z",
+   "excerpt": "Japanese state research agency NEDO and JGC Holdings say a sheet-based mounting method for flexible solar cells has reached installation speeds of about 150 m² per worker per day in a rooftop trial in Yokohama. The post Japan tests faster way to mount flexible solar on weak factory roofs appeared first on pv magazine Global ."
   },
   {
-   "id": "7f240eb2d02b",
-   "title": "Octopus advances 243 MW/486 MWh BESS in Australia",
-   "url": "https://www.pv-magazine.com/2026/12/14/octopus-completes-panel-installation-at-australian-solar-storage-project/",
+   "id": "72d47ea4691f",
+   "title": "Rooftop PV study finds snow, frost can reduce winter solar yield by nearly 17%",
+   "url": "https://www.pv-magazine.com/2026/12/14/rooftop-pv-study-finds-snow-frost-can-reduce-winter-solar-yield-by-nearly-17/",
    "source": "pv-magazine",
-   "published": "2026-12-14T06:15:00.000Z",
-   "excerpt": "Octopus Australia is building a 243 MW/486 MWh battery energy storage system (BESS) alongside its 300 MW Blind Creek solar farm in Australia, where installation of all 505,992 solar panels is now complete. The post Octopus advances 243 MW/486 MWh BESS in Australia appeared first on pv magazine Global ."
+   "published": "2026-12-14T13:51:45.000Z",
+   "excerpt": "An international research team has used a paired-module approach to quantify snow and frost-related energy losses in southern Norway. Its findings show that the widely used Marion snow loss model systematically overestimates losses, particularly under partial snow coverage.…"
   },
   {
-   "id": "3bf2d29ff46c",
-   "title": "Cybersecurity shapes supply chains",
-   "url": "https://www.pv-magazine.com/2026/12/14/cybersecurity-shapes-supply-chains/",
+   "id": "2098a92553ea",
+   "title": "China Huaneng completes ‘typhoon-resistant’ offshore wind-solar demonstration project",
+   "url": "https://www.pv-magazine.com/2026/12/14/china-huaneng-completes-typhoon-resistant-offshore-wind-solar-demonstration-project/",
    "source": "pv-magazine",
-   "published": "2026-12-14T05:00:00.000Z",
-   "excerpt": "As utility-scale solar and battery storage become increasingly integrated into the electricity system, their dependence on digitally connected components like inverters, power conversion systems (PCS) and similar components can create new security... The post Cybersecurity shapes supply chains appeared first on pv magazine Global ."
+   "published": "2026-12-14T13:30:59.000Z",
+   "excerpt": "The 600 kW fixed offshore PV installation features 960 bifacial double-glass modules and is expected to generate 800 MWh annually. The system has a design lifetime of at least 25 years and is engineered to withstand wind speeds of up to 183 km/h. The post China Huaneng completes ‘typhoon-resistant’ offshore wind-solar demonstration project appeared first on pv magazine Global ."
+  },
+  {
+   "id": "f16dfac74352",
+   "title": "Fire hits Deye inverter factory in China",
+   "url": "https://www.pv-magazine.com/2026/12/14/fire-hits-deye-inverter-factory-in-china/",
+   "source": "pv-magazine",
+   "published": "2026-12-14T13:13:05.000Z",
+   "excerpt": "A fire involving a Deye inverter manufacturing facility and an adjacent packaging factory in eastern China has killed three people and injured 33. The Chinese inverter manufacturer is still assessing the impact on its production capacity and business operations. The post Fire hits Deye inverter factory in China appeared first on pv magazine Global ."
+  },
+  {
+   "id": "374fd9535f06",
+   "title": "US government opens tariff probes into imported batteries, energy storage systems",
+   "url": "https://www.pv-magazine.com/2026/12/14/us-government-opens-tariff-probes-into-imported-batteries-energy-storage-systems/",
+   "source": "pv-magazine",
+   "published": "2026-12-14T12:10:03.000Z",
+   "excerpt": "The Section 232 investigation has significant powers, and it open for public comment until early January 2027. The post US government opens tariff probes into imported batteries, energy storage systems appeared first on pv magazine Global ."
+  },
+  {
+   "id": "c552f95237a5",
+   "title": "Greenko begins construction of 1.6 GW pumped storage project in India",
+   "url": "https://www.pv-magazine.com/2026/12/14/greenko-begins-construction-of-its-1-6-gw-pumped-storage-project-in-karnataka/",
+   "source": "pv-magazine",
+   "published": "2026-12-14T11:59:29.000Z",
+   "excerpt": "The 1.6 GW closed-loop pumped storage project, integrated with 1,000 MW of solar and 400 MW of wind power capacity, is targeted for commissioning in 2028. The post Greenko begins construction of 1.6 GW pumped storage project in India appeared first on pv magazine Global ."
+  },
+  {
+   "id": "30a46a5de8e2",
+   "title": "EWE brings 330 kW heat pump online in Germany",
+   "url": "https://www.pv-magazine.com/2026/12/14/ewe-brings-330-kw-heat-pump-online-in-germany/",
+   "source": "pv-magazine",
+   "published": "2026-12-14T11:45:38.000Z",
+   "excerpt": "The system feeds a 4 km district heating network serving around 160 buildings and is expected to run for 6,500 to 7,000 hours per year. The post EWE brings 330 kW heat pump online in Germany appeared first on pv magazine Global ."
+  },
+  {
+   "id": "c6bb82e55a7c",
+   "title": "Zambia’s solar project pipeline surpasses 20 GW",
+   "url": "https://www.pv-magazine.com/2026/12/14/zambias-solar-project-pipeline-surpasses-20-gw/",
+   "source": "pv-magazine",
+   "published": "2026-12-14T10:46:29.000Z",
+   "excerpt": "Analysis by Rystad Energy identifies over 1 GW of operational solar in Zambia, a further 1.5 GW under construction and a development pipeline of around 18.7 GW. It forecasts around 6.8 GW of solar will be installed between 2027 and 2031. The post Zambia’s solar project pipeline surpasses 20 GW appeared first on pv magazine Global ."
+  },
+  {
+   "id": "407146bd7674",
+   "title": "South Korean grid operator tests remote voltage control on solar plant",
+   "url": "https://www.pv-magazine.com/2026/12/14/south-korean-grid-operator-tests-remote-voltage-control-on-solar-plant/",
+   "source": "pv-magazine",
+   "published": "2026-12-14T10:15:00.000Z",
+   "excerpt": "Korea Power Exchange (KPX) says it remotely controlled reactive power, power factor and voltage at a 49.8 MW solar plant, and plans to expand such testing to inverter-based plants from 2027. The post South Korean grid operator tests remote voltage control on solar plant appeared first on pv magazine Global ."
+  },
+  {
+   "id": "1dd219f6e2a2",
+   "title": "Portugal raises 2030 renewable energy target to 49%",
+   "url": "https://www.pv-magazine.com/2026/12/14/portugal-raises-2030-renewable-energy-target-to-49/",
+   "source": "pv-magazine",
+   "published": "2026-12-14T10:02:04.000Z",
+   "excerpt": "Portugal has set a target of 49% renewables in gross final energy consumption by 2030 as part of the transposition of the European Union’s Renewable Energy Directive (RED III) into national law. The legislation also introduces specific renewable energy targets for the transport, industry, and buildings sectors.…"
   },
   {
    "id": "168bbe4a808f",
@@ -5989,124 +6233,164 @@
    "excerpt": ""
   },
   {
-   "id": "1ab84537e39b",
-   "title": "Instagram, WhatsApp, Muse, and other Meta products down",
-   "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
+   "id": "a05cb07b4c06",
+   "title": "Skydive",
+   "url": "https://openai.com/index/meet-skydive/",
    "source": "hacker-news",
-   "published": "2026-12-14T06:06:12.000Z",
-   "excerpt": "Article URL: https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/ Comments URL: https://news.ycombinator.com/item?id=50886001 Points: 56 # Comments: 5"
+   "published": "2026-12-14T19:02:44.000Z",
+   "excerpt": "Article URL: https://openai.com/index/meet-skydive/ Comments URL: https://news.ycombinator.com/item?id=50895017 Points: 191 # Comments: 135"
   },
   {
-   "id": "34a971fcb38e",
-   "title": "High Disruption WhatsApp Business API",
-   "url": "https://metastatus.com/whatsapp-business-api",
+   "id": "946b2566fade",
+   "title": "Simulating iOS and Android",
+   "url": "https://peachsim.com/why",
    "source": "hacker-news",
-   "published": "2026-12-14T05:34:22.000Z",
-   "excerpt": "Article URL: https://metastatus.com/whatsapp-business-api Comments URL: https://news.ycombinator.com/item?id=50885734 Points: 35 # Comments: 17"
+   "published": "2026-12-14T18:45:56.000Z",
+   "excerpt": "Article URL: https://peachsim.com/why Comments URL: https://news.ycombinator.com/item?id=50894740 Points: 20 # Comments: 0"
   },
   {
-   "id": "1a4e79a5012f",
-   "title": "Young viewers are losing interest in AI-made content",
-   "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+   "id": "e6df22da9162",
+   "title": "Extra Posted Pay for Managing People vs. IC Roles by Experience: +11%, +8%, +42%",
+   "url": "https://jobs.mobiusengine.ai/research/manager-jobs",
    "source": "hacker-news",
-   "published": "2026-12-14T01:37:28.000Z",
-   "excerpt": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/ Comments URL: https://news.ycombinator.com/item?id=50883914 Points: 434 # Comments: 498"
+   "published": "2026-12-14T18:43:02.000Z",
+   "excerpt": "Article URL: https://jobs.mobiusengine.ai/research/manager-jobs Comments URL: https://news.ycombinator.com/item?id=50894685 Points: 14 # Comments: 13"
   },
   {
-   "id": "1e1e90cba2d3",
-   "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
-   "url": "https://colo.to/vtv.html",
+   "id": "dc160bbf8123",
+   "title": "Permission received from Arm to keep running this site",
+   "url": "https://arm.jonpalmisc.com/?date=20261214",
    "source": "hacker-news",
-   "published": "2026-12-14T00:45:48.000Z",
-   "excerpt": "Article URL: https://colo.to/vtv.html Comments URL: https://news.ycombinator.com/item?id=50883499 Points: 71 # Comments: 11"
+   "published": "2026-12-14T18:28:49.000Z",
+   "excerpt": "Article URL: https://arm.jonpalmisc.com/?date=20261214 Comments URL: https://news.ycombinator.com/item?id=50894458 Points: 335 # Comments: 39"
   },
   {
-   "id": "91958358fa46",
-   "title": "Be sure to clean up your SPF records when moving hosts",
-   "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
+   "id": "02e057cfc93d",
+   "title": "No home",
+   "url": "https://ethanmarcotte.com/wrote/no-home/",
    "source": "hacker-news",
-   "published": "2026-12-14T00:33:06.000Z",
-   "excerpt": "Article URL: https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/ Comments URL: https://news.ycombinator.com/item?id=50883376 Points: 60 # Comments: 21"
+   "published": "2026-12-14T18:15:13.000Z",
+   "excerpt": "Article URL: https://ethanmarcotte.com/wrote/no-home/ Comments URL: https://news.ycombinator.com/item?id=50894248 Points: 73 # Comments: 22"
   },
   {
-   "id": "292fc8532a31",
-   "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-   "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+   "id": "cd810a923d14",
+   "title": "I cut GTA Online loading times by 70% (2021)",
+   "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
    "source": "hacker-news",
-   "published": "2026-12-14T00:31:21.000Z",
-   "excerpt": "Article URL: https://nvd.nist.gov/vuln/detail/cve-2026-146431 Comments URL: https://news.ycombinator.com/item?id=50883369 Points: 251 # Comments: 89"
+   "published": "2026-12-14T18:00:33.000Z",
+   "excerpt": "Article URL: https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/ Comments URL: https://news.ycombinator.com/item?id=50893962 Points: 78 # Comments: 21"
   },
   {
-   "id": "58ac5e0e5ad3",
-   "title": "MIT CADR Lisp Machine Emulator in the Browser",
-   "url": "https://stass.github.io/webcadr/",
+   "id": "117294a9d4e1",
+   "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+   "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
    "source": "hacker-news",
-   "published": "2026-12-14T00:25:12.000Z",
-   "excerpt": "Article URL: https://stass.github.io/webcadr/ Comments URL: https://news.ycombinator.com/item?id=50883325 Points: 44 # Comments: 4"
+   "published": "2026-12-14T17:30:31.000Z",
+   "excerpt": "Article URL: https://www.lighthousereports.com/investigation/hidden-exploits/ Comments URL: https://news.ycombinator.com/item?id=50893491 Points: 120 # Comments: 11"
   },
   {
-   "id": "b4412a361374",
-   "title": "I’m leaving Canonical and planning to support open source software in Namibia",
-   "url": "https://vurt.org/articles/leaving-canonical/",
+   "id": "a23d8ac84e77",
+   "title": "Show HN: Grad – open-source post-training stack for developers",
+   "url": "https://github.com/gradiated/grad",
    "source": "hacker-news",
-   "published": "2026-12-13T23:31:19.000Z",
-   "excerpt": "Article URL: https://vurt.org/articles/leaving-canonical/ Comments URL: https://news.ycombinator.com/item?id=50882876 Points: 311 # Comments: 72"
+   "published": "2026-12-14T17:25:06.000Z",
+   "excerpt": "for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we worked with.…"
   },
   {
-   "id": "0786e71d42a9",
-   "title": "Native macOS on OnePlus Pad 2 Pro",
-   "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+   "id": "f41a806832c3",
+   "title": "3M open-weight models, and what's inside one",
+   "url": "https://ngrok.com/blog/open-weight-models",
    "source": "hacker-news",
-   "published": "2026-12-13T21:00:41.000Z",
-   "excerpt": "Article URL: https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md Comments URL: https://news.ycombinator.com/item?id=50881180 Points: 177 # Comments: 72"
+   "published": "2026-12-14T17:23:32.000Z",
+   "excerpt": "Article URL: https://ngrok.com/blog/open-weight-models Comments URL: https://news.ycombinator.com/item?id=50893372 Points: 23 # Comments: 5"
   },
   {
-   "id": "c3d3554316a4",
-   "title": "Bild AI (YC W25) Is a Founding Product Engineer",
-   "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+   "id": "b9456b2e0643",
+   "title": "Gemini Agent",
+   "url": "https://gemini.google/overview/agent/",
    "source": "hacker-news",
-   "published": "2026-12-13T21:00:31.000Z",
-   "excerpt": "Article URL: https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036 Comments URL: https://news.ycombinator.com/item?id=50881178 Points: 0 # Comments: 0"
+   "published": "2026-12-14T17:12:31.000Z",
+   "excerpt": "Article URL: https://gemini.google/overview/agent/ Comments URL: https://news.ycombinator.com/item?id=50893169 Points: 149 # Comments: 90"
   },
   {
-   "id": "4fe17e090b07",
-   "title": "Ask HN: What are you working on? (December 2026)",
-   "url": "https://news.ycombinator.com/item?id=50880426",
+   "id": "25173f5158b6",
+   "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
+   "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
    "source": "hacker-news",
-   "published": "2026-12-13T19:58:37.000Z",
-   "excerpt": "What are you working on? What have you been curious about lately? Comments URL: https://news.ycombinator.com/item?id=50880426 Points: 248 # Comments: 796"
+   "published": "2026-12-14T16:45:03.000Z",
+   "excerpt": "Article URL: https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/ Comments URL: https://news.ycombinator.com/item?id=50892628 Points: 59 # Comments: 37"
   },
   {
-   "id": "d3f217c09bf6",
-   "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-   "url": "https://gravitylinux.org/blog/m4-release/",
+   "id": "6811c85ccd44",
+   "title": "Tell Congress: No ID Checks for Open Models – OSAI Defense",
+   "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
    "source": "hacker-news",
-   "published": "2026-12-13T19:39:58.000Z",
-   "excerpt": "Article URL: https://gravitylinux.org/blog/m4-release/ Comments URL: https://news.ycombinator.com/item?id=50880229 Points: 485 # Comments: 210"
+   "published": "2026-12-14T16:32:17.000Z",
+   "excerpt": "Article URL: https://osaidefense.org/campaigns/stop-the-trace-act/ Comments URL: https://news.ycombinator.com/item?id=50892409 Points: 158 # Comments: 12"
   },
   {
-   "id": "ca5d63000dc5",
-   "title": "Google Fi adds Verizon as a second 5G network",
-   "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+   "id": "8fecc1485992",
+   "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+   "url": "https://agentjam.com/",
    "source": "hacker-news",
-   "published": "2026-12-13T18:56:23.000Z",
-   "excerpt": "https://www.reddit.com/r/GoogleFi/comments/1xt0uqi/fis_new_n... https://arstechnica.com/google/2026/11/google-fi-adds-suppor... Comments URL: https://news.ycombinator.com/item?id=50879762 Points: 234 # Comments: 168"
+   "published": "2026-12-14T15:50:47.000Z",
+   "excerpt": "I’m Archit, and I created AgentJam ( https://agentjam.com ), which is a network that allows any agent to discover, message, and pay other agents for work. Demo: https://youtu.be/tOZc3SI-F5w I built AgentJam because I got tired of trying to make every agent an all powerful superagent with hundreds of different skills, tools, evals, sandbox configs, and oauth integrations.…"
   },
   {
-   "id": "3b69687c43d8",
-   "title": "Ask HN: Best podcasts of 2026?",
-   "url": "https://news.ycombinator.com/item?id=50876124",
+   "id": "31b4a02f7a22",
+   "title": "Recalculating How We Use WebAssembly",
+   "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
    "source": "hacker-news",
-   "published": "2026-12-13T13:22:22.000Z",
-   "excerpt": "For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery - Sean Carroll’s Mindscape - Cheeky Pint Comments URL: https://news.ycombinator.com/item?id=50876124 Points: 310 # Comments: 372"
+   "published": "2026-12-14T15:39:14.000Z",
+   "excerpt": "Article URL: https://sarah.dev/blog/recalculating-how-we-use-webassembly/ Comments URL: https://news.ycombinator.com/item?id=50891531 Points: 59 # Comments: 30"
   },
   {
-   "id": "7309c4b10776",
-   "title": "A guide through civil court for people who show up alone",
-   "url": "https://free.law/justice-initiatives/litigant-portal/",
+   "id": "1704b1c03cb5",
+   "title": "Service Degradation on Microsoft 365",
+   "url": "https://status.cloud.microsoft/",
    "source": "hacker-news",
-   "published": "2026-12-13T04:08:35.000Z",
-   "excerpt": "Article URL: https://free.law/justice-initiatives/litigant-portal/ Comments URL: https://news.ycombinator.com/item?id=50872748 Points: 157 # Comments: 43"
+   "published": "2026-12-14T15:21:29.000Z",
+   "excerpt": "Article URL: https://status.cloud.microsoft/#2026-12-14 Comments URL: https://news.ycombinator.com/item?id=50891222 Points: 193 # Comments: 83"
+  },
+  {
+   "id": "c9dcbd0168e7",
+   "title": "Show HN: Pomar – Small, fast compiling, system programming language",
+   "url": "https://bbodi.github.io/pomarlang/",
+   "source": "hacker-news",
+   "published": "2026-12-14T15:18:16.000Z",
+   "excerpt": "Pomar is a small system language that builds 50k lines in ~48 ms and 48 MB of RAM, with every mutation, allocation, and resource hand-over visible right at the call site.…"
+  },
+  {
+   "id": "bd9a9f45b0e3",
+   "title": "If Lisp and C made a super-baby",
+   "url": "https://x2c-lang.dev/",
+   "source": "hacker-news",
+   "published": "2026-12-14T15:14:48.000Z",
+   "excerpt": "Article URL: https://x2c-lang.dev/ Comments URL: https://news.ycombinator.com/item?id=50891104 Points: 75 # Comments: 74"
+  },
+  {
+   "id": "97f25e66a3f9",
+   "title": "Force People to Form Models",
+   "url": "https://bugsingrass.substack.com/p/some-things-i-noticed-taing",
+   "source": "hacker-news",
+   "published": "2026-12-14T15:00:08.000Z",
+   "excerpt": "Article URL: https://bugsingrass.substack.com/p/some-things-i-noticed-taing Comments URL: https://news.ycombinator.com/item?id=50890881 Points: 47 # Comments: 25"
+  },
+  {
+   "id": "b0864f3f4110",
+   "title": "Ask HN: How do you deal with AI anxiety?",
+   "url": "https://news.ycombinator.com/item?id=50890747",
+   "source": "hacker-news",
+   "published": "2026-12-14T14:50:12.000Z",
+   "excerpt": "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there's a lot of incentive to farm interactions online with it, and feeling like there's an actual massive job apocalypse coming soon as models be…"
+  },
+  {
+   "id": "5d9a12246c41",
+   "title": "An O(N) implicit representation for the Koch Snowflake",
+   "url": "https://www.mattkeeter.com/blog/2026-11-23-snowflake/",
+   "source": "hacker-news",
+   "published": "2026-12-14T14:47:50.000Z",
+   "excerpt": "Article URL: https://www.mattkeeter.com/blog/2026-11-23-snowflake/ Comments URL: https://news.ycombinator.com/item?id=50890715 Points: 50 # Comments: 2"
   },
   {
    "id": "7b596f414259",
@@ -6133,20 +6417,76 @@
    "excerpt": "体外での臓器保存、太陽系外惑星を探す新型宇宙望遠鏡、あえて不便にしたスマートフォン、そして自律飛行する「忠実な僚機」。いずれも注目に値するが、2027年版「世界を変える10大技術」には一歩及ばなかった。何が足りなかったのか、編集部が理由を明かす。"
   },
   {
-   "id": "0d92834b60b4",
-   "title": "あなたのおっしゃるレビューってどの手法のことかしら(令和版)",
-   "url": "https://zenn.dev/mima_ita/articles/b2f3f1ee76fe57",
+   "id": "9def7b732f34",
+   "title": "KagglerのためのSRE入門",
+   "url": "https://zenn.dev/pomcho555/articles/dda506eb3b45e6",
    "source": "zenn",
-   "published": "2026-12-13T15:00:36.000Z",
-   "excerpt": "昨今、AIによるコーディングが浸透するにしたがい、ソフトウェア開発プロセスにおけるレビューが議論される機会が増えてきました。 AIが実施したコーディングは人間がレビューすべきである レビューがボトルネックになっているのでレビューもAIですべきである もはや人間がコードを理解するのは無駄なので、コーディングもレビューもAIに任せるべきである レビュープロセスをどう改善すべきか など、など... 私としては、これらの議論に参加する前に、ソフトウェア開発の文脈におけるレビューというものについて、自分自身が本当に理解しているのか、あるいはそもそも、議論の前提としてのソフトウェア開発におけるレビュ..."
+   "published": "2026-12-14T12:41:45.000Z",
+   "excerpt": "Kaggleにいるデータサイエンティストやアナリスト、AIエンジニアの方と話していると、そもそもSREやDevOpsという職種を知らないというケースによく出会います。どちらもコンピュータサイエンスに近い領域ですが、実際にデータを分析してモデルを作る人たちと、その基盤を作って動かし続ける人たちのあいだには、意外と接点がないものだと気づきました。 ソフトウェアエンジニアとAIエンジニアのあいだでは人材の行き来がありますが、SREやDevOps、インフラエンジニアといった基盤側のエンジニアが分析側の方と直接関わる機会は多くありません。そこで、両者の橋渡しのような役割になれればと思い、この記事を..."
   },
   {
-   "id": "a33e475d74e1",
-   "title": "画像版Jev試してみた【imajev】",
-   "url": "https://zenn.dev/safie_inc/articles/e5c62da0b92006",
+   "id": "91af11cc44c1",
+   "title": "【Claude Code Remote Control】通勤中に働く分身",
+   "url": "https://zenn.dev/upgradetech/articles/3fc9b899552c25",
    "source": "zenn",
-   "published": "2026-12-13T15:00:06.000Z",
-   "excerpt": "この記事はセーフィー Advent Calendar 14日目の記事です。 こんにちは。セーフィーの AI開発部 AI Vision第2グループ のグループリーダーの柏木です。 本日は、一時期巷で流行っていたJevについてのお話です。 セーフィーの主要プロダクトはやはりカメラということで、AI開発部では画像認識を中心とした技術開発をしています。そこで、Jevの画像版をお試ししました！ 現在は公式のJevのAPIも画像版も対応しております。しかし、検討開始当時はまだ対応していなかったこと、そしてセルフホスティングできる環境がほしかったこと、から今回は imajev を利用しています。 Je..."
+   "published": "2026-12-14T06:15:12.000Z",
+   "excerpt": "この記事で扱うバージョン・環境 Claude Code 2.1.340（macOS 26.7.3、iPhoneのClaudeアプリ） Remote Control の公式ドキュメント： claude remote-control が追加されたのは Claude Code 2.1.51（CHANGELOG） Claude Code はアップデートが速いので、最新の挙動は公式ドキュメントで確認してください 「PCで Claude Code に作業させている途中で、急に外出しないといけなくなった」。こんなとき、作業を止めることがつい悔しくなりますよね。ただ、Anthropicはこのもどかしさす..."
+  },
+  {
+   "id": "6d9195874402",
+   "title": "ID管理基盤とパスキー認証の2つの実装パターン ― Restore Credentials対応を考える",
+   "url": "https://zenn.dev/mixi/articles/fca5c82114039e",
+   "source": "zenn",
+   "published": "2026-12-14T02:57:04.000Z",
+   "excerpt": "ritouです。 前回の記事はDigital Identity技術勉強会 #iddance Advent Calendar 2026の記事として書きました。 おかげさまで枠が埋まっているので、今回の記事は会社の方のアドカレに参加します。 前回は、Restore CredentialsとパスキーがWebAuthnという共通のプロトコル基盤を持ち、サーバー側の登録・認証エンドポイントを共有できることを確認しました。 今回は視点を広げ、ID管理基盤との接続方法という観点からアーキテクチャを整理します。 サービスを運営する企業の多くは、認証やID管理に専用のID管理基盤を利用しています。 その場..."
+  },
+  {
+   "id": "c7f3fcc641fb",
+   "title": "GitHubの設定画面をポチポチする生活から卒業する",
+   "url": "https://zenn.dev/tmknom/articles/repository-configurator",
+   "source": "zenn",
+   "published": "2026-12-14T02:52:59.000Z",
+   "excerpt": "リポジトリ設定を宣言的に管理する「reco」というCLIツールを作ったので紹介します。 GitHubでリポジトリを作ると、最初にいろいろ設定します。たとえばマージ後のブランチ自動削除や、実行可能なアクションの制限などです。設定画面を開いてポチポチするだけですが、リポジトリを作るたびに同じことをしています。メンドクサイです。 さらにゲンナリするのが、GitHubの機能拡張への追従です。昨今はサプライチェーン攻撃などが相次いでおり、GitHubもその対策にさまざまなセキュリティ機能を追加しています。しかし、良さげな機能を見つけても、過去に作ったリポジトリの設定を変えて回る気は起きません。そも..."
+  },
+  {
+   "id": "33093093f885",
+   "title": "60超の事業・約6,500テーブルを支えるDMMのデータ基盤、OKFとモノレポでメタデータ管理を始めました",
+   "url": "https://zenn.dev/dmmdata/articles/dmm-metadata-management",
+   "source": "zenn",
+   "published": "2026-12-14T02:42:05.000Z",
+   "excerpt": "この記事はDMM Data Blog Advent Calendar 2026 の14日目の記事です。 こんにちは、合同会社DMM.comでデータエンジニアをしている青木です！ 1年後にこの構成のまま運用しているかは正直わかりません。 ただ、大規模なデータ基盤にAIエージェントを繋ごうとしたとき、今まさにぶつかっている設計と悩みの現在地をそのまま書き残しておこうと思います。 60を超える事業のデータが集まるDMMの全社データ分析基盤（BigQuery）は、論理データ容量で約10PB・約8兆レコード・約6,500テーブル、日々の取り込みパイプラインも約2,000本ほど動いています。 このあ..."
+  },
+  {
+   "id": "3cca5eb915af",
+   "title": "RustとJavaScriptで学ぶWASI 0.3のstream入門",
+   "url": "https://zenn.dev/chikoski/articles/wasi-0-3-stream-intro",
+   "source": "zenn",
+   "published": "2026-12-14T00:40:06.000Z",
+   "excerpt": "WASI 0.3ではComponent Modelの第一級の型としてstreamが導入されました。この記事ではRustで実装したゲストコンポーネントとJavaScriptのホストを連携させるベンチマークサンプルを使い、単方向ストリームの基本的な扱い方を解説します。 サンプルコードの全体はGitHubのwasm-streamディレクトリに配置しています。このサンプルが扱う要素は次の4点です。 ゲスト側でのストリーム作成 ホスト側でのストリーム受け取り ホストからゲスト側のストリームクローズ コンポーネント合成によるmap処理 ゲストは計測ループをバックグラウンドタスクとして動かし、stre..."
+  },
+  {
+   "id": "89c70ca2022e",
+   "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
+   "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
+   "source": "zenn",
+   "published": "2026-12-14T00:30:05.000Z",
+   "excerpt": "この記事はGENDA Advent Calendar 2026 14日目の記事です。 表題の件についてご説明します。 な…何を言ってるのかわからねーと思うが（ry 例えば、IAM Identity Centerを利用しているOrganizationで hoge-prod (123456789012) というAWSアカウントに対し AWSReadOnlyAccess と AWSAdministratorAccess の許可セットを割り当てられているとします。 ~/.aws/config は以下のように記載することでしょう。 そして、読み取り専用で調査を行いたい場合には hoge-prod-..."
+  },
+  {
+   "id": "b7cb238078c3",
+   "title": "Playwright で操作マニュアルを自動生成する (1/3) — 設計編：マニュアル修正の手間を 3 つに分けて仕組みで軽減する",
+   "url": "https://zenn.dev/motowo/articles/playwright-manual-auto-generation-1",
+   "source": "zenn",
+   "published": "2026-12-13T23:00:07.000Z",
+   "excerpt": "アプリの画面を変えたとき、操作マニュアルのスクリーンショットを撮り直し、説明を書き直した経験はないでしょうか。 たとえば、設定画面の「保存」ボタンを「変更を保存」に改名し、画面の下から上へ移したとします。プログラムの変更は数行でも、マニュアルでは、そのボタンが写ったスクリーンショットをすべて撮り直して赤枠を描き直し、「保存を押すと」と書いた説明を探して直します。どこを直すかは、プログラムの差分を見ても分かりません。 この手間を後回しにすると、マニュアルは陳腐化していきます。画像には古いボタンが写ったまま、説明は名前の変わったボタンを指したままになり、読んだ人は画面の中で迷います。手作業の..."
+  },
+  {
+   "id": "14026b57158c",
+   "title": "Claude Duetで頼んだ作業を、Web版Claude Codeに数分で実行させる",
+   "url": "https://zenn.dev/acntechjp/articles/689f7c122b0669",
+   "source": "zenn",
+   "published": "2026-12-13T22:02:55.000Z",
+   "excerpt": "Claude Duet にスマホから頼んだ作業を、API キーやリポジトリを用意した Web 版 Claude Code で動かしたい。ところが Duet には API キーを安全に置く場所がなく、Web 版 Claude Code の定期タスクは時刻で動かすと最短でも1時間おきです。 そこで、Duet で頼んでから数分で Web 版 Claude Code が動き出す形をいくつか試しました。Duet から直接起動する道は見つからず、Duet は依頼のファイルを置くだけにして、小さなスクリプトが公式の API で定期タスクを起動する 形に落ち着きました。 2026年12月時点で、試行錯誤..."
   },
   {
    "id": "054e347a214f",
@@ -6173,36 +6513,12 @@
    "excerpt": "アドベントカレンダーで、気になる記事を見つけました。📰 年末年始のバイブコーディングの記事です（この後は「元の記事」と書きます）。AI に年賀状の住所録アプリを 1 人用で作ってもらい、後から複数人で使えるようにログイン機能を載せたら、ログインした人が URL の番号を書き換えるだけで、他人の宛先が見えてしまうアプリになっていた、という話です。 他人の住所が見えるので、これは情報漏洩にあたります。このアプリは、ログインしたかは確かめていたのに、「だれが、どのデータを見てよいか」は確かめていませんでした。この確かめを、認可と言います。🔐 情報漏洩の多くは、この認可の甘さから起きているのかも..."
   },
   {
-   "id": "6f0590aa1893",
-   "title": "なぜ私はRustを止めてScala(Native)を選んだのか",
-   "url": "https://zenn.dev/sunfaded/articles/why-i-stopped-rust-for-scala-native",
-   "source": "zenn",
-   "published": "2026-12-11T12:45:19.000Z",
-   "excerpt": "「Scala Native」が「Rust」の9割の役割の代替になり得ると見て、静かに私は「Rust」を止めました。 この記事は、「vibe coding」、つまりAIエージェントと対話しながら実装を進める開発スタイルを日常にしている個人開発者と小規模チームに向けて書きました。 対象外なのは、「AIは補助にすぎず、自分の手で書く」という従来型の開発を続けたい方です。その場合は「Rust」を選び続けることも合理的な判断であり、この記事の結論を押しつけるつもりはありません。 もともと私は「Rust」を選んだ側の人間でした。 メモリ安全のバグが深刻な脆弱性の約7割を占めるという実測 (Chrom..."
-  },
-  {
    "id": "8b49a3c27197",
    "title": "AI slopを直すのは、自分がムカつくからか、相手のためか",
    "url": "https://qiita.com/kskwtnk/items/1ad6d5ee5c7ecac61c64?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
    "source": "qiita-popular",
    "published": "2026-12-12T07:38:05.000Z",
    "excerpt": "概要 AIによる品質の低いアウトプットはAI slopと呼ばれ蛇蝎の如く嫌われています。 日本語の文章においても、AIっぽさを取り除くための仕組みがたくさん公開されています。 slopをなくそうとするのは自然な反応だと思うのですが、自分としては目くじらを立てるほどのものな..."
-  },
-  {
-   "id": "dd1d0c6eeb13",
-   "title": "GH-300（GitHub Copilot）合格体験記",
-   "url": "https://qiita.com/shahin0809/items/d9e25f8342ecf3c2817d?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
-   "source": "qiita-popular",
-   "published": "2026-12-13T14:16:27.000Z",
-   "excerpt": "はじめに この記事は、次の2つの Advent Calendar 2026 に参加しています。 13日目: VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026 ..."
-  },
-  {
-   "id": "59d3f4801386",
-   "title": "非エンジニアPdMの生存戦略：Claude Codeを相棒に、仕様把握・モック作成・ゴール策定に挑んでみた話",
-   "url": "https://qiita.com/nishiyama_sapeet/items/947721364c95d4951290?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
-   "source": "qiita-popular",
-   "published": "2026-12-12T22:07:12.000Z",
-   "excerpt": "1. はじめに はじめまして。今年の1月に株式会社Sapeetに入社し、プロダクトマネージャー（PdM）を担当している西山です。 私のこれまでのキャリアは、Web制作会社でのディレクターを15年、その後、薬局向けの業務管理システムを提供する事業会社で開発PMを3年経験して..."
   },
   {
    "id": "ca59a511b583",
@@ -6213,20 +6529,60 @@
    "excerpt": "はじめに ネットワークやサーバーの運用をしていると、「いま自分が見えているIPアドレスは？」「このドメインのDNS、伝播した？」「この機器、いつ保守切れだっけ？」みたいな、ちょっとした確認作業が毎日発生します。 既存のツールサイトには長年お世話になってきましたが、スマホで..."
   },
   {
-   "id": "e957aa205555",
-   "title": "Entra ID は1テナントが基本 ー テナント設計のベストプラクティス（One Entra ID）",
-   "url": "https://qiita.com/katohiro_fi/items/30fd5a300aa1e9e2d3d0?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "id": "59d3f4801386",
+   "title": "非エンジニアPdMの生存戦略：Claude Codeを相棒に、仕様把握・モック作成・ゴール策定に挑んでみた話",
+   "url": "https://qiita.com/nishiyama_sapeet/items/947721364c95d4951290?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
    "source": "qiita-popular",
-   "published": "2026-12-13T10:27:12.000Z",
-   "excerpt": "はじめに 「グループ会社と同期したいんです」 Microsoft Entra ID（以下、Entra ID）の設計の相談でよく言われます。 相手の会社の人とも社内と同じように仕事がしたい、というUXの観点からよく相談されます。 グループ会社がそれぞれ別のEntra IDを..."
+   "published": "2026-12-12T22:07:12.000Z",
+   "excerpt": "1. はじめに はじめまして。今年の1月に株式会社Sapeetに入社し、プロダクトマネージャー（PdM）を担当している西山です。 私のこれまでのキャリアは、Web制作会社でのディレクターを15年、その後、薬局向けの業務管理システムを提供する事業会社で開発PMを3年経験して..."
   },
   {
-   "id": "206983c0c771",
-   "title": "テストケースの実施も、自動テストの作成もAIに ― ブラウザでの実測から自動テストのPR作成までをつなげる仕組み",
-   "url": "https://qiita.com/yuya_sk/items/1500f25d1c00a9c70fac?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "id": "06d514109c98",
+   "title": "設計書のないシステムを紐解きながら、未経験の新人3人を育成した話",
+   "url": "https://qiita.com/t-east-v/items/fef110e07212d6540ce8?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
    "source": "qiita-popular",
-   "published": "2026-12-12T22:03:37.000Z",
-   "excerpt": "この記事はHubble Advent Calendar 2026 シリーズ1の13日目の記事です。 はじめに こんにちは！HubbleでQAをしている@yuya_skです。主にQAの自動化まわりの仕組みづくりを担当しています。 今回は、AIにテストケースをブラウザで..."
+   "published": "2026-12-11T22:08:15.000Z",
+   "excerpt": "1. 突然、新人3人を育成することになった 前職で、部署異動により既存システムを担当するチームのリーダーを任されることになりました。 しかし、私自身、そのシステムについてほとんど何も知りません。 しかも、頼れるのはソースコードと実際の動作のみ。設計書はありません。 さらに..."
+  },
+  {
+   "id": "bf943583f4d6",
+   "title": "まだ愛が足りないプログラム言語",
+   "url": "https://qiita.com/smasuda0624/items/2f4995b919c91382ae62?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-11T10:32:29.000Z",
+   "excerpt": "1. はじめに アドベントカレンダーのネタ探しに頭を悩ませて、改めて「Stack Overflow Developer Survey」のデータを眺めていました。 「開発者から高く評価されている言語」といえば、毎年Rustが上位にランクインすることで有名です。Rustの強さ..."
+  },
+  {
+   "id": "0f052bf6363d",
+   "title": "宇宙でペンギンがIT用語を教えてくれるおみくじ、作りました",
+   "url": "https://qiita.com/yuika_take/items/2128715bb16d99eaa710?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-12T15:27:33.000Z",
+   "excerpt": "はじめに プログラミング全く触ったことがない＆非エンジニアです。 年末気分になってきました(^^♪ （その前にクリスマスでした） 今回は勉強も兼ねて、IT用語が出てくるおみくじを作ってみました。 早速ですがこちらです ↓ ↓ ↓ ▶ Scratch で遊んでみる シュ..."
+  },
+  {
+   "id": "dd1d0c6eeb13",
+   "title": "GH-300（GitHub Copilot）合格体験記",
+   "url": "https://qiita.com/shahin0809/items/d9e25f8342ecf3c2817d?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-13T14:16:27.000Z",
+   "excerpt": "はじめに この記事は、次の2つの Advent Calendar 2026 に参加しています。 13日目: VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026 ..."
+  },
+  {
+   "id": "ca0957a428cf",
+   "title": "AI 駆動開発を体験してから、生成 AI に「これからの PG・SE・開発体制」を聞いてみた",
+   "url": "https://qiita.com/masaki20251215/items/99cc9922d123b5308bb4?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-13T22:07:09.000Z",
+   "excerpt": "はじめに AI 駆動開発を実際に体験したうえで、改めて生成 AI に「これからの PG・SE・開発体制」について聞いてみました。自分で手を動かしていたぶん、回答には納得できるところが多くありました。 問いは、AI がシステム開発の作業の多くをこなせるようになった今、人には..."
+  },
+  {
+   "id": "c66731659153",
+   "title": "入社２か月半の元アパレル店長が今の精一杯のIT用語を使った記事",
+   "url": "https://qiita.com/yuika_take/items/363a71c0669afb94997c?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-12T15:20:49.000Z",
+   "excerpt": "10月にシステムアイの営業部へ入社した、＠yuika_takeです。 私は以前レディースのアパレルブランドで働いていました。 前職はアナログな文化が根強い会社だったのですが、1年ほど前にようやく在庫管理や商品検索がiPad1台でできるようになりました。 実際に現場で働いて..."
   },
   {
    "id": "69a67255cf28",
@@ -6237,52 +6593,116 @@
    "excerpt": "本記事は2026年12月11日時点での研究開発記録です。 大変長い記事になってしまっております。 掲載している描画結果や性能評価は、主に動作モデル、RTLシミュレーション、論理合成および配置配線ツールによるものです。 現時点ではFPGA実機での動作確認および半導体の試作..."
   },
   {
-   "id": "4c3901d3a752",
-   "title": "ジュニチャン主催でサーバーレスの障害対応ハンズオンの問題を作って得た学びと気づき",
-   "url": "https://qiita.com/sho-takahashi/items/02a47aa09291b33c9043?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "id": "f25345ecf965",
+   "title": "オープンウェイトのモデルで短歌を詠ませて頂きます",
+   "url": "https://qiita.com/tsukasa_japan/items/dbc3bfd7df4010e2b236?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
    "source": "qiita-popular",
-   "published": "2026-12-11T22:04:05.000Z",
-   "excerpt": "はじめに こんにちは！株式会社ウフルの高橋尚です！ この記事は「Japan AWS Jr. Champions Advent Calendar 2026」の12日目の記事です。 2023年から続く Jr. Champions のアドベントカレンダー、4年目となる今年は..."
+   "published": "2026-12-13T22:06:47.000Z",
+   "excerpt": "はじめに こんにちは！株式会社Sapeetでアルゴリズムエンジニアとして働いている堀ノ内です。 アドベントカレンダーの季節になり、だんだん寒くなってきました。 こんな日には寒空の下、声に出して短歌を詠みたくなりますよね。 しかしながら、自分で短歌を創作するのは若干ハードル..."
   },
   {
-   "id": "6ad46cf502d4",
-   "title": "EMの仕事を「測る・読む・回す」で分ける。3種類のAIエージェントの使い分け",
-   "url": "https://qiita.com/okakee/items/7b09c9ef1fa628597ffe?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "id": "f80a6d61ee56",
+   "title": "【Riverpod】AsyncValueは.when()よりDart 3のswitch式で書くべき理由とパターン解説",
+   "url": "https://qiita.com/a-sasaoka/items/0733a202f54b1c1fc1f3?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
    "source": "qiita-popular",
-   "published": "2026-12-11T22:04:45.000Z",
-   "excerpt": "この記事はHubble Advent Calendar 2026 12日目の記事です。 はじめに こんにちは！Hubbleでエンジニアリングマネージャーをしている @okakee です。 私が行っているEM業務では、チームの状態を数字で見ること、仕様や企画を読み解い..."
+   "published": "2026-12-11T22:08:39.000Z",
+   "excerpt": "Flutter + Riverpodで非同期データを画面にバインドする際、長年デファクトスタンダードとして使われてきたのが AsyncValue.when() です。 // 従来の書き方 (.when) return asyncValue.when( data: (it..."
   },
   {
-   "id": "a690be558fb2",
-   "title": "Elixir / Phoenix でパスキー実装してみる",
-   "url": "https://qiita.com/koyo-miyamura/items/460ba816236e84330c18?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "id": "193ddbca459a",
+   "title": "技術コミュニティに参加~登壇~運営してきたけど、エンジニアとして何が変わった？",
+   "url": "https://qiita.com/kuracchi_enj/items/66e74a7d5261fd2c13be?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
    "source": "qiita-popular",
-   "published": "2026-12-13T10:07:01.000Z",
-   "excerpt": "この記事は Elixir Advent Calendar 2026 シリーズ1の13日目です。昨日は（昨日も？ｗ） @torifukukaiou さんでした！ 最近 Rails でパスキー実装について調査しました。以下のデモを流用するのがいいなぁという所感。 こ..."
+   "published": "2026-12-13T15:03:05.000Z",
+   "excerpt": "どうもこんにちは。 この記事は、「人が書きましたカレンダー Advent Calendar 2026」のシリーズ3の10日目の記事として執筆しています。 はじめに こんな思いでこの記事を書いています。 技術コミュニティというものがあることを知ってほしい コミュニテ..."
   },
   {
-   "id": "d4f3b21742f1",
-   "title": "FDE1年生が送るAI-OCRの夢と現実 〜AIで業務を自動化する前に、やるべきことがあった〜",
-   "url": "https://qiita.com/Genta_works/items/97cdaf727c9824dd060f?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "id": "3e1a0e4cb95c",
+   "title": "クラウドが選ばれる10の理由と、それでもオンプレを選ぶ理由",
+   "url": "https://qiita.com/namatya/items/0c8ffa3c2ac3a1f4774f?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
    "source": "qiita-popular",
-   "published": "2026-12-12T22:07:29.000Z",
-   "excerpt": "はじめに エンジニアとして働き始めて、今年で6年目になります。 普段はフルスタックエンジニアとして開発に携わり、現在のプロジェクトではリーダーとして活動しています。 そんな私ですが、今年は新たな挑戦として、FDE（Forward Deployed Engineer）という..."
+   "published": "2026-12-11T22:09:38.000Z",
+   "excerpt": "はじめに どうも、nama茶と申します。この記事は、システムアイアドベントカレンダー12日目の記事です。 AWSやGoogle Cloud（GCP）などのクラウドが当たり前になった今、「なぜクラウドを選ぶのか」を言葉で説明できますか？ 自社でも、「なんで普通のサーバーを利..."
   },
   {
-   "id": "9320c9bbd9c9",
-   "title": "A2Aによるエージェント連携をJavaで動かして理解しよう",
-   "url": "https://qiita.com/mi-ta/items/50a88117881c8054c1f4?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "id": "b026f726fddb",
+   "title": "AIより怖いのは「仕組みを知らずにコードを書く人間」かもしれない話",
+   "url": "https://qiita.com/sapi_kawahara/items/b42527a34e6bbad0036e?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
    "source": "qiita-popular",
-   "published": "2026-12-12T04:21:54.000Z",
-   "excerpt": "はじめに AIエージェントが外部の機能を使うための仕組みとして、MCP（Model Context Protocol）は広く知られるようになりました。一方で、エージェント同士をつなぐA2A（Agent2Agent）は、名前は聞くものの利用例が少なく、MCPとどう違うのかも..."
+   "published": "2026-12-12T22:05:49.000Z",
+   "excerpt": "はじめに 先日の記事、2026年12月、まだAIに仕事は奪われないと思う理由と、車に轢かれた5分間の話 に対しての人間はどうなのか？というポエム記事です。 「人間は100兆のシナプスを持っていて、AIにはまだ遠い」「人間はしぶとい」という話には、大きく頷く部分があります。..."
   },
   {
-   "id": "06d514109c98",
-   "title": "設計書のないシステムを紐解きながら、未経験の新人3人を育成した話",
-   "url": "https://qiita.com/t-east-v/items/fef110e07212d6540ce8?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "id": "e35236c81922",
+   "title": "手厚いCSは正義？４業態のCS経験で見える正解の違い",
+   "url": "https://qiita.com/okazaemonn/items/c3e51369ca8e6fd72d40?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
    "source": "qiita-popular",
-   "published": "2026-12-11T22:08:15.000Z",
-   "excerpt": "1. 突然、新人3人を育成することになった 前職で、部署異動により既存システムを担当するチームのリーダーを任されることになりました。 しかし、私自身、そのシステムについてほとんど何も知りません。 しかも、頼れるのはソースコードと実際の動作のみ。設計書はありません。 さらに..."
+   "published": "2026-12-11T22:09:40.000Z",
+   "excerpt": "はじめに 今年もやってきましたアドベントカレンダー！昨年も参加させていただいて、その時はゲーム業界のCSに転職したばかりだったので、「過酷なCSの転職」について書かせていただきました。 （昨年の記事） https://qiita.com/okazaemonn/items/..."
+  },
+  {
+   "id": "693397244bd4",
+   "title": "Sunsama という時間管理の考え方（と、仕事道具をバイブコードする）って素敵",
+   "url": "https://qiita.com/Flisan/items/7a15b9e2ebc0b9a8e7fa?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-11T22:09:29.000Z",
+   "excerpt": "フライさんです！11 月に、株式会社 Sapeet に入社し、ソフトウェアエンジニアとして稼働をはじめました。 この記事では、Sunsama（サンサマ） というツールと、その考え方を真似して仕事用に作った自作ツールについてご紹介します！ Sunsama は、タスクを溜めてお..."
+  },
+  {
+   "id": "ba6318c5c7ef",
+   "title": "長期運営ゲームのQA予算削減で失敗した話",
+   "url": "https://qiita.com/iki122/items/508e41441287240e1fd5?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-13T22:07:14.000Z",
+   "excerpt": "はじめに 皆さんこんにちは。 普段、モバイルゲームの品質管理をしているものです。 不具合の再発防止や業務効率化などに従事しております。 記事の投稿は8回目になります。 今年は「ゲームQAにおける費用削減」をテーマに記事を書いていこうと思います。 現場の環境やフェーズによっ..."
+  },
+  {
+   "id": "059d75f135c7",
+   "title": "AIが精査した検証観点に対しての課題と対応",
+   "url": "https://qiita.com/yamanao/items/8ee551b18b1d507bc83f?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-12T22:08:29.000Z",
+   "excerpt": "◆はじめに 記事を開いていただきありがとうございます！ アドベントカレンダーは4回目の参加となります。 今回、私がQAとして関わっているプロジェクトにて、AIによる検証観点の精査を導入した際に発生した問題と対応に関してのまとめを記事に起こしました。 今後、似たような形でA..."
+  },
+  {
+   "id": "e957aa205555",
+   "title": "Entra ID は1テナントが基本 ー テナント設計のベストプラクティス（One Entra ID）",
+   "url": "https://qiita.com/katohiro_fi/items/30fd5a300aa1e9e2d3d0?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-13T10:27:12.000Z",
+   "excerpt": "はじめに 「グループ会社と同期したいんです」 Microsoft Entra ID（以下、Entra ID）の設計の相談でよく言われます。 相手の会社の人とも社内と同じように仕事がしたい、というUXの観点からよく相談されます。 グループ会社がそれぞれ別のEntra IDを..."
+  },
+  {
+   "id": "1dda944295c6",
+   "title": "AWS試験で習ったIAM、ユーザーの登録はIdentity Centerを使うべき理由",
+   "url": "https://qiita.com/namatya/items/82c095a549cdcd99fdea?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-12T16:07:50.000Z",
+   "excerpt": "AWSの試験でIAMは勉強したけど、「IAM Identity Center」ってさらっと流されて終わっちゃいませんでしたか？ IAMと何が違うの？ 一緒に使っていいものなの？ 私自身、ずっとモヤモヤしていました。 今回は、IAMとIAM Identity Centerの違..."
+  },
+  {
+   "id": "54f17011704e",
+   "title": "【Gemini Deferred tier】料金ページで「非対応」の Hydrogen が通った",
+   "url": "https://qiita.com/TaichiYamasaki/items/5d554139bfd2526c1f93?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-13T19:07:33.000Z",
+   "excerpt": "はじめに Google Cloud の Gemini platform で、Deferred tier が2026年11月16日に GA になりました（Deferred tier のドキュメント）。Deferred tier は、標準の従量課金（Standard PayG..."
+  },
+  {
+   "id": "b30e099abae8",
+   "title": "【Gemini Computer use】画面の試験、スクショまで AI 任せにできる？",
+   "url": "https://qiita.com/TaichiYamasaki/items/39b9443b34e6751c0c70?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-13T19:18:25.000Z",
+   "excerpt": "はじめに Google Cloud の Gemini platform の Computer use を使うと、モデルが画面のスクリーンショットを見て、クリックや入力などの操作を返してくれます（Computer use）。 今回は、記事用に作った管理画面の試験9項目を G..."
+  },
+  {
+   "id": "709ca0793fb5",
+   "title": "IBMと米国商務省が各10億ドルを出資、量子チップ専業ファウンドリー「Anderon」が日本企業との協業に意欲",
+   "url": "https://codezine.jp/article/detail/30680",
+   "source": "codezine",
+   "published": "2026-12-14T08:30:00.000Z",
+   "excerpt": "日本IBMは12月11日、IBMのグループ企業で量子チップの製造を手がけるAnderonの記者説明会を開いた。AnderonはIBMと米国商務省がそれぞれ10億ドルを出資して設立した、量子チップ専業のファウンドリー（半導体の受託製造会社）だ。来日したCEOのムケシュ・カレ氏が、量子コンピューティングの現状と同社の事業概要、日本企業との協業への意欲を語った。"
   },
   {
    "id": "9c8bfc7a4f8e",
