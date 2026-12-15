@@ -1,6 +1,6 @@
 name: daily
 on:
-  schedule: [{ cron: "30 3 * * *" }]
+  schedule: [{ cron: "17 3 * * *" }, { cron: "47 9 * * *" }, { cron: "17 15 * * *" }, { cron: "47 20 * * *" }] # 定時は遅れ・抜けがあるので 1 日 4 回（同じ日は足していく）
   workflow_dispatch: {}
 permissions: { contents: write }
 jobs:

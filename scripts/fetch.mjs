@@ -12,7 +12,9 @@ const cut = (s) => { const t = dec(s); if (t.length <= MAX) return t; const p = 
 const today = new Date().toISOString().slice(0, 10);
 const seen = new Set();
 if (existsSync('data')) for (const f of readdirSync('data').filter((f) => /^\d{4}-\d\d-\d\d\.json$/.test(f) && f !== `${today}.json`).sort().slice(-KEEP_DAYS)) for (const it of JSON.parse(readFileSync(`data/${f}`, 'utf8')).items) seen.add(it.id);
-const items = [], errors = [];
+// 同じ日の 2 回目以降は、先の回の分を残して足す（GitHub の定時は遅れ・抜けがあるので 1 日に数回回す）
+const items = existsSync(`data/${today}.json`) ? JSON.parse(readFileSync(`data/${today}.json`, 'utf8')).items : [], errors = [];
+for (const it of items) seen.add(it.id);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 async function get(url) {
   for (let i = 0; i < 3; i++) {
@@ -42,4 +44,4 @@ const out = { date: today, fetched_at: new Date().toISOString(), errors, items }
 writeFileSync(`data/${today}.json`, JSON.stringify(out, null, 1) + '\n');
 const files = readdirSync('data').filter((f) => /^\d{4}-\d\d-\d\d\.json$/.test(f)).sort().slice(-3);
 writeFileSync('data/latest.json', JSON.stringify({ latest: `${today}.json`, recent: files.map((f) => ({ file: f, count: JSON.parse(readFileSync(`data/${f}`, 'utf8')).items.length })) }, null, 1) + '\n');
-console.log(`${items.length} items, ${errors.length} errors`);
+console.log(`${items.length} items (day total), ${errors.length} errors`);
