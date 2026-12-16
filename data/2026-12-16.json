@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "fetched_at": "2026-12-16T19:40:57.199Z",
+ "fetched_at": "2026-12-16T22:40:39.151Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -8807,6 +8807,326 @@
    "source": "zenn",
    "published": "2026-12-16T07:56:24.000Z",
    "excerpt": "この記事はDMM Data Blog Advent Calendar 2026 の16日目の記事です。 データサイエンス&AIグループで検索改善を担当している植田です。 私たちは検索結果のおすすめ順を改善するため、検索キーワードと作品のマッチング精度の向上や、ユーザーの好みに応じた表示順のパーソナライズに取り組んでいます。 今回は、Two-Towerモデルで作成したベクトルをElasticsearchに組み込み、検索結果をパーソナライズした事例を紹介します。 これまで私たちが実施してきた検索改善施策の中でも、特に大きな成果につながりました。 おすすめ順では、検索条件に一致した作品をEla..."
+  },
+  {
+   "id": "cf0bcce3b76a",
+   "title": "Georgia Ports Orders Four More Giant Cranes for Savannah’s Ocean Terminal",
+   "url": "https://gcaptain.com/georgia-ports-orders-four-more-giant-cranes-for-savannahs-ocean-terminal/",
+   "source": "gcaptain",
+   "published": "2026-12-16T19:09:37.000Z",
+   "excerpt": "Georgia Ports Authority has ordered four additional electric ship-to-shore cranes from Finland’s Konecranes for Savannah’s Ocean Terminal, expanding its ability to work large containerships as a $1.6 billion redevelopment moves..."
+  },
+  {
+   "id": "bdad49df80e9",
+   "title": "Anthropic wants AI agents to control physical hardware — interest was 46 times higher than expected",
+   "url": "https://thenewstack.io/anthropic-arm-hardware-standard/",
+   "source": "the-new-stack",
+   "published": "2026-12-16T22:25:06.000Z",
+   "excerpt": "Anthropic announced Wednesday that Arm is a leading co-developer of the Model Hardware Standard (MHS), extending the specification to let The post Anthropic wants AI agents to control physical hardware — interest was 46 times higher than expected appeared first on The New Stack ."
+  },
+  {
+   "id": "4d9734396355",
+   "title": "A smorgasbord of text-to-CAD, agents, and more AI for engineers",
+   "url": "https://www.engineering.com/a-smorgasbord-of-text-to-cad-agents-and-more-ai-for-engineers/",
+   "source": "engineering-com",
+   "published": "2026-12-16T20:45:47.000Z",
+   "excerpt": "LexiCAD, HappyCAD, Maple Loop, Bezier, GPT-6.3 Astra, CADtomesh, and Heaviside-2. Bon appétit. The post A smorgasbord of text-to-CAD, agents, and more AI for engineers appeared first on Engineering.com ."
+  },
+  {
+   "id": "93839f019e48",
+   "title": "British Innovator Snowfox Discovery Secures First-of-a-Kind Licence to Locate Naturally Occurring Hydrogen in Canada",
+   "url": "https://fuelcellsworks.com/2026/12/16/green-hydrogen/british-innovator-snowfox-discovery-secures-first-of-a-kind-licence-to-locate-naturally-occurring-hydrogen-in-canada",
+   "source": "fuelcellsworks",
+   "published": "2026-12-16T19:00:10.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "cefec7f2d1dc",
+   "title": "WATT HOME™ Backup Power Now Available to Pittsburgh-Area Homeowners Through 1-Tom-Plumber",
+   "url": "https://fuelcellsworks.com/2026/12/16/clean-energy/watt-home-backup-power-now-available-to-pittsburgh-area-homeowners-through-1-tom-plumber",
+   "source": "fuelcellsworks",
+   "published": "2026-12-16T18:18:05.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "88e44d8602a7",
+   "title": "GeoPura Doubles Apprentice Intake to Develop Clean Energy Skills",
+   "url": "https://fuelcellsworks.com/2026/12/16/h2/geopura-doubles-apprentice-intake-to-develop-clean-energy-skills",
+   "source": "fuelcellsworks",
+   "published": "2026-12-16T17:59:23.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "fdb30496fcfe",
+   "title": "Next Hydrogen and Integrated Energy & Power Solutions Sign MOU to Co-Develop Green Hydrogen Projects in Alberta",
+   "url": "https://fuelcellsworks.com/2026/12/16/clean-energy/next-hydrogen-and-integrated-energy-and-power-solutions-sign-mou-to-co-develop-green-hydrogen-projects-in-alberta",
+   "source": "fuelcellsworks",
+   "published": "2026-12-16T17:04:53.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "77bf666a3cee",
+   "title": "Hydrogen Truck Hauls Freight 1,046Km Across Canadian Rockies",
+   "url": "https://fuelcellsworks.com/2026/12/14/fuel-cells/hydrogen-powered-semi-truck-hauls-freight-1-046km-across-canadian-rockies-in-alberta-backed-trial",
+   "source": "fuelcellsworks",
+   "published": "2026-12-16T16:44:53.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "5a0d09cde196",
+   "title": "BMW Group Tests Fuel-Cell and Combustion-Powered Hydrogen Trucks",
+   "url": "https://fuelcellsworks.com/2026/12/14/fuel-cells/bmw-group-tests-fuel-cell-and-combustion-powered-hydrogen-trucks",
+   "source": "fuelcellsworks",
+   "published": "2026-12-16T16:37:38.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "c3254a8b7fbb",
+   "title": "Hyundai Steel Selects Danieli for Hydrogen-Based Steelmaking Pilot Ahead of $5.8Bn US Plant",
+   "url": "https://fuelcellsworks.com/2026/12/14/h2/hyundai-steel-selects-danieli-for-hydrogen-based-steelmaking-pilot-ahead-of-5-8bn-us-plant",
+   "source": "fuelcellsworks",
+   "published": "2026-12-16T16:22:47.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "0c666a9282df",
+   "title": "India’s Cochin Shipyard Launches Hydrogen-Powered Container Ship for Dutch Operator Samskip",
+   "url": "https://fuelcellsworks.com/2026/12/16/h2/india-s-cochin-shipyard-launches-hydrogen-powered-container-ship-for-dutch-operator-samskip",
+   "source": "fuelcellsworks",
+   "published": "2026-12-16T16:10:41.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "ac97af6bc2e9",
+   "title": "Fortescue Invests in Chinese Electrolyser Maker Hyde Hydrogen",
+   "url": "https://fuelcellsworks.com/2026/12/16/electrolyzer/fortescue-invests-in-chinese-electrolyser-maker-hyde-hydrogen",
+   "source": "fuelcellsworks",
+   "published": "2026-12-16T15:58:33.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "26287586d12c",
+   "title": "US Hydrogen Burner Developer ClearSign Secures $200,000 Department of Energy Grant",
+   "url": "https://fuelcellsworks.com/2026/12/15/h2/us-hydrogen-burner-developer-clearsign-secures-200-000-department-of-energy-grant",
+   "source": "fuelcellsworks",
+   "published": "2026-12-16T15:49:23.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "28c72a25e3cb",
+   "title": "Copenhagen Infrastructure Partners Scraps 2.1GW Green Hydrogen and Ammonia Project in Mexico",
+   "url": "https://fuelcellsworks.com/2026/12/16/h2/copenhagen-infrastructure-partners-scraps-2-1gw-green-hydrogen-and-ammonia-project-in-mexico",
+   "source": "fuelcellsworks",
+   "published": "2026-12-16T15:30:33.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "d97e0be4e4e3",
+   "title": "China’s Guofu Delivers 10MW Electrolyser for European Coastal Hydrogen Hub",
+   "url": "https://fuelcellsworks.com/2026/12/15/electrolyzer/china-s-guofu-delivers-10mw-electrolyser-for-european-coastal-hydrogen-hub",
+   "source": "fuelcellsworks",
+   "published": "2026-12-16T15:29:46.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "383d03c48f3b",
+   "title": "UK Abandons Plans for Hydrogen Home Heating in Favour of Electric Heat Pumps",
+   "url": "https://fuelcellsworks.com/2026/12/15/h2/uk-abandons-plans-for-hydrogen-home-heating-in-favour-of-electric-heat-pumps",
+   "source": "fuelcellsworks",
+   "published": "2026-12-16T15:24:57.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "5d2fa4eef782",
+   "title": "Vema Hydrogen and Lawrence Berkeley National Laboratory Selected for CRADA to Accelerate Engineered Mineral Hydrogen Commercialization",
+   "url": "https://fuelcellsworks.com/2026/12/10/h2/vema-hydrogen-and-lawrence-berkeley-national-laboratory-selected-for-crada-to-accelerate-engineered-mineral-hydrogen-commercialization",
+   "source": "fuelcellsworks",
+   "published": "2026-12-16T14:45:35.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "ffc171013f22",
+   "title": "Plug Announces the Sale of a 15 TPD Hydrogen Liquefier to a Leading Industrial Gas Company for a Plant in the U.S.",
+   "url": "https://fuelcellsworks.com/2026/12/16/electrolyzer/plug-announces-the-sale-of-a-15-tpd-hydrogen-liquefier-to-a-leading-industrial-gas-company-for-a-plant-in-the-u-s",
+   "source": "fuelcellsworks",
+   "published": "2026-12-16T14:11:13.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "c22f8618cf5b",
+   "title": "Thyssenkrupp Nucera Orders Rise 61% to €559M [About US$600m] as Hydrogen Losses Deepen",
+   "url": "https://fuelcellsworks.com/2026/12/16/electrolyzer/thyssenkrupp-nucera-orders-rise-61-percent-to-559m-about-us-600m-as-hydrogen-losses-deepen",
+   "source": "fuelcellsworks",
+   "published": "2026-12-16T13:26:12.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "e64d63cc4cb0",
+   "title": "Be.EV to Become Scotland's Largest Private EV Charging Network Through FOR EV Acquisition",
+   "url": "https://fuelcellsworks.com/2026/12/16/battery/be-ev-to-become-scotland-s-largest-private-ev-charging-network-through-for-ev-acquisition",
+   "source": "fuelcellsworks",
+   "published": "2026-12-16T17:15:44.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "31b0fdf49033",
+   "title": "OpenCode – Degraded Performance",
+   "url": "https://opencode.ai/status/",
+   "source": "hacker-news",
+   "published": "2026-12-16T20:58:30.000Z",
+   "excerpt": "Article URL: https://opencode.ai/status/ Comments URL: https://news.ycombinator.com/item?id=50926021 Points: 17 # Comments: 6"
+  },
+  {
+   "id": "a71bd5054116",
+   "title": "Muse Ember 1.1",
+   "url": "https://dev.meta.ai/models/muse-ember",
+   "source": "hacker-news",
+   "published": "2026-12-16T20:31:53.000Z",
+   "excerpt": "Article URL: https://dev.meta.ai/models/muse-ember Comments URL: https://news.ycombinator.com/item?id=50925648 Points: 58 # Comments: 21"
+  },
+  {
+   "id": "05865f2fd7b5",
+   "title": "Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "source": "hacker-news",
+   "published": "2026-12-16T20:07:25.000Z",
+   "excerpt": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/item?id=50925298 Points: 156 # Comments: 60"
+  },
+  {
+   "id": "5f3d43427512",
+   "title": "Own Your Phone Initiative",
+   "url": "https://www.ownyourphone.org/",
+   "source": "hacker-news",
+   "published": "2026-12-16T19:58:25.000Z",
+   "excerpt": "Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 381 # Comments: 122"
+  },
+  {
+   "id": "0ec7b7a90b01",
+   "title": "Xorg-Server 26.1.0",
+   "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+   "source": "hacker-news",
+   "published": "2026-12-16T19:55:58.000Z",
+   "excerpt": "Article URL: https://lists.x.org/archives/xorg-announce/2026-December/003775.html Comments URL: https://news.ycombinator.com/item?id=50925118 Points: 87 # Comments: 15"
+  },
+  {
+   "id": "1cd70642b239",
+   "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
+   "url": "https://github.com/ClickHouse/ClickHouse/pull/140426",
+   "source": "hacker-news",
+   "published": "2026-12-16T19:34:37.000Z",
+   "excerpt": "Article URL: https://github.com/ClickHouse/ClickHouse/pull/140426 Comments URL: https://news.ycombinator.com/item?id=50924795 Points: 24 # Comments: 6"
+  },
+  {
+   "id": "b3f891b7a46d",
+   "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+   "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+   "source": "hacker-news",
+   "published": "2026-12-16T19:19:40.000Z",
+   "excerpt": "Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/ Comments URL: https://news.ycombinator.com/item?id=50924548 Points: 220 # Comments: 64"
+  },
+  {
+   "id": "4056ca6a1ed0",
+   "title": "Show HN: A relief map you can pour water on",
+   "url": "https://tactile.earth/cloudburst/",
+   "source": "hacker-news",
+   "published": "2026-12-16T19:01:09.000Z",
+   "excerpt": "Find your hometown and grow a cloud above it. Then watch the rain trickle down the relief map. Built with Mapbox/OSM Comments URL: https://news.ycombinator.com/item?id=50924255 Points: 51 # Comments: 11"
+  },
+  {
+   "id": "1345cb6fc985",
+   "title": "What's using all my System Data on iOS?",
+   "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+   "source": "hacker-news",
+   "published": "2026-12-16T16:00:10.000Z",
+   "excerpt": "Article URL: https://sebastian.io/blog/tracking-ios-storage-system-data Comments URL: https://news.ycombinator.com/item?id=50921498 Points: 42 # Comments: 7"
+  },
+  {
+   "id": "5f02d685ea7f",
+   "title": "ロボットは見て学ぶだけでは不十分、MIT研究者が説く「練習」の力",
+   "url": "https://www.technologyreview.jp/s/396229/ai-taught-robots-to-think-now-they-need-to-learn-to-move/",
+   "source": "mit-tech-review-jp",
+   "published": "2026-12-16T21:57:05.000Z",
+   "excerpt": "ロボットは、計画を立てることには長けてきたが、その計画を素早く確実に実行することはまだできない。人間の操作をまねる模倣学習だけでは限界があると、MITのプルキット・アグラワル准教授は言う。必要なのは、シミュレーションの中でロボット自身が練習を重ねることだ。"
+  },
+  {
+   "id": "ca79280f8f97",
+   "title": "ネットがボットに「乗っ取られた」、クラウドフレアが見た2026年",
+   "url": "https://www.technologyreview.jp/s/396269/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "source": "mit-tech-review-jp",
+   "published": "2026-12-16T21:49:18.000Z",
+   "excerpt": "インターネットのトラフィックの20％を担うクラウドフレアによると、今年はHTTPリクエストのおよそ5件に3件がボットによるものとなり、初めて人間を上回った。AIの訓練データを集めるクローラーは、検索エンジンのクローラーをほぼ追い抜きつつある。"
+  },
+  {
+   "id": "4ac37a084960",
+   "title": "同じ IAM ロールを使うエージェントを、IAM のエージェント ID で見分ける",
+   "url": "https://zenn.dev/exwzd/articles/20261217-iam-agent-identity-runtime",
+   "source": "zenn",
+   "published": "2026-12-16T19:38:54.000Z",
+   "excerpt": "CTO 室の伊賀です。 この記事は生成 AI と一緒に作成しています。記事全体の構成と書き方の方針は筆者が決め、検証環境の構築、検証の実行、文章の下書きと推敲に生成 AI を使いました。検証結果と本文の内容は筆者が確認し、加筆や修正も筆者の判断で行っています。 この記事は Japan AWS Top Engineers Advent Calendar 2026 の 17 日目の記事です。 Amazon Bedrock AgentCore Runtime はエージェントのコードを実行ロールの権限で動かします。 必要な権限が似ていれば、エージェントが増えても実行ロールを 1 つにまとめたくな..."
+  },
+  {
+   "id": "f1c34d4e508a",
+   "title": "Laravel Rustが出たので、個人開発のサービスをリプレイスしてみた",
+   "url": "https://zenn.dev/kra8/articles/bc8685bed4e014",
+   "source": "zenn",
+   "published": "2026-12-16T13:58:16.000Z",
+   "excerpt": "クロスマート・テックアドベントカレンダーの 12/16 の記事です！ 2026年12月、Laravel RustとLaravel Goが発表されましたね！ 長年Laravelを使ってきた私としては、ワクワクするニュースでした！ 個人で開発・運営しているサービスのバックエンドにPHPのLaravelを利用していたので、せっかくの機会ということでLaravel Rustへのリプレイスを行なってみました。 個人で運営しているサービスなので、なるべくサーバー代を抑えたいという思いがあります。 Rustを採用することで、より少ないコンピューティングリソースでサービスを運用できるのではないかと思いま..."
+  },
+  {
+   "id": "bacd0d22e32d",
+   "title": "PR artifacts と Agent Mergeを試した：エージェントが作った PR を、証跡つきでレビューする",
+   "url": "https://qiita.com/shahin0809/items/9e0bf9daed8d313f064d?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-16T15:22:27.000Z",
+   "excerpt": "はじめに こんにちは！一人アドカレ１６日目のロホマン シャヒンです！ この記事は、 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026の１６記事と GitHu..."
+  },
+  {
+   "id": "4a07d2e2360d",
+   "title": "OpenClaw×Meraki MCP×Spotifyで未知端末の接続を音楽で通知してみた",
+   "url": "https://qiita.com/mtateish/items/8d365b6a8e30ed4406d6?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-15T22:04:11.000Z",
+   "excerpt": "この記事はCisco Systems Japan Advent Calendar 2026の16日目の記事となります。 はじめに OpenClawは、自然言語で指示するだけで、さまざまなタスクを自動実行できるオープンソースのAIエージェントです。 定期的なタスクの..."
+  },
+  {
+   "id": "ffee54cc7d8e",
+   "title": "C++ コンパイル時ワンタイムパスワード認証 〜#embed で遊ぶ〜",
+   "url": "https://qiita.com/Raclamusi/items/907d027e27948908ca64?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-16T03:17:37.000Z",
+   "excerpt": "この記事では、C++26で追加された #embed を使って、コンパイル時に時間ベースのワンタイムパスワードを要求する方法について説明します。 Linux環境を想定していて、Dockerイメージ gcc:16.2.0 で動作確認しています。 コンパイル時ワンタイムパスワー..."
+  },
+  {
+   "id": "92be638a5101",
+   "title": "LLM に「判断」を任せるために、LLM の手前でやるべきこと ― Cisco/Splunk で作る Autonomous Network Level 4 デモ",
+   "url": "https://qiita.com/yutsasak/items/36bfce6e4f0578911f2f?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-15T23:55:14.000Z",
+   "excerpt": "この記事は Cisco Systems Japan Advent Calendar 2026 の 16 日目、および Splunk Advent Calendar 2026 の 16 日目の記事です。 同じ内容の記事を、Cisco と Splunk 両方のアドベントカレンダ..."
+  },
+  {
+   "id": "2c2e5c559d14",
+   "title": "Implem.Pleasanter.Manualについて",
+   "url": "https://qiita.com/hmine-implem/items/0abc1ef961df4160a219?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-15T22:07:24.000Z",
+   "excerpt": "この記事は「OSSのノーコード・ローコード開発ツール「プリザンター」 Advent Calendar 2026」の16日目の記事です。 はじめに hmineです。ふだんは株式会社インプリムでプリザンターのマニュアルを作成しています。 最近、インプリムのGitHubにImp..."
+  },
+  {
+   "id": "7357ea9eb7a5",
+   "title": "Gemini APIのファイルスライシングで、PDFの入力トークンを最大98%減らせた",
+   "url": "https://qiita.com/y-miyake/items/a19dde08bc7d5f56973b?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-16T00:18:22.000Z",
+   "excerpt": "はじめに PDFをGeminiに読ませるとき、必要なのは数ページだけなのに、ファイル丸ごと送っていませんか？ Gemini APIでは、2026年11月に「ファイルスライシング（File Slicing）」という機能が発表されました。PDFやOffice文書を一度アップロ..."
+  },
+  {
+   "id": "df45a175ab67",
+   "title": "見えない文字がAIを操る！？ プロンプトインジェクションの恐怖と対策 #マンガでわかるAIの仕組み 第5話",
+   "url": "https://codezine.jp/article/detail/30233",
+   "source": "codezine",
+   "published": "2026-12-16T22:00:00.000Z",
+   "excerpt": "白い背景に白い文字。人間には見えない「隠し命令」が、メールやWebページに仕込まれていたら……？ 間接的プロンプトインジェクションの仕組みと、身を守るための3つのガードレールを解説します。 「AIの仕組みは知っておきたい」「けど分厚い技術書を読む時間はない……」そんなあなたに贈る『マンガでわかるAIの仕組み』Web連載 第5話 です。"
   }
  ]
 }
