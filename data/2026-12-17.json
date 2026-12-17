@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "fetched_at": "2026-12-17T16:05:28.903Z",
+ "fetched_at": "2026-12-17T19:47:28.961Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -6591,6 +6591,270 @@
    "source": "zenn",
    "published": "2026-12-16T15:00:06.000Z",
    "excerpt": "この記事はセーフィー テックブログ Advent Calendar 2026 17日目の記事です。 初めまして。26年度に新卒入社し、現在はデバイス開発部に所属している吉田です。 今年度の新卒研修のチーム開発で会議の終わりが近づくと赤く光るランプを作りました。この記事ではその構成と実装、ハードウェアまわりで試行錯誤したことを紹介します。 会議室が連続で予約されていると、前の会議が少し延びるだけで次の会議の開始が遅れますよね。 実際に社内でアンケートを取り、議論に集中して終了時刻を過ぎた経験があると答えた人は18人中9人でした。 一方で次の予約者が待っていると分かれば自分から切り上げると答..."
+  },
+  {
+   "id": "854dda1717af",
+   "title": "U.S. Sanctions Bahamas Drug Network Accused of Using Commercial Ships to Move Cocaine",
+   "url": "https://gcaptain.com/u-s-sanctions-bahamas-drug-network-accused-of-using-commercial-ships-to-move-cocaine/",
+   "source": "gcaptain",
+   "published": "2026-12-17T18:50:22.000Z",
+   "excerpt": "The United States has sanctioned a Bahamas-based drug trafficking network that Treasury says used commercial ships and smaller boats to move cocaine, including an alleged trafficker who purchased a large..."
+  },
+  {
+   "id": "23410a71f0ce",
+   "title": "Mercuria Demands Tanker Back After Losing Baltic Exchange Court Battle",
+   "url": "https://gcaptain.com/mercuria-demands-tanker-back-after-losing-baltic-exchange-court-battle/",
+   "source": "gcaptain",
+   "published": "2026-12-17T18:48:05.000Z",
+   "excerpt": "Norwegian shipping firm Hunter Group ASA has been asked to return a supertanker to Mercuria Energy Group, the latest twist in a financial dispute now worth more than $100 million."
+  },
+  {
+   "id": "c14c80936e83",
+   "title": "India Joins Search for Missing Crew After Tanker Lilac Attack Off Djibouti",
+   "url": "https://gcaptain.com/india-joins-search-for-missing-crew-after-tanker-lilac-attack-off-djibouti/",
+   "source": "gcaptain",
+   "published": "2026-12-17T16:40:10.000Z",
+   "excerpt": "The Indian Navy is participating in search and rescue operations following the December 16 attack on the tanker Lilac off Djibouti, with two Indian nationals feared missing and officials issuing differing accounts..."
+  },
+  {
+   "id": "4bdfa23b7a05",
+   "title": "Iran Hits at Least Eight Oil Tankers in a Day",
+   "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/",
+   "source": "gcaptain",
+   "published": "2026-12-17T16:37:34.000Z",
+   "excerpt": "Iran hit at least eight oil tankers in incidents across the Middle East in the last 24 hours, marking the biggest number of strikes in a single day since the US-Israeli war with Iran began in February, maritime security sources said on Thursday."
+  },
+  {
+   "id": "dd3ce0d9e633",
+   "title": "Port Hedland Completes Bypass to Guard Against Channel Blockages",
+   "url": "https://gcaptain.com/port-hedland-completes-bypass-to-guard-against-channel-blockages/",
+   "source": "gcaptain",
+   "published": "2026-12-17T16:23:42.000Z",
+   "excerpt": "Australia’s Port Hedland has completed dredging of a 14-kilometer bypass channel designed to keep lightly loaded ships moving if a grounding blocks part of the main shipping route at one..."
+  },
+  {
+   "id": "5a1e89e28dc8",
+   "title": "Enterprise Abandons SPOT Offshore Oil Export Project, Surrenders Federal License",
+   "url": "https://gcaptain.com/enterprise-abandons-spot-offshore-oil-export-project-surrenders-federal-license/",
+   "source": "gcaptain",
+   "published": "2026-12-17T16:13:46.000Z",
+   "excerpt": "Enterprise Products Partners has abandoned its proposed Sea Port Oil Terminal off Texas, surrendering the federal license for a facility designed to export up to 2 million barrels of crude..."
+  },
+  {
+   "id": "4dbfecb42e16",
+   "title": "Small pipes could be a big business—if Autofac can automate it",
+   "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+   "source": "techcrunch-robotics",
+   "published": "2026-12-17T19:30:32.000Z",
+   "excerpt": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]"
+  },
+  {
+   "id": "1daa5814d537",
+   "title": "Claude and Gemini worked better together — Letta’s agent swarm shows why",
+   "url": "https://thenewstack.io/letta-multi-model-swarm/",
+   "source": "the-new-stack",
+   "published": "2026-12-17T19:27:54.000Z",
+   "excerpt": "In research published Wednesday, Letta found that an agent swarm combining Anthropic’s Claude Opus 5.5 and Google’s Gemini 4 Carbon The post Claude and Gemini worked better together — Letta’s agent swarm shows why appeared first on The New Stack ."
+  },
+  {
+   "id": "3112243ab6bf",
+   "title": "Hydrolix wants to give AI security agents a longer, searchable memory",
+   "url": "https://thenewstack.io/hydrolix-searchable-security-data/",
+   "source": "the-new-stack",
+   "published": "2026-12-17T19:25:40.000Z",
+   "excerpt": "Hydrolix Field CISO Matteo Rebeschini explains why affordable access to historical security data is becoming essential to effective threat detection, incident investigation, and agentic security operations. The post Hydrolix wants to give AI security agents a longer, searchable memory appeared first on The New Stack ."
+  },
+  {
+   "id": "bb853568b5e2",
+   "title": "Meta makes the voice model that powers Muse available to developers",
+   "url": "https://thenewstack.io/meta-muse-realtime-voice/",
+   "source": "the-new-stack",
+   "published": "2026-12-17T18:00:00.000Z",
+   "excerpt": "On Thursday, Meta made Muse Realtime Voice, the speech-to-speech model behind its Muse agent, available to developers. Developers can now The post Meta makes the voice model that powers Muse available to developers appeared first on The New Stack ."
+  },
+  {
+   "id": "d97c8b0782e1",
+   "title": "Why Elastic gives its AI a self-learning map before it investigates an alert",
+   "url": "https://thenewstack.io/elastic-ai-sre-alerts/",
+   "source": "the-new-stack",
+   "published": "2026-12-17T16:30:00.000Z",
+   "excerpt": "Companies want so-called 10x employees; that is to say, workers who are empowered by AI to handle multiple times the work The post Why Elastic gives its AI a self-learning map before it investigates an alert appeared first on The New Stack ."
+  },
+  {
+   "id": "43560fdc0124",
+   "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+   "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+   "source": "mit-tech-review",
+   "published": "2026-12-17T18:30:17.000Z",
+   "excerpt": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter’s Voldemort. If you think about it, pretty…"
+  },
+  {
+   "id": "a86ba9c3c65b",
+   "title": "The future of additive manufacturing is footwear",
+   "url": "https://www.engineering.com/the-future-of-additive-manufacturing-is-footwear/",
+   "source": "engineering-com",
+   "published": "2026-12-17T18:40:31.000Z",
+   "excerpt": "Step changes in 3D printing materials and processes presage a significant industry shift. The post The future of additive manufacturing is footwear appeared first on Engineering.com ."
+  },
+  {
+   "id": "826ff95d406e",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "source": "hf-blog",
+   "published": "2026-12-17T19:24:18.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "f4110be563fa",
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "source": "hf-blog",
+   "published": "2026-12-17T17:52:43.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "2521eacaea28",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "source": "hf-blog",
+   "published": "2026-12-17T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "0dc4ae784c27",
+   "title": "macOS Binaries for FFmpeg",
+   "url": "https://github.com/jauderho/ffmpeg4apple",
+   "source": "hacker-news",
+   "published": "2026-12-17T19:32:04.000Z",
+   "excerpt": "Article URL: https://github.com/jauderho/ffmpeg4apple Comments URL: https://news.ycombinator.com/item?id=50941241 Points: 5 # Comments: 3"
+  },
+  {
+   "id": "c55bd63f68de",
+   "title": "Mojo v1.3.0 Release",
+   "url": "https://mojolang.org/releases/v1.3.0/",
+   "source": "hacker-news",
+   "published": "2026-12-17T19:02:31.000Z",
+   "excerpt": "Article URL: https://mojolang.org/releases/v1.3.0/ Comments URL: https://news.ycombinator.com/item?id=50940786 Points: 16 # Comments: 0"
+  },
+  {
+   "id": "ec20de4376ee",
+   "title": "Mistral 5 Nano and Flash",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "source": "hacker-news",
+   "published": "2026-12-17T18:33:57.000Z",
+   "excerpt": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 229 # Comments: 124"
+  },
+  {
+   "id": "228904a5d1dd",
+   "title": "Finished 32GB DDR5 RDIMM spot prices fall roughly 38%",
+   "url": "https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high",
+   "source": "hacker-news",
+   "published": "2026-12-17T18:30:56.000Z",
+   "excerpt": "Article URL: https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high Comments URL: https://news.ycombinator.com/item?id=50940265 Points: 57 # Comments: 6"
+  },
+  {
+   "id": "4c09a37bc957",
+   "title": "A newly discovered material superconducts at a record-breaking 0°C",
+   "url": "https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c",
+   "source": "hacker-news",
+   "published": "2026-12-17T17:45:38.000Z",
+   "excerpt": "https://www.nature.com/articles/s41586-026-11367-w Comments URL: https://news.ycombinator.com/item?id=50939470 Points: 60 # Comments: 29"
+  },
+  {
+   "id": "ea1cc6005f36",
+   "title": "1Password autofill leaked name, email and partial card numbers",
+   "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+   "source": "hacker-news",
+   "published": "2026-12-17T17:43:42.000Z",
+   "excerpt": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 85 # Comments: 51"
+  },
+  {
+   "id": "1d46e6945cb8",
+   "title": "Technical analysis of the November 2026 security incident",
+   "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+   "source": "hacker-news",
+   "published": "2026-12-17T17:40:40.000Z",
+   "excerpt": "Article URL: https://1password.com/blog/security-incident-technical-analysis-nov-2026 Comments URL: https://news.ycombinator.com/item?id=50939388 Points: 130 # Comments: 104"
+  },
+  {
+   "id": "b2935d86292c",
+   "title": "Go 1.28 Release Candidate is released",
+   "url": "https://go.dev/doc/go1.28",
+   "source": "hacker-news",
+   "published": "2026-12-17T17:08:18.000Z",
+   "excerpt": "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 73 # Comments: 42"
+  },
+  {
+   "id": "98485e87b11c",
+   "title": "Claude Conjectures",
+   "url": "https://www.anthropic.com/conjectures",
+   "source": "hacker-news",
+   "published": "2026-12-17T17:05:34.000Z",
+   "excerpt": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 251 # Comments: 127"
+  },
+  {
+   "id": "694621226899",
+   "title": "The Shrinking Half-Life of an Inference Advantage",
+   "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
+   "source": "hacker-news",
+   "published": "2026-12-17T17:02:18.000Z",
+   "excerpt": "Article URL: https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage Comments URL: https://news.ycombinator.com/item?id=50938821 Points: 36 # Comments: 2"
+  },
+  {
+   "id": "3c1ae977ad99",
+   "title": "Tasklet (YC P26) Is Hiring for Customer Success in SF",
+   "url": "https://tasklet.ai/careers/customer-success-engineer",
+   "source": "hacker-news",
+   "published": "2026-12-17T17:00:14.000Z",
+   "excerpt": "Article URL: https://tasklet.ai/careers/customer-success-engineer Comments URL: https://news.ycombinator.com/item?id=50938786 Points: 0 # Comments: 0"
+  },
+  {
+   "id": "773bfe3304b7",
+   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+   "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+   "source": "hacker-news",
+   "published": "2026-12-17T16:45:43.000Z",
+   "excerpt": "Article URL: https://canarics.com/blog/google-suspended-our-gcp-project Comments URL: https://news.ycombinator.com/item?id=50938539 Points: 311 # Comments: 149"
+  },
+  {
+   "id": "80ce1a27b74a",
+   "title": "WebKit Features for Safari 27.3",
+   "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+   "source": "hacker-news",
+   "published": "2026-12-17T16:40:27.000Z",
+   "excerpt": "Article URL: https://webkit.org/blog/18661/webkit-features-for-safari-27-3/ Comments URL: https://news.ycombinator.com/item?id=50938459 Points: 62 # Comments: 35"
+  },
+  {
+   "id": "728bc3adf455",
+   "title": "Is it time to build a new Vulkan runtime?",
+   "url": "https://www.collabora.com/news-and-blog/blog/2026/12/16/is-it-time-to-build-a-new-vulkan-runtime/",
+   "source": "hacker-news",
+   "published": "2026-12-17T16:17:13.000Z",
+   "excerpt": "Article URL: https://www.collabora.com/news-and-blog/blog/2026/12/16/is-it-time-to-build-a-new-vulkan-runtime/ Comments URL: https://news.ycombinator.com/item?id=50938087 Points: 27 # Comments: 0"
+  },
+  {
+   "id": "8590f9f1609f",
+   "title": "USB Lidar",
+   "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+   "source": "hacker-news",
+   "published": "2026-12-17T15:17:25.000Z",
+   "excerpt": "Article URL: https://github.com/RemiFM/USB-LiDAR-VL53L9 Comments URL: https://news.ycombinator.com/item?id=50937027 Points: 130 # Comments: 29"
+  },
+  {
+   "id": "86c522757f4d",
+   "title": "Christianity as an alignment technology",
+   "url": "https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology",
+   "source": "hacker-news",
+   "published": "2026-12-17T13:50:11.000Z",
+   "excerpt": "Article URL: https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology Comments URL: https://news.ycombinator.com/item?id=50935726 Points: 74 # Comments: 135"
+  },
+  {
+   "id": "008360f7ab50",
+   "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
+   "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
+   "source": "zenn",
+   "published": "2026-12-17T12:46:58.000Z",
+   "excerpt": "昨今の漏洩祭りを考えると、個人情報は持てばもつほど危ないものになってきています。 「そうは言っても住所情報は配送のために保存しなきゃいけないじゃん」、僕もそう思っていました。 しかし、うまく設計すれば 住所情報を保存してなくても配送できます。 「クレカ番号を保存せずにクレカ決済する」一見魔法のようですが、これはすでに当たり前に行われています。決済トークンを使う 方法です。 最初にクレカを登録してもらうとき、カード情報は決済代行事業者に送信され、代わりに決済トークンが発行されます。各サービスはこのトークンで決済しているのです。 クレカそれ自体の情報を持たなくても決済が行える、これは大きなヒ..."
   }
  ]
 }
