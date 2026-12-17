@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "fetched_at": "2026-12-17T19:47:28.961Z",
+ "fetched_at": "2026-12-17T23:56:03.756Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -6855,6 +6855,326 @@
    "source": "zenn",
    "published": "2026-12-17T12:46:58.000Z",
    "excerpt": "昨今の漏洩祭りを考えると、個人情報は持てばもつほど危ないものになってきています。 「そうは言っても住所情報は配送のために保存しなきゃいけないじゃん」、僕もそう思っていました。 しかし、うまく設計すれば 住所情報を保存してなくても配送できます。 「クレカ番号を保存せずにクレカ決済する」一見魔法のようですが、これはすでに当たり前に行われています。決済トークンを使う 方法です。 最初にクレカを登録してもらうとき、カード情報は決済代行事業者に送信され、代わりに決済トークンが発行されます。各サービスはこのトークンで決済しているのです。 クレカそれ自体の情報を持たなくても決済が行える、これは大きなヒ..."
+  },
+  {
+   "id": "5e8daa657134",
+   "title": "Port of Los Angeles Tops 10 Million TEUs as Record Cargo Surge Rolls On",
+   "url": "https://gcaptain.com/port-of-los-angeles-tops-10-million-teus-as-record-cargo-surge-rolls-on/",
+   "source": "gcaptain",
+   "published": "2026-12-17T21:32:50.000Z",
+   "excerpt": "The Port of Los Angeles surpassed 10 million TEUs in just 11 months for the first time, as a record November capped the busiest six-month stretch in its history and..."
+  },
+  {
+   "id": "3300d44c15cb",
+   "title": "CMA CGM Unveils $1 Billion Plan to Expand Pier 300 at Port of Los Angeles",
+   "url": "https://gcaptain.com/cma-cgm-unveils-1-billion-plan-to-expand-pier-300-at-port-of-los-angeles/",
+   "source": "gcaptain",
+   "published": "2026-12-17T21:17:05.000Z",
+   "excerpt": "CMA CGM and Fenix Marine Services on Thursday unveiled a proposed $1 billion modernization of the Pier 300 terminal at the Port of Los Angeles that would add a new..."
+  },
+  {
+   "id": "a47d3e332ae9",
+   "title": "American Heritage Crew Member Sues Her Employer After New Orleans Tanker Collision",
+   "url": "https://gcaptain.com/american-heritage-crew-member-sues-her-employer-after-new-orleans-tanker-collision/",
+   "source": "gcaptain",
+   "published": "2026-12-17T19:03:05.000Z",
+   "excerpt": "An American Heritage crew member who says she was forced to jump from the riverboat after last month’s tanker collision is suing her employer, American Cruise Lines, along with the tanker’s owner..."
+  },
+  {
+   "id": "85efa6c41b14",
+   "title": "OpenCode ditches Electron for Rust and claims its desktop app is up to 100x faster",
+   "url": "https://thenewstack.io/opencode-rust-desktop-rewrite/",
+   "source": "the-new-stack",
+   "published": "2026-12-17T21:07:15.000Z",
+   "excerpt": "OpenCode 2.6.0, released Thursday, replaces Electron with a native Rust desktop application built on Rune. OpenCode claims performance improvements of The post OpenCode ditches Electron for Rust and claims its desktop app is up to 100x faster appeared first on The New Stack ."
+  },
+  {
+   "id": "31d97390649a",
+   "title": "How enterprises can close the data compliance gap in the age of AI",
+   "url": "https://thenewstack.io/data-masking-compliance-exceptions/",
+   "source": "the-new-stack",
+   "published": "2026-12-17T19:50:04.000Z",
+   "excerpt": "Most large enterprises aren’t short on data privacy policy. They have formal mandates, established compliance programs, and leaders who understand The post How enterprises can close the data compliance gap in the age of AI appeared first on The New Stack ."
+  },
+  {
+   "id": "59f1bf3e6f68",
+   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+   "source": "hf-blog",
+   "published": "2026-12-17T22:51:03.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "d4707c24b5a4",
+   "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+   "url": "https://github.com/FedNazar/KittenRed",
+   "source": "hacker-news",
+   "published": "2026-12-17T22:46:15.000Z",
+   "excerpt": "Article URL: https://github.com/FedNazar/KittenRed Comments URL: https://news.ycombinator.com/item?id=50944081 Points: 17 # Comments: 5"
+  },
+  {
+   "id": "3e689ff7f765",
+   "title": "Pangram Bounty Claimed",
+   "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+   "source": "hacker-news",
+   "published": "2026-12-17T22:46:08.000Z",
+   "excerpt": "Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 94 # Comments: 35"
+  },
+  {
+   "id": "defa9fe23ef2",
+   "title": "Show HN: Dotplane, SQL editor with built-in data analysis",
+   "url": "https://dotplane.ai/app",
+   "source": "hacker-news",
+   "published": "2026-12-17T22:45:21.000Z",
+   "excerpt": "Article URL: https://dotplane.ai/app Comments URL: https://news.ycombinator.com/item?id=50944071 Points: 6 # Comments: 0"
+  },
+  {
+   "id": "d44bede5593b",
+   "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+   "url": "https://lukstei.com/dsh-plugins/",
+   "source": "hacker-news",
+   "published": "2026-12-17T22:30:17.000Z",
+   "excerpt": "Article URL: https://lukstei.com/dsh-plugins/ Comments URL: https://news.ycombinator.com/item?id=50943885 Points: 19 # Comments: 1"
+  },
+  {
+   "id": "7543a9d56425",
+   "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+   "url": "https://www.workatastartup.com/jobs/131519",
+   "source": "hacker-news",
+   "published": "2026-12-17T21:00:10.000Z",
+   "excerpt": "Article URL: https://www.workatastartup.com/jobs/131519 Comments URL: https://news.ycombinator.com/item?id=50942629 Points: 0 # Comments: 0"
+  },
+  {
+   "id": "b2038f33b676",
+   "title": "Keycloak authentication bypass/account takeover vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+   "source": "hacker-news",
+   "published": "2026-12-17T20:44:55.000Z",
+   "excerpt": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 225 # Comments: 52"
+  },
+  {
+   "id": "2956c199b1d8",
+   "title": "Magnolia, a free post-quantum CA operated in Europe",
+   "url": "https://blog.magnolia-ca.eu/hello/",
+   "source": "hacker-news",
+   "published": "2026-12-17T20:30:57.000Z",
+   "excerpt": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 97 # Comments: 11"
+  },
+  {
+   "id": "ef284b6edbe4",
+   "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+   "url": "https://openii.gs/",
+   "source": "hacker-news",
+   "published": "2026-12-17T14:31:16.000Z",
+   "excerpt": "This is something that only 3 or 4 companies did before, because the 8-bit Apple II ROM is expected to handle entry at over 250 addresses, many of which aren't documented or even intended to be used as ROM entry points. The general estimation is that you'd need about a million 1984 dollars, a dozen humans, and two years to get a highly compatible clone.…"
+  },
+  {
+   "id": "d8bbd0a9f934",
+   "title": "BX3D Engine for NES",
+   "url": "https://www.bxfoundry.com/bx3d/",
+   "source": "hacker-news",
+   "published": "2026-12-17T14:05:39.000Z",
+   "excerpt": "https://x.com/benjedwards/status/2133306912720486587 Comments URL: https://news.ycombinator.com/item?id=50935913 Points: 84 # Comments: 11"
+  },
+  {
+   "id": "0c408eb57745",
+   "title": "UK House of Lords to be replaced with elected Senate",
+   "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+   "source": "hacker-news",
+   "published": "2026-12-17T12:12:01.000Z",
+   "excerpt": "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt Comments URL: https://news.ycombinator.com/item?id=50934614 Points: 223 # Comments: 232"
+  },
+  {
+   "id": "5902115a6eec",
+   "title": "老化研究に足りないのは「英雄の物語」か、ハリウッドを動かす試み",
+   "url": "https://www.technologyreview.jp/s/396312/longevity-seekers-are-usually-the-bad-guys-one-couple-wants-to-flip-the-script/",
+   "source": "mit-tech-review-jp",
+   "published": "2026-12-17T22:00:52.000Z",
+   "excerpt": "映画やドラマで、老化や死に抗おうとする登場人物は、たいてい悪役か悲惨な結末を迎える。ロサンゼルスの夫婦が立ち上げた団体は、ハリウッドの脚本家や監督を老化研究者と引き合わせ、この筋書きを変えようとしている。"
+  },
+  {
+   "id": "540009fc1d69",
+   "title": "日本への出荷も停止、中国がレアアース「ディスプロシウム」で揺さぶり",
+   "url": "https://www.technologyreview.jp/s/396299/why-is-the-world-so-worried-about-chinas-control-of-rare-earths/",
+   "source": "mit-tech-review-jp",
+   "published": "2026-12-17T21:54:37.000Z",
+   "excerpt": "中国はレアアースの輸出規制を強めており、来年1月には新たな規制も発効する。風力タービンやEVのモーターに使われるディスプロシウムは、米国に続いて日本への出荷も止まった。リサイクルやレアアースを使わない磁石といった代替策は、すぐには穴を埋められそうにない。"
+  },
+  {
+   "id": "6334abaf1644",
+   "title": "Cloudflare Workers の OIDC Bindings を試してみる",
+   "url": "https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings",
+   "source": "zenn",
+   "published": "2026-12-17T16:26:54.000Z",
+   "excerpt": "Cloudflare から Workers 向けの OIDC Bindings（federated_credentials / oidc_tokens）が発表されました。 公式ブログのタイトルが「You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers」で、そのままなんですが「Worker 自身が見ないトークンなら漏洩させようがないよね」という話です。 Workers から AWS や GCP、Anthropic、OpenAI などの外部サービスを叩くとき、これまでは API キーやシーク..."
+  },
+  {
+   "id": "0b40d9b627f7",
+   "title": "ローカルLLMのコーディングエージェントを試してみた",
+   "url": "https://zenn.dev/mediba/articles/bda41840a0f52f",
+   "source": "zenn",
+   "published": "2026-12-17T15:00:05.000Z",
+   "excerpt": "この記事は、mediba Advent Calendar 2026 の18日目の記事です。 この記事は、私用のMacを使って個人的に行った検証をもとにしています。業務で私用のMacを使うことはありません。 記事中の検証結果や考察は個人の見解であり、所属する会社を代表するものではありません。 先日、私用のMacBook Proを買い替えました。 M1世代から買い替えを我慢して待っていたOLEDモデルが出たので、ローカルLLMも試せるようメモリを多めにして購入しました。 この記事では、ローカルLLMを使ったコーディングエージェントがどこまで実用的に使えるのか、普段自分が使っているクラウドのエ..."
+  },
+  {
+   "id": "277c3acc4d9d",
+   "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
+   "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
+   "source": "zenn",
+   "published": "2026-12-17T14:04:30.000Z",
+   "excerpt": "この記事は Claude Code で執筆しています。 Cloudflare が公式に提供している MCP サーバー(https://mcp.cloudflare.com/mcp)を、Claude(claude.ai / Claude Desktop)につないでみました。 「example.net にはどんな不正アクセスが来ていますか?」と聞くだけで、Claude がセキュリティイベントを集計して分析してくれます。ダッシュボードの画面を何枚も行き来していた調査が、一度の質問で済むようになりました。 この記事では、Cloudflare の MCP サーバーの種類を整理したうえで、Claud..."
+  },
+  {
+   "id": "640e3707bcf3",
+   "title": "ヘルシープログラマで振り返るエンジニアの健康習慣",
+   "url": "https://qiita.com/evesquare/items/b534b0b4707f65b3ffdf?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-16T22:05:23.000Z",
+   "excerpt": "エンジニアの仕事は、1日の大半を座って画面を見て過ごします。最近はAIにコードを書かせる場面も増えました。手は楽になった一方で、生成された差分を読み続けたり、エージェントの出力を待ちながら座り続けたりする時間はむしろ長くなっています。体に負担がかかる仕事だと分かっていても、..."
+  },
+  {
+   "id": "d2a23ed84617",
+   "title": "【実機検証】Cloud Run sandboxesの隔離性を試す｜AI生成コードを安全に実行",
+   "url": "https://qiita.com/s-kato-iret/items/87e702a135bb5250bd2d?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-16T22:08:53.000Z",
+   "excerpt": "はじめに 生成 AI にコードを書かせて、そのまま実行させる。データ分析エージェントやコーディングエージェントでは当たり前になってきた使い方ですが、「そのコードをどこで動かすか」は悩ましい問題です。アプリと同じコンテナでそのまま動かすと、環境変数の秘密情報やサービスアカウ..."
+  },
+  {
+   "id": "6f404e66d46b",
+   "title": "ADK で、ツールを自分で選ぶ AI エージェントを作る",
+   "url": "https://qiita.com/tkjaui/items/19084b14eaf5eb15dc2e?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-16T22:11:15.000Z",
+   "excerpt": "はじめに 「AI エージェント」という言葉はよく聞くものの、実際に何がどう動いているのかは、自分で作ってみないとなかなかイメージできません。 そこで、Google の Agent Development Kit（ADK） を使い、手元の Mac だけで小さなエージェントを..."
+  },
+  {
+   "id": "c299a8de3dbe",
+   "title": "【本気で学ぶOCI】無料のBasicか有料のEnhancedか OKEのクラスタの選び方を試してみた",
+   "url": "https://qiita.com/na-tamura/items/2221d68de6bbc396cd6c?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-16T22:08:24.000Z",
+   "excerpt": "はじめに こんにちは！ 本記事は「本気で学ぶOCI」シリーズの第17回です。 【本気で学ぶOCI】OCIはOracle Databaseのためのクラウドなのか？国内の事例から整理してみた 前回は手書きの構成図から OCI の見積もりと清書した構成図を出すアプリを作ってみま..."
+  },
+  {
+   "id": "0725f8666392",
+   "title": "Knowledge Studio で「列の中の値」を表す用語を紐付けてみた！自動で紐付くのは列までだったので Related terms でつなぐ【Google Cloud で業務効率化】",
+   "url": "https://qiita.com/harunatotsuka/items/e3e47035d17102f35458?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-16T15:14:05.000Z",
+   "excerpt": "はじめに ビジネス用語集を整備していると、用語には2種類あることに気づきます。 1つは「優先度」「担当者」のように、テーブルの列そのものを表す用語です。 もう1つは「高優先のタスク」「完了したタスク」のように、列の中に入っている値を表す用語です。 業務で使う言葉は、むしろ..."
+  },
+  {
+   "id": "a3a12a4704bf",
+   "title": "Google Docs API のコメント機能で表記ゆれの指摘を自動化！Apps Script で該当箇所にコメントを付けて、直ったら自動で解決【Google Cloud で業務効率化】",
+   "url": "https://qiita.com/harunatotsuka/items/760b07f35c651071b52f?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-17T02:59:04.000Z",
+   "excerpt": "はじめに 手順書や設計書のレビューで、「サーバ → サーバー」「出来る → できる」のような表記の指摘を、毎回コメントに手で書いていませんか。 私はよく書いています。 しかも、直ったかどうかをあとで見に行って、コメントを「解決」にするところまで人の仕事です。 2026年9..."
+  },
+  {
+   "id": "aa6dbc94fc4b",
+   "title": "OAuthとOIDCの違いを正しく理解することで見えてくるGoogle Cloudのトークンの使い分け",
+   "url": "https://qiita.com/k-nakatani/items/9757ad8bc2519d90913b?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-16T23:46:34.000Z",
+   "excerpt": "Cloud SchedulerからCloud Run Jobsを呼び出す設計をしていた際に、認証周りで詰まったことがありました。以前Cloud SchedulerからCloud Runのserviceを呼び出す設計を構築したことがあり、その時と同じ流れでSchedulerを..."
+  },
+  {
+   "id": "043a7fe18bdb",
+   "title": "Muse（Meta）に1日エンジニアの秘書をさせてみた",
+   "url": "https://qiita.com/katy0421/items/8ac5bcdc50b322ea58f0?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-16T22:12:49.000Z",
+   "excerpt": "はじめに Metaから新しく出たAIエージェント「Muse」、皆さんは使ってみましたか？ チャットで質問に答えるだけでなく、ほかのサービスと連携して作業まで代わりにしてくれるそうです！ 今回はそんなMuseにエンジニアの秘書をしてもらい、1日の予定やメールの管理をどこまで..."
+  },
+  {
+   "id": "48b6e871570b",
+   "title": "BigQuery の AI 関数で失敗したクエリを仕分け！エラー文の分類からつまずきメモまで SQL だけで【Google Cloud で業務効率化】",
+   "url": "https://qiita.com/harunatotsuka/items/0642875271021c3a400c?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-16T14:54:51.000Z",
+   "excerpt": "はじめに チームで BigQuery を使っていると、「列名を間違えた」「関数の引数が合わない」「権限が無くて止まった」のような失敗が毎週たまっていきます。 失敗の中身を見返して、「今週はこういうつまずきが多かったので気をつけよう」とチームに共有するのは地味に大事な仕事な..."
+  },
+  {
+   "id": "b44d67fdc890",
+   "title": "【PAA学習メモ】ADKのマルチエージェントとコールバック",
+   "url": "https://qiita.com/personal_linyang/items/948f39097c6b6310af07?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-16T22:10:22.000Z",
+   "excerpt": "皆様、こんにちは！ KDDIアイレット株式会社 DX開発事業部の楊林と申します。 前回の投稿では、ADK の主要な概念とエージェントの定義方法、操作方法について整理しました。 今回はその続きとして、ADK でマルチエージェントシステムを構築する方法と、エージェントの処理に割..."
+  },
+  {
+   "id": "0779db1f5010",
+   "title": "【AWS Emulator】本番の上限を13個ぶつけたら、優秀すぎて逆に1個だけ気になった",
+   "url": "https://qiita.com/k-matsu516/items/a5c1637c7183697b99d9?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-16T09:43:40.000Z",
+   "excerpt": "はじめに 2026年11月、AWS 公式のエミュレーター「AWS Emulator」が出ました。 無料で、AWS アカウントもいらない。テスト環境としてはかなり魅力的です。 ただ、公式ドキュメントにも「再現度はサービスによって異なる」と書いてあります。 正直、どこまで信じ..."
+  },
+  {
+   "id": "0c656e5ab63e",
+   "title": "【マルチクラウド連携】APIキー無しでGoogle Cloud から AWS BedrockのAIモデルを呼び出してみた",
+   "url": "https://qiita.com/yosuke47/items/773948ed3d2072116a4e?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-15T22:06:22.000Z",
+   "excerpt": "【マルチクラウド連携】APIキーなしでGoogle CloudからAWS BedrockのAIモデルを呼び出してみた 「Google Cloud（Cloud Run）上で動かしている環境から、AWS（Amazon Bedrock）で提供されている最新のモデルを呼び出したい..."
+  },
+  {
+   "id": "30b07e495d63",
+   "title": "BigQuery の AI 関数 後半！意味検索・売上予測・要因分析まで SQL だけで【Google Cloud で業務効率化】",
+   "url": "https://qiita.com/harunatotsuka/items/4f497c1df4499afa66ae?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-16T07:33:40.000Z",
+   "excerpt": "はじめに 前半に続いて、BigQuery の AI 関数25個を一気に紹介する後半です！ 前半では、文章を読んだり書いたりする生成 AI の関数14個を動かしました。 前半の記事はこちら 後半の今日は、探す・予測する・分析する関数11個です。 FAQ を意味で検索する、2..."
+  },
+  {
+   "id": "c03bd09a9370",
+   "title": "BigQuery の AI 関数を GA 版もプレビュー版も含めて一気に紹介！前半【Google Cloud で業務効率化】",
+   "url": "https://qiita.com/harunatotsuka/items/7abae91a860267a8ec0e?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-16T07:13:48.000Z",
+   "excerpt": "はじめに BigQuery の AI 関数が、いま何種類あるか知っていますか？ 私が知っていたのは AI.GENERATE、AI.CLASSIFY、AI.IF、AI.FORECAST の4つくらいでしたが、公式リファレンスの目次を数えてみたら、なんと25種類もありました！..."
+  },
+  {
+   "id": "05fae2ff9335",
+   "title": "Google Maps MCPを Gemini CLI で試す！LLM 単体・Web 検索との精度比較",
+   "url": "https://qiita.com/m-ieiri/items/07cbd20a082c2ec1cbf9?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-16T03:04:48.000Z",
+   "excerpt": "はじめに AI エージェントに「近くで今開いているお店」を聞くと、それらしい答えが返ってきます。では、その評価や営業時間はどれくらい正しいのでしょうか。 Google が提供する Google Maps の MCP サーバー、Maps Experience agent t..."
+  },
+  {
+   "id": "4123dfdfaa9e",
+   "title": "【本気で学ぶOCI】DBのパスワードはVaultに置いただけでは終わらない",
+   "url": "https://qiita.com/na-tamura/items/04bccee01224cb97b98b?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-14T22:09:10.000Z",
+   "excerpt": "はじめに こんにちは！ 本記事は「本気で学ぶOCI」シリーズの第15回です。 【本気で学ぶOCI】OCIはOracle Databaseのためのクラウドなのか？国内の事例から整理してみた 今回はパスワードを Vault に置いてコンテナから読み、最後はパスワードそのものを..."
+  },
+  {
+   "id": "187c56b1900c",
+   "title": "AIエージェントの危ないツール呼び出しを、Gemini Decisions APIで止めてみた",
+   "url": "https://qiita.com/YuzukiShinohara/items/2e1a2c30492f00371622?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-14T22:07:22.000Z",
+   "excerpt": "はじめに AIエージェントにツールを持たせると、便利になるぶん、消してほしくないデータまで消されないかが気になります。危ない操作はエージェントに任せきりにしない、というのが自分の中の前提でした。 ADK（Agent Development Kit）のv2.16.0のCHA..."
+  },
+  {
+   "id": "a6e07eb9c911",
+   "title": "検索やAIでは出会えない「偶然性」の価値とは？ 九州の4コミュニティが語る「学ぶきっかけ」と「続く場」のつくり方",
+   "url": "https://codezine.jp/article/detail/30547",
+   "source": "codezine",
+   "published": "2026-12-17T23:00:00.000Z",
+   "excerpt": "生成AIやオンライン学習の普及により、個人で効率よく技術を学べるようになった一方で、既存領域の枠を越えた「未知の技術との偶然の出会い」や、コミュニティ運営の担い手不足といった課題が顕在化している。場所を問わず知識を得られる今、エンジニアがリアルな場に集まる価値はどこにあり、どうすれば活動を長く続けられるのだろうか。本記事では、福岡を拠点に活動する4つのコミュニティ（ハックツ、PyData.Fukuoka、Fukuoka.php++、九州のJAWS-UG）の運営者がが、活動の魅力をLT形式のリレーで紹介した。学生向けハッカソン、データ分析の勉強会、PHPコミュニティの継承、JAWS-UGの支部間連携という4つの現場から、学びと繋がりを生む場を続けるヒントを探る。"
+  },
+  {
+   "id": "bf251b3705cc",
+   "title": "GitHub Copilot、Xcodeで一般提供を開始",
+   "url": "https://codezine.jp/article/detail/30726",
+   "source": "codezine",
+   "published": "2026-12-17T23:00:00.000Z",
+   "excerpt": ""
   }
  ]
 }
