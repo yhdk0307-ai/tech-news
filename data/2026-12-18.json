@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "fetched_at": "2026-12-18T15:58:48.043Z",
+ "fetched_at": "2026-12-18T19:49:26.098Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -7519,6 +7519,278 @@
    "source": "zenn",
    "published": "2026-12-18T01:00:07.000Z",
    "excerpt": "この記事は Hacobu Advent Calendar 2026 の 18 日目の記事です。 私は、Hacobu の請求突合サービス MOVO Billing の開発に関わっています。請求書と支払予定のデータを AI で照合し、ズレのある明細を抜き出すサービスです。 10 月に入社し、リリースされたばかりのこのプロダクトに関わることになりました。開発は AI 駆動で速く進んでいて、それ以来 AI 駆動開発の認知負荷を感じながら過ごしてきました。その中で続けている工夫を書いておきます。 認知負荷を感じていたとき、私の中にあったのは「わからない」という感覚でした。この記事を書くにあたって振..."
+  },
+  {
+   "id": "e7af22b8d21c",
+   "title": "Rheinmetall Eyes Tampa Frigate Shipyard, Contingent on U.S. Navy Selection",
+   "url": "https://gcaptain.com/rheinmetall-eyes-tampa-frigate-shipyard-contingent-on-u-s-navy-selection/",
+   "source": "gcaptain",
+   "published": "2026-12-18T18:49:19.000Z",
+   "excerpt": "American Rheinmetall and Port Tampa Bay announced an agreement Friday to pursue a new Florida shipyard for GMF140 frigates, with development dependent on procurement decisions and the design’s selection by..."
+  },
+  {
+   "id": "9546f1b8b7a9",
+   "title": "Hormuz War Insurance Costs Rise After Latest Wave of Attacks",
+   "url": "https://gcaptain.com/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/",
+   "source": "gcaptain",
+   "published": "2026-12-18T17:06:54.000Z",
+   "excerpt": "(Bloomberg) — The cost of insuring tankers to haul oil cargoes from the Persian Gulf is rising from already-elevated levels as Iran widens attacks on vessels in the region. War..."
+  },
+  {
+   "id": "361d23ba92d1",
+   "title": "EU Naval Forces Board Second Sanctioned Tanker in Gulf of Aden",
+   "url": "https://gcaptain.com/eu-naval-forces-board-second-sanctioned-tanker-in-gulf-of-aden/",
+   "source": "gcaptain",
+   "published": "2026-12-18T17:00:56.000Z",
+   "excerpt": "European Union naval forces boarded the sanctioned tanker MD Miranda in the Gulf of Aden on December 16 and confirmed it was operating without nationality, marking Operation Atalanta’s second flag-verification boarding this..."
+  },
+  {
+   "id": "5d788fdd11c1",
+   "title": "Gulf Shipping Attacks Reach Wartime High",
+   "url": "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/",
+   "source": "gcaptain",
+   "published": "2026-12-18T16:37:20.000Z",
+   "excerpt": "Iranian attacks on merchant shipping in the Gulf have reached their highest intensity since the war began, according to Orbital Risk Intelligence, with 14 ships struck over four days and..."
+  },
+  {
+   "id": "07022da77b3d",
+   "title": "Fincantieri Wins $1.2 Billion Contract to Build Four U.S. Navy Landing Ships",
+   "url": "https://gcaptain.com/fincantieri-wins-1-2-billion-contract-to-build-four-u-s-navy-landing-ships/",
+   "source": "gcaptain",
+   "published": "2026-12-18T16:22:31.000Z",
+   "excerpt": "Fincantieri Marine Group has won a contract worth approximately $1.2 billion to build four landing ships for the U.S. Navy, securing the lead shipyard role in a program that could..."
+  },
+  {
+   "id": "47b8ad4bab57",
+   "title": "Why JetBrains is betting on a future beyond the IDE",
+   "url": "https://thenewstack.io/jetbrains-ai-technical-debt/",
+   "source": "the-new-stack",
+   "published": "2026-12-18T19:13:52.000Z",
+   "excerpt": "JetBrains VP of Strategy Anastasia Zemskova explains why scaling AI across engineering organizations requires more than coding agents, faster code generation and generous token budgets. The post Why JetBrains is betting on a future beyond the IDE appeared first on The New Stack ."
+  },
+  {
+   "id": "32d3f94dfb29",
+   "title": "OpenAI’s new voice agent can hear you say ‘stop’ and keep working anyway",
+   "url": "https://thenewstack.io/openai-gpt-live-video/",
+   "source": "the-new-stack",
+   "published": "2026-12-18T18:10:53.000Z",
+   "excerpt": "By the time you finish correcting an AI voice agent, it may have already written the wrong information to your The post OpenAI’s new voice agent can hear you say ‘stop’ and keep working anyway appeared first on The New Stack ."
+  },
+  {
+   "id": "965db017d741",
+   "title": "How to choose the best coding LLM for your team",
+   "url": "https://thenewstack.io/choose-best-coding-llm/",
+   "source": "the-new-stack",
+   "published": "2026-12-18T18:00:00.000Z",
+   "excerpt": "The tests passed. Would you merge the code? When METR asked four open source maintainers to review 296 AI-generated pull The post How to choose the best coding LLM for your team appeared first on The New Stack ."
+  },
+  {
+   "id": "9c459774b162",
+   "title": "Tokens, trust and ROI: Business lessons from 11 tech leaders on AI",
+   "url": "https://thenewstack.io/tokens-trust-roi-ai/",
+   "source": "the-new-stack",
+   "published": "2026-12-18T17:00:00.000Z",
+   "excerpt": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, The post Tokens, trust and ROI: Business lessons from 11 tech leaders on AI appeared first on The New Stack ."
+  },
+  {
+   "id": "f7f415f00448",
+   "title": "ChatGPT outgrew Markdown, and HTML was too slow. So OpenAI built a compiler for a more intelligent UI",
+   "url": "https://thenewstack.io/chatgpt-intelligent-ui-compiler/",
+   "source": "the-new-stack",
+   "published": "2026-12-18T17:00:00.000Z",
+   "excerpt": "“Seeing is believing,” “a picture is worth a thousand words,” “actions speak louder than words,” and a million other sayings The post ChatGPT outgrew Markdown, and HTML was too slow. So OpenAI built a compiler for a more intelligent UI appeared first on The New Stack ."
+  },
+  {
+   "id": "0131756d3765",
+   "title": "Google’s Gemini Helium arrives 5 weeks after Hydrogen: same price, better benchmarks, fewer tokens",
+   "url": "https://thenewstack.io/google-gemini-helium-model/",
+   "source": "the-new-stack",
+   "published": "2026-12-18T16:53:08.000Z",
+   "excerpt": "Google on Friday launched Gemini Helium, a new mid-tier model built for coding agents and other high-volume work. For most The post Google’s Gemini Helium arrives 5 weeks after Hydrogen: same price, better benchmarks, fewer tokens appeared first on The New Stack ."
+  },
+  {
+   "id": "fce89bfb8d3a",
+   "title": "DeepSeek-V4.1-Flash-1214 vs. Claude Haiku 5.5: One wins again at a third of the cost",
+   "url": "https://thenewstack.io/deepseek-v4-1-flash-1214-vs-claude-haiku-5-5/",
+   "source": "the-new-stack",
+   "published": "2026-12-18T16:30:00.000Z",
+   "excerpt": "When DeepSeek released DeepSeek-V4.1-Flash-1214 on December 14, it also stopped hosting its predecessor, DeepSeek-V4.1-Flash-1017. Because Flash is an open-weight model, The post DeepSeek-V4.1-Flash-1214 vs. Claude Haiku 5.5: One wins again at a third of the cost appeared first on The New Stack ."
+  },
+  {
+   "id": "e6704bea25a9",
+   "title": "How Aiven’s heaviest AI users cut their spending by 80%",
+   "url": "https://thenewstack.io/aiven-ai-token-costs-open-weight-models/",
+   "source": "the-new-stack",
+   "published": "2026-12-18T16:11:27.000Z",
+   "excerpt": "You might be perfectly happy to pay for a frontier model to figure out why a test failed. How much The post How Aiven’s heaviest AI users cut their spending by 80% appeared first on The New Stack ."
+  },
+  {
+   "id": "e7d0eb0f6cc0",
+   "title": "Perplexity’s new coding agent outscores Claude Code and Antigravity on a leading coding benchmark",
+   "url": "https://thenewstack.io/perplexity-engineering-coding-agent/",
+   "source": "the-new-stack",
+   "published": "2026-12-18T16:01:47.000Z",
+   "excerpt": "Perplexity is the latest company to throw its hat in the AI coding agent ring with Thursday’s launch of Perplexity The post Perplexity’s new coding agent outscores Claude Code and Antigravity on a leading coding benchmark appeared first on The New Stack ."
+  },
+  {
+   "id": "069b4514eb8f",
+   "title": "Cost observability is the missing link between your AI pipeline and your CFO",
+   "url": "https://thenewstack.io/ai-cost-observability-cfo/",
+   "source": "the-new-stack",
+   "published": "2026-12-18T16:00:00.000Z",
+   "excerpt": "Fifty-six percent of CEOs say AI still hasn’t moved the needle on revenue or cost, according to PwC’s 29th Global The post Cost observability is the missing link between your AI pipeline and your CFO appeared first on The New Stack ."
+  },
+  {
+   "id": "6ce5fb37d4f4",
+   "title": "Powering Progress With Renewable Energy",
+   "url": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
+   "source": "ieee-spectrum",
+   "published": "2026-12-18T19:00:01.000Z",
+   "excerpt": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now. That’s why Wei Jen Lee says he became a power engineer.…"
+  },
+  {
+   "id": "900b7fe5132b",
+   "title": "Apellix Joins $90 Million Initiative to Modernize U.S. Military Manufacturing",
+   "url": "https://dronelife.com/2026/12/18/apellix-military-manufacturing-modernization/",
+   "source": "dronelife",
+   "published": "2026-12-18T19:00:42.000Z",
+   "excerpt": "Commercial drone technology will play a role in a federally funded effort to improve manufacturing efficiency, workplace safety and military readiness. Commercial drone manufacturer Apellix has announced its selection to receive federal funding as part of a nearly $90 million initiative to modernize U.S. military manufacturing facilities.…"
+  },
+  {
+   "id": "bd6fd074fee1",
+   "title": "UC Riverside Leads $1.5 Million U.S.-Japan Project to Build Intelligent Drone Networks",
+   "url": "https://dronelife.com/2026/12/18/wireless-drone-networks-urban-delivery-research/",
+   "source": "dronelife",
+   "published": "2026-12-18T18:45:55.000Z",
+   "excerpt": "Researchers will develop wireless networks that let drones, ground vehicles and fixed cameras share visual data for safer, more efficient deliveries. A UC Riverside-led research team has received grants totaling $1.5 million to develop wireless drone networks for urban delivery. The U.S.…"
+  },
+  {
+   "id": "d766141740a6",
+   "title": "Amazon Partners With Zipline to Expand Drone Delivery Across the U.S.",
+   "url": "https://dronelife.com/2026/12/18/amazon-zipline-drone-delivery-partnership/",
+   "source": "dronelife",
+   "published": "2026-12-18T18:31:07.000Z",
+   "excerpt": "Amazon’s first partnership with an outside drone delivery provider signals a shift in the rapidly growing market Amazon and Zipline have signed an agreement to bring drone delivery to Amazon customers across the United States. The announcement, made on December 18, marks a significant change in Amazon’s approach to drone delivery.…"
+  },
+  {
+   "id": "c3a4ffde533f",
+   "title": "France-Ireland electricity interconnector retains late 2028 delivery target, after EU grant action",
+   "url": "https://www.pv-magazine.com/2026/12/18/france-ireland-electricity-interconnector-retains-late-2028-delivery-target-after-eu-grant-action/",
+   "source": "pv-magazine",
+   "published": "2026-12-18T16:40:36.000Z",
+   "excerpt": "The European Union has extended its grant action period supporting the Celtic Interconnector electricity cable until September 2029, French and Irish grid operators confirmed. The post France-Ireland electricity interconnector retains late 2028 delivery target, after EU grant action appeared first on pv magazine Global ."
+  },
+  {
+   "id": "d83872775207",
+   "title": "Personal data of 600k Belgians stolen in cyberattack on tax authority",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/",
+   "source": "hacker-news",
+   "published": "2026-12-18T19:22:34.000Z",
+   "excerpt": "Article URL: https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/ Comments URL: https://news.ycombinator.com/item?id=50956133 Points: 14 # Comments: 0"
+  },
+  {
+   "id": "51ee449fa4ff",
+   "title": "M 7.1 – East of Hokkaido, Japan",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+   "source": "hacker-news",
+   "published": "2026-12-18T18:48:12.000Z",
+   "excerpt": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive Comments URL: https://news.ycombinator.com/item?id=50955630 Points: 65 # Comments: 10"
+  },
+  {
+   "id": "78d3ec50d865",
+   "title": "DHS Software Used to Find Noncitizen Voters Had a 22% False Positive Rate",
+   "url": "https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/",
+   "source": "hacker-news",
+   "published": "2026-12-18T18:23:29.000Z",
+   "excerpt": "Article URL: https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/ Comments URL: https://news.ycombinator.com/item?id=50955266 Points: 22 # Comments: 1"
+  },
+  {
+   "id": "92642746f4c0",
+   "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+   "source": "hacker-news",
+   "published": "2026-12-18T18:20:59.000Z",
+   "excerpt": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 78 # Comments: 12"
+  },
+  {
+   "id": "056f282c45ab",
+   "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+   "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+   "source": "hacker-news",
+   "published": "2026-12-18T18:16:57.000Z",
+   "excerpt": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 35 # Comments: 10"
+  },
+  {
+   "id": "5b08f1191efa",
+   "title": "Anna's Archive Torrent Swarm Triage",
+   "url": "https://project-elyx.github.io/ATor/",
+   "source": "hacker-news",
+   "published": "2026-12-18T18:06:01.000Z",
+   "excerpt": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 336 # Comments: 126"
+  },
+  {
+   "id": "54092eafef1c",
+   "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+   "url": "https://github.com/emberian/swarmholler",
+   "source": "hacker-news",
+   "published": "2026-12-18T18:04:36.000Z",
+   "excerpt": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash.…"
+  },
+  {
+   "id": "e8c433510cb6",
+   "title": "An attack with explosive drones in Colombia on Tuesday left more than 50 injured",
+   "url": "https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/",
+   "source": "hacker-news",
+   "published": "2026-12-18T17:14:45.000Z",
+   "excerpt": "Article URL: https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/ Comments URL: https://news.ycombinator.com/item?id=50954298 Points: 73 # Comments: 91"
+  },
+  {
+   "id": "30be574f6391",
+   "title": "Gemini Helium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "source": "hacker-news",
+   "published": "2026-12-18T16:33:12.000Z",
+   "excerpt": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 381 # Comments: 328"
+  },
+  {
+   "id": "84bf6798836c",
+   "title": "Gemini Helium",
+   "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+   "source": "hacker-news",
+   "published": "2026-12-18T16:24:46.000Z",
+   "excerpt": "Article URL: https://docs.cloud.google.com/gemini/platform/models/gemini/helium Comments URL: https://news.ycombinator.com/item?id=50953462 Points: 69 # Comments: 11"
+  },
+  {
+   "id": "5a77f8cdd42c",
+   "title": "Anthropic's Rattle Language",
+   "url": "https://github.com/anthropics/rattle",
+   "source": "hacker-news",
+   "published": "2026-12-18T16:15:01.000Z",
+   "excerpt": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 353 # Comments: 256"
+  },
+  {
+   "id": "f6a07373e18d",
+   "title": "GPT‑Live‑1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "source": "hacker-news",
+   "published": "2026-12-18T16:04:39.000Z",
+   "excerpt": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 284 # Comments: 112"
+  },
+  {
+   "id": "add5d60c1258",
+   "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+   "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+   "source": "hacker-news",
+   "published": "2026-12-18T14:57:47.000Z",
+   "excerpt": "Article URL: https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/ Comments URL: https://news.ycombinator.com/item?id=50952346 Points: 90 # Comments: 25"
+  },
+  {
+   "id": "f1dfe0b3f939",
+   "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+   "url": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
+   "source": "hacker-news",
+   "published": "2026-12-18T12:01:11.000Z",
+   "excerpt": "Article URL: https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm Comments URL: https://news.ycombinator.com/item?id=50950255 Points: 0 # Comments: 0"
   }
  ]
 }
