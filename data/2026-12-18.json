@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "fetched_at": "2026-12-18T09:51:03.239Z",
+ "fetched_at": "2026-12-18T15:58:48.043Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -7167,6 +7167,358 @@
    "source": "codezine",
    "published": "2026-12-18T00:00:00.000Z",
    "excerpt": "リクルートのプロダクト開発部門は、社員とパートナー約6000人を対象に、Claude Codeなどから使えるエージェンティックAI基盤を内製している。APIの従量課金だけでは、全員が使える環境を現実的なコストで用意できない。そこでクローズドモデルはAmazon Bedrockで、オープンウェイトモデルはAMD Instinct MI355Xを載せた自前のサーバーで動かす構成を選んだ。「AMD Advancing AI Japan 2026」に登壇した同社の関竜輔氏が、GPUの選定理由からAMD GPU向けの最適化、モデルの入れ替えやハードウェア障害といった失敗までを語った。"
+  },
+  {
+   "id": "77a649159241",
+   "title": "Europe to Cut Off No. 2 LNG Supplier Russia in Middle of Winter",
+   "url": "https://gcaptain.com/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter/",
+   "source": "gcaptain",
+   "published": "2026-12-18T13:44:26.000Z",
+   "excerpt": "Europe is about to cut off its second-largest source of liquefied natural gas at a particularly precarious moment, with gas reserves running low, energy bills set to rise and the coldest months of winter still ahead."
+  },
+  {
+   "id": "249e5290cf07",
+   "title": "Eight Nations Discuss Shipping Security in Berlin",
+   "url": "https://gcaptain.com/eight-nations-discuss-shipping-security-in-berlin/",
+   "source": "gcaptain",
+   "published": "2026-12-18T13:42:13.000Z",
+   "excerpt": "Foreign ministers from eight countries will meet in Berlin on Friday to discuss diplomatic efforts to end conflicts threatening vital shipping routes and driving up energy and food prices."
+  },
+  {
+   "id": "9defb941753d",
+   "title": "GPT-6.3 Astra vs. Claude Fable 5.2: One wins the rematch at one-tenth the cost",
+   "url": "https://thenewstack.io/gpt-6-3-astra-vs-claude-fable-5-2/",
+   "source": "the-new-stack",
+   "published": "2026-12-18T15:37:15.000Z",
+   "excerpt": "Last month, I tested OpenAI’s GPT-6.2 Astra against Anthropic’s Claude Fable 5.2. Fable 5.2 won by two points, but those The post GPT-6.3 Astra vs. Claude Fable 5.2: One wins the rematch at one-tenth the cost appeared first on The New Stack ."
+  },
+  {
+   "id": "927f00e688e8",
+   "title": "The Download: Changing Hollywood’s longevity narrative",
+   "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+   "source": "mit-tech-review",
+   "published": "2026-12-18T13:10:00.000Z",
+   "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths…"
+  },
+  {
+   "id": "3d5dbc7f49e8",
+   "title": "Why people aren’t always onboard with longevity research",
+   "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+   "source": "mit-tech-review",
+   "published": "2026-12-18T10:00:00.000Z",
+   "excerpt": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll…"
+  },
+  {
+   "id": "687bc979a324",
+   "title": "The shocking methane math of the data center boom",
+   "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+   "source": "mit-tech-review",
+   "published": "2026-12-18T10:00:00.000Z",
+   "excerpt": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to power…"
+  },
+  {
+   "id": "3b099fdbee03",
+   "title": "Saturne expands LPBF production with larger build volume",
+   "url": "https://www.engineering.com/saturne-expands-lpbf-production-with-larger-build-volume/",
+   "source": "engineering-com",
+   "published": "2026-12-18T13:49:12.000Z",
+   "excerpt": "The new Farsoon system has a 1.7 m build height and supports development, machining and inspection for larger parts. The post Saturne expands LPBF production with larger build volume appeared first on Engineering.com ."
+  },
+  {
+   "id": "44f1ac512f0d",
+   "title": "Arm extends MHS for robotics and industrial automation",
+   "url": "https://www.engineering.com/arm-extends-mhs-for-robotics-and-industrial-automation/",
+   "source": "engineering-com",
+   "published": "2026-12-18T13:27:14.000Z",
+   "excerpt": "Device Connect lets equipment owners set access and safety rules while agents discover capabilities across different devices. The post Arm extends MHS for robotics and industrial automation appeared first on Engineering.com ."
+  },
+  {
+   "id": "e5470f6b931e",
+   "title": "Siemens brings Innexis ANA software to Google Cloud",
+   "url": "https://www.engineering.com/siemens-brings-innexis-ana-software-to-google-cloud/",
+   "source": "engineering-com",
+   "published": "2026-12-18T10:06:06.000Z",
+   "excerpt": "The beta deployment uses Google Axion processors to help distributed teams validate Arm-based automotive software before hardware is available. The post Siemens brings Innexis ANA software to Google Cloud appeared first on Engineering.com ."
+  },
+  {
+   "id": "6414932a1572",
+   "title": "Deloitte acquires Thinktiv to expand private equity services",
+   "url": "https://www.engineering.com/deloitte-acquires-thinktiv-to-expand-private-equity-services/",
+   "source": "engineering-com",
+   "published": "2026-12-18T09:50:56.000Z",
+   "excerpt": "The deal adds AI-enabled product strategy and commercial growth capabilities for software and technology companies. The post Deloitte acquires Thinktiv to expand private equity services appeared first on Engineering.com ."
+  },
+  {
+   "id": "5e8123047fa4",
+   "title": "Why Tonga Is Betting on Underwater Volcano Power",
+   "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+   "source": "ieee-spectrum",
+   "published": "2026-12-18T14:00:01.000Z",
+   "excerpt": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity. But the South Pacific island nation’s lack of land and frequent storms discourage building new energy generation above ground—or even above water.…"
+  },
+  {
+   "id": "f855a52c5216",
+   "title": "Arcessio Buys Castor Technologies’ Patent and Engineering IP",
+   "url": "https://3dprintingindustry.com/news/arcessio-buys-castor-technologies-patent-and-engineering-ip-290293/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-18T11:34:48.000Z",
+   "excerpt": "US AI cost-reduction software company Arcessio has bought the technology and intellectual property of defunct Israeli 3D printing software developer Castor Technologies, including U.S. Patent No. 10,926,475 B2. The patent covers methods for finding places where several mechanical components can be combined into fewer parts using additive manufacturing. Merging parts this way can simplify a […]"
+  },
+  {
+   "id": "2824464b3cdf",
+   "title": "Velo3D Adds AI-Driven Powder Bed Correction and Printability Prediction Across Its Metal AM Software Stack",
+   "url": "https://3dprintingindustry.com/news/velo3d-adds-ai-driven-powder-bed-correction-and-printability-prediction-across-its-metal-am-software-stack-290266/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-18T11:20:18.000Z",
+   "excerpt": "Metal 3D printing technology company Velo3D has launched Assure 4.0, the first part of a combined software release that also includes Flow 8.0 and a new version of the control software for its Sapphire metal printers. Assure 4.0 is available now. Flow 8.0 is expected later in December 2026, and the printer software is scheduled […]"
+  },
+  {
+   "id": "39971adfcb9c",
+   "title": "Mario Cucinella Architects Launches Market-Ready 3D Printed Housing System Built From Local Aggregates",
+   "url": "https://3dprintingindustry.com/news/mario-cucinella-architects-launches-market-ready-3d-printed-housing-system-built-from-local-aggregates-290444/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-18T11:05:35.000Z",
+   "excerpt": "International architecture and design studio MCA – Mario Cucinella Architects has completed NeVA (New Vernacular Architecture), a 3D printed housing module in Porto, Portugal, and is presenting it as a model ready for the market. The 50 m² unit took 25 hours of actual printing time. It is the first module of a new housing […]"
+  },
+  {
+   "id": "b584b0fe14c1",
+   "title": "NASA and Johns Hopkins Partner on Five-Year Program to Make 3D Printed Superalloys Tougher",
+   "url": "https://3dprintingindustry.com/news/nasa-and-johns-hopkins-partner-on-five-year-program-to-make-3d-printed-superalloys-tougher-290434/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-18T10:54:45.000Z",
+   "excerpt": "NASA’s Langley Research Center and Johns Hopkins University have signed a five-year Space Act Agreement to build a digital twin that can predict where and how 3D printed metal engine parts will fail. The goal is tougher, more reliable rocket and aircraft components. The partnership combines physical materials testing at Langley, in Hampton, Virginia, with […]"
+  },
+  {
+   "id": "e19f26fa95b8",
+   "title": "Startup Verne AM Gains Airbus Backing to Qualify SLS-Printed Luneburg Lenses",
+   "url": "https://3dprintingindustry.com/news/startup-verne-am-gains-airbus-backing-to-qualify-sls-printed-luneburg-lenses-290429/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-18T10:43:57.000Z",
+   "excerpt": "Airbus Développement, the economic development arm of Airbus, has backed Verne Advanced Manufacturing (Verne AM). The French startup makes radio-frequency (RF) lenses for radar, satellite communications (SATCOM) and drone systems by selective laser sintering (SLS) of high-performance polymers. Verne AM plans to use the support to qualify its RF lens range and expand production capacity. […]"
+  },
+  {
+   "id": "d58065ee630d",
+   "title": "Madco3D Brings 3D Printed Concrete Housing to New Hampshire",
+   "url": "https://3dprintingindustry.com/news/madco3d-brings-3d-printed-concrete-housing-to-new-hampshire-290438/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-18T10:40:10.000Z",
+   "excerpt": "Construction 3D printing company Madco3D has completed New Hampshire’s first 3D printed concrete home, at 32 Jane St in Manchester, New Hampshire. The house is built from 3D printed sections that the company produced in New Hampshire. It was designed by Kushner Studios and printed with technology from TAM and Sika. Manchester Mayor Jay Ruais […]"
+  },
+  {
+   "id": "03288893d754",
+   "title": "Start-Up Uses Next-Generation Tech to Make Safer Drone Batteries",
+   "url": "https://dronelife.com/2026/12/18/start-up-uses-next-generation-tech-to-make-safer-drone-batteries/",
+   "source": "dronelife",
+   "published": "2026-12-18T15:37:25.000Z",
+   "excerpt": "By Dronelife Features Editor Jim Magill Usually, the crash of a drone during a test flight or demonstration indicates a failure, but for one producer of next-generation drone batteries, the 100-foot fall of a UAV helped bring about the creation of a new company and the establishment of an 11,000-square-foot manufacturing plant in Knoxville, Tennessee.…"
+  },
+  {
+   "id": "2fc5ea58d683",
+   "title": "German Bundesrat approves 2027 renewables law and grid package",
+   "url": "https://www.pv-magazine.com/2026/12/18/german-bundesrat-approves-2027-renewables-law-and-grid-package/",
+   "source": "pv-magazine",
+   "published": "2026-12-18T15:27:16.000Z",
+   "excerpt": "Germany's Bundesrat has approved the 2027 Renewable Energy Sources Act (EEG) and a separate grid connection package without seeking further mediation, clearing the way for both laws to take effect. Key provisions of the renewables law still require state aid approval from the European Commission.…"
+  },
+  {
+   "id": "02674b01b722",
+   "title": "UK government pauses grid connection offers beyond 2030",
+   "url": "https://www.pv-magazine.com/2026/12/18/uk-government-pauses-grid-connection-offers-beyond-2030/",
+   "source": "pv-magazine",
+   "published": "2026-12-18T14:08:53.000Z",
+   "excerpt": "The UK government has intervened in Great Britain’s grid connections reform process, putting offers for projects scheduled to connect after 2030 on hold. Ministers said the volume of projects in the queue remains significantly above deployment targets, raising concerns about unnecessary network investment.…"
+  },
+  {
+   "id": "9747705aef56",
+   "title": "Sodium-ion battery storage enters China’s data center market",
+   "url": "https://www.pv-magazine.com/2026/12/18/sodium-ion-battery-storage-enters-chinas-data-center-market/",
+   "source": "pv-magazine",
+   "published": "2026-12-18T13:22:54.000Z",
+   "excerpt": "Benan Energy has deployed a 4.5 MW/9.44 MWh system combining electricity cost management with grid demand response. The post Sodium-ion battery storage enters China’s data center market appeared first on pv magazine Global ."
+  },
+  {
+   "id": "d9ce29ad5ac3",
+   "title": "The Hydrogen Stream: Hydro X ships first commercial hydrogen storage units to Japan",
+   "url": "https://www.pv-magazine.com/2026/12/18/the-hydrogen-stream-hydro-x-ships-first-commercial-hydrogen-storage-units-to-japan/",
+   "source": "pv-magazine",
+   "published": "2026-12-18T12:51:18.000Z",
+   "excerpt": "In other news, researchers at Texas Tech University have highlighted uncertainties surrounding underground hydrogen storage well integrity, while the UK government has outlined a more targeted hydrogen support strategy and Thyssenkrupp Nucera has reported a sharp decline in annual revenue.…"
+  },
+  {
+   "id": "9e3f70f95d3b",
+   "title": "Chinese PV Industry Brief: Shanghai, Hubei allocate 2,134.7 GWh of solar power in 2027 mechanism price auctions",
+   "url": "https://www.pv-magazine.com/2026/12/18/chinese-pv-industry-brief-shanghai-hubei-allocate-2134-7-gwh-of-solar-power-in-2027-mechanism-price-auctions/",
+   "source": "pv-magazine",
+   "published": "2026-12-18T12:41:52.000Z",
+   "excerpt": "Shanghai and Hubei have awarded 2,134.7 GWh of solar electricity under their 2027 renewable energy mechanism price auctions, selecting a combined 86,565 PV projects. The clearing prices were CNY 0.390/kWh ($0.0574/kWh) in Shanghai and CNY 0.360/kWh ($0.0529/kWh) in Hubei.…"
+  },
+  {
+   "id": "728f611f350b",
+   "title": "Uniper’s first UK solar farm enters commercial operation in Staffordshire",
+   "url": "https://www.pv-magazine.com/2026/12/18/unipers-first-uk-solar-farm-enters-commercial-operation-in-staffordshire/",
+   "source": "pv-magazine",
+   "published": "2026-12-18T12:33:31.000Z",
+   "excerpt": "The 21 MW Totmonslow solar farm is the first of two Uniper solar projects in the Midlands to enter commercial operations. The German energy company previously owned the last operational UK coal-fired power station Ratcliffe-on-Soar. The post Uniper’s first UK solar farm enters commercial operation in Staffordshire appeared first on pv magazine Global ."
+  },
+  {
+   "id": "2ec66aada579",
+   "title": "Poland’s solar capacity to overtake coal in 2027",
+   "url": "https://www.pv-magazine.com/2026/12/18/polands-solar-capacity-to-overtake-coal-in-2027/",
+   "source": "pv-magazine",
+   "published": "2026-12-18T11:03:32.000Z",
+   "excerpt": "Analysis by GlobalData forecasts Poland's solar capacity to grow at a compound annual growth rate of around 8% to 2035, with growth to be led by larger-scale market segments. The post Poland’s solar capacity to overtake coal in 2027 appeared first on pv magazine Global ."
+  },
+  {
+   "id": "3ac3c9c9c711",
+   "title": "Ampyr Distributed Energy acquires controlling stake in Ortus Energy Ireland",
+   "url": "https://www.pv-magazine.com/2026/12/18/ampyr-distributed-energy-acquires-controlling-stake-in-ortus-energy-ireland/",
+   "source": "pv-magazine",
+   "published": "2026-12-18T10:36:35.000Z",
+   "excerpt": "Ampyr Distributed Energy plans to establish a dedicated Irish business for funded power purchase agreements using Ortus’ knowledge of the Irish C&I market. The post Ampyr Distributed Energy acquires controlling stake in Ortus Energy Ireland appeared first on pv magazine Global ."
+  },
+  {
+   "id": "fce44e335ca0",
+   "title": "Japan funds perovskite control and battery inspection startup studies",
+   "url": "https://www.pv-magazine.com/2026/12/18/japan-funds-perovskite-control-and-battery-inspection-startup-studies/",
+   "source": "pv-magazine",
+   "published": "2026-12-18T10:01:00.000Z",
+   "excerpt": "Japan's New Energy and Industrial Technology Development Organization (NEDO) says it has selected five startup and small-business projects for feasibility funding, including a perovskite module control system and X-ray CT inspection for stationary batteries. The post Japan funds perovskite control and battery inspection startup studies appeared first on pv magazine Global ."
+  },
+  {
+   "id": "2bce7c1a0227",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "source": "hf-blog",
+   "published": "2026-12-18T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "99ba650498c6",
+   "title": "Astra 6.3 solves the mystery of blues guitarist Robert Johnson",
+   "url": "https://jessewaites.com/blog/post/robert-johnson",
+   "source": "hacker-news",
+   "published": "2026-12-18T15:15:43.000Z",
+   "excerpt": "Article URL: https://jessewaites.com/blog/post/robert-johnson Comments URL: https://news.ycombinator.com/item?id=50952582 Points: 31 # Comments: 11"
+  },
+  {
+   "id": "7dff58e606bf",
+   "title": "The Future of Libjpeg-Turbo",
+   "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+   "source": "hacker-news",
+   "published": "2026-12-18T14:18:32.000Z",
+   "excerpt": "Article URL: https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959 Comments URL: https://news.ycombinator.com/item?id=50951802 Points: 16 # Comments: 3"
+  },
+  {
+   "id": "f51189499a1d",
+   "title": "Contabo got pwned. How bad is it? They'd like to know too",
+   "url": "https://chalmovsky.com/posts/contabo",
+   "source": "hacker-news",
+   "published": "2026-12-18T14:10:45.000Z",
+   "excerpt": "Article URL: https://chalmovsky.com/posts/contabo Comments URL: https://news.ycombinator.com/item?id=50951711 Points: 88 # Comments: 16"
+  },
+  {
+   "id": "e0581570da59",
+   "title": "Using Apple's foundation models in Wolfram Language sessions",
+   "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+   "source": "hacker-news",
+   "published": "2026-12-18T13:52:56.000Z",
+   "excerpt": "Article URL: https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659 Comments URL: https://news.ycombinator.com/item?id=50951473 Points: 32 # Comments: 6"
+  },
+  {
+   "id": "85f4bae9d77c",
+   "title": "Long Live Anna's Archive",
+   "url": "https://murugappan.com/long-live-annas-archive/",
+   "source": "hacker-news",
+   "published": "2026-12-18T13:33:32.000Z",
+   "excerpt": "Article URL: https://murugappan.com/long-live-annas-archive/ Comments URL: https://news.ycombinator.com/item?id=50951237 Points: 338 # Comments: 101"
+  },
+  {
+   "id": "ebecb25a5259",
+   "title": "The irony behind Anna's Archive shutdown",
+   "url": "https://carette.xyz/posts/money_vs_justice/",
+   "source": "hacker-news",
+   "published": "2026-12-18T12:27:33.000Z",
+   "excerpt": "Article URL: https://carette.xyz/posts/money_vs_justice/ Comments URL: https://news.ycombinator.com/item?id=50950493 Points: 123 # Comments: 29"
+  },
+  {
+   "id": "6f878a2664d1",
+   "title": "Ask HN: Should HN have its own /meet page?",
+   "url": "https://news.ycombinator.com/item?id=50950472",
+   "source": "hacker-news",
+   "published": "2026-12-18T12:25:18.000Z",
+   "excerpt": "meet.hn creator here. With meet.hn trending again (https://news.ycombinator.com/item?id=50947153), I'd like to discuss adding /meet to HN itself again. When I reached out to dang back in September 2024, he said that he was \"open to the idea long-term\". This was important to me then and it's even more important now imho.…"
+  },
+  {
+   "id": "973ef3aef236",
+   "title": "Everything Is Shit Now",
+   "url": "https://enshittification.peng.ly/",
+   "source": "hacker-news",
+   "published": "2026-12-18T12:24:05.000Z",
+   "excerpt": "Article URL: https://enshittification.peng.ly/ Comments URL: https://news.ycombinator.com/item?id=50950460 Points: 695 # Comments: 383"
+  },
+  {
+   "id": "80f0109b675d",
+   "title": "IP address retention by ISPs approved in Germany",
+   "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+   "source": "hacker-news",
+   "published": "2026-12-18T11:30:32.000Z",
+   "excerpt": "Article URL: https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328 Comments URL: https://news.ycombinator.com/item?id=50950000 Points: 321 # Comments: 234"
+  },
+  {
+   "id": "139643ce8a8f",
+   "title": "Trees Before Trees: A Natural History of Billions of Years of Plant Evolution",
+   "url": "https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/",
+   "source": "hacker-news",
+   "published": "2026-12-17T21:25:56.000Z",
+   "excerpt": "Article URL: https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/ Comments URL: https://news.ycombinator.com/item?id=50942995 Points: 20 # Comments: 4"
+  },
+  {
+   "id": "417af5945e09",
+   "title": "AIの10年、石山洸氏らが「答え合わせ」 記念番組を公開",
+   "url": "https://www.technologyreview.jp/s/396341/breakthrough-or-not-vol-1/",
+   "source": "mit-tech-review-jp",
+   "published": "2026-12-18T13:22:58.000Z",
+   "excerpt": "MITテクノロジーレビュー［日本版］は、創刊10周年を記念したYouTube番組「Breakthrough—or Not」の配信を開始した。第1回のテーマは「人工知能」。石山洸氏と遠藤諭氏をゲストに迎え、チャットGPT登場以前のAIを振り返る前編を公開中だ。"
+  },
+  {
+   "id": "bb2187f8e948",
+   "title": "Rustでホットリロードを実現する仕組みを追う",
+   "url": "https://zenn.dev/uniquevision/articles/e1509097c79e8d",
+   "source": "zenn",
+   "published": "2026-12-18T09:40:47.000Z",
+   "excerpt": "Rustのコンパイル時間が長いことは周知の事実となりつつあるところですが、これはRustそのものの設計思想からくるものです。しかし実際に開発をするとなると、コンパイラの遅さは気になるところでしょう。そうなると、全体の再コンパイルを必要としないホットリロードが欲しくなってくる気がします。 Rustでホットリロードを実現する、hot_lib_reloaderという開発用のツールが存在します。cargo-watchのような変更を検知すると自動で再コンパイルを走らせるツールとは異なり、全体を再コンパイルすることなく変更を適用できるツールになっています。「Rustでホットリロードができる」と聞くと..."
+  },
+  {
+   "id": "7c0c247d682b",
+   "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
+   "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
+   "source": "zenn",
+   "published": "2026-12-18T08:40:17.000Z",
+   "excerpt": "「Leanがすごいらしい」と聞いてLeanの公式サイトを開いたものの、数学記号や型理論の用語を見てあまりの敷居の高さにそっとタブを閉じた経験はないでしょうか。 本書は、TypeScriptやRust、Goなどで普段開発しているエンジニアのためのLean 4入門書です。純粋数学や圏論の知識は前提にしません。 Leanは、プログラミング言語であると同時に、書いた主張が正しいことを機械的に確かめる「定理証明支援系」でもあるツールです。 エンジニア向けにLeanをひとことで言うなら 「TypeScriptやRustの型チェックを、仕様の正しさまで確かめられるように強化した言語」 です。 この本で扱う題材は、現場で誰もが書く認可（権限チェック）ロジックです。…"
+  },
+  {
+   "id": "a0bbcf7c42ef",
+   "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
+   "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
+   "source": "zenn",
+   "published": "2026-12-18T08:03:09.000Z",
+   "excerpt": "こんにちは！ atama plusのtakeiです。 最近、Claude CodeのProjectsがTeamプランでも使えるようになりました。2週間ほど使ってみてとても気に入り、Claude Codeでの作業はすべてProjectsに移しました。ターミナルでClaude Codeを起動することもなくなりました。もともとクラウドセッション（Claude Code on the web）をよく使っていたのですが、Projectsのおかげでほぼすべての作業がクラウドでできるようになりました。この記事では、どんなところを気に入っているかを書きます。 Projectsは、指示、メモリ、ファイル、..."
+  },
+  {
+   "id": "a9f0ca5fd18e",
+   "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
+   "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
+   "source": "zenn",
+   "published": "2026-12-18T04:25:45.000Z",
+   "excerpt": "こんにちは。今回は、AIを使ってソフトウェア開発を進める中で増え続ける「認知負荷」をどう下げているか、自分が実践している工夫や考え方について書いてみます。 この記事で想定しているのは、次のような開発現場です。 扱う情報の8割くらいがAIによって生成されており、人間が直接読むにはつらい量と粒度になっている タスクが常に100個ほど溜まっており、複数の実装やレビュー依頼を並列でさばかなければならない こうした「情報過多」かつ「高並列」な状況に対して、少しでも負荷を下げて耐えるために自分がやっていることをまとめました。 まずベースにあるのは、生成された情報を自分の目で直接読まないという方針です..."
+  },
+  {
+   "id": "1154fec7a115",
+   "title": "入社 2 か月、AI 駆動開発の認知負荷とどう付き合ってきたか",
+   "url": "https://zenn.dev/hacobu/articles/a072cd829f43cd",
+   "source": "zenn",
+   "published": "2026-12-18T01:00:07.000Z",
+   "excerpt": "この記事は Hacobu Advent Calendar 2026 の 18 日目の記事です。 私は、Hacobu の請求突合サービス MOVO Billing の開発に関わっています。請求書と支払予定のデータを AI で照合し、ズレのある明細を抜き出すサービスです。 10 月に入社し、リリースされたばかりのこのプロダクトに関わることになりました。開発は AI 駆動で速く進んでいて、それ以来 AI 駆動開発の認知負荷を感じながら過ごしてきました。その中で続けている工夫を書いておきます。 認知負荷を感じていたとき、私の中にあったのは「わからない」という感覚でした。この記事を書くにあたって振..."
   }
  ]
 }
