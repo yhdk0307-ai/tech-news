@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "fetched_at": "2026-12-18T19:49:26.098Z",
+ "fetched_at": "2026-12-18T23:56:38.018Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -7791,6 +7791,478 @@
    "source": "hacker-news",
    "published": "2026-12-18T12:01:11.000Z",
    "excerpt": "Article URL: https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm Comments URL: https://news.ycombinator.com/item?id=50950255 Points: 0 # Comments: 0"
+  },
+  {
+   "id": "be542db8ead2",
+   "title": "COSCO Approves Construction of Nine Giant Car Carriers",
+   "url": "https://gcaptain.com/cosco-approves-construction-of-nine-giant-car-carriers/",
+   "source": "gcaptain",
+   "published": "2026-12-18T19:04:22.000Z",
+   "excerpt": "COSCO Shipping Specialized Carriers has approved plans to build nine LNG dual-fuel car carriers, each capable of transporting 11,000 vehicles, in an investment of up to 8.1 billion yuan. Guangzhou..."
+  },
+  {
+   "id": "dd68810dec61",
+   "title": "Greek Tanker Operator Fined $2 Million for Concealing Oily Waste Discharges",
+   "url": "https://gcaptain.com/greek-tanker-operator-fined-2-million-for-concealing-oily-waste-discharges/",
+   "source": "gcaptain",
+   "published": "2026-12-18T18:59:29.000Z",
+   "excerpt": "Greek shipmanager Interunity Management Company was fined $2 million and placed on four years’ probation Thursday after pleading guilty to concealing oily waste discharges from the tanker Symi, the U.S. Justice..."
+  },
+  {
+   "id": "f61a7c32519d",
+   "title": "Meta’s Muse Glimmer 1.5 lets you run a Haiku-level coding model locally on your Mac",
+   "url": "https://thenewstack.io/meta-muse-glimmer-1-5-local/",
+   "source": "the-new-stack",
+   "published": "2026-12-18T21:00:00.000Z",
+   "excerpt": "On Friday, Meta launched Muse Glimmer 1.5, a new dense 30B open-weight model that easily outperforms recent Chinese models in The post Meta’s Muse Glimmer 1.5 lets you run a Haiku-level coding model locally on your Mac appeared first on The New Stack ."
+  },
+  {
+   "id": "deaec9decef4",
+   "title": "BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)",
+   "url": "https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory/",
+   "source": "semiengineering",
+   "published": "2026-12-18T23:39:30.000Z",
+   "excerpt": "Researchers at ETH Zurich, Empa, and Emory University published a technical paper titled “Three-dimensional perovskite integration for monolithic vertically stacked optoelectronic devices.” Abstract Excerpt: “Three-dimensional integration of thin-film semiconductors enables compact, multifunctional optoelectronic architectures for photodetectors, light-emitting diodes and memory devices.…"
+  },
+  {
+   "id": "eb6e6fe28e4c",
+   "title": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
+   "url": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron/",
+   "source": "semiengineering",
+   "published": "2026-12-18T23:20:02.000Z",
+   "excerpt": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace a downstream yield or metrology excursion back to the upstream tool and sensor that caused it, acro…"
+  },
+  {
+   "id": "0b5188ac1fc0",
+   "title": "Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)",
+   "url": "https://semiengineering.com/automating-formal-verification-of-out-of-order-processor-cores-using-llms-mit/",
+   "source": "semiengineering",
+   "published": "2026-12-18T22:53:25.000Z",
+   "excerpt": "Researchers at MIT published a technical paper titled “Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores.” Abstract Excerpt: “Model checking can provide formal guarantees about a design’s correctness, but does not scale to large out-of-order (OoO) cores. Compositional proofs can address this scalability problem, but require tedious and error-prone manual effort.…"
+  },
+  {
+   "id": "32ec065a744b",
+   "title": "Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford)",
+   "url": "https://semiengineering.com/low-crosstalk-wavelength-division-multiplexers-using-co-optimized-inverse-design-stanford/",
+   "source": "semiengineering",
+   "published": "2026-12-18T22:37:50.000Z",
+   "excerpt": "A new technical paper titled “High-performance wavelength division multiplexers enabled by co-optimized inverse design” was published by researchers at Stanford University.…"
+  },
+  {
+   "id": "7a3ca5dbf71d",
+   "title": "Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF)",
+   "url": "https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf/",
+   "source": "semiengineering",
+   "published": "2026-12-18T22:04:56.000Z",
+   "excerpt": "Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” Abstract “Hardware Trojans (HTs) pose a significant threat to the security and trustworthiness of integrated circuits.…"
+  },
+  {
+   "id": "a348b884c7a5",
+   "title": "Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec)",
+   "url": "https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec/",
+   "source": "semiengineering",
+   "published": "2026-12-18T21:49:00.000Z",
+   "excerpt": "Researchers at UCLA and imec published “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” Abstract excerpt “As semiconductor integration evolves toward 3D-stacked chiplet architectures with increasing numbers of individual dies, bonding yield has become a critical issue.…"
+  },
+  {
+   "id": "6690434bf5ae",
+   "title": "Japan’s Obayashi Trials Mobile Hydrogen Refuelling Network for Kobelco Excavators Using Toyota Tanks",
+   "url": "https://fuelcellsworks.com/2026/12/15/fuel-cells/japan-s-obayashi-trials-mobile-hydrogen-refuelling-network-for-kobelco-excavators-using-toyota-tanks",
+   "source": "fuelcellsworks",
+   "published": "2026-12-18T17:01:56.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "6dac0f29f4f5",
+   "title": "HYTING Secures €1.14 Million in EU Funding for ProSYS Project to Decarbonise Industrial Process Heating",
+   "url": "https://fuelcellsworks.com/2026/12/18/h2/hyting-secures-1-14-million-in-eu-funding-for-prosys-project-to-decarbonise-industrial-process-heating",
+   "source": "fuelcellsworks",
+   "published": "2026-12-18T16:45:21.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "ebbce29cbcfa",
+   "title": "Cell Impact Secures SEK 6 Million in Bridge Financing",
+   "url": "https://fuelcellsworks.com/2026/12/18/fuel-cells/cell-impact-secures-sek-6-million-in-bridge-financing",
+   "source": "fuelcellsworks",
+   "published": "2026-12-18T16:36:27.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "b2ba46345e77",
+   "title": "Germany’s Netze BW Targets 2027 Opening of €11M Gas Station Designed for Future Hydrogen Conversion",
+   "url": "https://fuelcellsworks.com/2026/12/14/h2/germany-s-netze-bw-targets-2027-opening-of-11m-gas-station-designed-for-future-hydrogen-conversion",
+   "source": "fuelcellsworks",
+   "published": "2026-12-18T16:30:50.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "793a15fbd26a",
+   "title": "Is Hydrogen the Answer to Renewable Power in Nunavut?",
+   "url": "https://fuelcellsworks.com/2026/12/17/clean-energy/is-hydrogen-the-answer-to-renewable-power-in-nunavut",
+   "source": "fuelcellsworks",
+   "published": "2026-12-18T16:26:55.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "3ab8140e6fc6",
+   "title": "Move2Green: Kalmar Joins the FLHyPorts Project to Drive Hydrogen Innovation in Port Operations",
+   "url": "https://fuelcellsworks.com/2026/12/18/h2/move2green-kalmar-joins-the-flhyports-project-to-drive-hydrogen-innovation-in-port-operations",
+   "source": "fuelcellsworks",
+   "published": "2026-12-18T16:17:19.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "be4d15ccaaac",
+   "title": "European Space Agency Tests Hydrogen-Powered Trucks at French Guiana Spaceport as HYGUANE Project Advances",
+   "url": "https://fuelcellsworks.com/2026/12/18/h2/european-space-agency-tests-hydrogen-powered-trucks-at-french-guiana-spaceport-as-hyguane-project-advances",
+   "source": "fuelcellsworks",
+   "published": "2026-12-18T16:11:12.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "72263995c967",
+   "title": "On-Site Hydrogen, Faster Power: PCC Hydrogen Starts Up First-of-Its-Kind Ethanol-to-Hydrogen Plant in Cloverdale, Indiana",
+   "url": "https://fuelcellsworks.com/2026/12/18/electrolyzer/on-site-hydrogen-faster-power-pcc-hydrogen-starts-up-first-of-its-kind-ethanol-to-hydrogen-plant-in-cloverdale-indiana",
+   "source": "fuelcellsworks",
+   "published": "2026-12-18T15:56:21.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "26af87cac672",
+   "title": "India Offers Andhra Pradesh Support to Deploy up to 25 Hydrogen-Powered Buses Within a Year",
+   "url": "https://fuelcellsworks.com/2026/12/17/fuel-cells/india-offers-andhra-pradesh-support-to-deploy-up-to-25-hydrogen-powered-buses-within-a-year",
+   "source": "fuelcellsworks",
+   "published": "2026-12-18T15:28:01.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "6bd1695fa0b9",
+   "title": "National Gas Advances 350-Mile Scotland–England Hydrogen Pipeline Plans",
+   "url": "https://fuelcellsworks.com/2026/12/17/h2/national-gas-advances-350-mile-scotland-england-hydrogen-pipeline-plans",
+   "source": "fuelcellsworks",
+   "published": "2026-12-18T15:18:30.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "5786e6137970",
+   "title": "China’s SPIC Begins Green Hydrogen Production at Dafeng Plant in Jiangsu Province",
+   "url": "https://fuelcellsworks.com/2026/12/15/clean-energy/china-s-spic-begins-green-hydrogen-production-at-dafeng-plant-in-jiangsu-province",
+   "source": "fuelcellsworks",
+   "published": "2026-12-18T14:57:23.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "bf6ec5c501c7",
+   "title": "Pasadena Approves Next Step for Hydrogen Bus Refuelling Station in Split Council Vote",
+   "url": "https://fuelcellsworks.com/2026/12/16/clean-technology/pasadena-approves-next-step-for-hydrogen-bus-refuelling-station-in-split-council-vote",
+   "source": "fuelcellsworks",
+   "published": "2026-12-18T14:49:04.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "084efba207f5",
+   "title": "Green Hydrogen Production Costs Fall Sharply in Germany After Weeks of Elevated Electricity Prices",
+   "url": "https://fuelcellsworks.com/2026/12/16/green-hydrogen/green-hydrogen-production-costs-fall-sharply-in-germany-after-weeks-of-elevated-electricity-prices",
+   "source": "fuelcellsworks",
+   "published": "2026-12-18T14:45:55.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "85bfb8bc96e9",
+   "title": "UK Researchers Produce Hydrogen From Waste Plastic Bottles",
+   "url": "https://fuelcellsworks.com/2026/12/16/h2/uk-researchers-produce-hydrogen-from-waste-plastic-bottles",
+   "source": "fuelcellsworks",
+   "published": "2026-12-18T13:42:44.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "840957375971",
+   "title": "Topsoe Puts Hydrogen Electrolyser Factory Shutdown on Hold",
+   "url": "https://fuelcellsworks.com/2026/12/17/electrolyzer/topsoe-puts-hydrogen-electrolyser-factory-shutdown-on-hold",
+   "source": "fuelcellsworks",
+   "published": "2026-12-18T14:24:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "1f7177f63c58",
+   "title": "MG Passes 400,000 European Sales for the First Time, Led by Hybrids and a UK Surge",
+   "url": "https://fuelcellsworks.com/2026/12/17/electric/mg-passes-400-000-european-sales-for-the-first-time-led-by-hybrids-and-a-uk-surge",
+   "source": "fuelcellsworks",
+   "published": "2026-12-18T16:35:34.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "151940aeff0b",
+   "title": "Acciona Energía to Upgrade Eight Spanish EV Charging Stations with Power Outputs of up to 420kW",
+   "url": "https://fuelcellsworks.com/2026/12/17/battery/acciona-energia-to-upgrade-eight-spanish-ev-charging-stations-with-power-outputs-of-up-to-420kw",
+   "source": "fuelcellsworks",
+   "published": "2026-12-18T16:44:28.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "3cb3ef82214d",
+   "title": "Three bugs in Anthropic's verified Rattle parser",
+   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+   "source": "hacker-news",
+   "published": "2026-12-18T23:17:24.000Z",
+   "excerpt": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 23 # Comments: 0"
+  },
+  {
+   "id": "82d8145ebaed",
+   "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+   "url": "https://arxiv.org/abs/2612.14168",
+   "source": "hacker-news",
+   "published": "2026-12-18T23:14:46.000Z",
+   "excerpt": "Article URL: https://arxiv.org/abs/2612.14168 Comments URL: https://news.ycombinator.com/item?id=50958793 Points: 3 # Comments: 0"
+  },
+  {
+   "id": "0f49f6b62704",
+   "title": "Immich v4.0",
+   "url": "https://immich.app/blog/v4.0.0-release",
+   "source": "hacker-news",
+   "published": "2026-12-18T21:51:46.000Z",
+   "excerpt": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 85 # Comments: 26"
+  },
+  {
+   "id": "6add1454250a",
+   "title": "GTA VI Now Playable at 30 FPS on Linux",
+   "url": "https://portwatch-vi.xyz/",
+   "source": "hacker-news",
+   "published": "2026-12-18T21:47:17.000Z",
+   "excerpt": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 115 # Comments: 65"
+  },
+  {
+   "id": "a11de67672d6",
+   "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+   "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+   "source": "hacker-news",
+   "published": "2026-12-18T21:27:37.000Z",
+   "excerpt": "Article URL: https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/ Comments URL: https://news.ycombinator.com/item?id=50957554 Points: 164 # Comments: 228"
+  },
+  {
+   "id": "c0c7f0abf1ca",
+   "title": "Muse Glimmer 1.5",
+   "url": "https://dev.meta.ai/models/muse-glimmer",
+   "source": "hacker-news",
+   "published": "2026-12-18T21:24:54.000Z",
+   "excerpt": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 203 # Comments: 65"
+  },
+  {
+   "id": "c226ed6d151d",
+   "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+   "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+   "source": "hacker-news",
+   "published": "2026-12-18T20:56:56.000Z",
+   "excerpt": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 129 # Comments: 43"
+  },
+  {
+   "id": "147a343cc3cb",
+   "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
+   "url": "https://subjective.work/blog/piskuit/en.html",
+   "source": "hacker-news",
+   "published": "2026-12-18T20:51:03.000Z",
+   "excerpt": "Article URL: https://subjective.work/blog/piskuit/en.html Comments URL: https://news.ycombinator.com/item?id=50957129 Points: 19 # Comments: 1"
+  },
+  {
+   "id": "2d2eaa65f804",
+   "title": "New versions of CockroachDB are going to be closed source",
+   "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+   "source": "hacker-news",
+   "published": "2026-12-18T20:50:26.000Z",
+   "excerpt": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 157 # Comments: 100"
+  },
+  {
+   "id": "5e39732661eb",
+   "title": "Bongo Cat",
+   "url": "https://bongo.cat/",
+   "source": "hacker-news",
+   "published": "2026-12-18T20:06:49.000Z",
+   "excerpt": "Article URL: https://bongo.cat/ Comments URL: https://news.ycombinator.com/item?id=50956647 Points: 72 # Comments: 7"
+  },
+  {
+   "id": "4dd9438ca941",
+   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+   "url": "https://github.com/V3sr/chonk.cpp",
+   "source": "hacker-news",
+   "published": "2026-12-18T19:57:18.000Z",
+   "excerpt": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 163 # Comments: 63"
+  },
+  {
+   "id": "fddb1fea5de4",
+   "title": "Ask HN: What is the point of LICENCE in the AI age?",
+   "url": "https://news.ycombinator.com/item?id=50954030",
+   "source": "hacker-news",
+   "published": "2026-12-18T16:59:32.000Z",
+   "excerpt": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 124 # Comments: 191"
+  },
+  {
+   "id": "1834eeeb5a5b",
+   "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+   "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
+   "source": "hacker-news",
+   "published": "2026-12-18T16:48:29.000Z",
+   "excerpt": "Article URL: https://rohan.padhye.org/posts/peer-review-is-broken.html Comments URL: https://news.ycombinator.com/item?id=50953837 Points: 74 # Comments: 57"
+  },
+  {
+   "id": "ad67aa4b8280",
+   "title": "Ask HN: Intentional Typos on HN?",
+   "url": "https://news.ycombinator.com/item?id=50953555",
+   "source": "hacker-news",
+   "published": "2026-12-18T16:31:04.000Z",
+   "excerpt": "Is anyone noticing an uptick of odd typos? I'm used to slang (tech slang or otherwise) and commonly misspelled words. Common mistakes could be misspelled English words, especially for non-native English speakers, or errors due to adjacent letters on a QWERTY keyboard.…"
+  },
+  {
+   "id": "fed42ec739e4",
+   "title": "ECS Fargate の踏み台に移行した話",
+   "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
+   "source": "zenn",
+   "published": "2026-12-18T03:00:06.000Z",
+   "excerpt": "この記事は レバテック開発部 Advent Calendar 2026 24日目の記事です。 SREチーム業務委託の丹羽です。 「AL2 のサポートが終わるけど、踏み台どうしよう...」 弊社では、アプリケーションの実行基盤として ECS をメインに使っています。ただ、踏み台のようにサービスの外側で開発や運用を支えるサーバーには、EC2 のまま残っているものがいくつかありました。 そこで今回は、Amazon Linux 2（AL2）のサポート終了をきっかけに、環境ごとに分かれていた EC2 の踏み台を整理し、主な踏み台を ECS Fargate のコンテナに移行しました。あわせて、Ans..."
+  },
+  {
+   "id": "021505a74029",
+   "title": "Copilot のクラウドセッションに、自分の skills / custom agents を持ち込めるようになった！使い方と設定方法まとめ",
+   "url": "https://qiita.com/shahin0809/items/f24231fe7a023a9d219e?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-18T16:47:57.000Z",
+   "excerpt": "はじめに こんにちは！１人アドカレ１８日目のロホマン シャヒンです！ この記事は、次の Advent Calendar 2026 の18日目です。 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Ad..."
+  },
+  {
+   "id": "9a261ba4c73c",
+   "title": "Sakana AIは3大AIの海で流れを変えるか ── Sakana CodeをClaude Codeと比べてみた",
+   "url": "https://qiita.com/ryunosukefujie/items/51f4e798facae607d3b2?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-18T01:09:18.000Z",
+   "excerpt": "はじめに コーディングエージェントといえば、Claude Code（Anthropic）、Codex（OpenAI）、Gemini CLI（Google）あたりが定番ですよね。 私が所属するAI駆動開発を行う部署でも、ほぼこの3社で回っています。 そこに2026年12月..."
+  },
+  {
+   "id": "10e0b76f4173",
+   "title": "Exastroでパラメータだけ差し替えて同じジョブを再実行する手順：設定値が変わってもジョブは作り直さない",
+   "url": "https://qiita.com/Exastro-community/items/85e7ce661d3954a606c7?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-18T04:33:35.000Z",
+   "excerpt": "本記事について 対象読者：対象サーバや設定値が変わるたびに、Playbook やジョブをコピーして直すことに困っている方（Ansible などで運用自動化を実務で使っている方） 利用環境 項目 バージョン Exastro v2.10 AIモデル JP A..."
+  },
+  {
+   "id": "0486d069cf30",
+   "title": "AI時代の開発に「自分」はいるのか",
+   "url": "https://qiita.com/s_42/items/2663c9c3fcc8b2245d20?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-18T02:52:46.000Z",
+   "excerpt": "あと1週間でクリスマス――― その1週間後はもう2027年――― 2026年もお疲れ様でした。 2026年は皆さんにとってどんな年でしたでしょうか？ 私は文系出身で、未経験からエンジニアになってもうすぐ2年が経ちます。今年はAIが開発現場で大いに役立つ場面があった一方、思う..."
+  },
+  {
+   "id": "a0a0b84c40de",
+   "title": "セル・オートマトンで雪を作り、加工でいい感じに降らせる",
+   "url": "https://qiita.com/ikdmdk/items/5dbccbcd70449297ba5c?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-17T22:07:24.000Z",
+   "excerpt": "はじめに みなさん、今年はもう雪を見ましたか？ホワイトクリスマスとは程遠い気候で過ごしていらっしゃる方々も多いとは思いますが、安心してください。みなさまのお手元でも雪が楽しめます❄ この記事では、 1. 雪の結晶を作って降らせる（セル・オートマトン、C++） 2. 結晶を..."
+  },
+  {
+   "id": "e70c6814b898",
+   "title": "Microsoft Agent Framework のマルチエージェントデザインパターンを Copilot Studio でどこまで組めるか検証してみた",
+   "url": "https://qiita.com/katohiro_fi/items/498ddba770ccae513148?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-18T02:22:15.000Z",
+   "excerpt": "サマリー（忙しい人向け） Microsoft Agent Framework（以下、MAF）のマルチエージェントのパターンをCopilot Studio でどこまで組めるかを実機で確かめました。 MAF のオーケストレーションは Sequential、Concurren..."
+  },
+  {
+   "id": "d098b78851b5",
+   "title": "ハッカソンで見る技術の無駄遣い",
+   "url": "https://qiita.com/kurazu/items/f482e7076530e4206d44?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-17T22:04:50.000Z",
+   "excerpt": "うおーーー！！！！ ハッカソン！！！ハッカソンだ！！！！ うおーーーーーーーーーーーーーーーーーー！！！！！！！！！ はじめに くらず / Kurazuと申します。 普段ハッカソンに出たりツイッターで遊んでたりハッカソンに行ったりしてる人です。 技術領域的にはバック..."
+  },
+  {
+   "id": "9fd22359a138",
+   "title": "Quarkus を GraalVM ネイティブにしたら Cloud Run の起動は何秒になったか",
+   "url": "https://qiita.com/kyojinnaapyon/items/8d9f0c8e81146d324fd5?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-16T22:00:18.000Z",
+   "excerpt": "SEIYU&TRIAL Advent Calendar 2026 の 18 日目の記事です。 昨日は @kawasaki_naoto さんの「廃棄ロスと利益減の板挟み！小売の値下げ判断を「最適停止問題」で数式化＆Python検証する」という記事でした。値下げのタイミングを「..."
+  },
+  {
+   "id": "3451f2afa25c",
+   "title": "家庭用タイトルのローンチで経験した、ネイティブアプリとは違う上流工程連携の記録",
+   "url": "https://qiita.com/CS-HK91/items/bac7cf7ae0c2e74a556a?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-17T22:08:50.000Z",
+   "excerpt": "はじめに 二度目まして。 ゲームのカスタマーサポート（以下、CS）を担当している者です。 昨年のアドベントカレンダーでは、「後手から先手へ」をテーマに、CS担当者が開発の上流工程から情報を得て、お問い合わせ（着信）を未然に防ぐための試行錯誤について書きました。 それから1..."
+  },
+  {
+   "id": "8ac935500aac",
+   "title": "AlphaFold3でEGFR–ゲフィチニブ複合体を予測し、結晶構造（PDB 4I22）と比べてみた",
+   "url": "https://qiita.com/hiroki_nishio/items/ce24545a7ae000127a34?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-17T22:06:25.000Z",
+   "excerpt": "はじめに 記事をご覧いただきありがとうございます。ニッセイ情報テクノロジー株式会社サービス開発ブロックの西尾と申します。 今回は学生時代に研究していたAIを用いたタンパク質の立体構造予測について紹介させていただきます。 現在の業務ではタンパク質を触ることはまったくありませ..."
+  },
+  {
+   "id": "5ba808faddc6",
+   "title": "Vercel AI SDK を参考に ― 既存の Java + Vue 3 チャット基盤に Generative UI を自作で入れてみた",
+   "url": "https://qiita.com/emiko_morita/items/c1e8051bc330e7408162?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-17T22:06:27.000Z",
+   "excerpt": "コラムをご覧いただきありがとうございます。ニッセイ情報テクノロジー株式会社 事業企画開発部の森田と申します。 普段は生成 AI チャットアプリの開発で PL（プロジェクトリーダー）をしています。バックエンド・フロントエンドともに最終確認者という立場で開発に携わっていますが、..."
+  },
+  {
+   "id": "3e2c68f8eb9e",
+   "title": "ADK のツールを MCP サーバーに切り出す",
+   "url": "https://qiita.com/tkjaui/items/0c524bc6da18c35c2ef7?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-17T22:11:46.000Z",
+   "excerpt": "はじめに 前回は、ADK で「ツールを1つ持つ商品レビュー分析エージェント」を作りました。 今回は、そのツールをエージェントから切り離し、MCP（Model Context Protocol）サーバーとして独立させます。 回 内容 第1回 ツールを1つ..."
+  },
+  {
+   "id": "3e9d6aec9fce",
+   "title": "【Agents CLI】LangGraphとClaudeに対応！Cloud Shellで試してわかった落とし穴",
+   "url": "https://qiita.com/KyoyaNishida/items/24a331a81233382de831?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-17T09:08:07.000Z",
+   "excerpt": "はじめに 2026年12月16日に、Google CloudのAgents CLIで、LangGraphとClaude Agent SDKのエージェントを扱えるようになったと発表されました。 これまでAgents CLIは、Google製のAgent Developmen..."
+  },
+  {
+   "id": "24de005a59a6",
+   "title": "一覧画面の列は、足すより消すほうが難しい",
+   "url": "https://qiita.com/aya-kato/items/c69cab2bb557beabcc1e?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-17T22:13:45.000Z",
+   "excerpt": "はじめに 突然ですが、あなたは社内の案件管理システムを作っている担当者です。 ある日、3人が順番に席にやってきました。 営業「一覧に、顧客名と見積金額と次の商談日を出してほしいです」 制作「納期と、作業がどこまで進んでるかが見たいです」 経理「請求したか、入金されたか、..."
+  },
+  {
+   "id": "bd2671730e54",
+   "title": "動画をゼロから作る？いや、99種類の見本から選ぶだけでいいぞ！Claude Code × Lemo-Opuscar でアニメ動画を作ってみた",
+   "url": "https://qiita.com/izumi_ryousuke/items/15a258ea5c61730146a3?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-17T22:13:52.000Z",
+   "excerpt": "この記事について 紹介動画や解説動画を、ゼロから組み立てずに作りたい人向け 同じ言葉を6つの画風で作ったサンプルで、見本を選ぶだけでどんな動画になるかが分かる コマンド2行の入れ方と、私が渡した指示をそのまま使って、自分でも1本作れる はじめに 紹介動画を..."
+  },
+  {
+   "id": "111b7574b61e",
+   "title": "さよならSwift",
+   "url": "https://qiita.com/sasa-voicy/items/b0541114a227d4d567d8?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-18T00:22:01.000Z",
+   "excerpt": "この記事は Voicy Advent Calendar 2026 の18日目の記事です。昨日17日は、てらでいさんでした。ぜひご覧ください！ https://note.com/kajibadesign/n/n8362559054df Voicyでプロダクトエンジニアとして働..."
+  },
+  {
+   "id": "4506d5aad7c6",
+   "title": "管理者主導の Copilot オンボーディング（Learning Agent）を試してみた",
+   "url": "https://qiita.com/katohiro_fi/items/b879e8d034bb315b84d1?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-18T06:03:08.000Z",
+   "excerpt": "1. はじめに 社内で Copilot の利活用を進める立場にいるので、Frontier で使えるようになった「管理者主導の Copilot オンボーディング」がどんなものなのか気になったので検証してみました。 MS Learn の Practice Assessment..."
+  },
+  {
+   "id": "3480d33383f7",
+   "title": "Duoで特権アクセスを保護したいんだ！",
+   "url": "https://qiita.com/tdomoto/items/0f2cc03dd3b4e7892df9?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-18T01:04:21.000Z",
+   "excerpt": "はじめに この記事は Cisco Systems Japan の有志による Advent Calendar 2026 のシリーズ 2 の18日目として投稿しています。 過去のカレンダーはこちら https://qiita.com/advent-calendar/2017/..."
   }
  ]
 }
