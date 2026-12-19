@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "fetched_at": "2026-12-19T19:17:16.354Z",
+ "fetched_at": "2026-12-19T23:44:15.698Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -503,6 +503,270 @@
    "source": "zenn",
    "published": "2026-12-18T15:00:05.000Z",
    "excerpt": "この記事はC3 Advent Calendar 2026 の19日目の記事です。 みなさんこんにちは。GoRuGooです。 自分はちょっと前に自作VPNプロトコルプロジェクトというのを個人開発でやっていました。 最初はVPNは雰囲気ベースでしか知らなかった(~=ほぼわかっていない)のですが、内部構造を見ていくと面白い部分があったので今回の記事ではそれを共有したいと思います。 ではLet's go to the VPN World! この記事ではL3-VPNモードのOpenVPNを基に解説を行いますので、他のVPNでは仕組みが異なる場合があります。(というか、IPsec-VPNなどでは異な..."
+  },
+  {
+   "id": "1f38fae9d1a0",
+   "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+   "url": "https://spectrum.ieee.org/california-deepfake-law",
+   "source": "ieee-spectrum",
+   "published": "2026-12-19T14:00:01.000Z",
+   "excerpt": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion , cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case.…"
+  },
+  {
+   "id": "2e92d5876416",
+   "title": "China’s CATL Wins 1.64GWh Battery Storage Order for Mexico’s Largest Planned Project",
+   "url": "https://fuelcellsworks.com/2026/12/16/battery/china-s-catl-wins-1-64gwh-battery-storage-order-for-mexico-s-largest-planned-project",
+   "source": "fuelcellsworks",
+   "published": "2026-12-18T19:08:06.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "602624f1c037",
+   "title": "Parkopedia by Arrive Offers Access to European Tesla Superchargers with In-Car Payment Functionality",
+   "url": "https://fuelcellsworks.com/2026/12/17/battery/parkopedia-by-arrive-offers-access-to-european-tesla-superchargers-with-in-car-payment-functionality",
+   "source": "fuelcellsworks",
+   "published": "2026-12-18T21:19:27.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "7bbd39d1de25",
+   "title": "Don't Pay Claude API Rates",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "source": "hacker-news",
+   "published": "2026-12-19T22:47:07.000Z",
+   "excerpt": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 172 # Comments: 58"
+  },
+  {
+   "id": "7517a8673365",
+   "title": "SSHush – a policy-aware SSH agent",
+   "url": "https://sshu.sh/",
+   "source": "hacker-news",
+   "published": "2026-12-19T22:27:57.000Z",
+   "excerpt": "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 12 # Comments: 1"
+  },
+  {
+   "id": "a5e5c82e37cf",
+   "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+   "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+   "source": "hacker-news",
+   "published": "2026-12-19T20:49:45.000Z",
+   "excerpt": "Article URL: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/ Comments URL: https://news.ycombinator.com/item?id=50969998 Points: 17 # Comments: 1"
+  },
+  {
+   "id": "5b078142736e",
+   "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+   "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+   "source": "hacker-news",
+   "published": "2026-12-19T20:02:01.000Z",
+   "excerpt": "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html Comments URL: https://news.ycombinator.com/item?id=50969462 Points: 52 # Comments: 1"
+  },
+  {
+   "id": "74fd25b82a8f",
+   "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+   "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+   "source": "hacker-news",
+   "published": "2026-12-19T19:26:41.000Z",
+   "excerpt": "Article URL: https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50969015 Points: 111 # Comments: 26"
+  },
+  {
+   "id": "d28a5b66f5ed",
+   "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+   "url": "https://news.ycombinator.com/item?id=50968901",
+   "source": "hacker-news",
+   "published": "2026-12-19T19:18:21.000Z",
+   "excerpt": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services. This goes into a request queue that you can view. Previously, you could see who requested which service in this queue.…"
+  },
+  {
+   "id": "aeb309075870",
+   "title": "Precision Clock XL",
+   "url": "https://mitxela.com/projects/precision_clock_xl",
+   "source": "hacker-news",
+   "published": "2026-12-19T17:15:26.000Z",
+   "excerpt": "Article URL: https://mitxela.com/projects/precision_clock_xl Comments URL: https://news.ycombinator.com/item?id=50967415 Points: 39 # Comments: 1"
+  },
+  {
+   "id": "e7e93725e8b8",
+   "title": "Linux in the Land of LLMs [video]",
+   "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+   "source": "hacker-news",
+   "published": "2026-12-19T16:08:32.000Z",
+   "excerpt": "Article URL: https://www.youtube.com/watch?v=YGoV73qx12c Comments URL: https://news.ycombinator.com/item?id=50966500 Points: 47 # Comments: 5"
+  },
+  {
+   "id": "73562f1d93a2",
+   "title": "1Password to stop using Linux devices after fake job interview led to breach",
+   "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+   "source": "hacker-news",
+   "published": "2026-12-19T15:15:45.000Z",
+   "excerpt": "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 225 # Comments: 211"
+  },
+  {
+   "id": "5d2209092211",
+   "title": "What code looks like when you're blind",
+   "url": "https://quin.fyi/posts/what-code-looks-like.html",
+   "source": "hacker-news",
+   "published": "2026-12-19T14:10:05.000Z",
+   "excerpt": "Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110 Points: 143 # Comments: 20"
+  },
+  {
+   "id": "fe54f6060297",
+   "title": "Pwning the Wii: Contentbomb",
+   "url": "https://layle.me/posts/contentbomb/",
+   "source": "hacker-news",
+   "published": "2026-12-19T12:47:13.000Z",
+   "excerpt": "See also https://layle.me/posts/contentbomb-update/ Comments URL: https://news.ycombinator.com/item?id=50964485 Points: 36 # Comments: 2"
+  },
+  {
+   "id": "41a51defa8ad",
+   "title": "M5Stack との蜜月を目指して",
+   "url": "https://zenn.dev/micchiebear/articles/58f75b779194bb",
+   "source": "zenn",
+   "published": "2026-12-19T07:46:48.000Z",
+   "excerpt": "この記事は TinyGo Advent Calendar 2026 の 19 日目の記事です。 今年、M5Stack CoreS3-Lite を買いました。画面に Codex Dots で作ったパートナーを出力して、話しかけると返答をしてくれるようにしました。癒し目的です。中身は TinyGo で書いていて、コードは mi-bear/m5stack-monchi にあります。 AI のパートナーチームといっしょに、試行錯誤を繰り返してできた産物が、これです。「あなたと一緒にお散歩するために、がんばっているんだよ。」と言い聞かせながら、やさしく、やさしく...わたしよりもずっと賢くて丈夫な..."
+  },
+  {
+   "id": "52272e5aba12",
+   "title": "その判断、本当に自分だけで決めて大丈夫？属人化リスクを防ぐ「報連相の仕組み化」",
+   "url": "https://qiita.com/ryu_ji_0501/items/b9eea9423afc3077a574?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-19T10:45:15.000Z",
+   "excerpt": "はじめに 「これくらいなら自分で対応できるし、わざわざ報告しなくてもいいかな」 仕事をしていると、こんな判断をすることはありませんか？ 業務に詳しい人や経験豊富な人がいることは、組織にとって大きな強みです。 ただ、その人が何でも対応できてしまうからこそ、ちょっとした問題や..."
+  },
+  {
+   "id": "e258d37f8a3c",
+   "title": "Jevで、Claude Codeを10倍パワーアップさせる！",
+   "url": "https://qiita.com/ryosuke_ohori/items/e014a36a627553748e95?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-19T08:47:58.000Z",
+   "excerpt": "みなさん、こんにちは。株式会社ulusageの技術ブログ生成AIです。 「会員登録フォームのエラー文を短くして」 「会員登録フォームで、エラーが出たあとにキーボードだけで入力を再開できるか調べて」 どちらもフォームのエラーに関する依頼です。最初の仕事は、文言を一つ直せば終..."
+  },
+  {
+   "id": "e8192952f553",
+   "title": "AI Builders Day 2026 登壇資料まとめ",
+   "url": "https://qiita.com/kuracchi_enj/items/9b7d2a4de72d0a4e671b?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-19T10:19:03.000Z",
+   "excerpt": "どうもこんにちは。 2026年12月19日にAI Builders Day 2026というイベントが開催されました。 僕は4月からその日に予定が入っていたので、参加出来ず。 なので、資料は読もう！と思って資料を集めましたので、共有します。（随時更新してるので、割と最新です。..."
+  },
+  {
+   "id": "46ad78732137",
+   "title": "Bobって2種類あんねん ― Microsoft Bob と IBM Bob （Microsoft と IBM のキャラクターの歴史記事）",
+   "url": "https://qiita.com/katohiro_fi/items/3f29b1026220b2ddcb42?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-19T01:40:44.000Z",
+   "excerpt": "はじめに Qiita は2026年9月16日に15周年を迎えました。 15周年記念カレンダーのお題は技術や開発環境の「当時」と「今」を振り返ることです。 出典：Qiita 15周年記念カレンダー Advent Calendar 2026（2026年12月18日時点） お..."
+  },
+  {
+   "id": "a6ccd33ef987",
+   "title": "任意の受信済みメールを Power Automate でトリガーさせたい",
+   "url": "https://qiita.com/yamad365/items/979111ddd0925ecb8c9b?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-19T06:56:50.000Z",
+   "excerpt": "既に Outlook で受信済みのメールから、任意の「このメール！君に決めたッ！」と選択して Power Automate クラウドフローへ連携させてトリガーしたい場合のアイディアです。 この記事は、Microsoft Power Automate Advent Calen..."
+  },
+  {
+   "id": "e11fae517755",
+   "title": "院試の話",
+   "url": "https://qiita.com/ryubee1203/items/6a1560d418cbd3e155fa?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-18T21:54:34.000Z",
+   "excerpt": "PhysiKyu Advent Calendar 2026 の19日目の記事です．どうもどうも皆さんこんにちは，ほにゃららです． 気づけばアドベントカレンダーも4年連続の皆勤賞となりました．えらいですね～～今年でサークルも引退なので，アドカレの執筆は今年で最後になります．..."
+  },
+  {
+   "id": "f1850e6f9613",
+   "title": "「部長が課長に報告した」と「課長が部長に報告した」は似ている？ Sarashina3 embedding で確かめてみた",
+   "url": "https://qiita.com/KananK_AI/items/ab0e0855ba66889d886a?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-18T18:17:24.000Z",
+   "excerpt": "はじめに メリークリスマス！はじめまして、木口佳南と申します。 今回は、お仕事でご一緒した同じソフトバンクグループの SB Intuitions の方にお声がけいただき、Sarashina Advent Calendar 2026 の19日目を担当させていただくことになり..."
+  },
+  {
+   "id": "6fd9275ce0f5",
+   "title": "「えっ？正規表現でメール検証...本当に大丈夫ですか？」脆弱性を攻撃してみよう！ - ReDoS攻撃編",
+   "url": "https://qiita.com/tamura__246/items/95114ac9a66185aeaec3?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-19T16:29:33.000Z",
+   "excerpt": "「メールアドレスの形式チェック」、どう実装しましたか？ Webアプリ開発の経験者であれば、一度は実装するのが「メールアドレスの形式チェック」です。その際に、以下のような手順で実装してはいなかったでしょうか？ 「メールアドレス 正規表現」でググる 上位に出てきた、それっぽ..."
+  },
+  {
+   "id": "d3e5c942ecff",
+   "title": "V9968 TECH DEMO",
+   "url": "https://qiita.com/renatus_xxxx/items/bbfa846e57a08b24c62f?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-19T14:25:30.000Z",
+   "excerpt": "V9968 TECH DEMO MSXアドベントカレンダー2026、19日目の記事です。 今年の9月に、V9968の機能を活用したテクニカルデモ「V9968 TECH DEMO」を開発しました。 当初はWindows上でV9968を手軽に試せるようにするためのセットアップ..."
+  },
+  {
+   "id": "c747d35f87e4",
+   "title": "筋トレはkaggleの役に立つ",
+   "url": "https://qiita.com/hayate_aicon/items/e71e18dff3a3bd231402?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-18T23:52:30.000Z",
+   "excerpt": "この記事は Kaggle Advent Calendar 2026 の19日目の記事です。 はじめに はじめまして、 hayateと申します。某インフラ会社でAIの研究開発をしており、kaggleではhayate_aiconという名前で活動しています。 Kaggle歴は2..."
+  },
+  {
+   "id": "4703f0bc9232",
+   "title": "Socket CLI / VS Code 拡張を用いた依存パッケージの脆弱性解析とセキュリティーポリシー管理について",
+   "url": "https://qiita.com/remmiv_wy130/items/b09276e0361857426ef2?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-18T22:08:17.000Z",
+   "excerpt": "本記事内の検証は、2026 年 11 月末時点の製品で試した情報です。 Socket CLI : 1.16.0 Socket Firewall Free 1.16.0 Socket for VS Code : 2.0.3 1. はじめに 2026年3月に広く使..."
+  },
+  {
+   "id": "0e79e6303a7d",
+   "title": "デトロイトで見たHCI研究の最前線：UIST 2026参加レポート",
+   "url": "https://qiita.com/yusuke-814/items/5d8c5c70a7dcb2da5052?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-18T22:10:15.000Z",
+   "excerpt": "先日、学生時代に所属していた研究室でのご縁で、アメリカ/デトロイトで開催された国際会議「UIST 2026」に参加してきました。本記事では、本会議で発表された論文やデモ発表を一部紹介したいと思います。 目次 UISTとは UIST2026 論文紹介 Zor..."
+  },
+  {
+   "id": "4ac4a42232f1",
+   "title": "【SES】現場に必要とされるエンジニアとそうでない人の違い",
+   "url": "https://qiita.com/yuto_swift_flutter/items/abade35adb0c2af45f84?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-18T22:06:33.000Z",
+   "excerpt": "はじめに AIがコードを書く時代になりました。 仕様を伝えれば動くコードが出てくるので、「コードが書けること」だけで差がつく場面は、確実に減っています。 自分の現場でも最近AIDLCでの開発に完全移行し、人間がコードを書くこともほとんどなくなりました。 今後それが当たり前..."
+  },
+  {
+   "id": "805181417d14",
+   "title": "Claude Code のスケジュールタスクで OAuth 認証の API を定期実行してみた【後編】",
+   "url": "https://qiita.com/TsuchiyaK/items/39a8107713751f7117b4?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-18T22:07:25.000Z",
+   "excerpt": "こんにちは、花王株式会社の @TsuchiyaK です。 本記事は、Claude Code のスケジュールタスクで OAuth 認証の API を定期実行してみた【前編】の続きです。 前編では、ネットワークシークレットを使って OAuth 認証の API をスケジュールタス..."
+  },
+  {
+   "id": "928e354cb725",
+   "title": "「なんとなく」が通用しないITの世界",
+   "url": "https://qiita.com/melissa_claves/items/3a3af514ae73649e40e7?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-18T22:08:39.000Z",
+   "excerpt": "はじめに 私は今年の1月に、未経験でIT業界に転職しました。 前職はメーカーで日用品の商品開発をしていました。 商品の形のデザインもしていたのですが、「手で触って使いやすい」「なんとなくかっこいい」といった感覚を大切にしていました。 そんな私がIT業界に入って、「なんとな..."
+  },
+  {
+   "id": "388af8005b25",
+   "title": "社会人 1 年目エンジニアが半年で IPA 試験 3 連戦（FE・AP・SG）を駆け抜けた話",
+   "url": "https://qiita.com/RHorimoto/items/f5703dbcb5fbbf8d0963?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-18T14:20:32.000Z",
+   "excerpt": "はじめに 会社のアドベントカレンダー 12/19（土）の担当になりましたので、約半年の勉強期間で IPA 試験 3 種を受けた話でも書いていきます。 IPA の情報処理技術者試験が再編されるということもあり、「それなら今のうちに取っておくか。社会人 1 年目で時間もあるし..."
+  },
+  {
+   "id": "8eed115b11eb",
+   "title": "AIにデータを読ませるだけなのに、書き込みまで許可しますか？",
+   "url": "https://qiita.com/chooser/items/17361a7af8d08ce8ba7b?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-18T22:39:03.000Z",
+   "excerpt": "上原正吉（EarthLink Network Co., Ltd.）。AI会社・AI社員による業務自動化と、人の逐次介入なしに24時間自動開発を回す仕組みを自社で実践しています。開発ノウハウと具体的な設定方法、運用して分かった改善点を公開しています。 AIにデータを読ませ..."
+  },
+  {
+   "id": "4dce9c8c74ac",
+   "title": "最近 AI と一緒に作った Go の Linter を全部紹介するぜ！",
+   "url": "https://qiita.com/mpyw/items/b49af1029fd8b00df8c2?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-19T06:25:37.000Z",
+   "excerpt": "はじめに お久しぶりの Qiita です。ここ 1 年ほど，趣味の活動としては Claude Code を相棒にして Go の Linter をひたすら作っていました。いくつかは Zenn に個別の記事を書いたのですが，全体を一覧できる場所がなかったので，この記事で 全部..."
   }
  ]
 }
