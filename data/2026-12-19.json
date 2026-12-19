@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "fetched_at": "2026-12-19T15:20:40.821Z",
+ "fetched_at": "2026-12-19T19:17:16.354Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -351,6 +351,158 @@
    "source": "zenn",
    "published": "2026-12-18T08:18:21.000Z",
    "excerpt": "この記事は CAMPFIRE Advent Calendar 2026 の 18 日目の記事です。 CAMPFIRE でエンジニアをしている @snaka です。 以前、上長との 1on1 で、「CAMPFIRE で何をやっているのかと聞かれたら、なんと答えますか？」という話になりました。少し考えて出てきた私の答えは、「ゴミ拾いをしています、ですかね？」という答えでした。 長く使ってきた開発環境や仕組みには、いつの間にか動かなくなっていたり、役目を終えたまま残っていたりするものがあります。それに気づいて、いらなければ止め、必要なら直す。地味な仕事ですが、私にはこれが性に合っていると思って..."
+  },
+  {
+   "id": "e9f69e844704",
+   "title": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers",
+   "url": "https://gcaptain.com/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers/",
+   "source": "gcaptain",
+   "published": "2026-12-19T18:55:49.000Z",
+   "excerpt": "DUBAI, Dec 19 (Reuters) – The US Treasury Department on Friday lifted sanctions on six companies and nine tankers it had linked to a network accused of smuggling Iranian oil disguised as..."
+  },
+  {
+   "id": "1ef67459ac5a",
+   "title": "Search For Missing Captain Continues After Black Sea Drone Strikes",
+   "url": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/",
+   "source": "gcaptain",
+   "published": "2026-12-19T17:05:06.000Z",
+   "excerpt": "By Luiza Ilie BUCHAREST, Dec 19 (Reuters) – Two more merchant vessels were struck by drones in Romania’s territorial waters in the Black Sea late on Friday, Deputy Interior Minister Raed Arafat..."
+  },
+  {
+   "id": "ab3b0d267673",
+   "title": "One engineer just rebuilt code review around his AI outages. Here’s why it matters for reviewers.",
+   "url": "https://thenewstack.io/ai-code-review-rubric-2/",
+   "source": "the-new-stack",
+   "published": "2026-12-19T16:30:00.000Z",
+   "excerpt": "When AI writes most of the syntax, the scarce skill on an engineering team changes. Producing a working endpoint is The post One engineer just rebuilt code review around his AI outages. Here’s why it matters for reviewers. appeared first on The New Stack ."
+  },
+  {
+   "id": "e6a8a3c0a540",
+   "title": "Your agent’s answer was wrong. Every dashboard showed green.",
+   "url": "https://thenewstack.io/ai-agent-observability-decisions/",
+   "source": "the-new-stack",
+   "published": "2026-12-19T15:30:00.000Z",
+   "excerpt": "Your agent answers a question. The answer is wrong. Every dashboard shows green. By every traditional measure, it worked. The The post Your agent’s answer was wrong. Every dashboard showed green. appeared first on The New Stack ."
+  },
+  {
+   "id": "733d74e0ac62",
+   "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
+   "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
+   "source": "the-new-stack",
+   "published": "2026-12-19T15:30:00.000Z",
+   "excerpt": "Anthropic has released Rattle, a Rust-like programming language that incorporates formal verification into the build process, potentially changing how engineering The post Anthropic built a programming language to verify AI-generated code — but there’s a catch appeared first on The New Stack ."
+  },
+  {
+   "id": "dbac23fc743d",
+   "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+   "url": "https://news.ycombinator.com/item?id=50968353",
+   "source": "hacker-news",
+   "published": "2026-12-19T18:29:30.000Z",
+   "excerpt": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount.…"
+  },
+  {
+   "id": "08b75f4398e6",
+   "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+   "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+   "source": "hacker-news",
+   "published": "2026-12-19T18:23:30.000Z",
+   "excerpt": "Article URL: https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege Comments URL: https://news.ycombinator.com/item?id=50968279 Points: 24 # Comments: 3"
+  },
+  {
+   "id": "f7a3bd613352",
+   "title": "Capitalism and Inefficient Consumption",
+   "url": "https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html",
+   "source": "hacker-news",
+   "published": "2026-12-19T18:19:24.000Z",
+   "excerpt": "Article URL: https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html Comments URL: https://news.ycombinator.com/item?id=50968231 Points: 24 # Comments: 6"
+  },
+  {
+   "id": "2c39a11c4d8d",
+   "title": "Brilliant Computer Chip Diné Weaving",
+   "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+   "source": "hacker-news",
+   "published": "2026-12-19T17:58:06.000Z",
+   "excerpt": "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 32 # Comments: 5"
+  },
+  {
+   "id": "259fe96a689c",
+   "title": "Are we over Electron yet?",
+   "url": "https://areweoverelectronyet.com/",
+   "source": "hacker-news",
+   "published": "2026-12-19T17:52:01.000Z",
+   "excerpt": "Article URL: https://areweoverelectronyet.com/ Comments URL: https://news.ycombinator.com/item?id=50967898 Points: 38 # Comments: 8"
+  },
+  {
+   "id": "908a49343d73",
+   "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
+   "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
+   "source": "hacker-news",
+   "published": "2026-12-19T17:41:49.000Z",
+   "excerpt": "Article URL: https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50967791 Points: 60 # Comments: 8"
+  },
+  {
+   "id": "53b45cb5c6bf",
+   "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+   "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+   "source": "hacker-news",
+   "published": "2026-12-19T17:41:33.000Z",
+   "excerpt": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 18 # Comments: 1"
+  },
+  {
+   "id": "51792dbb7157",
+   "title": "Google releases an open-source tool that reduces coding agent token usage",
+   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+   "source": "hacker-news",
+   "published": "2026-12-19T16:58:16.000Z",
+   "excerpt": "Article URL: https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner Comments URL: https://news.ycombinator.com/item?id=50967147 Points: 50 # Comments: 17"
+  },
+  {
+   "id": "9fecbf61a961",
+   "title": "Low Tech Webring Directory",
+   "url": "https://emreed.net/LowTech_Directory",
+   "source": "hacker-news",
+   "published": "2026-12-19T16:16:56.000Z",
+   "excerpt": "Article URL: https://emreed.net/LowTech_Directory Comments URL: https://news.ycombinator.com/item?id=50966622 Points: 56 # Comments: 14"
+  },
+  {
+   "id": "d608a5b0482f",
+   "title": "Mitnc – MIT for everyone except Anthropic license",
+   "url": "https://github.com/the-shop/mitnc",
+   "source": "hacker-news",
+   "published": "2026-12-19T16:14:51.000Z",
+   "excerpt": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 793 # Comments: 240"
+  },
+  {
+   "id": "cd8dcf1dd685",
+   "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+   "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+   "source": "hacker-news",
+   "published": "2026-12-19T15:58:33.000Z",
+   "excerpt": "Article URL: https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/ Comments URL: https://news.ycombinator.com/item?id=50966333 Points: 159 # Comments: 44"
+  },
+  {
+   "id": "7567eef2516e",
+   "title": "Ceph から学ぶストレージ入門",
+   "url": "https://zenn.dev/r4ynode/articles/ceph-storage-intro",
+   "source": "zenn",
+   "published": "2026-12-19T12:00:05.000Z",
+   "excerpt": "皆さんは普段、ストレージを使っているでしょうか。AWS なら、サーバにディスクを付けるなら EBS、複数のサーバでファイルを共有するなら EFS、ファイルを置いておくなら S3。どれも作ればすぐ使えて、ディスクが壊れたときや容量が足りなくなったときのことを、ほとんど気にせずに済みます。 その裏では、データを複製したり、壊れたところから復旧したり、データの配置を決めたりする仕事が動いています。今回は、クラウドが隠してくれているその中身を、もう少し詳しく見ていこうかなと思います。 題材には Ceph を使ってみましょう。クラウドでは見えない複製や復旧、容量の管理が、全部自分のクラスタの中で起..."
+  },
+  {
+   "id": "7545de0189c8",
+   "title": "Nano Banana 3のレイヤーでLive2Dバ美肉",
+   "url": "https://zenn.dev/acntechjp/articles/zenn-nb3-live2d-babiniku",
+   "source": "zenn",
+   "published": "2026-12-18T16:02:33.000Z",
+   "excerpt": "Nano Banana 3 の「レイヤー分解」で1枚の絵を後ろ髪・顔・前髪などに分けたら、前髪の下の額まで描き足された顔、つまりハゲた顔が返ってきた。これと表情の差分を Live2D Cubism で組んで、首を振ってまばたきして表情が変わるアバターにした Nano Banana 3 は45回呼んで約7.6ドル。Cubism での組み立てには、これとは別に約10時間かかった。出来上がりは PSD のレイヤー71枚、パラメータ53、表情24、モーション12で、配信アプリの nizima LIVE に読み込んで Web カメラで動かせる いちばん作り直したのは、振り向いたときに見える後頭部。..."
+  },
+  {
+   "id": "2263664e3031",
+   "title": "VPNをプロトコルレベルで理解する",
+   "url": "https://zenn.dev/gorugoo/articles/fe963211a08f90",
+   "source": "zenn",
+   "published": "2026-12-18T15:00:05.000Z",
+   "excerpt": "この記事はC3 Advent Calendar 2026 の19日目の記事です。 みなさんこんにちは。GoRuGooです。 自分はちょっと前に自作VPNプロトコルプロジェクトというのを個人開発でやっていました。 最初はVPNは雰囲気ベースでしか知らなかった(~=ほぼわかっていない)のですが、内部構造を見ていくと面白い部分があったので今回の記事ではそれを共有したいと思います。 ではLet's go to the VPN World! この記事ではL3-VPNモードのOpenVPNを基に解説を行いますので、他のVPNでは仕組みが異なる場合があります。(というか、IPsec-VPNなどでは異な..."
   }
  ]
 }
