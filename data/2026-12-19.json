@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "fetched_at": "2026-12-19T09:33:24.526Z",
+ "fetched_at": "2026-12-19T15:20:40.821Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -287,6 +287,70 @@
    "source": "codezine",
    "published": "2026-12-19T00:00:00.000Z",
    "excerpt": ""
+  },
+  {
+   "id": "227927fb1460",
+   "title": "3D Printing Industry review of the year: What was a shorter wait worth in the second half of 2026?",
+   "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-what-was-a-shorter-wait-worth-in-the-second-half-of-2026-290504/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-19T13:36:34.000Z",
+   "excerpt": "Our look back at the year continues. Read part one of the 3D Printing Industry Review of 2026 here. Two turnbuckle components would have cost the USS Essex an estimated $590 to procure. Making them locally during the RIMPAC naval exercise consumed $902 in metal wire and gas alone. The case for 3D printing the […]"
+  },
+  {
+   "id": "c8674f293dc3",
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "url": "https://twitter.com/mark_k/status/2134189805395120497",
+   "source": "hacker-news",
+   "published": "2026-12-19T14:06:24.000Z",
+   "excerpt": "Article URL: https://twitter.com/mark_k/status/2134189805395120497 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 51 # Comments: 10"
+  },
+  {
+   "id": "4980d15ecb35",
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "source": "hacker-news",
+   "published": "2026-12-19T13:39:22.000Z",
+   "excerpt": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL: https://news.ycombinator.com/item?id=50964854 Points: 50 # Comments: 48"
+  },
+  {
+   "id": "87c17ee81ac2",
+   "title": "The Wastefulness of Tech",
+   "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+   "source": "hacker-news",
+   "published": "2026-12-19T13:30:02.000Z",
+   "excerpt": "Article URL: https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/ Comments URL: https://news.ycombinator.com/item?id=50964784 Points: 148 # Comments: 79"
+  },
+  {
+   "id": "1dfcfc69a695",
+   "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+   "url": "https://news.ycombinator.com/item?id=50962809",
+   "source": "hacker-news",
+   "published": "2026-12-19T08:04:59.000Z",
+   "excerpt": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link.…"
+  },
+  {
+   "id": "7ad69b14d72b",
+   "title": "人に見せるREADMEをもっとリッチにしよう",
+   "url": "https://zenn.dev/9me/articles/a56f10b524878f",
+   "source": "zenn",
+   "published": "2026-12-19T03:59:45.000Z",
+   "excerpt": "この記事は、学生ハッカソン Advent Calendar 2026 の19日目の記事です。 READMEにはプロダクトの概要やセットアップ手順、使い方など、さまざまな情報を書きます。中でも、ハッカソンや個人開発では、プロダクトを紹介するための人に見せるREADMEを書くことも多いと思います。 そんなREADME、こだわれていますか？ というわけで、私が先月つくった、今までで1番こだわったREADMEを見てください。 これは、私がJPHACKS 2026というハッカソンで開発した「Re:Cooplay」というプロダクトのREADMEです。 ...どうでしょう。普段見慣れているREADME..."
+  },
+  {
+   "id": "9c1144b4d19d",
+   "title": "Unityでニューラルシェーディングを実装してみた",
+   "url": "https://zenn.dev/romgameclient/articles/f5058db7c280d6",
+   "source": "zenn",
+   "published": "2026-12-19T02:27:36.000Z",
+   "excerpt": "この記事は Unity Advent Calendar 2026 19日目の記事です。 Unity 6.7でNeural Texture Compression（NTC）が実験的な機能として導入されました。これをきっかけに、画像上の位置（UV）から色（RGB）を求めるニューラルネットワークをUnityで動かしてみました。 Pythonで画像を学習して結果をJSONに保存し、UnityのShaderで画像を復元します。 今回は通常のHLSLで実装し、公式NTCパッケージは使いません。 ニューラルシェーディングの仕組みを理解するうえで、CEDEC 2026でCygamesが発表した「グラフィ..."
+  },
+  {
+   "id": "acf292edc986",
+   "title": "気づいたら会社でも OSS でも落ち穂拾いをしていた",
+   "url": "https://zenn.dev/snaka/articles/5523c6e20c2714",
+   "source": "zenn",
+   "published": "2026-12-18T08:18:21.000Z",
+   "excerpt": "この記事は CAMPFIRE Advent Calendar 2026 の 18 日目の記事です。 CAMPFIRE でエンジニアをしている @snaka です。 以前、上長との 1on1 で、「CAMPFIRE で何をやっているのかと聞かれたら、なんと答えますか？」という話になりました。少し考えて出てきた私の答えは、「ゴミ拾いをしています、ですかね？」という答えでした。 長く使ってきた開発環境や仕組みには、いつの間にか動かなくなっていたり、役目を終えたまま残っていたりするものがあります。それに気づいて、いらなければ止め、必要なら直す。地味な仕事ですが、私にはこれが性に合っていると思って..."
   }
  ]
 }
