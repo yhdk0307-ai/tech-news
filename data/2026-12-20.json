@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "fetched_at": "2026-12-20T15:35:37.723Z",
+ "fetched_at": "2026-12-20T19:30:59.464Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -431,6 +431,118 @@
    "source": "zenn",
    "published": "2026-12-19T22:00:07.000Z",
    "excerpt": "※この記事は KDIX Advent Calendar 2026 20日の記事です。 こんにちは！ みなさん、ブラウザやモバイルアプリなどのパブリッククライアントでAPIを叩くときに思考停止でこう書いていませんか？ 脆弱だな〜！ って思いません？思いますよね！！思ってください！！！ いいですか？令和最新版の認可はこれです！ DPoPを使いましょう。 Bearerトークンはチュートリアルやドキュメント、技術記事でもよく見ますよね。ですが、Bearerトークンは盗まれてしまうとそのまま使用されてしまいます。 Wikipediaの「Bearerトークン」のページにも書いてあります。 Beare..."
+  },
+  {
+   "id": "9a9eb31d9920",
+   "title": "House Panel Urges Criminal Probe Of Coast Guard Shipbuilder",
+   "url": "https://gcaptain.com/house-panel-urges-criminal-probe-of-coast-guard-shipbuilder/",
+   "source": "gcaptain",
+   "published": "2026-12-20T15:34:06.000Z",
+   "excerpt": "By Myles Miller Dec 16, 2026, (Bloomberg) –A shipbuilder that has received almost $1.5 billion from taxpayers to build US Coast Guard cutters hasn’t delivered a single vessel. Now a House..."
+  },
+  {
+   "id": "97f48780ecd6",
+   "title": "Two Oil Tankers Struck By Drone At Iraq’s Basra Ports",
+   "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
+   "source": "gcaptain",
+   "published": "2026-12-20T15:13:55.000Z",
+   "excerpt": "Dec 20 (Reuters) – Two oil tankers were struck by a drone in the ship-to-ship loading area at Iraq’s Basra ports, security and port sources said on Sunday. An unidentified drone hit the SHT2, a Marshall Islands-flagged..."
+  },
+  {
+   "id": "8ecfbbf17e45",
+   "title": "Your AI agent finished the job. Why does it still have access?",
+   "url": "https://thenewstack.io/1password-agents-standing-access/",
+   "source": "the-new-stack",
+   "published": "2026-12-20T18:00:00.000Z",
+   "excerpt": "As the current chief product officer at 1Password and former longtime employee at Amazon and Amazon Web Services (AWS), Aashish The post Your AI agent finished the job. Why does it still have access? appeared first on The New Stack ."
+  },
+  {
+   "id": "dc955f0de454",
+   "title": "3FS: High Performance Distributed Filesystem",
+   "url": "https://github.com/deepseek-ai/3fs",
+   "source": "hacker-news",
+   "published": "2026-12-20T18:22:56.000Z",
+   "excerpt": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 78 # Comments: 19"
+  },
+  {
+   "id": "bc8a75898d9a",
+   "title": "A 17 year old macOS bug",
+   "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+   "source": "hacker-news",
+   "published": "2026-12-20T18:11:16.000Z",
+   "excerpt": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 30 # Comments: 1"
+  },
+  {
+   "id": "ee019a4af338",
+   "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+   "url": "https://luxir.org/",
+   "source": "hacker-news",
+   "published": "2026-12-20T17:54:24.000Z",
+   "excerpt": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 16 # Comments: 0"
+  },
+  {
+   "id": "e84551b34d1f",
+   "title": "Lode Runner 2099 (now with online vs/coop play)",
+   "url": "https://loderunner2099.techpique.com/",
+   "source": "hacker-news",
+   "published": "2026-12-20T17:41:43.000Z",
+   "excerpt": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 9 # Comments: 1"
+  },
+  {
+   "id": "dfb80b5f598e",
+   "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
+   "url": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
+   "source": "hacker-news",
+   "published": "2026-12-20T17:35:58.000Z",
+   "excerpt": "Article URL: https://twitter.com/IndieGameJoe/status/2134655237818294442 Comments URL: https://news.ycombinator.com/item?id=50979301 Points: 66 # Comments: 41"
+  },
+  {
+   "id": "02253cbd32fd",
+   "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+   "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+   "source": "hacker-news",
+   "published": "2026-12-20T16:57:50.000Z",
+   "excerpt": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 79 # Comments: 36"
+  },
+  {
+   "id": "9cd9f5edad64",
+   "title": "It's already too late",
+   "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+   "source": "hacker-news",
+   "published": "2026-12-20T16:41:00.000Z",
+   "excerpt": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 526 # Comments: 489"
+  },
+  {
+   "id": "cc531210f5bb",
+   "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+   "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+   "source": "hacker-news",
+   "published": "2026-12-20T15:23:44.000Z",
+   "excerpt": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 56 # Comments: 21"
+  },
+  {
+   "id": "ea9b65c77c6b",
+   "title": "Ask HN: What are your predictions for 2027?",
+   "url": "https://news.ycombinator.com/item?id=50977627",
+   "source": "hacker-news",
+   "published": "2026-12-20T15:06:01.000Z",
+   "excerpt": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 2023: https://news.ycombinator.com/item?id=34125628 2022: https://news.ycombinator.com/item?id=29746236 2021: https://news.ycombinator.com/item?id=25594068 2020…"
+  },
+  {
+   "id": "a44479833abd",
+   "title": "The next version of Bluetooth will stream video",
+   "url": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/",
+   "source": "hacker-news",
+   "published": "2026-12-19T02:13:35.000Z",
+   "excerpt": "Article URL: https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/ Comments URL: https://news.ycombinator.com/item?id=50960527 Points: 39 # Comments: 23"
+  },
+  {
+   "id": "b852e1321965",
+   "title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
+   "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
+   "source": "zenn",
+   "published": "2026-12-19T14:50:47.000Z",
+   "excerpt": "ミライトデザイン Advent Calendar です。 投稿日になってやっと「なに書こうかなぁ」なんて考えながらパソコン点けたら、Anthropic が新しい言語を作ったというポストがありました。 なんだかしらんがおもしろそう。 X 眺めてみたら大体こんな感じ。 Rust は死んだ！ ビルドが超速いのを目指しているらしい！ 数学的にバグがないことを AnTT で証明するらしい！ なるほど。なにもわからん。だからなに。 ふわふわしたことしかわからなかった。 というわけで、自分でちょっと clone して眺めてみることにした。 候補にしてたネタがちょっと微妙だと思っていたから、タイミングが..."
   }
  ]
 }
