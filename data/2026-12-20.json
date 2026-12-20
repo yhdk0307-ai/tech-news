@@ -1,0 +1,332 @@
+{
+ "date": "2026-12-20",
+ "fetched_at": "2026-12-20T09:40:56.103Z",
+ "errors": [
+  {
+   "source": "offshore-energy",
+   "error": "HTTP 429"
+  }
+ ],
+ "items": [
+  {
+   "id": "d7aeffb216f6",
+   "title": "Three People Survive US Strike On Suspected Drug-Smuggling Boat",
+   "url": "https://gcaptain.com/three-people-survive-us-strike-on-suspected-drug-smuggling-boat/",
+   "source": "gcaptain",
+   "published": "2026-12-20T02:58:37.000Z",
+   "excerpt": "By Judy Lagrou Dec 19, 2026 (Bloomberg) –Three people were rescued alive after a US military strike on a suspected drug-smuggling boat in the eastern Pacific on Friday, an unusual outcome..."
+  },
+  {
+   "id": "4c3442cd20ba",
+   "title": "Yemen’s Houthis Threaten Saudi Ports After Ras Isa Operation",
+   "url": "https://gcaptain.com/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/",
+   "source": "gcaptain",
+   "published": "2026-12-20T02:39:09.000Z",
+   "excerpt": "Dec 19 (Reuters) – Yemen’s Iran-aligned Houthis threatened to strike Saudi Arabia’s Red Sea ports on Saturday after Saudi-led forces targeted Yemen’s port of Ras Isa. The Saudi-led coalition said it took action against three..."
+  },
+  {
+   "id": "6d89e8592c1d",
+   "title": "TypeScript's new Content Mapper API is a big deal",
+   "url": "https://colinhacks.com/essays/typescript-content-mappers",
+   "source": "hacker-news",
+   "published": "2026-12-20T07:48:49.000Z",
+   "excerpt": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 75 # Comments: 9"
+  },
+  {
+   "id": "21c74e1c7af3",
+   "title": "AMD's Venice SoC: Navigating the Data Canals",
+   "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+   "source": "hacker-news",
+   "published": "2026-12-20T03:36:13.000Z",
+   "excerpt": "Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data Comments URL: https://news.ycombinator.com/item?id=50973175 Points: 59 # Comments: 10"
+  },
+  {
+   "id": "63cf05c9cb3f",
+   "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+   "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+   "source": "hacker-news",
+   "published": "2026-12-20T02:44:21.000Z",
+   "excerpt": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 381 # Comments: 155"
+  },
+  {
+   "id": "a9a8f0b66970",
+   "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+   "url": "https://github.com/gianklug/esp-dect",
+   "source": "hacker-news",
+   "published": "2026-12-20T02:43:03.000Z",
+   "excerpt": "Article URL: https://github.com/gianklug/esp-dect Comments URL: https://news.ycombinator.com/item?id=50972864 Points: 80 # Comments: 19"
+  },
+  {
+   "id": "8c7e53a88b51",
+   "title": "Claudnt: A chatbot that refuses every request",
+   "url": "https://www.daniellitt.com/research-preview/",
+   "source": "hacker-news",
+   "published": "2026-12-20T02:16:33.000Z",
+   "excerpt": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 292 # Comments: 56"
+  },
+  {
+   "id": "53b2031ed341",
+   "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+   "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+   "source": "hacker-news",
+   "published": "2026-12-20T00:59:15.000Z",
+   "excerpt": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 251 # Comments: 211"
+  },
+  {
+   "id": "6ef56e4d176b",
+   "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+   "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+   "source": "hacker-news",
+   "published": "2026-12-19T03:48:35.000Z",
+   "excerpt": "Article URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter Comments URL: https://news.ycombinator.com/item?id=50961166 Points: 325 # Comments: 165"
+  },
+  {
+   "id": "ef88e03d3e58",
+   "title": "Digital Watercolors Postcards",
+   "url": "https://postcards.olup.me/windward-point",
+   "source": "hacker-news",
+   "published": "2026-12-18T22:19:41.000Z",
+   "excerpt": "Article URL: https://postcards.olup.me/windward-point Comments URL: https://news.ycombinator.com/item?id=50958165 Points: 115 # Comments: 10"
+  },
+  {
+   "id": "3def782965e2",
+   "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
+   "url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
+   "source": "hacker-news",
+   "published": "2026-12-18T22:15:24.000Z",
+   "excerpt": "Article URL: https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133 Comments URL: https://news.ycombinator.com/item?id=50958100 Points: 44 # Comments: 21"
+  },
+  {
+   "id": "abcc08cba2d1",
+   "title": "City Wikis could make the internet kinda fun again",
+   "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+   "source": "hacker-news",
+   "published": "2026-12-18T18:47:10.000Z",
+   "excerpt": "Article URL: https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again Comments URL: https://news.ycombinator.com/item?id=50955613 Points: 274 # Comments: 94"
+  },
+  {
+   "id": "e7bf0e1671d1",
+   "title": "Replicas halved p99 for my vector search; shards didn't",
+   "url": "https://philipychen.com/writing/replicate-vs-shard/",
+   "source": "hacker-news",
+   "published": "2026-12-18T18:23:16.000Z",
+   "excerpt": "Article URL: https://philipychen.com/writing/replicate-vs-shard/ Comments URL: https://news.ycombinator.com/item?id=50955262 Points: 13 # Comments: 1"
+  },
+  {
+   "id": "101af6a158b5",
+   "title": "RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
+   "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
+   "source": "zenn",
+   "published": "2026-12-19T13:37:16.000Z",
+   "excerpt": "私共（BitespotFactory）は 専門知識ゼロの状態から クラウドAIとのチャットだけを頼りにローカルAI環境を構築しています. VRAM 12GB の普通の家庭用PCで, 新しいモデルを実際に試した結果をお届けします. Sync-Strata は, 大きな MoE のモデルを家庭のPC1台で動かすための, 個人開発のアプリです（GitHub）. コードのライセンスは MIT です. エンジンは Strata という別のエンジンを元にしていて, モデルもエンジンも独自の形式です. llama.cpp や本家の Strata とは互換がありません. 今の版（0.2.1, 2026年..."
+  },
+  {
+   "id": "51e07e45b6a1",
+   "title": "複数プロジェクトを並行で回すときに意識していたこと",
+   "url": "https://zenn.dev/edash_tech_blog/articles/5f6726b16ffd0c",
+   "source": "zenn",
+   "published": "2026-12-19T11:41:33.000Z",
+   "excerpt": "こんにちは、e-dash エンジニアの imue です。 寒い季節がやってきました。皆さんはもう部屋の暖房をつけていますか？ お店でも鍋のコーナーが増えてきましたね。 先月まで、ESG データの収集・分析に関わるプロダクトの開発に携わっていました。 本記事では、このプロジェクトで学んだことを備忘録として残しておこうと思います。 開発プロセスはスクラム（本記事では「1 Sprint = 2 週間」と定義） 要件ドキュメントや実装の詳細設計は Markdown で GitHub 管理 バックエンドとフロントエンド間のインターフェース（API 定義）は TypeSpec で管理 バックエンドは..."
+  },
+  {
+   "id": "4228a0a5346b",
+   "title": "ロボット未経験の機械学習エンジニアが、Claude Codeと実機を用いて車載コネクタを「カチッ」と差し込むまでの3日間（前編）",
+   "url": "https://zenn.dev/exwzd/articles/20261219_claude_code_ur5e_connector_part1",
+   "source": "zenn",
+   "published": "2026-12-19T08:19:55.000Z",
+   "excerpt": "本記事はエクサウィザーズ Advent Calendar 2026 19日目の記事です。 こんにちは、技術統括部CTO室の福成です！ この記事は、ロボット未経験の私がClaude Codeと協力し、ロボットに車載用コネクタを差し込ませるまでの手法の紹介と実機を触りながら試行錯誤した3日間の体験記です。前編と後編の2回に分けてお送りします。 前編: 今回のタスクの概要・先行事例・選択した手法 後編: 3日間の体験記（何にハマってどう乗り越えたか？ など）・学び・今後の発展の方向性 早速ですが、3日目が終了した時点での動画をご覧いただきましょう。使用したのは、協働ロボット（人のそばで安全に動..."
+  },
+  {
+   "id": "68f7a1c20f8c",
+   "title": "デジタル庁「AI駆動開発実践ガイドブック」（DS-930）を整理する",
+   "url": "https://zenn.dev/gekal/articles/digital-agency-ai-driven-development-guidebook",
+   "source": "zenn",
+   "published": "2026-12-19T04:40:12.000Z",
+   "excerpt": "2026 年 12 月 17 日、デジタル庁が 「AI駆動開発実践ガイドブック」（DS-930） を公表しました。政府情報システムを、AI コーディングエージェントを使って開発するときの考え方と具体的なやり方をまとめた文書です。 文書: DS-930 AI駆動開発実践ガイドブック（PDF） プレスリリース: デジタル庁 本文は A4 で 96 ページあります。この記事では、全体を読んで要点を整理しました。政府案件に関わらない人にも参考になる部分（品質保証の考え方、エージェントの権限設定、設定ファイルの書き方など）が多いので、そこを厚めに紹介します。 この記事は 2026 年 12 月 1..."
+  },
+  {
+   "id": "fec4b5d3b0be",
+   "title": "Raspberry Pi Pico の動かし方",
+   "url": "https://zenn.dev/megeton/articles/c534f700abf98d",
+   "source": "zenn",
+   "published": "2026-12-19T04:32:55.000Z",
+   "excerpt": "macOS 15.7.3 Arduino IDE 2.3.11 Raspberry Pi Pico H 基本設定 → 設定 → 追加ボードマネージャのURL に以下のURLを追加する。 ツール → ボード → ボードマネージャ から Raspberry Pi Pico/RP2040/RP2350 version 6.5.0 を選択してインストールする。 ただUSBで繋いでも反応してくれない。BOOTSEL を押しながらでないとダメなようだ。ただし二回目以降はそのまま繋げても反応した。 ツール → ボードで Raspberry Pi Pico を選択する ポートで /dev/cu.usbm..."
+  },
+  {
+   "id": "9fefedbba1e8",
+   "title": "Issue status と Project の Status、同期する？ しない？ Sync with issue status の使い分けと Repository boards 運用",
+   "url": "https://qiita.com/shahin0809/items/4327ce02f7a1b675d1af?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-19T18:28:53.000Z",
+   "excerpt": "はじめに こんにちは！一人アドカレ１９日目のロホマン シャヒンです！ この記事は、次の Advent Calendar 2026 の19日目です。 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Ad..."
+  },
+  {
+   "id": "482afd8a4a7a",
+   "title": "Copilot で業務の「効率」だけでなく「質」を上げられた、私の使い方と感謝を伝えたい",
+   "url": "https://qiita.com/ikageso17g/items/8fd415b01ad4ed2f727f?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-19T22:08:03.000Z",
+   "excerpt": "はじめに この記事は、「なんでも Copilot」アドベントカレンダー 2026 の 12 月 20 日の記事です。 技術の詳しい話ではなく、私が業務で Copilot を使い倒すなかで感じていることと、普段の使い方、そして感謝を書きます。ゆるく読んでもらえたらうれしいで..."
+  },
+  {
+   "id": "db778b182d6b",
+   "title": "セキュリティ対策って何から始めたらいいか",
+   "url": "https://qiita.com/suzuki-y3266/items/b2a8b2b824333f8fcbca?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-17T12:40:37.000Z",
+   "excerpt": "こんにちは、セキュリティ事業部の鈴木です。 「サイバーセキュリティって、結局何をしたらいいの？」と聞かれることがよくあります。 そんな問いに対して、今すぐ自社で取り組める対策をできるだけ簡単にまとめてみました。 1. 答えは、3つの問いに分けられる 「何をしたらいい？」..."
+  },
+  {
+   "id": "b5a6fb0a0de9",
+   "title": "みんなでおしゃべりクソ野郎になろう 〜 Speaking能力アゲアゲ会のご紹介",
+   "url": "https://qiita.com/rmrf/items/20c6cb5f457bd52b9a46?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-20T05:53:45.000Z",
+   "excerpt": "エンジニアのアウトプットは増えたむしろ減っていないか？ コーディングAIエージェントを導入し、その費用対効果を説明する責任を負う立場として、私が働いているSapeetの社内関係者に対して、「以前に比較して明らかにエンジニアがソフトウェアを生み出す速度が速くなり、その結果..."
+  },
+  {
+   "id": "e0e03ba47087",
+   "title": "AXはDXの次ではない｜CWBJメンバーの「AXエバンジェリスト講座2026」受講記",
+   "url": "https://qiita.com/makinono/items/174f0e9e3d780c0dd692?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-19T22:57:48.000Z",
+   "excerpt": "この秋、Code; Without Barriers in Japan（CWBJ）のメンバー有志で、東京大学 松尾・岩澤研究室の「AXエバンジェリスト講座2026」を受講しました。 コミュニティでも申し込める？ 募集要項には、社会人は企業・団体単位での申し込みのみ可能とあ..."
+  },
+  {
+   "id": "a8dc8f2cfc0e",
+   "title": "自作言語 Palanの紹介",
+   "url": "https://qiita.com/tosyama/items/562ae3ac590a9738e2fd?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-19T22:55:52.000Z",
+   "excerpt": "Palanの特徴 PalanはC言語よりシンプルで、安全で、楽しくプログラミングできる言語を目指して開発しています。もはやAIで言語を作るハードルは高くなくなってますが、いくつか特徴がありますので簡単に紹介させてください。現在、動作環境はUbuntuに限られてますが、速度..."
+  },
+  {
+   "id": "879cba8d6adf",
+   "title": "パスワードをハッシュ化して保存する理由とsaltの役割",
+   "url": "https://qiita.com/keikeigo/items/dd54c1c5524ef3a9f979?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-19T12:15:22.000Z",
+   "excerpt": "はじめに 認証機能を自作する中で学んだ、パスワードの保存と照合の仕組みをまとめます。 ↓作成したアプリ ハッシュ化とは データを一定の長さの値に変換することです。変換後の値を「ハッシュ値」と呼びます。 これは暗号化とは違い、復号して元のデータに戻す仕組みはありませ..."
+  },
+  {
+   "id": "150345368edc",
+   "title": "OpenAI SDKのリトライ重複で料金が掛け算になる問題を、呼び出し予算で止める",
+   "url": "https://qiita.com/takumi_engineer/items/fb03a1bb528ec8771d3d?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-20T00:00:17.000Z",
+   "excerpt": "LLM APIの料金が跳ねる原因として、私が最初に疑うのはリトライの重複です。この記事では、リトライを1か所に集約し、1つの論理リクエストが使える呼び出し回数とトークン数に予算を付ける実装を示します。FastAPIで動く最小コードと、動作確認のテストまでをまとめます。 何..."
+  },
+  {
+   "id": "ac228ece1d3f",
+   "title": "その無茶ぶり、RがGISで解決します！",
+   "url": "https://qiita.com/kenkenvw/items/788a8ab0a2b964b8cb1f?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-20T02:39:49.000Z",
+   "excerpt": "１ はじめに Rのsfパッケージおよびterraパッケージを用いて、空間分析を行う事例を紹介します。 下記の記事を参考に、農業分野における衛星画像を用いたGIS解析について紹介したいと思います。 ＜参考＞ その無茶振り，（Rで）GISが解決します ２ 事例：甘藷の定植面..."
+  },
+  {
+   "id": "e3ca0318e31f",
+   "title": "Reactで作ったシンプルな学習記録アプリをTypeScript, TailwindCSSを入れて改修した",
+   "url": "https://qiita.com/taki-umi/items/b1ae1dbb16afa9f3a093?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-20T04:43:38.000Z",
+   "excerpt": "はじめに 前回個人開発した学習記録アプリの改修をしました。 改修後のアプリは以下になります。 1. サービス概要 「はじめに」で紹介した内容とほぼ同じですが、既存機能と今回追加した機能を以下にまとめます。 学習記録一覧表示 登録している記録を一覧形..."
+  },
+  {
+   "id": "6a1aa902b9de",
+   "title": "[React] react-hook-form の初期値設定について(defaultValues or values)",
+   "url": "https://qiita.com/taki-umi/items/436217d1038a1a724e71?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-20T03:04:47.000Z",
+   "excerpt": "はじめに Reactで学習記録アプリを作成しているときに、react-hook-form の初期値設定でつまづいたため、備忘録を残します。 環境 ライブラリ バージョン React 19.2 react-hook-form 7.90 react-m..."
+  },
+  {
+   "id": "6464f86bd013",
+   "title": "CVE を見つけたとき、周りに何を伝えればいいのか調べてみた",
+   "url": "https://qiita.com/11akajet/items/16f9ecf9b39cf4ca7710?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-19T13:47:04.000Z",
+   "excerpt": "はじめましての方ははじめまして、そうでない方はこんにちは。社内では「じぇっと」と呼ばれています。なぜそう呼ばれているかはしょうもなすぎるので、聞かなくて大丈夫です。 この記事は Quick アドベントカレンダー 2026 シリーズ2 の19日目の記事です。 きっかけ X ..."
+  },
+  {
+   "id": "0642c8bb496c",
+   "title": "JISSENの志合宿に参加して",
+   "url": "https://qiita.com/J-T_ky2g/items/6be8746b8939f6f9d256?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-19T08:37:10.000Z",
+   "excerpt": "勉強会まとめ：学び方・ステートコントロール・目標達成 ※この記事は音声入力を使用し、AIで生成し、そのあと人間がレビュー、修正したものです。 全体の気づき（サマリー） 学習・人生・プロジェクトはすべて同じ構造でつながっている 2と3を高品質に繰り返して、レベル4（..."
+  },
+  {
+   "id": "c608c5e54e97",
+   "title": "AIは人間の感性を拡張できるのか？ ― AIと踊って、蒙古タンメンに負けた話",
+   "url": "https://qiita.com/rihoyasui/items/e5fb694cb3a8f1332df4?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-19T22:08:57.000Z",
+   "excerpt": "はじめに 私が最近考えていること。 私は、ダンスをしていることもあり、感覚的というか、動物的な感覚を使って過ごすことが好きみたいだ。 歌を歌ったり、音楽を聴いたり、身を任せて踊ったり、自然の中で過ごしたり。 そういうことって、人間にとって必要な営みだと思う。 一方で、最近..."
+  },
+  {
+   "id": "29a1c8881c79",
+   "title": "仲の良いきみならわかるよね？ 私のほしいシステムが ～AIによる要件定義の比較実験～",
+   "url": "https://qiita.com/dcr_ohkouchi/items/3bea78cadcc07d618dc6?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-19T16:11:59.000Z",
+   "excerpt": "はじめに システム開発苦手なんですよね。漠然と。 未だにすごく楽しいと思ったことはありません。 3年で辞めよう、5年で辞めよう、死にそうだから本当に辞めます！というような 紆余曲折を経て、まもなく14年目が終わろうとしています。 思えば遠くへ来たものです。年齢も相まって引..."
+  },
+  {
+   "id": "825a2ff824e0",
+   "title": "Open Source Summit Japan 2026 参加レポート",
+   "url": "https://qiita.com/gucci56/items/a9c712b1e10cf54ab7b6?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-19T22:05:38.000Z",
+   "excerpt": "Open Source Summit Japan 2026に参加しました 2026年12月7日〜9日に東京で開催された『Open Source Summit Japan 2026』に現地参加してきました。AIエージェントの普及やセキュリティ課題など、2026年のオープンソ..."
+  },
+  {
+   "id": "9e26b4448ff4",
+   "title": "S3 FilesはEFSの上位互換？そう思っていた時期がありました",
+   "url": "https://qiita.com/yuyu_wa/items/7b7efd5a0d72497cba5b?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-19T06:58:49.000Z",
+   "excerpt": "はじめに S3 Filesを知ったとき、最初に抱いた印象は「EFSの上位互換なのでは？」というものでした。 NFSでファイルを扱えて、データの保存先はS3。さらに、紐づくS3バケットにはS3 APIからもアクセスできる。S3 FilesはEFSの技術を基盤に構築されている..."
+  },
+  {
+   "id": "80ce6f9ca017",
+   "title": "野良プロダクトエンジニアとして生きる",
+   "url": "https://qiita.com/s_satoh/items/e1716d65c93ec70e6498?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-19T22:05:38.000Z",
+   "excerpt": "野良プロダクトエンジニアとして生きる 2009年にエンジニアになってから、数社を転々としてきました。未経験文系で入社し、受託開発のエンジニアとして経験を積み、2013年にITベンチャーに転職。そこからweb系の世界を転々としてきました。その中で自分なりのスタイルを培い、エ..."
+  },
+  {
+   "id": "ceaaa6b84586",
+   "title": "AI時代に合わせたFAQ集のMarkdown化と、これからのOpenChain Japan WG FAQサブグループの活動について",
+   "url": "https://qiita.com/n-shima/items/2d2b64d9a9cadc1f92cb?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-18T22:03:46.000Z",
+   "excerpt": "(An English version of this article is available below: English Version) この記事は、OpenChain Japan WG Advent Calendar 2026 の19日目の記事です。 こんにちは！..."
+  },
+  {
+   "id": "159ed4aa419d",
+   "title": "Ai2、VLM「Molmo 3」をvLLMに移植 セグメンテーションとポインティングに対応",
+   "url": "https://codezine.jp/article/detail/30748",
+   "source": "codezine",
+   "published": "2026-12-20T08:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "750f56da61ed",
+   "title": "Anthropic、AIによる生物学の発見候補集「Claude Conjectures」公開",
+   "url": "https://codezine.jp/article/detail/30746",
+   "source": "codezine",
+   "published": "2026-12-20T04:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "9c8d97503d43",
+   "title": "MCPの公式Swift SDK「Swift SDK for MCP」、バージョン1.0に",
+   "url": "https://codezine.jp/article/detail/30743",
+   "source": "codezine",
+   "published": "2026-12-20T00:00:00.000Z",
+   "excerpt": ""
+  }
+ ]
+}
