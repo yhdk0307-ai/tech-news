@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "fetched_at": "2026-12-20T09:40:56.103Z",
+ "fetched_at": "2026-12-20T15:35:37.723Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -327,6 +327,110 @@
    "source": "codezine",
    "published": "2026-12-20T00:00:00.000Z",
    "excerpt": ""
+  },
+  {
+   "id": "b229510d6013",
+   "title": "Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone",
+   "url": "https://thenewstack.io/bun-javascript-aot-compiler/",
+   "source": "the-new-stack",
+   "published": "2026-12-20T14:58:30.000Z",
+   "excerpt": "We knew it was likely coming, but Bun, the JavaScript runtime acquired by Anthropic last year, has shipped the compiler The post Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone appeared first on The New Stack ."
+  },
+  {
+   "id": "5ddac8598547",
+   "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+   "url": "https://github.com/hitxueliang/cancel-without-pain",
+   "source": "hacker-news",
+   "published": "2026-12-20T14:40:15.000Z",
+   "excerpt": "Article URL: https://github.com/hitxueliang/cancel-without-pain Comments URL: https://news.ycombinator.com/item?id=50977377 Points: 10 # Comments: 0"
+  },
+  {
+   "id": "8bb62a1bcd12",
+   "title": "Future of AI",
+   "url": "https://news.ycombinator.com/item?id=50977135",
+   "source": "hacker-news",
+   "published": "2026-12-20T14:12:38.000Z",
+   "excerpt": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering? Comments URL: https://news.ycombinator.com/item?id=50977135 Points: 43 # Comments: 39"
+  },
+  {
+   "id": "fea9f4cb40de",
+   "title": "What RLHF and human in the loop mean",
+   "url": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
+   "source": "hacker-news",
+   "published": "2026-12-20T13:27:42.000Z",
+   "excerpt": "Article URL: https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean Comments URL: https://news.ycombinator.com/item?id=50976694 Points: 11 # Comments: 0"
+  },
+  {
+   "id": "293a93e68933",
+   "title": "Block Anthropic traffic from your websites",
+   "url": "https://github.com/LEXUGE/robotic",
+   "source": "hacker-news",
+   "published": "2026-12-20T12:37:23.000Z",
+   "excerpt": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 607 # Comments: 280"
+  },
+  {
+   "id": "fb54b814ab50",
+   "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+   "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+   "source": "hacker-news",
+   "published": "2026-12-20T11:13:15.000Z",
+   "excerpt": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 279 # Comments: 156"
+  },
+  {
+   "id": "446ec20471af",
+   "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+   "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+   "source": "hacker-news",
+   "published": "2026-12-20T10:44:11.000Z",
+   "excerpt": "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 172 # Comments: 91"
+  },
+  {
+   "id": "4bf78a3d9943",
+   "title": "40C3 – Schedule Calendar",
+   "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+   "source": "hacker-news",
+   "published": "2026-12-20T10:20:00.000Z",
+   "excerpt": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 85 # Comments: 4"
+  },
+  {
+   "id": "d8bb5bc31996",
+   "title": "Show HN: A web browser for going down rabbit holes",
+   "url": "https://news.ycombinator.com/item?id=50975131",
+   "source": "hacker-news",
+   "published": "2026-12-20T09:50:06.000Z",
+   "excerpt": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm sharing my little experiment: https://canvasbrowser.io Instead of opening tabs, you open webpages on an infinite canvas.…"
+  },
+  {
+   "id": "a2b4f7a53346",
+   "title": "Can Archives Remain Open in the Age of AI?",
+   "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+   "source": "hacker-news",
+   "published": "2026-12-20T07:51:46.000Z",
+   "excerpt": "Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50974465 Points: 34 # Comments: 11"
+  },
+  {
+   "id": "dacfc9efe64c",
+   "title": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
+   "url": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
+   "source": "hacker-news",
+   "published": "2026-12-19T14:32:01.000Z",
+   "excerpt": "Article URL: https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html Comments URL: https://news.ycombinator.com/item?id=50965336 Points: 15 # Comments: 3"
+  },
+  {
+   "id": "00e9ccc11127",
+   "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+   "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
+   "source": "hacker-news",
+   "published": "2026-12-19T14:15:53.000Z",
+   "excerpt": "Article URL: https://www.youtube.com/watch?v=t78lDbjub_c Comments URL: https://news.ycombinator.com/item?id=50965179 Points: 33 # Comments: 3"
+  },
+  {
+   "id": "7c0bd332b613",
+   "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
+   "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
+   "source": "zenn",
+   "published": "2026-12-19T22:00:07.000Z",
+   "excerpt": "※この記事は KDIX Advent Calendar 2026 20日の記事です。 こんにちは！ みなさん、ブラウザやモバイルアプリなどのパブリッククライアントでAPIを叩くときに思考停止でこう書いていませんか？ 脆弱だな〜！ って思いません？思いますよね！！思ってください！！！ いいですか？令和最新版の認可はこれです！ DPoPを使いましょう。 Bearerトークンはチュートリアルやドキュメント、技術記事でもよく見ますよね。ですが、Bearerトークンは盗まれてしまうとそのまま使用されてしまいます。 Wikipediaの「Bearerトークン」のページにも書いてあります。 Beare..."
   }
  ]
 }
