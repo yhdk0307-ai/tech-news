@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "fetched_at": "2026-12-21T19:29:48.208Z",
+ "fetched_at": "2026-12-21T22:41:02.519Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -6607,6 +6607,374 @@
    "source": "zenn",
    "published": "2026-12-21T01:00:05.000Z",
    "excerpt": "データアナリティクスラボ株式会社 データソリューション事業部の早川です。 皆さんは住む駅をどのように探していますか？ 私事ですが、賃貸の更新時期が数か月後に迫っており、もっと住みやすい駅に引っ越そうかと検討しています。しかし、東京は交通網が発達しすぎていてどこに住んでもそれなりの時間で通勤できてしまうため、候補を絞り切れません。 会社の同僚や先輩に聞けば、通勤しやすくて住みやすい駅が確実に見つかります。しかし、休日にぼさぼさ・ノーメイク状態で会社の人に会う可能性におびえながら暮らしたくはありません。 そこで今回は口コミに頼らず、パレート最適化（多目的最適化） によって独自に住みやすい駅を..."
+  },
+  {
+   "id": "ecfd8ff87ecc",
+   "title": "Court Upholds FMC Enforcement Powers in $18 Million Shipping Retaliation Case",
+   "url": "https://gcaptain.com/court-upholds-fmc-enforcement-powers-in-18-million-shipping-retaliation-case/",
+   "source": "gcaptain",
+   "published": "2026-12-21T20:04:24.000Z",
+   "excerpt": "A U.S. federal appeals court has upheld a $17.6 million award against Maersk’s Hamburg Süd, rejecting a constitutional challenge to the Federal Maritime Commission’s authority to adjudicate complaints against ocean..."
+  },
+  {
+   "id": "98d401f5425c",
+   "title": "OpenAI’s GPT-6.2 Cyber can now patch software without access to source code",
+   "url": "https://thenewstack.io/gpt62-cyber-binary-scanning/",
+   "source": "the-new-stack",
+   "published": "2026-12-21T20:30:00.000Z",
+   "excerpt": "“Scan what you ship” is OpenAI’s advice to software companies following the release of GPT-6.2 Cyber on Monday. The company’s The post OpenAI’s GPT-6.2 Cyber can now patch software without access to source code appeared first on The New Stack ."
+  },
+  {
+   "id": "3042aeb36eb0",
+   "title": "Deploying durable Kubernetes in the AI era",
+   "url": "https://thenewstack.io/kubernetes-cluster-maintenance-nutanix/",
+   "source": "the-new-stack",
+   "published": "2026-12-21T20:22:23.000Z",
+   "excerpt": "You’ve installed Kubernetes. Now comes everything else. On The New Stack’s podcast, we sat down with Nutanix’s Paul Zerdilas Herrera The post Deploying durable Kubernetes in the AI era appeared first on The New Stack ."
+  },
+  {
+   "id": "308156e1fbd9",
+   "title": "Malicious Qwen4 model on Hugging Face targets coding agents",
+   "url": "https://thenewstack.io/qwen4-hugging-face-malware/",
+   "source": "the-new-stack",
+   "published": "2026-12-21T20:00:00.000Z",
+   "excerpt": "JFrog reseachers found hidden prompt injection attacks in a repackaged Qwen4 model on Hugging Face. What you need to know. The post Malicious Qwen4 model on Hugging Face targets coding agents appeared first on The New Stack ."
+  },
+  {
+   "id": "592333d3b02a",
+   "title": "Anthropic’s new Claude Opus 5.6 beats Fable 5.2, with Sonnet 5.6 close behind",
+   "url": "https://thenewstack.io/anthropic-opus-sonnet-5-6/",
+   "source": "the-new-stack",
+   "published": "2026-12-21T19:30:00.000Z",
+   "excerpt": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on Monday, the latest versions of its mainstream models. The company describes The post Anthropic’s new Claude Opus 5.6 beats Fable 5.2, with Sonnet 5.6 close behind appeared first on The New Stack ."
+  },
+  {
+   "id": "d9a032d3e2d4",
+   "title": "Anthropic’s Claude can now design 3D objects and simulate how they work",
+   "url": "https://thenewstack.io/claude-3d-builds-cad/",
+   "source": "the-new-stack",
+   "published": "2026-12-21T19:30:00.000Z",
+   "excerpt": "Anthropic on Monday introduced Claude 3D Builds, a new type of artifact that lets users work with CAD models directly The post Anthropic’s Claude can now design 3D objects and simulate how they work appeared first on The New Stack ."
+  },
+  {
+   "id": "5d589a2e6ed1",
+   "title": "Why biologists sense an AI reckoning ahead",
+   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+   "source": "mit-tech-review",
+   "published": "2026-12-21T19:26:41.000Z",
+   "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…"
+  },
+  {
+   "id": "662f6d447140",
+   "title": "Portland Road-Tests a Hydrogen Semi as City Weighs Fuel Cells for Its Fleet",
+   "url": "https://fuelcellsworks.com/2026/12/19/fuel-cells/portland-road-tests-a-hydrogen-semi-as-city-weighs-fuel-cells-for-its-fleet",
+   "source": "fuelcellsworks",
+   "published": "2026-12-21T17:32:45.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "d781b9c7f6ae",
+   "title": "Hamburg’s New Port Power Hydrogen Ready Plant Sends First District Heat Into the City Grid",
+   "url": "https://fuelcellsworks.com/2026/12/21/h2/hamburg-s-new-port-power-hydrogen-ready-plant-sends-first-district-heat-into-the-city-grid",
+   "source": "fuelcellsworks",
+   "published": "2026-12-21T17:29:23.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "bcb58117a3eb",
+   "title": "Toyota Explores Expandable Hydrogen Storage Technology in New Patent",
+   "url": "https://fuelcellsworks.com/2026/12/14/h2/toyota-explores-expandable-hydrogen-storage-technology-in-new-patent",
+   "source": "fuelcellsworks",
+   "published": "2026-12-21T17:23:43.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "6eec0013996a",
+   "title": "Solar Foods Secures 50MW Grid Deal for Hydrogen-Based Protein Plant",
+   "url": "https://fuelcellsworks.com/2026/12/21/h2/solar-foods-secures-50mw-grid-deal-for-hydrogen-based-protein-plant",
+   "source": "fuelcellsworks",
+   "published": "2026-12-21T17:07:43.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "bc8835d82abd",
+   "title": "Fuel Cell and Hydrogen News Highlights From China: Dec. 14-Dec. 18, 2026",
+   "url": "https://fuelcellsworks.com/2026/12/19/clean-energy/fuel-cell-and-hydrogen-news-highlights-from-china-dec-14-dec-18-2026",
+   "source": "fuelcellsworks",
+   "published": "2026-12-21T16:45:52.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "d49f96c9e0ec",
+   "title": "Green Hydrogen From New Zealand Powers a Construction Site in Singapore",
+   "url": "https://fuelcellsworks.com/2026/12/21/electrolyzer/green-hydrogen-from-new-zealand-powers-a-construction-site-in-singapore",
+   "source": "fuelcellsworks",
+   "published": "2026-12-21T16:45:03.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "96a8e4983ba1",
+   "title": "US Judge Orders Trump Administration to Restore Funding for California’s $1.2Bn Hydrogen Hub",
+   "url": "https://fuelcellsworks.com/2026/12/21/h2/us-judge-orders-trump-administration-to-restore-funding-for-california-s-1-2bn-hydrogen-hub",
+   "source": "fuelcellsworks",
+   "published": "2026-12-21T16:17:45.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "1d39d2b56468",
+   "title": "Yeoncheon Rail Line to Get Hydrogen Trains in 2028, With a ₩9 Billion Fuelling Station Under Way",
+   "url": "https://fuelcellsworks.com/2026/12/19/fuel-cells/idle-yeoncheon-rail-line-to-get-hydrogen-trains-in-2028-with-a-9-billion-fuelling-station-under-way",
+   "source": "fuelcellsworks",
+   "published": "2026-12-21T15:50:48.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "550c5acc0f1c",
+   "title": "GH2 to Prioritise Fertilisers, Steel and Shipping Fuels Under New 2030 Strategy",
+   "url": "https://fuelcellsworks.com/2026/12/21/h2/gh2-to-prioritise-fertilisers-steel-and-shipping-fuels-under-new-2030-strategy",
+   "source": "fuelcellsworks",
+   "published": "2026-12-21T15:37:31.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "7ff53f4c52cd",
+   "title": "Canada’s Ayrton Energy Secures $3.46M Federal Grant to Scale up Liquid Hydrogen Storage Technology",
+   "url": "https://fuelcellsworks.com/2026/12/17/h2/canada-s-ayrton-energy-secures-3-46m-federal-grant-to-scale-up-liquid-hydrogen-storage-technology",
+   "source": "fuelcellsworks",
+   "published": "2026-12-21T15:27:34.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "7fea52c616f8",
+   "title": "Hong Kong Gives Approval in Principle to 43 Hydrogen Trial Projects as New Regulations Approach",
+   "url": "https://fuelcellsworks.com/2026/12/21/electrolyzer/hong-kong-gives-approval-in-principle-to-43-hydrogen-trial-projects-as-new-regulations-approach",
+   "source": "fuelcellsworks",
+   "published": "2026-12-21T14:52:34.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "24c5e2cc2507",
+   "title": "Pasadena Pushback Stalls $66.9 Million Shift Away From California Hydrogen Funds",
+   "url": "https://fuelcellsworks.com/2026/12/17/h2/california-pulls-proposed-66-9m-hydrogen-funding-shift-after-pasadena-objects",
+   "source": "fuelcellsworks",
+   "published": "2026-12-21T14:47:06.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "2ab5e98af942",
+   "title": "Enapter AG Repays All Financial Liabilities to Patrimonium and Positions Itself for Further Growth",
+   "url": "https://fuelcellsworks.com/2026/12/21/electrolyzer/enapter-ag-repays-all-financial-liabilities-to-patrimonium-and-positions-itself-for-further-growth",
+   "source": "fuelcellsworks",
+   "published": "2026-12-21T13:40:51.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "650b92025d6f",
+   "title": "Nio’s Flagship Electric SUV Nears 50,000 Deliveries in Less than Seven Months",
+   "url": "https://fuelcellsworks.com/2026/12/21/battery/nio-s-flagship-electric-suv-nears-50-000-deliveries-in-less-than-seven-months",
+   "source": "fuelcellsworks",
+   "published": "2026-12-21T16:28:04.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "6f7d510e43ed",
+   "title": "4 Gen Logistics Adds 20 Volvo Electric Trucks to Its Zero-Emission Fleet at the Port of Long Beach",
+   "url": "https://fuelcellsworks.com/2026/12/21/battery/4-gen-logistics-adds-20-volvo-electric-trucks-to-its-zero-emission-fleet-at-the-port-of-long-beach",
+   "source": "fuelcellsworks",
+   "published": "2026-12-21T17:20:05.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "708eed63842a",
+   "title": "The unreasonable effectiveness of affine transformations",
+   "url": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
+   "source": "hacker-news",
+   "published": "2026-12-21T22:14:26.000Z",
+   "excerpt": "Article URL: https://liorpachter.wordpress.com/2026/12/21/affine-transformations/ Comments URL: https://news.ycombinator.com/item?id=50998337 Points: 3 # Comments: 0"
+  },
+  {
+   "id": "dbd822dd1e89",
+   "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+   "source": "hacker-news",
+   "published": "2026-12-21T22:00:36.000Z",
+   "excerpt": "Article URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months Comments URL: https://news.ycombinator.com/item?id=50998128 Points: 24 # Comments: 5"
+  },
+  {
+   "id": "eb5032002bc1",
+   "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+   "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+   "source": "hacker-news",
+   "published": "2026-12-21T21:46:34.000Z",
+   "excerpt": "Article URL: https://pluto.security/blog/ai-ides-zero-click-rce/ Comments URL: https://news.ycombinator.com/item?id=50997945 Points: 16 # Comments: 0"
+  },
+  {
+   "id": "942ae02548ae",
+   "title": "Starship Flight 16",
+   "url": "https://www.spacex.com/launches/starship-flight-16",
+   "source": "hacker-news",
+   "published": "2026-12-21T21:10:34.000Z",
+   "excerpt": "Article URL: https://www.spacex.com/launches/starship-flight-16 Comments URL: https://news.ycombinator.com/item?id=50997451 Points: 134 # Comments: 42"
+  },
+  {
+   "id": "a812711db142",
+   "title": "Tell HN: Google Search syndication hearing is on live now",
+   "url": "https://news.ycombinator.com/item?id=50997356",
+   "source": "hacker-news",
+   "published": "2026-12-21T21:03:46.000Z",
+   "excerpt": "Started at 2pm (ET). Still happening. Dial: 833-990-9400 Meeting ID: 707542903 https://www.dcd.uscourts.gov/public-access-teleconference-information Comments URL: https://news.ycombinator.com/item?id=50997356 Points: 27 # Comments: 5"
+  },
+  {
+   "id": "c5220f5fe303",
+   "title": "Portugal's largest bank shuts website and app after cyberattack",
+   "url": "https://www.cgd.pt/",
+   "source": "hacker-news",
+   "published": "2026-12-21T20:57:27.000Z",
+   "excerpt": "Article URL: https://www.cgd.pt/ Comments URL: https://news.ycombinator.com/item?id=50997270 Points: 94 # Comments: 37"
+  },
+  {
+   "id": "5b4a6bc07f51",
+   "title": "macOS Golden Gate 27.3.1 Released",
+   "url": "https://support.apple.com/en-us/150285",
+   "source": "hacker-news",
+   "published": "2026-12-21T20:56:46.000Z",
+   "excerpt": "Article URL: https://support.apple.com/en-us/150285 Comments URL: https://news.ycombinator.com/item?id=50997263 Points: 37 # Comments: 20"
+  },
+  {
+   "id": "1ffb32e6c778",
+   "title": "Don't cancel your subscriptions, open-source your traces",
+   "url": "https://www.jonat.li/writing/share-your-traces",
+   "source": "hacker-news",
+   "published": "2026-12-21T20:45:25.000Z",
+   "excerpt": "Article URL: https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50997088 Points: 286 # Comments: 87"
+  },
+  {
+   "id": "62b59ab55422",
+   "title": "GNM – Google's new open-source 3D digital human head engine",
+   "url": "https://google.github.io/GNM/",
+   "source": "hacker-news",
+   "published": "2026-12-21T20:41:55.000Z",
+   "excerpt": "Article URL: https://google.github.io/GNM/ Comments URL: https://news.ycombinator.com/item?id=50997015 Points: 22 # Comments: 3"
+  },
+  {
+   "id": "27cc86e273ba",
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "url": "https://commontraces.org/",
+   "source": "hacker-news",
+   "published": "2026-12-21T19:52:37.000Z",
+   "excerpt": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 131 # Comments: 21"
+  },
+  {
+   "id": "945597f48594",
+   "title": "Opus 5.6 and Sonnet 5.6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "hacker-news",
+   "published": "2026-12-21T19:36:02.000Z",
+   "excerpt": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb... Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 746 # Comments: 736"
+  },
+  {
+   "id": "d1ffaede8117",
+   "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+   "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+   "source": "hacker-news",
+   "published": "2026-12-21T19:10:16.000Z",
+   "excerpt": "Article URL: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/ Comments URL: https://news.ycombinator.com/item?id=50995231 Points: 82 # Comments: 42"
+  },
+  {
+   "id": "a1d40eee874f",
+   "title": "Git 2.98.0 Released",
+   "url": "https://lwn.net/Articles/1115628/",
+   "source": "hacker-news",
+   "published": "2026-12-21T18:24:44.000Z",
+   "excerpt": "Article URL: https://lwn.net/Articles/1115628/ Comments URL: https://news.ycombinator.com/item?id=50994523 Points: 53 # Comments: 7"
+  },
+  {
+   "id": "c10c4bc6ac94",
+   "title": "MITTRが選ぶ、2026年に「やらかした」テクノロジー6選",
+   "url": "https://www.technologyreview.jp/s/396517/the-six-worst-technologies-of-2026/",
+   "source": "mit-tech-review-jp",
+   "published": "2026-12-21T21:58:50.000Z",
+   "excerpt": "MITテクノロジーレビュー年末恒例の「最悪なテクノロジーの失敗」2026年版をお届けする。今年は、騒音をまき散らす配送ドローン、移民当局の電気ショック手袋、「脳のないクローン」など、6つをピックアップした。"
+  },
+  {
+   "id": "18229f2e39ee",
+   "title": "科学者はAIの手足になるのか、アンソロピックの1億ドル計画に波紋",
+   "url": "https://www.technologyreview.jp/s/396491/why-biologists-sense-an-ai-reckoning-ahead/",
+   "source": "mit-tech-review-jp",
+   "published": "2026-12-21T21:49:22.000Z",
+   "excerpt": "アンソロピックは、Claudeがゲノムデータから導き出した250件以上の科学的予想を公開し、その検証に最大1億ドルを投じる計画を打ち出した。生物学者の間で議論を呼んでいるのは、予想の良し悪しよりも、AI企業が科学の進め方を左右しかねないという点だ。"
+  },
+  {
+   "id": "3e126bdc1b96",
+   "title": "2026年のLLM系論文私的5選",
+   "url": "https://zenn.dev/mkj/articles/d3a23f94d49e63",
+   "source": "zenn",
+   "published": "2026-12-21T12:30:05.000Z",
+   "excerpt": "松尾研究所シニアデータサイエンティストの太田です。 2026年も気づいたら終盤。本記事では今年読んで記憶に残った論文をご紹介して一年を振り返りたいと思います。 なお、私が普段LLMの事後学習に関連するプロジェクトに携わっていることから、LLM系の論文をメインでお届けしたいと思います。また今回の選択基準は、個人的に印象に残ったものであり、多くは自身の研究開発に影響を与えたものです。そのため、世間で影響度の高かった論文とはずれているかもしれない点にご留意ください。 私は社内でAgentic RAGにおける研究開発に携わっています。Agentic RAGに取り組むモチベーションとしては、社内の..."
+  },
+  {
+   "id": "5b1671062589",
+   "title": "AIにハーネスが必要なら、人間にも必要だ──2年目エンジニアのデスク環境紹介",
+   "url": "https://qiita.com/Daddy_Daddy/items/1a04a37536fbec66e72b?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-21T10:22:17.000Z",
+   "excerpt": "はじめに いえらぶGROUPで不動産会社向けのシステム開発をしている2年目エンジニアです。 最近、職場で「デスク周りを参考にしてます」といった嬉しいお言葉をいただくことが多いので、今回は私が普段使っているデスク周りのアイテムを紹介しようと思います。 内定者時代はPC1台..."
+  },
+  {
+   "id": "f79ed1b381c9",
+   "title": "【OCI】東京⇔大阪の遅延は約8.7ms！RPCでつないで公式ダッシュボードと比べてみた",
+   "url": "https://qiita.com/KyoyaNishida/items/0e5c5ce7046fd46463aa?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-21T13:21:30.000Z",
+   "excerpt": "はじめに 業務で東京と大阪の2リージョン構成を考えたとき、「この2つ、遅延はどれくらいなんだろう」と気になったことがありました。 でも、Oracle Cloud Infrastructure（OCI）の公式ドキュメントには、東京⇔大阪の具体的な値が載っていません。 ちょう..."
+  },
+  {
+   "id": "5aeb95e3de5c",
+   "title": "Copilot や Power Platform の「伴走支援」には、どのようなスキルが求められるのか考えてみる",
+   "url": "https://qiita.com/Takashi_Masumori/items/a0bb59fb6a0b82d17573?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-21T03:23:21.000Z",
+   "excerpt": "はじめに 最近、Copilot や Power Platform の活用を推進する企業が増える中で、「伴走支援」という言葉を聞く機会も増えたように感じています。 私自身も、現在は Power Platform や Copilot、Copilot Studio などを中心に..."
+  },
+  {
+   "id": "fc44a06bc605",
+   "title": "読んだら♡を送りませんか、というご提案",
+   "url": "https://qiita.com/Blacpans/items/3abd99d4c08bfda86917?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-21T06:41:01.000Z",
+   "excerpt": "この記事は 人が書きましたカレンダー Advent Calendar 2026 の記事です。 はじめに AIが隆盛している昨今、すっかり自分で調べることも少なくなり、最近はちょっとしたことならAIに聞いてハイ終わり、という人が世間では増えてきていると聞きます。 実際、こち..."
+  },
+  {
+   "id": "dc890a1cd04a",
+   "title": "パワポも動画も作らない。検証メモからClaudeのArtifactsで勉強会の資料を作ってみた",
+   "url": "https://qiita.com/you_184/items/ab175b14063c01e94678?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-20T09:02:20.000Z",
+   "excerpt": "はじめに この記事は、シスコシステムズ合同会社の社員有志による Cisco Systems Japan Advent Calendar 2026 の記事です。 きっかけは仕事です。業務で SP（サービスプロバイダー）技術の勉強会を開催する必要があり、MPLS や Segm..."
+  },
+  {
+   "id": "efe24f0db7bd",
+   "title": "AI とデータがあれば、BI は不要なのか",
+   "url": "https://qiita.com/PowerBIxyz/items/41a1ead4419b5c306a74?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-20T22:07:44.000Z",
+   "excerpt": "AI で「できるようになること」を、もう一度考える 「AI を使えば、これまでできなかったことができるようになる」 間違いではない。文章を書く、コードを書く、資料をまとめる、データを集計する。専門知識がなくても、短い時間でそれなりの成果物が手に入る。 ただ、この「できるよ..."
+  },
+  {
+   "id": "e48206b469c9",
+   "title": "「Claude 禁止」のライセンスを置くと、Claude は作業を断るのか",
+   "url": "https://qiita.com/suwa_nobu/items/34fea8299d71eb766b33?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-21T03:48:11.000Z",
+   "excerpt": "12月18日に、Anthropic が「Expanding our safeguards on AI research」を出しました。次の Opus のモデルから、LLM の事前学習にかかわる作業を止めて、前のモデルに切り替えるという発表です。その翌日、GitHub に「M..."
+  },
+  {
+   "id": "669224f8b87a",
+   "title": "queue workerの停止に1日半気づけなかったので、heartbeat監視を入れた",
+   "url": "https://qiita.com/chaochire/items/4b4f22951f82c4a0d37e?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-19T22:08:12.000Z",
+   "excerpt": "こんにちは ソーイ株式会社の村上です。 Laravelのqueue workerは、止まってもエラーが出続けるわけではありません。Jobは「失敗」せず「処理されないまま残る」だけなので、エラー監視だけでは気づけません。 実際に、DBのメンテナンスをきっかけにworkerが止..."
   }
  ]
 }
