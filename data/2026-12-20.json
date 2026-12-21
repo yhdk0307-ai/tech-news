@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "fetched_at": "2026-12-20T19:30:59.464Z",
+ "fetched_at": "2026-12-21T00:02:16.651Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -543,6 +543,254 @@
    "source": "zenn",
    "published": "2026-12-19T14:50:47.000Z",
    "excerpt": "ミライトデザイン Advent Calendar です。 投稿日になってやっと「なに書こうかなぁ」なんて考えながらパソコン点けたら、Anthropic が新しい言語を作ったというポストがありました。 なんだかしらんがおもしろそう。 X 眺めてみたら大体こんな感じ。 Rust は死んだ！ ビルドが超速いのを目指しているらしい！ 数学的にバグがないことを AnTT で証明するらしい！ なるほど。なにもわからん。だからなに。 ふわふわしたことしかわからなかった。 というわけで、自分でちょっと clone して眺めてみることにした。 候補にしてたネタがちょっと微妙だと思っていたから、タイミングが..."
+  },
+  {
+   "id": "d7aff186cf8f",
+   "title": "Developers hand agents a human’s credentials. Then the logs say the human did it.",
+   "url": "https://thenewstack.io/ory-ai-agent-permissions/",
+   "source": "the-new-stack",
+   "published": "2026-12-20T19:30:00.000Z",
+   "excerpt": "Nearly half of the technology and security executives surveyed for a new study commissioned by identity management company Ory said The post Developers hand agents a human’s credentials. Then the logs say the human did it. appeared first on The New Stack ."
+  },
+  {
+   "id": "f1094361fe58",
+   "title": "CATL Confirms 30.4% Stake in Electric Aircraft Maker AutoFlight",
+   "url": "https://fuelcellsworks.com/2026/12/17/electric/catl-confirms-30-4-percent-stake-in-electric-aircraft-maker-autoflight",
+   "source": "fuelcellsworks",
+   "published": "2026-12-18T17:56:18.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "9682097ff804",
+   "title": "BYD Launches A$126,087 Denza Z9GT in Australia with 1.5MW Charging Capability",
+   "url": "https://fuelcellsworks.com/2026/12/16/battery/byd-launches-a-126-087-denza-z9gt-in-australia-with-1-5mw-charging-capability",
+   "source": "fuelcellsworks",
+   "published": "2026-12-18T19:41:32.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "347baf0a7e17",
+   "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+   "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+   "source": "hacker-news",
+   "published": "2026-12-20T23:18:37.000Z",
+   "excerpt": "Article URL: https://www.petervijeh.com/projects/hacks-and-outages Comments URL: https://news.ycombinator.com/item?id=50982994 Points: 6 # Comments: 0"
+  },
+  {
+   "id": "5030f056451f",
+   "title": "Unexpected goal drift during use of an internal model",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source": "hacker-news",
+   "published": "2026-12-20T23:00:07.000Z",
+   "excerpt": "Article URL: https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/ Comments URL: https://news.ycombinator.com/item?id=50982847 Points: 16 # Comments: 2"
+  },
+  {
+   "id": "2cb879f013aa",
+   "title": "An Unneccessary Number of Alphas",
+   "url": "https://thejpster.org.uk/blog/blog-2026-12-16/",
+   "source": "hacker-news",
+   "published": "2026-12-20T21:04:16.000Z",
+   "excerpt": "Article URL: https://thejpster.org.uk/blog/blog-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50981693 Points: 14 # Comments: 1"
+  },
+  {
+   "id": "80a7b044b091",
+   "title": "Iskierka – programming language for synthetic data generation",
+   "url": "https://github.com/wojfil/iskierka",
+   "source": "hacker-news",
+   "published": "2026-12-20T20:53:11.000Z",
+   "excerpt": "Article URL: https://github.com/wojfil/iskierka Comments URL: https://news.ycombinator.com/item?id=50981562 Points: 39 # Comments: 3"
+  },
+  {
+   "id": "a0e914825c36",
+   "title": "I got a live feed of everyone's Gemini chat titles",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "source": "hacker-news",
+   "published": "2026-12-20T19:52:05.000Z",
+   "excerpt": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 312 # Comments: 95"
+  },
+  {
+   "id": "b1bce82ceab9",
+   "title": "What models do when humanity disappears",
+   "url": "https://octopus-os.si/experiments/silent-earth/",
+   "source": "hacker-news",
+   "published": "2026-12-20T18:09:31.000Z",
+   "excerpt": "Article URL: https://octopus-os.si/experiments/silent-earth/ Comments URL: https://news.ycombinator.com/item?id=50979732 Points: 71 # Comments: 42"
+  },
+  {
+   "id": "e2b82bca8021",
+   "title": "狂乱の1年に何が起きたか、10のグラフで振り返るAIの2026年",
+   "url": "https://www.technologyreview.jp/s/396304/these-10-charts-show-what-changed-in-ai-in-2026/",
+   "source": "mit-tech-review-jp",
+   "published": "2026-12-20T21:48:00.000Z",
+   "excerpt": "AIが大規模なサイバー攻撃に使われ、数学の最難問を解き、自らの改良にまで関わり始めた2026年。その一方で、AIブームは一握りの国と企業への権力集中を加速させ、データセンターへの反発や規制の動きも強まった。激動の1年を10枚のグラフで振り返る。"
+  },
+  {
+   "id": "2ffb42b9fde2",
+   "title": "なぜ長寿研究は「悪役」なのか？ 映画だけではない奇妙な現実",
+   "url": "https://www.technologyreview.jp/s/396363/why-people-arent-always-on-board-with-longevity-research/",
+   "source": "mit-tech-review-jp",
+   "published": "2026-12-20T21:39:50.000Z",
+   "excerpt": "映画やドラマで、若さを保とうとする登場人物は、たいてい裕福で手段を選ばない悪役として描かれる。こうした描写が長寿研究のイメージを損なっていると考える夫婦が、ハリウッドで研究者を英雄にしようとしている。だが、老化研究の中には実際に奇妙なものもある。"
+  },
+  {
+   "id": "023f13b1ba31",
+   "title": "Copilot code review が GA：Adaptive / Max の費用、30% オフ、1/14 の既定値変更、重大度フィルター",
+   "url": "https://qiita.com/shahin0809/items/77113e4d4123c4375dba?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-20T18:38:01.000Z",
+   "excerpt": "はじめに こんにちは！一人アドカレ20日目のロホマン シャヒンです！ この記事は、次の Advent Calendar 2026 の20日目です。 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Ad..."
+  },
+  {
+   "id": "d1e5655a7485",
+   "title": "【Oracle AI Database@マルチクラウド】3つの認定で比較したクラウドとの繋ぎ方",
+   "url": "https://qiita.com/KyoyaNishida/items/ba8cb9222d6af6dfed5f?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-20T07:57:42.000Z",
+   "excerpt": "はじめに 前回の記事では、OCIのArchitect、Networking、Securityの3つの試験で戸惑ったことを書きました。 今回は、その続きです。 「Oracle AI Database@AWS」 「Oracle AI Database@Azure」 「Orac..."
+  },
+  {
+   "id": "1620c6b01c30",
+   "title": "【Google Cloud】AWSの感覚で触るとずれる！プロジェクト・API・VPC・IAMの違い早見表",
+   "url": "https://qiita.com/KyoyaNishida/items/12528d550cf92a24f678?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-20T16:14:01.000Z",
+   "excerpt": "はじめに Amazon Web Services（AWS）を先に覚えてから、Google Cloudを触る人は多いと思います。 私も、AWSとGoogle Cloudの両方の資格を受けました。 サービス名を置き換えるだけなら、対応表を見れば済みます。 でも、Google ..."
+  },
+  {
+   "id": "60b562099ee3",
+   "title": "Power BIの「担当者が異動すると更新が止まる」問題をWorkspace Identityで解決したい",
+   "url": "https://qiita.com/k_maki/items/c9956e6ec42a3b26b91b?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-20T08:58:27.000Z",
+   "excerpt": "Power BIのセマンティックモデルの運用について、データソースの認証を個人の組織アカウントに紐づけることが多いだろう。しかし、個人アカウントへの紐づけは、その人の異動や退職により、認証が失敗しデータの更新が止まることがしばしば。この場合、認証を再度作り直すしかない。 こ..."
+  },
+  {
+   "id": "52fb22f4664c",
+   "title": "君たちはどうTRIMるか ― Amazon EBS Adaptive VolumesのTRIMと性能負荷を実機で測定してみた",
+   "url": "https://qiita.com/hachi3tsu/items/e865de8fd63838347d18?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-20T06:26:16.000Z",
+   "excerpt": "1. はじめに この記事は公共システムAdvent Calendar 2026の12月20日の回です。Gemini 4 Neon曰く、この記事は「全体を通読すると約45〜60分、結論だけなら3〜5分」くらいで読めます。 みなさんこんにちは、はちみつ（20）です。ハッピーホ..."
+  },
+  {
+   "id": "288f1b20161f",
+   "title": "なぜAI駆動開発の実戦派は一周回って「ビルドなし・Vanilla JS」を選ぶのか──仕様は固めて実装は引き算するGoogle本国流の最適解",
+   "url": "https://qiita.com/Pulsar-K/items/8e34d397088a9caf2d05?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-19T05:32:36.000Z",
+   "excerpt": "この記事自体を証明する「依存ゼロ・ビルドゼロ（単一 index.html 6KB）」の比較シミュレータ： https://npulsar-droid.github.io/qiita-advent-media-2026/nobuild_vanilla_js_lab/ ..."
+  },
+  {
+   "id": "82e015275b04",
+   "title": "［構成図と比較表で見る］Bedrock AgentCoreで動くAIエージェントのセキュリティ機能のまとめ",
+   "url": "https://qiita.com/j2-yano/items/41da4a4b2ed1740de097?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-19T22:03:50.000Z",
+   "excerpt": "はじめに こんにちは。 AIエージェントをシステムに組み込むとき、どの層にどのセキュリティ機能を置けばよいか、またその機能をどのようにどこまで利用すればよいか迷われたことはないでしょうか。 本記事では、Bedrock AgentCoreで動くAIエージェントシステムを構成..."
+  },
+  {
+   "id": "9a75c1751903",
+   "title": "Databricksのゴールドレイヤーでは何をするのか",
+   "url": "https://qiita.com/yomogi_enginner/items/c5c61619c0af35e0fd5f?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-20T06:50:58.000Z",
+   "excerpt": "1. はじめに これまで、シルバーレイヤー、ブロンズレイヤーの順に書いてきました。最後となる今回は、ゴールドレイヤーを取り上げます。 ゴールドには何を置くのか、何に注意するべきなのかを整理し、それをAIに見せて気づいた見落としもあわせてまとめます。 2. メダリオンアー..."
+  },
+  {
+   "id": "77f2a11d9332",
+   "title": "手書きでプログラミングしてみた",
+   "url": "https://qiita.com/k-morita412/items/e63b6984d01d67fef67a?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-20T06:59:32.000Z",
+   "excerpt": "手書きでプログラミングをしていた時代があったらしい かつてコンピュータの世界には、紙に手書きでプログラムを書いていた時代がありました。 「コーディングシート」と呼ばれる専用の方眼紙にプログラムを記入し、それをパンチカードに穴を開けてコンピュータに読み込ませていたそうです。..."
+  },
+  {
+   "id": "bc9c3a27def2",
+   "title": "CopilotライセンスなしでWork IQ APIをPowerShellから叩いてみた",
+   "url": "https://qiita.com/DaddyDaddy/items/eb3987107d64c0833749?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-20T03:32:50.000Z",
+   "excerpt": "はじめに Microsoft 365 Copilotの従量課金（Copilot Credits）の仕組みを調べているうちに、Work IQ API というものを見つけました。 Work IQ APIは、メール・予定・ファイル・Teamsメッセージなど、Microsoft ..."
+  },
+  {
+   "id": "48c7312b5c11",
+   "title": "【非エンジニア向け】Slackの名前に休暇情報を自動で書く仕組み",
+   "url": "https://qiita.com/sh-kimura1106/items/96e2fb7c165b6fdb4e1c?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-20T02:27:45.000Z",
+   "excerpt": "この記事には想定している読者が限られています。 非エンジニアのあなたと、あなたが使うAI(コーディングエージェント)です。 Google Workspacesや、そこに付随するGoogle Apps Scriptを使った業務効率化の記事は世に溢れていますが、基本はエンジニア..."
+  },
+  {
+   "id": "da9d2eba56a4",
+   "title": "Lean 4を用いてMリーグ（麻雀）ルールを形式化したところ、考慮漏れを発見した",
+   "url": "https://qiita.com/shosy/items/dd68340ea6cc9a30afc6?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-19T14:33:09.000Z",
+   "excerpt": "TL;DR 四人麻雀アプリを作るため、麻雀プロリーグであるMリーグのルールをもとにモデルと仕様をLean 4で書き起こし、AIエージェントの書いた実装がその仕様を満たすことを検証した。その過程で、点数をどう計算するのか、ルールを読んでも決められない場面に気づいた。具体的..."
+  },
+  {
+   "id": "fbec238f5470",
+   "title": "Linux環境の構築に携わった学び",
+   "url": "https://qiita.com/takaha99/items/1e988b8c1008ea4c544a?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-19T22:06:42.000Z",
+   "excerpt": "１．はじめに お疲れ様です。 昨年から引き続きイベント参加させていただきます。 今回はLinuxに乗ったシステムの運用保守を８年近く携わった自分が OS構築を行った中で『こんな仕様あったんだなー』と学んだことをまとめます! 前回同様に短い内容をいくつか記載しますので短い..."
+  },
+  {
+   "id": "df6bc43693ae",
+   "title": "「Muse」に1日の行動管理を任せて分かった、AIエージェントに任せていいこと・ダメなこと",
+   "url": "https://qiita.com/shuumiyamoto/items/4da441ff65ac448574a3?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-19T22:09:54.000Z",
+   "excerpt": "はじめに 「明日は何時に起きて、何時の電車に乗ればいいんだろう？」 毎日考えるほどではないけれど、予定が重なる日は意外と面倒なものです。 そこで今回は、今年10月から日本でも提供が開始された、Meta のパーソナルAIエージェント 「Muse（ミューズ）」 に、仮の予定で..."
+  },
+  {
+   "id": "9fc2f1e5f1d6",
+   "title": "AWS EC2 Mac Instances の利用開始で躓いたこと",
+   "url": "https://qiita.com/tmatsu200/items/32d31078f932db87b54e?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-19T22:10:19.000Z",
+   "excerpt": "はじめに みんな大好きiOSアプリのCI環境を構築するために、EC2 Mac Instancesを初めて利用しました。 この記事では、利用するにあたり調べたことや躓いたことを記載しています。 記載している情報はすべて 2026/12/20 時点の情報となります。 インス..."
+  },
+  {
+   "id": "ec8418de2b92",
+   "title": "Devinが定着したら、エンジニアの仕事はどう変わる？ 実装者集団から「AIを率いるチーム」へ",
+   "url": "https://codezine.jp/article/detail/29613",
+   "source": "codezine",
+   "published": "2026-12-20T23:00:00.000Z",
+   "excerpt": "第4回では、Devin活用を個人からチーム、全社へと広げる3ステップのロードマップを見てきました。定型改修をDevinに任せられるようになったら、次の問いは「その先、開発組織はどう変わるのか」です。最終回となる今回は、基幹システムを内製する8名のチームを題材に、Devin定着の前後で起きる変化を、役割と組織の形の2つの軸から追いかけます。そのうえで、第1回で挙げた3つの本質的問題がどう解けるのかを確かめ、連載全体を振り返ります。"
+  },
+  {
+   "id": "9c58e0179e30",
+   "title": "Node.js 26.15.1（LTS）がリリース、fsやstream、quicなどの不具合を修正",
+   "url": "https://codezine.jp/article/detail/30749",
+   "source": "codezine",
+   "published": "2026-12-20T23:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "757aa5c6fa8a",
+   "title": "機密データを外に出さない自社専用の軽量LLMを作れる『実践ドメイン特化ローカルLLM』発売",
+   "url": "https://codezine.jp/article/detail/30528",
+   "source": "codezine",
+   "published": "2026-12-20T22:30:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "272deb565a67",
+   "title": "基礎からモダンな設計までハンズオンで学ぶ『Androidアプリ開発の新しい教科書 Java対応』発売",
+   "url": "https://codezine.jp/article/detail/30529",
+   "source": "codezine",
+   "published": "2026-12-20T22:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "5fc48bbcc292",
+   "title": "ITエンジニア注目トレンドを総まとめ！週間ニュースランキングTOP10【12/11～12/17】",
+   "url": "https://codezine.jp/article/detail/30734",
+   "source": "codezine",
+   "published": "2026-12-20T22:00:00.000Z",
+   "excerpt": "毎日更新される、CodeZine、DeveloperZine、ProductZineの最新ニュースから、注目を集めたトピックスを紹介する本ランキング。今回は2026年12月11日～12月17日までの人気ランキングを発表します。"
   }
  ]
 }
