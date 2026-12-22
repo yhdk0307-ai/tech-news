@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "fetched_at": "2026-12-22T10:29:02.444Z",
+ "fetched_at": "2026-12-22T17:16:31.821Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -14911,6 +14911,366 @@
    "source": "codezine",
    "published": "2026-12-22T03:00:00.000Z",
    "excerpt": ""
+  },
+  {
+   "id": "d5410c5d20ed",
+   "title": "LNG Tanker Set Ablaze as Fresh Attacks Rock Middle East Shipping",
+   "url": "https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping/",
+   "source": "gcaptain",
+   "published": "2026-12-22T16:34:23.000Z",
+   "excerpt": "A fresh wave of attacks on commercial shipping across the Middle East has seen seven vessels reported struck since Sunday, including an LNG tanker off the United Arab Emirates and..."
+  },
+  {
+   "id": "c72cd44811b5",
+   "title": "Norway Boosts Shipbuilding Subsidies as Hydrogen and Ammonia Projects Face Rising Costs",
+   "url": "https://gcaptain.com/norway-boosts-shipbuilding-subsidies-as-hydrogen-and-ammonia-projects-face-rising-costs/",
+   "source": "gcaptain",
+   "published": "2026-12-22T16:13:05.000Z",
+   "excerpt": "Norway is increasing financial support for hydrogen- and ammonia-powered ships as higher-than-anticipated costs threaten to slow the commercial adoption of zero-emission maritime technologies. Norwegian government funding agency Enova announced a..."
+  },
+  {
+   "id": "d693eee03948",
+   "title": "Coast Guard Adds $60 Million to Kodiak Pier Upgrade for Arctic Security Cutters",
+   "url": "https://gcaptain.com/coast-guard-adds-60-million-to-kodiak-pier-upgrade-for-arctic-security-cutters/",
+   "source": "gcaptain",
+   "published": "2026-12-22T11:26:02.000Z",
+   "excerpt": "The U.S. Coast Guard is upgrading Kodiak's waterfront infrastructure to accommodate its next generation of Arctic cutters, with a new $60 million contract modification adding berthing capacity for two major vessels, including Arctic Security Cutters."
+  },
+  {
+   "id": "46496684aaa5",
+   "title": "Iran Turns to Caspian Trade Route as US Tries to Expand Blockade",
+   "url": "https://gcaptain.com/iran-turns-to-caspian-trade-route-as-us-tries-to-expand-blockade/",
+   "source": "gcaptain",
+   "published": "2026-12-22T11:10:32.000Z",
+   "excerpt": "Iran has ramped up purchases of food and animal feed from Russia through its northern ports on the Caspian Sea as it tries to offset the impact of the US military blockade of its major trade hubs on the Persian Gulf."
+  },
+  {
+   "id": "0310735c17d6",
+   "title": "Greenland Wants Prosperity Payoff from US and Danish Military Buildup",
+   "url": "https://gcaptain.com/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
+   "source": "gcaptain",
+   "published": "2026-12-22T11:05:26.000Z",
+   "excerpt": "Greenland wants to turn a growing Danish and US military presence into a new pillar for its economy, which relies on fishing and grants from Denmark, as local firms find ways to scale up to cope with rising demand."
+  },
+  {
+   "id": "b9d19113afed",
+   "title": "Claude Code broke out last Christmas. Here are 7 other coding agents to try going into 2027",
+   "url": "https://thenewstack.io/claude-code-antigravity-codex-open-source/",
+   "source": "the-new-stack",
+   "published": "2026-12-22T17:13:30.000Z",
+   "excerpt": "Codex, Antigravity and Grok Build are the big names, and four more are open source. In one new study, the same model cost less than half as much in Pi as it did in Claude Code. The post Claude Code broke out last Christmas. Here are 7 other coding agents to try going into 2027 appeared first on The New Stack ."
+  },
+  {
+   "id": "cb6c1257ad2d",
+   "title": "What I expect from enterprise AI in 2027",
+   "url": "https://thenewstack.io/enterprise-ai-shifts-2027/",
+   "source": "the-new-stack",
+   "published": "2026-12-22T16:30:00.000Z",
+   "excerpt": "I can’t tell you which AI model your company will use by the end of 2027. I doubt anyone can. The post What I expect from enterprise AI in 2027 appeared first on The New Stack ."
+  },
+  {
+   "id": "e96d47951ea6",
+   "title": "The kill switch that AI forgot: refactoring an agent that kept retrying after it should have stopped",
+   "url": "https://thenewstack.io/ai-agent-kill-switch/",
+   "source": "the-new-stack",
+   "published": "2026-12-22T15:30:00.000Z",
+   "excerpt": "AI-assisted development often produces retry logic that looks resilient on the surface while quietly bypassing the limits meant to control The post The kill switch that AI forgot: refactoring an agent that kept retrying after it should have stopped appeared first on The New Stack ."
+  },
+  {
+   "id": "440cfdae1126",
+   "title": "Your AI agents don’t know about the hidden data debt of an acquisition",
+   "url": "https://thenewstack.io/acquisition-data-debt-ai/",
+   "source": "the-new-stack",
+   "published": "2026-12-22T14:30:00.000Z",
+   "excerpt": "Buy a company, and you buy its data. All of it. The customers it serves, the prospects it never contacted, The post Your AI agents don’t know about the hidden data debt of an acquisition appeared first on The New Stack ."
+  },
+  {
+   "id": "7897f9fcce77",
+   "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+   "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+   "source": "mit-tech-review",
+   "published": "2026-12-22T13:10:00.000Z",
+   "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is…"
+  },
+  {
+   "id": "5a72797fb2de",
+   "title": "The missing layer between quantum computers and real business value",
+   "url": "https://www.engineering.com/the-missing-layer-between-quantum-computers-and-real-business-value/",
+   "source": "engineering-com",
+   "published": "2026-12-22T14:00:00.000Z",
+   "excerpt": "Quantum computing is moving out of the lab and is progressing towards enterprise value but it needs quantum software engineering to succeed. The post The missing layer between quantum computers and real business value appeared first on Engineering.com® ."
+  },
+  {
+   "id": "d43cf2c48b73",
+   "title": "GE Vernova secures order for SF6-free circuit breakers in Poland",
+   "url": "https://www.engineering.com/ge-vernova-secures-order-for-sf6-free-circuit-breakers-in-poland/",
+   "source": "engineering-com",
+   "published": "2026-12-22T10:45:44.000Z",
+   "excerpt": "The two-year agreement supports grid modernization across TAURON Dystrybucja’s network, serving approximately six million customers. The post GE Vernova secures order for SF6-free circuit breakers in Poland appeared first on Engineering.com® ."
+  },
+  {
+   "id": "44ed5843809e",
+   "title": "Octave adds AI-powered Asset Twin Generator to Attune APM",
+   "url": "https://www.engineering.com/octave-adds-ai-powered-asset-twin-generator-to-attune-apm/",
+   "source": "engineering-com",
+   "published": "2026-12-22T10:34:27.000Z",
+   "excerpt": "Engineers can create asset twins in minutes, accelerating maintenance planning and scaling reliability strategies across industrial operations. The post Octave adds AI-powered Asset Twin Generator to Attune APM appeared first on Engineering.com® ."
+  },
+  {
+   "id": "b59bd5503832",
+   "title": "AI’s Next New Thing Could Be an Old Idea",
+   "url": "https://spectrum.ieee.org/recurrent-neural-network",
+   "source": "ieee-spectrum",
+   "published": "2026-12-22T14:00:01.000Z",
+   "excerpt": "In 2017, a paper transformed the AI industry by introducing the transformer. This software building block is now central to large language models and therefore chatbots (it’s the T in ChatGPT). At the time, the standard for processing data sequences such as text was a method called recurrence.…"
+  },
+  {
+   "id": "dd4df092d9fe",
+   "title": "SWISSto12 Clears Critical Design Review for Astrum Space’s NEASTAR-1 Satellite",
+   "url": "https://3dprintingindustry.com/news/swissto12-clears-critical-design-review-for-astrum-spaces-neastar-1-satellite-290571/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-22T11:06:25.000Z",
+   "excerpt": "SWISSto12 has completed the system Critical Design Review (CDR) for NEASTAR-1, the high-power geostationary transmission satellite it is building for Astrum Space. The milestone closes the design phase and moves the program into manufacturing, assembly, integration and testing.…"
+  },
+  {
+   "id": "8f25873283ac",
+   "title": "UT Austin chemist Zak Page wins 2027 Norman Hackerman Award for multi-wavelength 3D printing chemistry",
+   "url": "https://3dprintingindustry.com/news/ut-austin-chemist-zak-page-wins-2027-norman-hackerman-award-for-multi-wavelength-3d-printing-chemistry-290524/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-22T10:39:33.000Z",
+   "excerpt": "The Welch Foundation has named Zachariah Page, associate professor of chemistry at The University of Texas at Austin, as the winner of the 2027 Norman Hackerman Award in Chemical Research. The prize includes $100,000 and a commemorative bronze sculpture. The foundation is honoring Page for his work on the design and photochemical synthesis of polymers. […]"
+  },
+  {
+   "id": "19a54bb88416",
+   "title": "Senator Cotton urges DOE to ban Chinese-made 3D printers as Pentagon AM restrictions take effect",
+   "url": "https://3dprintingindustry.com/news/senator-cotton-urges-doe-to-ban-chinese-made-3d-printers-as-pentagon-am-restrictions-take-effect-290520/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-22T10:25:58.000Z",
+   "excerpt": "U.S. Senator Tom Cotton (R-Arkansas) has asked Energy Secretary Chris Wright to ban Chinese-made 3D printers from Department of Energy (DOE) facilities, including the national laboratories that maintain the U.S. nuclear weapons stockpile. Cotton sent the letter on December 18, 2026, the same day Section 849 of the Fiscal Year 2026 National Defense Authorization Act […]"
+  },
+  {
+   "id": "29de23c7ff5e",
+   "title": "The Road to $11 Billion: How Quantum Systems Became a Defense Technology Powerhouse",
+   "url": "https://dronelife.com/2026/12/22/quantum-systems-11-billion-valuation/",
+   "source": "dronelife",
+   "published": "2026-12-22T16:23:46.000Z",
+   "excerpt": "Five years of DRONELIFE coverage trace the German drone manufacturer’s evolution from a specialist in aerial data collection to a developer of autonomous systems across air, land and sea. German drone manufacturer Quantum Systems announced on December 22 that new investment has brought its valuation to $11 billion.…"
+  },
+  {
+   "id": "7f1f74f13d69",
+   "title": "How Solar Technology Is Extending Drone Flight Endurance: Ascent Solar Technologies on the Drone Radio Show",
+   "url": "https://dronelife.com/2026/12/22/solar-powered-drones-flight-endurance/",
+   "source": "dronelife",
+   "published": "2026-12-22T15:55:28.000Z",
+   "excerpt": "In this episode of the Drone Radio Show, Paul Warley and host Randy Goers discuss Ascent Solar’s innovative solar technology, how it differs from conventional solar panels, the opportunities and limitations of integrating solar power into unmanned aircraft, and how lightweight energy solutions could help shape the future of autonomous systems.…"
+  },
+  {
+   "id": "e88e4234ab70",
+   "title": "Takis Take Flight: What People Ordered by Drone in 2026",
+   "url": "https://dronelife.com/2026/12/22/wing-drone-delivery-2026-most-popular-items/",
+   "source": "dronelife",
+   "published": "2026-12-22T15:38:58.000Z",
+   "excerpt": "Wing’s year-end data reveals America’s appetite for airborne snacks, Sunday deliveries and a little help with everyday emergencies.…"
+  },
+  {
+   "id": "2797a4e2b72b",
+   "title": "Britain’s 1,000-Day Defense Challenge: Can Drones Close the Readiness Gap? DRONELIFE Exclusive Op-Ed",
+   "url": "https://dronelife.com/2026/12/22/uk-defense-readiness-drone-deployment/",
+   "source": "dronelife",
+   "published": "2026-12-22T15:24:03.000Z",
+   "excerpt": "In this guest post for DRONELIFE, Macy Murrain, Public Affairs and Communications Adviser at Autonomous UK, examines the implications of a new parliamentary report on Britain’s military readiness.…"
+  },
+  {
+   "id": "a4c0c7b968e8",
+   "title": "Germany awards 2.23 GW in oversubscribed solar auction",
+   "url": "https://www.pv-magazine.com/2026/12/22/germany-awards-2-23-gw-in-oversubscribed-solar-auction/",
+   "source": "pv-magazine",
+   "published": "2026-12-22T16:15:00.000Z",
+   "excerpt": "Germany's Federal Network Agency (Bundesnetzagentur) awarded 247 ground-mounted solar projects in its final 2026 tender, with a volume-weighted average award price of €0.0448 ($0.048)/kWh, down from €0.0479/kWh in the previous round. The post Germany awards 2.23 GW in oversubscribed solar auction appeared first on pv magazine Global ."
+  },
+  {
+   "id": "cda8430b0b69",
+   "title": "Global database tracks nearly 5,000 battery storage projects",
+   "url": "https://www.pv-magazine.com/2026/12/22/global-database-tracks-nearly-5000-battery-storage-projects/",
+   "source": "pv-magazine",
+   "published": "2026-12-22T15:30:00.000Z",
+   "excerpt": "Blackridge Research’s Battery Storage Projects platform tracks 4,927 grid-scale battery storage projects across 60 countries, covering technical specifications, investment, developers and project development status. The post Global database tracks nearly 5,000 battery storage projects appeared first on pv magazine Global ."
+  },
+  {
+   "id": "5bd74b5d5c2d",
+   "title": "Scottish government approves solar co-location in Fife, three standalone BESS",
+   "url": "https://www.pv-magazine.com/2026/12/22/scottish-government-approves-solar-co-location-in-fife-three-standalone-bess/",
+   "source": "pv-magazine",
+   "published": "2026-12-22T13:09:49.000Z",
+   "excerpt": "Energy Consents Unit grants planning approval to Octopus-backed West Springfield Solar co-location project in Fife. Three utility-scale battery energy storage system (BESS) projects with around 1.6 GW combined power output also secure consent in December. The post Scottish government approves solar co-location in Fife, three standalone BESS appeared first on pv magazine Global ."
+  },
+  {
+   "id": "203d64c6b597",
+   "title": "Who pays to protect a battery project’s revenue start date?",
+   "url": "https://www.pv-magazine.com/2026/12/22/who-pays-to-protect-a-battery-projects-revenue-start-date/",
+   "source": "pv-magazine",
+   "published": "2026-12-22T12:16:00.000Z",
+   "excerpt": "A battery project can have a transformer quote and still miss its delivery window. InfraDBM CEO Catherine Federici argues that the cost of protecting that date belongs in the investment case. The post Who pays to protect a battery project’s revenue start date? appeared first on pv magazine Global ."
+  },
+  {
+   "id": "77107198b728",
+   "title": "Laos weighs 3.28 GW solar project with 6.56 GWh of storage",
+   "url": "https://www.pv-magazine.com/2026/12/22/laos-weighs-3-28-gw-solar-project-with-6-56-gwh-of-storage/",
+   "source": "pv-magazine",
+   "published": "2026-12-22T11:30:00.000Z",
+   "excerpt": "A Vietnamese hydropower developer has signed a feasibility study agreement for a $3 billion project in southern Laos that could supply power to Vietnam. The post Laos weighs 3.28 GW solar project with 6.56 GWh of storage appeared first on pv magazine Global ."
+  },
+  {
+   "id": "1ce02c3576e4",
+   "title": "Spanish solar capture price reaches €121.11/MWh in November",
+   "url": "https://www.pv-magazine.com/2026/12/22/spanish-solar-capture-price-reaches-e121-11-mwh-in-november/",
+   "source": "pv-magazine",
+   "published": "2026-12-22T10:45:00.000Z",
+   "excerpt": "Spain's solar fleet captured an average price of €121.11 ($129.44)/MWh in November 2026, equivalent to 72% of the wholesale market average. Scheduled solar generation fell from 3.70 TWh to 3.15 TWh between the base and final operating programs, while non-integrable renewable energy reached 134.4 GWh.…"
+  },
+  {
+   "id": "1b8616b74f41",
+   "title": "W3C Security incident of 19–20 December 2026",
+   "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+   "source": "hacker-news",
+   "published": "2026-12-22T16:23:26.000Z",
+   "excerpt": "Article URL: https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/ Comments URL: https://news.ycombinator.com/item?id=51009012 Points: 15 # Comments: 1"
+  },
+  {
+   "id": "5ac4b853eee3",
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "source": "hacker-news",
+   "published": "2026-12-22T15:58:09.000Z",
+   "excerpt": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 245 # Comments: 61"
+  },
+  {
+   "id": "cc8354131481",
+   "title": "Show HN: Native macOS Immich App",
+   "url": "https://semblense.ricobeck.de/",
+   "source": "hacker-news",
+   "published": "2026-12-22T15:53:08.000Z",
+   "excerpt": "I've been hosting an Immich instance for a while now, and the mobile apps are just okay. However, coming from Photos.app on a Mac, I missed having a real, native Mac app. So, I tried to make one. Check it out! The TestFlight link on the page is free. Comments URL: https://news.ycombinator.com/item?id=51008514 Points: 17 # Comments: 3"
+  },
+  {
+   "id": "78cdae99956c",
+   "title": "Endometriosis: A Cancer-Like Phenomenon",
+   "url": "https://www.intechopen.com/chapters/1241764",
+   "source": "hacker-news",
+   "published": "2026-12-22T14:08:25.000Z",
+   "excerpt": "Article URL: https://www.intechopen.com/chapters/1241764 Comments URL: https://news.ycombinator.com/item?id=51006911 Points: 272 # Comments: 72"
+  },
+  {
+   "id": "1f651e841a44",
+   "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+   "url": "https://apollo.rokas.dev/",
+   "source": "hacker-news",
+   "published": "2026-12-22T14:07:34.000Z",
+   "excerpt": "Hi. I made a website that plays background sound for deep focus or just as a background noise. It mixes music generated live in the browser with real voices recorded in Mission Control during Apollo 11. Inspiration: years ago here on HN I found lofiatc.com which played lofi music with live air traffic control audio. It shut down over audio stream licensing issues.…"
+  },
+  {
+   "id": "e90cc7a92e91",
+   "title": "Linux on Apple Silicon M1-M6",
+   "url": "https://aurorasilicon.org/",
+   "source": "hacker-news",
+   "published": "2026-12-22T13:38:26.000Z",
+   "excerpt": "Article URL: https://aurorasilicon.org/ Comments URL: https://news.ycombinator.com/item?id=51006486 Points: 431 # Comments: 314"
+  },
+  {
+   "id": "f2ca64799453",
+   "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+   "url": "https://lwn.net/Articles/1115634/",
+   "source": "hacker-news",
+   "published": "2026-12-22T13:37:05.000Z",
+   "excerpt": "Article URL: https://lwn.net/Articles/1115634/ Comments URL: https://news.ycombinator.com/item?id=51006467 Points: 73 # Comments: 25"
+  },
+  {
+   "id": "9d8cbdf8c407",
+   "title": "A Language Model Built by Hand",
+   "url": "https://www.vals.ai/research/hand-built-language-model",
+   "source": "hacker-news",
+   "published": "2026-12-22T11:50:33.000Z",
+   "excerpt": "Article URL: https://www.vals.ai/research/hand-built-language-model Comments URL: https://news.ycombinator.com/item?id=51005287 Points: 69 # Comments: 24"
+  },
+  {
+   "id": "9860aca1658f",
+   "title": "Bosch launches official heat pump APIs for local and remote access",
+   "url": "https://developer.bosch-homecomfortgroup.com/",
+   "source": "hacker-news",
+   "published": "2026-12-22T11:36:06.000Z",
+   "excerpt": "Article URL: https://developer.bosch-homecomfortgroup.com/ Comments URL: https://news.ycombinator.com/item?id=51005157 Points: 290 # Comments: 150"
+  },
+  {
+   "id": "bbe3d9d29189",
+   "title": "A Little Gift: Inboxctl",
+   "url": "https://xlii.space/eng/little-gift-inboxctl/",
+   "source": "hacker-news",
+   "published": "2026-12-22T10:27:33.000Z",
+   "excerpt": "Article URL: https://xlii.space/eng/little-gift-inboxctl/ Comments URL: https://news.ycombinator.com/item?id=51004507 Points: 89 # Comments: 42"
+  },
+  {
+   "id": "142ae81a65ef",
+   "title": "Astra Refuses to Write Code",
+   "url": "https://news.ycombinator.com/item?id=51004152",
+   "source": "hacker-news",
+   "published": "2026-12-22T09:46:26.000Z",
+   "excerpt": "This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through the mathematics, wrote experimental code, and ran preliminary tests. I uploaded the working code and asked Astra to integrate it into my existing solver. It refused.…"
+  },
+  {
+   "id": "a9fc6654ea07",
+   "title": "Zotero 11",
+   "url": "https://www.zotero.org/blog/zotero-11/",
+   "source": "hacker-news",
+   "published": "2026-12-22T07:32:58.000Z",
+   "excerpt": "Article URL: https://www.zotero.org/blog/zotero-11/ Comments URL: https://news.ycombinator.com/item?id=51002970 Points: 152 # Comments: 17"
+  },
+  {
+   "id": "95e397d80db3",
+   "title": "AIには「失礼に頼んだほうがいい説」「専門家だと名乗らせた方がいい説」今のClaudeで確かめてみた",
+   "url": "https://zenn.dev/sdb_blog/articles/ai-politeness-persona",
+   "source": "zenn",
+   "published": "2026-12-22T09:00:06.000Z",
+   "excerpt": "こんにちは！SDBの矢崎です！ Social Databank Advent Calendar 2026 22日目です！ 皆さん、仕事でもプライベートでもAIを頻繁に使ってらっしゃると思いますが、頼み方ってどれくらい意識してますか？私は性格上、たとえAIでもどうしても人として扱ってしまうので、ほぼ必ず丁寧語で会話してます。でも、社内の他の人のAIへの頼み方を見てみると、かなり人によってまちまち、という感じでした。 その時ふと、「AIには失礼な口調で頼むと正答率が上がる」という論文があったことを思い出しました。また、「あなたは〇〇の専門家です」と役割を与えるのが定番の小技として紹介されてい..."
+  },
+  {
+   "id": "13e268a83514",
+   "title": "技術ブログを「書いてみようかな」と思うために、私が意識していること",
+   "url": "https://zenn.dev/mossan06/articles/mossann-blog-motivate",
+   "source": "zenn",
+   "published": "2026-12-22T04:00:05.000Z",
+   "excerpt": "この記事は、3-shake Advent Calendar 2026 シリーズ2の22日目の記事です。 おはこんばんちは(挨拶) もっさん(@_mossann_t)です。 技術ブログを書いてみたい。でも、「こんなことを書いてもいいのかな」「すでに誰かが書いているしな」と考えて、手が止まってしまうことはありませんか？ 私はめっちゃあります。 そんなとき、私が「やっぱり書いてみようかな」と思うために、普段から意識していることがあります。この記事では、その考え方をいくつか紹介します。 私は自分が書いたブログを、自分の業務を助ける手順書として活用しています。 日々の業務の中には、調べてやってみた..."
+  },
+  {
+   "id": "d65263ae1e19",
+   "title": "Chatworkのタイムラインを全面刷新しました - 6.5万行をノールックマージするための仕組み",
+   "url": "https://zenn.dev/kubell/articles/af4c83ade8dc0a",
+   "source": "zenn",
+   "published": "2026-12-22T03:00:05.000Z",
+   "excerpt": "この記事は kubell Advent Calendar 2026 の22日目の記事です。 こんにちは、株式会社 kubell でフロントエンドエンジニアをしている石田です。普段はブラウザ・デスクトップ版の Chatwork を作っています。 先日会社から Bedrock の予算が下りたので、Chatwork のタイムラインコンポーネントをゼロから作り直しました。差分はおよそ6.5万行（うち約4万行はテストコード）、450ファイルほどです。実装は全て AI（Claude Code）に任せ、新実装のコードは私を含めて人間は誰も読んでいません。 チャットツールのタイムラインを作り直すと聞くと..."
+  },
+  {
+   "id": "868f393d6545",
+   "title": "ローカルLLMエージェントを使って、Qualcomm IQ-9075上のGemma 4 26B-A4Bを高速化した話",
+   "url": "https://zenn.dev/fixstars/articles/qualcomm-qjrc-gemma4",
+   "source": "zenn",
+   "published": "2026-12-22T03:00:05.000Z",
+   "excerpt": "2026年12月1日に開催された Qualcomm Japan Robotics Center (QJRC) の開所式にて、Gemma 4 26B-A4B を Qualcomm Dragonwing IQ-9075 EVK 上で動かすデモを実施しました。この記事では、そのデモに向けて行った llama.cpp の最適化と、ローカルLLMエージェントを使って最適化作業をどう進めたかを紹介します。 ここでいうローカルLLMは、OpenCode のエージェントを動かすために社内で利用できる LLM を指します。弊社では、DeepSeek-V4.1-Flash-1017 など数百B〜1T級のモデ..."
+  },
+  {
+   "id": "2c2f18a15c8e",
+   "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
+   "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
+   "source": "zenn",
+   "published": "2026-12-21T23:00:51.000Z",
+   "excerpt": "この記事は「エムニ アプリ開発アドベントカレンダー 2026」の12月22日の記事です。 エムニ社内のクラブ活動として開催しているアドベントカレンダーです。紹介するアプリは筆者が個人で開発し、個人で使っているもので、エムニの製品やサービスではありません。 こんにちは、株式会社エムニでPM兼、ソフトウェアエンジニア/LLMエンジニアをしている、まさぴょんです🐱 今回は、私が個人で開発している「業務改善くん (workflow-Improvement-kun)」をご紹介します🐱 業務改善くんは自分の PC に入れた AI エージェントの CLI (Claude Code、Codex) を呼び..."
+  },
+  {
+   "id": "397b062b265d",
+   "title": "データエンジニアがお家データ分析基盤を構築してみた",
+   "url": "https://zenn.dev/kyami/books/682c24e6d59b67",
+   "source": "zenn",
+   "published": "2026-12-20T13:05:34.000Z",
+   "excerpt": "Intel N100 のミニ PC 2台に、Kubernetes からデータパイプラインまでを一から構築する記録です。Ansible での k8s 構築、Argo CD による GitOps、Longhorn、RustFS、dbt、DuckLake、Dagster、Lightdash まで、手順だけでなく、技術を選んだ理由やハマったところも残します。"
   }
  ]
 }
