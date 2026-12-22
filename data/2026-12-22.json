@@ -1,0 +1,1076 @@
+{
+ "date": "2026-12-22",
+ "fetched_at": "2026-12-22T02:27:41.511Z",
+ "errors": [
+  {
+   "source": "offshore-energy",
+   "error": "HTTP 429"
+  }
+ ],
+ "items": [
+  {
+   "id": "88c75038eec0",
+   "title": "Lawmakers Demand Saltchuk End Refusal to Bargain With U.S. Mariners",
+   "url": "https://gcaptain.com/lawmakers-demand-saltchuk-end-refusal-to-bargain-with-u-s-mariners/",
+   "source": "gcaptain",
+   "published": "2026-12-21T21:56:24.000Z",
+   "excerpt": "Twenty-four members of Congress are pressing Seattle-based Saltchuk Resources and its tanker subsidiaries to end a nearly three-year labor dispute involving U.S. merchant mariners, raising concerns over the companies’ continued..."
+  },
+  {
+   "id": "28ca923624da",
+   "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
+   "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
+   "source": "ieee-spectrum",
+   "published": "2026-12-11T19:00:01.000Z",
+   "excerpt": "Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and the IEEE Foundation .…"
+  },
+  {
+   "id": "704abe9d6f54",
+   "title": "Humans Have Rights. Machines Do Not.",
+   "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+   "source": "ieee-spectrum",
+   "published": "2026-12-11T13:06:01.000Z",
+   "excerpt": "This story was originally published by Tech Policy Press . Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a 14-year-old boy who had killed himself after months of conversation with its chatbot. The company made two arguments. One, that the chatbot’s words were speech that its users had a First Amendment right to receive.…"
+  },
+  {
+   "id": "5648f03632c8",
+   "title": "How to Future-Proof Careers in the Age of AI",
+   "url": "https://spectrum.ieee.org/future-proof-careers-ai",
+   "source": "ieee-spectrum",
+   "published": "2026-12-09T19:00:02.000Z",
+   "excerpt": "Preuniversity students are watching the rise of artificial intelligence and are wondering: What can I study in college that is future-proof? The premise that AI will substantially reconfigure labor markets is well established.…"
+  },
+  {
+   "id": "c9066cbdc016",
+   "title": "New Data Center Demos an Energy-Saving Mode",
+   "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+   "source": "ieee-spectrum",
+   "published": "2026-12-09T14:00:01.000Z",
+   "excerpt": "As power- grid operators scramble to meet the skyrocketing electricity needs of AI data centers, one data center is being built the other way around: to meet the needs of the grid. When it begins operating in early 2027, this 96-megawatt facility will automatically dial down its electricity use when it receives signals that the grid is strained.…"
+  },
+  {
+   "id": "7bee32cfa5b2",
+   "title": "Meet the Winners of the IEEE GenAI for Good Challenge",
+   "url": "https://spectrum.ieee.org/2026-ieee-genai-for-good",
+   "source": "ieee-spectrum",
+   "published": "2026-12-07T19:00:01.000Z",
+   "excerpt": "People are using generative AI to help them write messages, look up answers, and collect data. But can the technology help address some of the world’s problems ? That’s a question the 2026 GenAI for Good Challenge seeks to answer.…"
+  },
+  {
+   "id": "ad8ab30bcfe6",
+   "title": "The Ups and Downs of Robot Sounds",
+   "url": "https://spectrum.ieee.org/robot-sounds",
+   "source": "ieee-spectrum",
+   "published": "2026-12-05T14:00:01.000Z",
+   "excerpt": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness).…"
+  },
+  {
+   "id": "977b13d55e77",
+   "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "source": "ieee-spectrum",
+   "published": "2026-12-04T14:00:01.000Z",
+   "excerpt": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in particular. Anthropic has consistently positioned itself as the responsible, safety-conscious AI company.…"
+  },
+  {
+   "id": "e6baf3b50899",
+   "title": "New Partnership Helps IEEE TryEngineering Summer Institute Expand",
+   "url": "https://spectrum.ieee.org/ieee-tryengineering-nslc-partnership",
+   "source": "ieee-spectrum",
+   "published": "2026-12-03T19:00:01.000Z",
+   "excerpt": "“I found a new passion in engineering and learned a lot of new things,” said a participant at this year’s IEEE TryEngineering Summer Institutes . Designed for high school students ages 14 to 17, the nine-day residential program at universities combines engineering experience with critical thinking, teamwork, and problem-solving exercises.…"
+  },
+  {
+   "id": "f5a5be7787a2",
+   "title": "IEEE President’s Note: A Global Enterprise, A Shared Mission",
+   "url": "https://spectrum.ieee.org/ieee-president-note-december-2026",
+   "source": "ieee-spectrum",
+   "published": "2026-12-01T19:00:01.000Z",
+   "excerpt": "IEEE is the world’s largest technical professional organization, yet that distinction understates the breadth of what this community accomplishes. Serving as your 2026 president has been one of the greatest honors of my professional life, and it has offered a rare vantage point to witness the full reach of IEEE’s mission.…"
+  },
+  {
+   "id": "4593d3438e29",
+   "title": "The Inventor of the Erector Set Believed Toys Were Transformative",
+   "url": "https://spectrum.ieee.org/erector-set-inventor",
+   "source": "ieee-spectrum",
+   "published": "2026-12-01T15:00:01.000Z",
+   "excerpt": "Alfred Carlton Gilbert was a businessman and inventor whose toy company became synonymous with making science and engineering fun. In 1913, Gilbert introduced the product that made the company famous: the Erector Set. The kit included small metal beams, gears, pulleys, and other components that could be assembled and reassembled into an endless variety of structures.…"
+  },
+  {
+   "id": "5782c1f21386",
+   "title": "Glenn Zorpette: The Editor Who Went to See for Himself",
+   "url": "https://spectrum.ieee.org/glenn-zorpette-retires",
+   "source": "ieee-spectrum",
+   "published": "2026-12-01T14:00:01.000Z",
+   "excerpt": "The year 1984 started with a bang if you were into technology. Apple debuted the Macintosh. AT&T was broken up. Domain Name System (DNS) servers began to proliferate, scaling the infrastructure for the internet, just as William Gibson’s novel Neuromancer gave us language like “cyberspace” and “jacking in” to describe the communications landscape to come.…"
+  },
+  {
+   "id": "aa8069dc547f",
+   "title": "Our 10 Favorite DIY Hands On Projects, 2026 Edition",
+   "url": "https://spectrum.ieee.org/hands-on-diy-2678501503",
+   "source": "ieee-spectrum",
+   "published": "2026-11-29T14:00:01.000Z",
+   "excerpt": "It’s time to give you all another peek behind the curtain here at IEEE Spectrum . Back in 2022, I published a roundup of the most popular Hands On projects from the previous five years. This was pretty easy to do: I reached into the bowels of our web analytics software and pulled out the top 25 percent of our most-read articles.…"
+  },
+  {
+   "id": "7c0a91ae8467",
+   "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
+   "url": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
+   "source": "ieee-spectrum",
+   "published": "2026-11-28T14:00:01.000Z",
+   "excerpt": "I. Odysseus asks the oracle: Shortest route to Ithaca? Avoid Cyclops. Avoid Sirens. Prefer ferries with Wi-Fi. The oracle thinks for three seconds: Recalculating... Thinking... Would you like a more scenic route? II. Odysseus tries again: Tell me what lies beyond the known world. The oracle offers twelve sources, three maps, two warnings, and one confident island that has never existed.…"
+  },
+  {
+   "id": "0f9957586415",
+   "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
+   "url": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
+   "source": "ieee-spectrum",
+   "published": "2026-11-27T14:00:01.000Z",
+   "excerpt": "When Boston Children’s Hospital posted a job listing for a prompt engineer in 2023, Dinesh Rai decided to apply. He didn’t expect to get the job. At the time, prompt engineering was being touted as one of the hot new jobs created by generative AI.…"
+  },
+  {
+   "id": "1beb336d7314",
+   "title": "How Engineers Designed a Mission to One of Jupiter’s Icy Moons",
+   "url": "https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl",
+   "source": "ieee-spectrum",
+   "published": "2026-11-26T14:00:02.000Z",
+   "excerpt": "On 3 December 2026, a 30.5-meter-wide space probe will slingshot past Earth, picking up the speed it needs to reach Jupiter in 2030. The Europa Clipper is designed to investigate Jupiter’s enigmatic moon Europa and look for places that could support life in the ocean beneath the moon’s thick shell of ice.…"
+  },
+  {
+   "id": "3921b84cccb9",
+   "title": "Mitsubishi Electric Research Lab CEO on How He Reached the C-Suite",
+   "url": "https://spectrum.ieee.org/mitsubishi-electric-research-lab-ceo",
+   "source": "ieee-spectrum",
+   "published": "2026-11-24T19:00:01.000Z",
+   "excerpt": "The trajectory from researcher to top executive at a leading R&D organization doesn’t happen overnight. It took Anthony Vetro nearly 30 years to climb the corporate ladder at Mitsubishi Electric Research Laboratories , in Cambridge, Mass. He joined MERL in 1996, right out of college, and he has worked there ever since.…"
+  },
+  {
+   "id": "99ce44242649",
+   "title": "Learn How 5G NTN Architecture, Mobility, and Testing Shape 6G",
+   "url": "https://content.knowledgehub.wiley.com/5g-ntn-takes-flight-a-deep-dive-into-nr-ntn-technology-and-testing-aspects/",
+   "source": "ieee-spectrum",
+   "published": "2026-11-23T14:08:53.000Z",
+   "excerpt": "What you will learn about: How 3GPP standards from Release 15 to Release 19 built the foundation of NR-NTN, and why NTN extends 5G coverage to oceans, rural regions, and disaster zones. How transparent and regenerative satellite payload architectures differ, and what each choice means for round trip time, link budget, and hardware complexity.…"
+  },
+  {
+   "id": "6d39921c7e25",
+   "title": "I Don’t Trust Visual Recordings Anymore. But One Day I Will Again",
+   "url": "https://spectrum.ieee.org/fighting-back-against-deep-fakes",
+   "source": "ieee-spectrum",
+   "published": "2026-11-20T14:00:03.000Z",
+   "excerpt": "In March of this year, a flurry of emails and text messages from a half dozen reporters around the world disrupted my quiet Saturday morning. An Iranian news agency had aired a week-old video of what appeared to be a U.S.-made Tomahawk missile hitting a school. News reports claimed that the strike killed more than 175 people, most of them children. The U.S.…"
+  },
+  {
+   "id": "ace34ca9e146",
+   "title": "Andrew Ng: Unbiggen AI",
+   "url": "https://spectrum.ieee.org/andrew-ng-data-centric-ai",
+   "source": "ieee-spectrum",
+   "published": "2022-02-09T15:31:12.000Z",
+   "excerpt": "Andrew Ng has serious street cred in artificial intelligence. He pioneered the use of graphics processing units (GPUs) to train deep learning models in the late 2000s with his students at Stanford University , cofounded Google Brain in 2011, and then served for three years as chief scientist for Baidu , where he helped build the Chinese tech giant’s AI group.…"
+  },
+  {
+   "id": "54c5c44d1631",
+   "title": "How AI Will Change Chip Design",
+   "url": "https://spectrum.ieee.org/ai-chip-design-matlab",
+   "source": "ieee-spectrum",
+   "published": "2022-02-08T14:00:01.000Z",
+   "excerpt": "The end of Moore’s Law is looming. Engineers and designers can do only so much to miniaturize transistors and pack as many of them as possible into chips . So they’re turning to other approaches to chip design, incorporating technologies like AI into the process.…"
+  },
+  {
+   "id": "291949d3a116",
+   "title": "Atomically Thin Materials Significantly Shrink Qubits",
+   "url": "https://spectrum.ieee.org/2d-hbn-qubit",
+   "source": "ieee-spectrum",
+   "published": "2022-02-07T16:12:05.000Z",
+   "excerpt": "Quantum computing is a devilishly complex technology, with many technical hurdles impacting its development. Of these challenges two critical issues stand out: miniaturization and qubit quality. IBM has adopted the superconducting qubit road map of reaching a 1,121-qubit processor by 2023 , leading to the expectation that 1,000 qubits with today’s qubit form factor is feasible.…"
+  },
+  {
+   "id": "5b12b303010d",
+   "title": "Green Hydrogen Plans Advance as Nova Scotia Approves Largest-Ever Wind Farm for Everwind",
+   "url": "https://fuelcellsworks.com/2026/07/07/clean-energy/green-hydrogen-plans-advance-as-nova-scotia-approves-largest-ever-wind-farm-for-everwind",
+   "source": "fuelcellsworks",
+   "published": "2026-07-07T16:07:55.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "632ac9e1eb4f",
+   "title": "KLM Celebrates the Start of Construction of the Netherlands’ First SAF Plant with SkyNRG",
+   "url": "https://fuelcellsworks.com/2026/06/01/clean-energy/klm-celebrates-the-start-of-construction-of-the-netherlands-first-saf-plant-with-skynrg",
+   "source": "fuelcellsworks",
+   "published": "2026-06-01T14:01:41.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "e5482f733085",
+   "title": "Ekinetix Shortlisted for Award Recognising Hydrogen Projects at Schiphol",
+   "url": "https://fuelcellsworks.com/2026/05/01/clean-energy/ekinetix-shortlisted-for-award-recognising-hydrogen-projects-at-schiphol",
+   "source": "fuelcellsworks",
+   "published": "2026-05-01T14:58:30.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "d0ad9ff70591",
+   "title": "Indian Startup Develops Hydrogen Cooker that Runs on 100Ml of Water and 1kWh for up to 6 Hours",
+   "url": "https://fuelcellsworks.com/2026/04/20/energy-innovation/indian-startup-develops-hydrogen-cooker-that-runs-on-100ml-of-water-and-1kwh-for-up-to-6-hours",
+   "source": "fuelcellsworks",
+   "published": "2026-04-21T12:56:21.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "7b75393fbbad",
+   "title": "Swiss Hydrogen Truck Prototype Gets Second Life as Training Vehicle for Future Technicians",
+   "url": "https://fuelcellsworks.com/2026/12/01/education/swiss-hydrogen-truck-prototype-gets-second-life-as-training-vehicle-for-future-technicians",
+   "source": "fuelcellsworks",
+   "published": "2026-12-04T15:08:48.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "f62ca4b2bfc6",
+   "title": "Cefmof Introduces Hydrogen Technologies to Schoolchildren Through a New Hands-On Learning Environment",
+   "url": "https://fuelcellsworks.com/2026/11/11/clean-technology/cefmof-introduces-hydrogen-technologies-to-schoolchildren-through-a-new-hands-on-learning-environment",
+   "source": "fuelcellsworks",
+   "published": "2026-11-11T15:07:05.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "98528c593684",
+   "title": "University of Malaga Launches First Hydrogen Technologies Microcredential",
+   "url": "https://fuelcellsworks.com/2026/10/06/education/university-of-malaga-launches-first-hydrogen-technologies-microcredential",
+   "source": "fuelcellsworks",
+   "published": "2026-10-06T15:04:32.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "a7e81e6db4e1",
+   "title": "Korea Petroleum Management Agency Trains Hydrogen Tube Trailer Operators in Wanju",
+   "url": "https://fuelcellsworks.com/2026/09/15/education/korea-petroleum-management-agency-trains-hydrogen-tube-trailer-operators-in-wanju",
+   "source": "fuelcellsworks",
+   "published": "2026-09-17T12:51:35.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "5d0113f457f2",
+   "title": "Doosan Fuel Cell Plans New Hydrogen Power Plant in South Korea's Yangju Hydrogen City",
+   "url": "https://fuelcellsworks.com/2026/12/10/clean-energy/doosan-fuel-cell-plans-new-hydrogen-power-plant-in-south-korea-s-yangju-hydrogen-city",
+   "source": "fuelcellsworks",
+   "published": "2026-12-11T16:54:44.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "a2f36d9dba74",
+   "title": "FortifHy Secures Exclusive Element 1 Licence for Methanol-to-Hydrogen Power in North America",
+   "url": "https://fuelcellsworks.com/2026/12/10/clean-energy/fortifhy-secures-exclusive-element-1-licence-for-methanol-to-hydrogen-power-in-north-america",
+   "source": "fuelcellsworks",
+   "published": "2026-12-10T14:46:34.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "c6f48f286da0",
+   "title": "China’s Andefu Starts Construction of ¥500M Green Ammonia Storage Hub as Second ¥400M Terminal Advances",
+   "url": "https://fuelcellsworks.com/2026/12/09/clean-energy/china-s-andefu-starts-construction-of-500m-green-ammonia-storage-hub-as-second-400m-terminal-advances",
+   "source": "fuelcellsworks",
+   "published": "2026-12-09T18:15:38.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "51f2b3cffcab",
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "url": "https://huggingface.co/blog/training-swarms-part-2",
+   "source": "hf-blog",
+   "published": "2026-12-11T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "347d71f1c41d",
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "url": "https://huggingface.co/blog/hf-s3ream",
+   "source": "hf-blog",
+   "published": "2026-12-11T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "2a964702e794",
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "source": "hf-blog",
+   "published": "2026-12-10T09:18:08.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "349bca1a08cc",
+   "title": "Phonon TTS now speaks 15 languages",
+   "url": "https://huggingface.co/blog/phonon-15-languages",
+   "source": "hf-blog",
+   "published": "2026-12-10T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "f213d469e569",
+   "title": "Accelerating Color’s beta development with open models",
+   "url": "https://huggingface.co/blog/color-speech",
+   "source": "hf-blog",
+   "published": "2026-12-10T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "3b535143f8aa",
+   "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+   "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "source": "hf-blog",
+   "published": "2026-12-10T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "4fd2cc89ad01",
+   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "source": "hf-blog",
+   "published": "2026-12-09T19:14:53.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "26005cd2c688",
+   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "url": "https://huggingface.co/blog/recall-eval",
+   "source": "hf-blog",
+   "published": "2026-12-09T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "58b934a41ffd",
+   "title": "Post-quantum SSH on the Hub",
+   "url": "https://huggingface.co/blog/ssh-post-quantum",
+   "source": "hf-blog",
+   "published": "2026-12-08T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "40bcf391c440",
+   "title": "Harness Adapters for All, Now!",
+   "url": "https://huggingface.co/blog/harness-adapters-for-all",
+   "source": "hf-blog",
+   "published": "2026-12-07T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "dbb2285f26a4",
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "url": "https://huggingface.co/blog/qwen4",
+   "source": "hf-blog",
+   "published": "2026-12-04T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "1892b127ca8e",
+   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+   "source": "hf-blog",
+   "published": "2026-12-02T15:06:47.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "d477ee79a8a9",
+   "title": "Voice Code Bench joins the Open ASR Leaderboard",
+   "url": "https://huggingface.co/blog/voice-code-bench",
+   "source": "hf-blog",
+   "published": "2026-12-02T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "e093bb0035b6",
+   "title": "State of Open Source on Hugging Face: Fall 2026",
+   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "source": "hf-blog",
+   "published": "2026-11-30T22:15:02.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "7d9b2122caf5",
+   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "source": "hf-blog",
+   "published": "2026-11-30T15:10:01.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "3032eb2f1af8",
+   "title": "Edge AI in wonderland",
+   "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+   "source": "hf-blog",
+   "published": "2026-11-30T11:16:32.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "8e49ed977203",
+   "title": "Evaluating agents entirely on the Hub",
+   "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+   "source": "hf-blog",
+   "published": "2026-11-28T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "2d7f8b4f8454",
+   "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+   "url": "https://huggingface.co/blog/video-trainium3",
+   "source": "hf-blog",
+   "published": "2026-11-27T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "02a088434703",
+   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+   "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+   "source": "hf-blog",
+   "published": "2026-11-26T11:37:17.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "c01600d41603",
+   "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+   "url": "https://huggingface.co/blog/training-swarms",
+   "source": "hf-blog",
+   "published": "2026-11-26T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "d8d6777ecf09",
+   "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+   "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+   "source": "hf-blog",
+   "published": "2026-11-25T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "6fd4c32fe34a",
+   "title": "How to build and maintain an agentic evaluation",
+   "url": "https://huggingface.co/blog/agentic-evals",
+   "source": "hf-blog",
+   "published": "2026-11-23T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "80d31a6dee29",
+   "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+   "url": "https://huggingface.co/blog/inkling2mini",
+   "source": "hf-blog",
+   "published": "2026-11-20T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "211fbe8009a4",
+   "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+   "url": "https://huggingface.co/blog/harness-adapters-at-scale",
+   "source": "hf-blog",
+   "published": "2026-11-20T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "f689168723dc",
+   "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+   "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+   "source": "hf-blog",
+   "published": "2026-11-18T19:54:56.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "75623b38e68b",
+   "title": "Why your fine-tuning job takes longer than the FLOPs say",
+   "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+   "source": "hf-blog",
+   "published": "2026-11-18T18:53:43.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "af1852b4c46d",
+   "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+   "url": "https://huggingface.co/blog/moe-expert-streaming",
+   "source": "hf-blog",
+   "published": "2026-11-18T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "679cee5ea146",
+   "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
+   "url": "https://huggingface.co/blog/rumble-2-flash",
+   "source": "hf-blog",
+   "published": "2026-11-18T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "853b24ff0d6e",
+   "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
+   "url": "https://huggingface.co/blog/openrouter",
+   "source": "hf-blog",
+   "published": "2026-11-16T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "a88bddb17214",
+   "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
+   "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
+   "source": "hf-blog",
+   "published": "2026-11-12T19:07:35.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "56dac742ff29",
+   "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
+   "url": "https://huggingface.co/blog/3d-lora-finetuning",
+   "source": "hf-blog",
+   "published": "2026-11-12T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "b22522d14a17",
+   "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+   "url": "https://huggingface.co/blog/qvac/botpsy",
+   "source": "hf-blog",
+   "published": "2026-11-11T05:01:16.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "d2296a64c0dc",
+   "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
+   "url": "https://huggingface.co/blog/token-pooling",
+   "source": "hf-blog",
+   "published": "2026-11-11T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "724fae925148",
+   "title": "Pay for Hugging Face Hub with your Google Cloud Account",
+   "url": "https://huggingface.co/blog/hub-gcp-marketplace",
+   "source": "hf-blog",
+   "published": "2026-11-10T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "3229de0d9192",
+   "title": "Decision Models in Hugging Face",
+   "url": "https://huggingface.co/blog/decision",
+   "source": "hf-blog",
+   "published": "2026-11-10T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "7b1451fc786c",
+   "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
+   "url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
+   "source": "hf-blog",
+   "published": "2026-11-09T12:34:29.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "82196d4ece0a",
+   "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
+   "url": "https://huggingface.co/blog/open-asr-leaderboard-liva",
+   "source": "hf-blog",
+   "published": "2026-11-06T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "89209ab642b1",
+   "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
+   "url": "https://huggingface.co/blog/phonon-tts",
+   "source": "hf-blog",
+   "published": "2026-11-05T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "5afc49da7bd4",
+   "title": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
+   "url": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
+   "source": "hf-blog",
+   "published": "2026-11-04T17:50:10.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "bc4177032a04",
+   "title": "Palette: teaching a small model to build decks in your design language",
+   "url": "https://huggingface.co/blog/ibm-research/palette-deck-building",
+   "source": "hf-blog",
+   "published": "2026-11-03T16:35:36.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "20954e3ac0ff",
+   "title": "CWE-bench v2: More coverage, quality, and transparency",
+   "url": "https://huggingface.co/blog/cwe-bench",
+   "source": "hf-blog",
+   "published": "2026-11-03T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "fec0e46ceba4",
+   "title": "Transformers Model Integration Contracts",
+   "url": "https://huggingface.co/blog/transformers-mic",
+   "source": "hf-blog",
+   "published": "2026-11-03T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "f3538b6fb36f",
+   "title": "Granite Switch 4.1.1 — Update models like you update software",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
+   "source": "hf-blog",
+   "published": "2026-10-29T13:37:07.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "e1c742c1d925",
+   "title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
+   "url": "https://huggingface.co/blog/announcing-project-protostar",
+   "source": "hf-blog",
+   "published": "2026-10-29T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "a1765f446c5b",
+   "title": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
+   "url": "https://huggingface.co/blog/mistral-large4",
+   "source": "hf-blog",
+   "published": "2026-10-29T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "85d975255b4f",
+   "title": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
+   "url": "https://huggingface.co/blog/anydecisionmodel",
+   "source": "hf-blog",
+   "published": "2026-10-29T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "db98bf59a6c7",
+   "title": "Build specialized multimodal models with LFM3",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3",
+   "source": "hf-blog",
+   "published": "2026-10-27T17:16:52.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "6430909168b5",
+   "title": "Does Your Model Run on AWS Trainium? Look It Up",
+   "url": "https://huggingface.co/blog/torch-neuronx-model-support",
+   "source": "hf-blog",
+   "published": "2026-10-23T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "95eb6975ad24",
+   "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
+   "url": "https://huggingface.co/blog/microsoft/thinkingbox-training",
+   "source": "hf-blog",
+   "published": "2026-10-22T22:24:34.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "354f89a6c7db",
+   "title": "How Specializing the Vocabulary of SLMs Can Cut Inference Cost by 77% in Real Applications",
+   "url": "https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization",
+   "source": "hf-blog",
+   "published": "2026-10-21T17:35:36.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "f9b499debdda",
+   "title": "Profiling TorchNeuron (Part 1): System-level profiling on AWS Trainium.",
+   "url": "https://huggingface.co/blog/amazon/profiling-torchneuron-part-1",
+   "source": "hf-blog",
+   "published": "2026-10-21T16:04:43.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "84cd8d44e982",
+   "title": "Hugging Face ❤️ TorchTPU: TPUs, Natively",
+   "url": "https://huggingface.co/blog/hf-torchtpu",
+   "source": "hf-blog",
+   "published": "2026-10-20T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "2596ff929aee",
+   "title": "AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms",
+   "url": "https://huggingface.co/blog/anylanguagemodel-1-0",
+   "source": "hf-blog",
+   "published": "2026-10-20T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "3eb18e5ff7f2",
+   "title": "MPS in PyTorch 2.15",
+   "url": "https://huggingface.co/blog/mps-pytorch-2-15",
+   "source": "hf-blog",
+   "published": "2026-10-20T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "9dbc0d55ff91",
+   "title": "TorchNeuron: running HF models on AWS Trainium is easier than ever",
+   "url": "https://huggingface.co/blog/hf-torchneuron",
+   "source": "hf-blog",
+   "published": "2026-10-19T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "849b423196d1",
+   "title": "Welcome Beam: a 501B open model you can own, customize, and scale",
+   "url": "https://huggingface.co/blog/reflection-beam",
+   "source": "hf-blog",
+   "published": "2026-10-16T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "e3c36d4422c6",
+   "title": "Apertus 1.5 Release Notes",
+   "url": "https://huggingface.co/blog/swiss-ai/apertus-v15-release-notes",
+   "source": "hf-blog",
+   "published": "2026-10-15T09:08:45.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "9d251ac6836a",
+   "title": "Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta",
+   "url": "https://huggingface.co/blog/meta-muse-spark-open",
+   "source": "hf-blog",
+   "published": "2026-10-15T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "3733c75a28bf",
+   "title": "Welcome FLUX.3 Image Klein in Diffusers",
+   "url": "https://huggingface.co/blog/flux-3",
+   "source": "hf-blog",
+   "published": "2026-10-15T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "550c4c02e9ff",
+   "title": "Run fast, private agents on-device with LFM2.5-24B-A2B",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
+   "source": "hf-blog",
+   "published": "2026-10-13T17:05:48.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "0f05fd4155a4",
+   "title": "The model that didn't exist, so you made it yourself",
+   "url": "https://huggingface.co/blog/building-with-ml-intern",
+   "source": "hf-blog",
+   "published": "2026-10-08T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "91ed3eb235f3",
+   "title": "Introducing Falcon ASR",
+   "url": "https://huggingface.co/blog/tiiuae/falcon-asr",
+   "source": "hf-blog",
+   "published": "2026-10-07T13:21:03.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "89764eae0099",
+   "title": "The Agent Said It Was Done. The Database Disagreed.",
+   "url": "https://huggingface.co/blog/microsoft/thinkingbox",
+   "source": "hf-blog",
+   "published": "2026-10-03T22:56:48.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "a885ed61f54a",
+   "title": "AutoSynthData: Generating Training Data for Enterprise Agents",
+   "url": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
+   "source": "hf-blog",
+   "published": "2026-10-02T04:01:31.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "581ab3112c30",
+   "title": "Open TTS Leaderboard: Scalable Evaluation for Multilingual Text-to-Speech and Voice Cloning",
+   "url": "https://huggingface.co/blog/open-tts-leaderboard",
+   "source": "hf-blog",
+   "published": "2026-09-30T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "984223f109f3",
+   "title": "Getting the Source Right, Not Just the Fact: Source-Aware Verification for MCP Agents",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source",
+   "source": "hf-blog",
+   "published": "2026-09-29T13:07:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "9552195c964d",
+   "title": "Holo4: powering generalist computer-use agents",
+   "url": "https://huggingface.co/blog/Hcompany/holo4",
+   "source": "hf-blog",
+   "published": "2026-09-28T09:44:05.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "a30a6af008de",
+   "title": "Welcome RL Environments to the hub",
+   "url": "https://huggingface.co/blog/rl-environments",
+   "source": "hf-blog",
+   "published": "2026-09-28T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "2960c64a019e",
+   "title": "How UK AISI and EvalEval Are Making Benchmark Results Reproducible",
+   "url": "https://huggingface.co/blog/evaleval-aisi",
+   "source": "hf-blog",
+   "published": "2026-09-22T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "98acfe91fd30",
+   "title": "Transformers now runs llama.cpp quants",
+   "url": "https://huggingface.co/blog/transformers-llama-cpp-quants",
+   "source": "hf-blog",
+   "published": "2026-09-22T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "fb8ad85c459c",
+   "title": "Jun Kim, oMLX creator and maintainer, joins Hugging Face to support the MLX community",
+   "url": "https://huggingface.co/blog/omlx",
+   "source": "hf-blog",
+   "published": "2026-09-22T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "eb792e0fc342",
+   "title": "tokenizers v1: encode, decode and scaling, measured",
+   "url": "https://huggingface.co/blog/tokenizers-v1",
+   "source": "hf-blog",
+   "published": "2026-09-21T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "16a7b27ed0ae",
+   "title": "Your Agent Aced the Task. Will It Do It Again?",
+   "url": "https://huggingface.co/blog/ibm-research/altk-evolve-consistency",
+   "source": "hf-blog",
+   "published": "2026-09-15T16:00:44.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "d4e55a9164f4",
+   "title": "Async GRPO with LoRA across HF Jobs: a bucket, a proxy, and no NCCL",
+   "url": "https://huggingface.co/blog/asyncgrpo-lora-hfjobs",
+   "source": "hf-blog",
+   "published": "2026-09-10T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "cb50b0c3c856",
+   "title": "Rebuilding AUTOMATIC1111 with Gradio Workflow",
+   "url": "https://huggingface.co/blog/gradio-workflow-1111",
+   "source": "hf-blog",
+   "published": "2026-09-10T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "96a3500c5a4b",
+   "title": "NeoMME: an efficient Multimodal-native and Multilingual Encoder",
+   "url": "https://huggingface.co/blog/Hcompany/neomme",
+   "source": "hf-blog",
+   "published": "2026-09-03T13:13:48.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "45020768fad9",
+   "title": "Fine-tuning a 350M Model for Better Structured Outputs in 100 GRPO Steps",
+   "url": "https://huggingface.co/blog/grpo-with-trl-ifstruct",
+   "source": "hf-blog",
+   "published": "2026-09-03T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "86b47b47cb74",
+   "title": "Give Your Coding Agents a Memory You Own",
+   "url": "https://huggingface.co/blog/funes",
+   "source": "hf-blog",
+   "published": "2026-09-03T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "b844bdeeb825",
+   "title": "Training a coding model to paint watercolours with TRL and OpenEnv",
+   "url": "https://huggingface.co/blog/train-to-paint-with-code",
+   "source": "hf-blog",
+   "published": "2026-09-03T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "23bdbfdbd061",
+   "title": "BenchMIRT: What are LLM benchmarks actually measuring?",
+   "url": "https://huggingface.co/blog/allenai/benchmirt",
+   "source": "hf-blog",
+   "published": "2026-09-01T21:39:07.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "85562dc16345",
+   "title": "Introducing @huggingface/kernels: 200+ WebGPU Kernels for Local AI",
+   "url": "https://huggingface.co/blog/webgpu-kernels",
+   "source": "hf-blog",
+   "published": "2026-09-01T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "b0b2c2da12a5",
+   "title": "The Open ASR Leaderboard Adds Its First Global South Language",
+   "url": "https://huggingface.co/blog/open-asr-leaderboard-global-south",
+   "source": "hf-blog",
+   "published": "2026-08-28T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "5309d9655463",
+   "title": "Training and Finetuning Multi-Vector Embedding Models with Sentence Transformers",
+   "url": "https://huggingface.co/blog/train-multi-vector-encoder",
+   "source": "hf-blog",
+   "published": "2026-08-26T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "74043a2c13e4",
+   "title": "Granite 4.2 LLMs: How They're Built",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-4-2",
+   "source": "hf-blog",
+   "published": "2026-08-25T15:14:14.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "f6b26e55a489",
+   "title": "Quantization-Aware Healing: a compressed, 4-bit model that outperforms its full-precision original",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/quantization-aware-healing",
+   "source": "hf-blog",
+   "published": "2026-08-25T11:39:24.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "2983dbf79834",
+   "title": "Wire It, Run It, Deploy It: AI Workflows in Gradio",
+   "url": "https://huggingface.co/blog/gradio-workflow-guide",
+   "source": "hf-blog",
+   "published": "2026-08-25T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "bcd3314d2ba2",
+   "title": "How Hugging Face Inference Endpoints, Jobs, and Buckets Power Search on Papers with Code",
+   "url": "https://huggingface.co/blog/pwc-search",
+   "source": "hf-blog",
+   "published": "2026-08-21T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "433a2deb9b90",
+   "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+   "url": "https://mesmer.tools/free-tools/tts-generator",
+   "source": "hacker-news",
+   "published": "2026-12-22T00:48:53.000Z",
+   "excerpt": "Article URL: https://mesmer.tools/free-tools/tts-generator Comments URL: https://news.ycombinator.com/item?id=51000025 Points: 14 # Comments: 5"
+  },
+  {
+   "id": "8afd950883a7",
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "source": "hacker-news",
+   "published": "2026-12-22T00:09:39.000Z",
+   "excerpt": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 86 # Comments: 14"
+  },
+  {
+   "id": "89df51f99ff6",
+   "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+   "url": "https://twitter.com/littmath/status/2135122318204526837",
+   "source": "hacker-news",
+   "published": "2026-12-21T23:59:00.000Z",
+   "excerpt": "Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 83 # Comments: 16"
+  },
+  {
+   "id": "ccc439177718",
+   "title": "Apple Container",
+   "url": "https://github.com/apple/container",
+   "source": "hacker-news",
+   "published": "2026-12-21T23:42:42.000Z",
+   "excerpt": "Article URL: https://github.com/apple/container Comments URL: https://news.ycombinator.com/item?id=50999318 Points: 110 # Comments: 20"
+  },
+  {
+   "id": "93b81fb35a5e",
+   "title": "Opus 5.6 can't write a tokenizer",
+   "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+   "source": "hacker-news",
+   "published": "2026-12-21T23:34:20.000Z",
+   "excerpt": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 807 # Comments: 261"
+  },
+  {
+   "id": "df811de4e4c4",
+   "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+   "url": "https://iacr.org/policy/ai_statement.html",
+   "source": "hacker-news",
+   "published": "2026-12-21T22:56:11.000Z",
+   "excerpt": "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 41 # Comments: 9"
+  },
+  {
+   "id": "67bc54ac341a",
+   "title": "Git 2.98",
+   "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+   "source": "hacker-news",
+   "published": "2026-12-21T18:24:44.000Z",
+   "excerpt": "https://lwn.net/Articles/1115628/ Comments URL: https://news.ycombinator.com/item?id=50994523 Points: 122 # Comments: 38"
+  },
+  {
+   "id": "91fb236d6db7",
+   "title": "AWS、オープンソースのメモリシステム「NeptuneMemory」を発表",
+   "url": "https://codezine.jp/article/detail/30764",
+   "source": "codezine",
+   "published": "2026-12-22T02:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "08f6380367eb",
+   "title": "React 19.3の新機能： でUIの変化を手軽にアニメーション化",
+   "url": "https://codezine.jp/article/detail/30711",
+   "source": "codezine",
+   "published": "2026-12-22T01:00:00.000Z",
+   "excerpt": "本記事では、動的なWebページを構築するフロントエンド開発の定番ライブラリー「React」の最新版であるバージョン19.3について、新機能を紹介します。前編では、安定版になった<ViewTransition>を中心に、従来の実装との比較とコード例を交えて解説します。"
+  },
+  {
+   "id": "050df0ebcd49",
+   "title": "GitHub Copilot、Kimi K3とMAI-Code-1.1-Flashを非推奨に",
+   "url": "https://codezine.jp/article/detail/30760",
+   "source": "codezine",
+   "published": "2026-12-22T00:30:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "25cdfb9a049b",
+   "title": "会議で解決したはずの問題が、また戻ってくる ～「応急処置の失敗」を氷山モデルと因果ループ図で考える～",
+   "url": "https://codezine.jp/article/detail/30511",
+   "source": "codezine",
+   "published": "2026-12-22T00:00:00.000Z",
+   "excerpt": "会議は短くなりました。仕事は止まったままです。報告の仕方を変えても、確認する担当者と完了の条件が決まらなければ課題は残ります。まず一件、誰が何を確かめるかを決めます。時間と権限も必要です。"
+  },
+  {
+   "id": "978543974f20",
+   "title": "エンジニアの善意が誰かを傷つけるとき──及川卓也氏と考えるプロダクト倫理とAI時代の開発者の責任",
+   "url": "https://codezine.jp/article/detail/30536",
+   "source": "codezine",
+   "published": "2026-12-21T23:00:00.000Z",
+   "excerpt": "AI駆動開発の普及により、プログラミングとプロダクトマネジメントの境界が曖昧になりつつあり、開発者一人ひとりが「何を作るべきか」を問われる場面が増えている。一方、AIプロダクトがもたらす急激な社会変化や、相次ぐ重大インシデントを背景に、ソフトウェアに対する社会の信頼が揺らぎつつある。ソフトウェアの社会的影響力がさらに拡大している今、開発者に求められるのは、セキュリティや品質の確保にとどまらない。自らが開発するプロダクトが社会に与える影響とどう向き合い、責任を果たしていくかという倫理的姿勢も問われることになる。そこで本記事では、『プロダクト倫理: あなたのプロダクトは誰かを傷つけていないか』の著者である及川卓也氏に、開発プロセスや開発組織、さらにはAI駆動開発の現場に倫理を実装するための実践的なヒントを伺った。"
+  },
+  {
+   "id": "ec797c76d4e4",
+   "title": "Google Workspace、12月14日週に発表したアップデートをまとめて紹介",
+   "url": "https://codezine.jp/article/detail/30759",
+   "source": "codezine",
+   "published": "2026-12-21T23:00:00.000Z",
+   "excerpt": ""
+  }
+ ]
+}
