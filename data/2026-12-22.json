@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "fetched_at": "2026-12-22T17:16:31.821Z",
+ "fetched_at": "2026-12-22T20:54:07.339Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -15271,6 +15271,214 @@
    "source": "zenn",
    "published": "2026-12-20T13:05:34.000Z",
    "excerpt": "Intel N100 のミニ PC 2台に、Kubernetes からデータパイプラインまでを一から構築する記録です。Ansible での k8s 構築、Argo CD による GitOps、Longhorn、RustFS、dbt、DuckLake、Dagster、Lightdash まで、手順だけでなく、技術を選んだ理由やハマったところも残します。"
+  },
+  {
+   "id": "a0d94b8ef781",
+   "title": "Google monitored 30 million AI coding agent actions — here’s what it caught",
+   "url": "https://thenewstack.io/deepmind-security-oversight-agent/",
+   "source": "the-new-stack",
+   "published": "2026-12-22T18:33:41.000Z",
+   "excerpt": "Google’s security oversight agent cut successful attacks by 75% compared with an AI-only monitor in adversarial testing. While cleaning up The post Google monitored 30 million AI coding agent actions — here’s what it caught appeared first on The New Stack ."
+  },
+  {
+   "id": "06640799e241",
+   "title": "Replit’s AI agents cut billing writes by 77% — but a 5-cent error could have slipped through",
+   "url": "https://thenewstack.io/replit-billing-agent-swarms/",
+   "source": "the-new-stack",
+   "published": "2026-12-22T17:48:03.000Z",
+   "excerpt": "If you have enough credits in your Replit account to run an AI agent for five minutes, running 10 agents The post Replit’s AI agents cut billing writes by 77% — but a 5-cent error could have slipped through appeared first on The New Stack ."
+  },
+  {
+   "id": "c38f326ed670",
+   "title": "Blood – Programming Language",
+   "url": "https://github.com/anomalyco/blood",
+   "source": "hacker-news",
+   "published": "2026-12-22T20:37:35.000Z",
+   "excerpt": "Article URL: https://github.com/anomalyco/blood Comments URL: https://news.ycombinator.com/item?id=51013015 Points: 12 # Comments: 3"
+  },
+  {
+   "id": "7110e2e5b741",
+   "title": "OpenRouter Introduces \"Verified ZDR\"",
+   "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+   "source": "hacker-news",
+   "published": "2026-12-22T20:33:31.000Z",
+   "excerpt": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/ Comments URL: https://news.ycombinator.com/item?id=51012951 Points: 38 # Comments: 6"
+  },
+  {
+   "id": "1b5039d14bff",
+   "title": "My challenge to everyone making TLA+ model checkers",
+   "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+   "source": "hacker-news",
+   "published": "2026-12-22T20:30:35.000Z",
+   "excerpt": "Article URL: https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/ Comments URL: https://news.ycombinator.com/item?id=51012902 Points: 8 # Comments: 0"
+  },
+  {
+   "id": "cb810989b9de",
+   "title": "Anthropic's Crypto-Notes",
+   "url": "https://github.com/anthropics/crypto-notes",
+   "source": "hacker-news",
+   "published": "2026-12-22T19:56:29.000Z",
+   "excerpt": "Article URL: https://github.com/anthropics/crypto-notes Comments URL: https://news.ycombinator.com/item?id=51012335 Points: 40 # Comments: 16"
+  },
+  {
+   "id": "4016960f435f",
+   "title": "Starship Caught",
+   "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+   "source": "hacker-news",
+   "published": "2026-12-22T19:46:26.000Z",
+   "excerpt": "https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16 - https://news.ycombinator.com/item?id=50997451 (135 comments) Comments URL: https://news.ycombinator.com/item?id=51012156 Points: 303 # Comments: 84"
+  },
+  {
+   "id": "35a6d876e160",
+   "title": "Show HN: Lone Lisp, a Freestanding Lisp for Linux",
+   "url": "https://github.com/lone-lang/lone",
+   "source": "hacker-news",
+   "published": "2026-12-22T18:58:47.000Z",
+   "excerpt": "Now capable of booting as PID 1 and initializing the system! https://github.com/lone-lang/lone/blob/master/documentation/... https://github.com/lone-lang/lone/blob/master/examples/init.... https://github.com/lone-lang/lone/blob/master/examples/boot.... Three years ago: https://news.ycombinator.com/item?id=38170766 Comments URL: https://news.ycombinator.com/item?id=51011417 Points: 22 # Comments: 4"
+  },
+  {
+   "id": "a3020c32e904",
+   "title": "Ask HN: Are you going to stop using Claude at work?",
+   "url": "https://news.ycombinator.com/item?id=51010756",
+   "source": "hacker-news",
+   "published": "2026-12-22T18:13:58.000Z",
+   "excerpt": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from Enterprise consumption by API, though, it seems like switching to use Neon or Astra at work could give nice leverage.…"
+  },
+  {
+   "id": "7b480c91428f",
+   "title": "Anthropic is speedrunning the \"trust\" problem",
+   "url": "https://news.ycombinator.com/item?id=51010557",
+   "source": "hacker-news",
+   "published": "2026-12-22T18:00:00.000Z",
+   "excerpt": "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI and split by the founders.…"
+  },
+  {
+   "id": "90a5a02519b7",
+   "title": "Show HN: Walk through Apple's first office",
+   "url": "https://www.designshippers.com/apple/",
+   "source": "hacker-news",
+   "published": "2026-12-22T17:47:17.000Z",
+   "excerpt": "Article URL: https://www.designshippers.com/apple/#walk Comments URL: https://news.ycombinator.com/item?id=51010356 Points: 29 # Comments: 5"
+  },
+  {
+   "id": "9e7d3ec98b66",
+   "title": "Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown",
+   "url": "https://github.com/mr-karan/paraph",
+   "source": "hacker-news",
+   "published": "2026-12-22T17:33:23.000Z",
+   "excerpt": "Article URL: https://github.com/mr-karan/paraph Comments URL: https://news.ycombinator.com/item?id=51010129 Points: 47 # Comments: 7"
+  },
+  {
+   "id": "817f3317d116",
+   "title": "Claude Opus 5.6 requires data retention by default",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "source": "hacker-news",
+   "published": "2026-12-22T17:21:32.000Z",
+   "excerpt": "Article URL: https://claude.com/changelog/claude-opus-5-6-data-retention Comments URL: https://news.ycombinator.com/item?id=51009951 Points: 517 # Comments: 240"
+  },
+  {
+   "id": "bd55b8de023f",
+   "title": "You probably want to train your own decision model",
+   "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+   "source": "hacker-news",
+   "published": "2026-12-22T16:53:20.000Z",
+   "excerpt": "Article URL: https://www.gradiated.com/library/train-your-own-decision-model/ Comments URL: https://news.ycombinator.com/item?id=51009503 Points: 104 # Comments: 20"
+  },
+  {
+   "id": "cec3d1baed06",
+   "title": "Tell HN: Upvote interesting stories on /newest",
+   "url": "https://news.ycombinator.com/item?id=51008888",
+   "source": "hacker-news",
+   "published": "2026-12-22T16:16:01.000Z",
+   "excerpt": "Friendly reminder: You can influence what appears on the HN frontpage. Use the \"upvote\" triangle button next to any story to boost its points. The /newest page is the best place to catch stories early. [0] https://news.ycombinator.com/newest There are no \"downvote\" buttons on stories, but you can promote content that you personally prefer.…"
+  },
+  {
+   "id": "d2600c5dfa98",
+   "title": "Ask HN: Best book you read in 2026?",
+   "url": "https://news.ycombinator.com/item?id=51008021",
+   "source": "hacker-news",
+   "published": "2026-12-22T15:24:53.000Z",
+   "excerpt": "As we head into the holidays and people will have more time to pick up a book, this seems like an opportune time to do another \"best book\" thread :) Comments URL: https://news.ycombinator.com/item?id=51008021 Points: 38 # Comments: 46"
+  },
+  {
+   "id": "e7470b0fa57d",
+   "title": "越境が大事っぽいけどむずい",
+   "url": "https://zenn.dev/levtech/articles/0795f69b112afd",
+   "source": "zenn",
+   "published": "2026-12-22T03:00:05.000Z",
+   "excerpt": "この記事は レバテック開発部 Advent Calendar 2026 22日目の記事です。 レバテック開発部の木村です！ レバテックフリーランスなどのサイトを開発するチームで、メンバーとして開発をしています。 エンジニアをやっていると、「越境することが大事」ってよく耳にすると思います。 自分も、今年の4月にレバテック開発部に異動してきてから、その大事さを痛感しています。 ありがたいことに、メンバーの立場でも担当の外に関わる機会をたくさんもらっていて、自分なりにいろいろ挑戦させていただきました。 ただ、うまくいかなかったこともけっこうあって… この記事では、そのうまくいかなかった話と、そ..."
+  },
+  {
+   "id": "9c98a79a56a4",
+   "title": "量子クラウドって実際どうなの？第8の発見：素早く量子リソースを活用するという視点がある",
+   "url": "https://qiita.com/imh1104/items/6e5121af7b187b1bd908?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-21T22:04:42.000Z",
+   "excerpt": "ここまで、量子クラウドの「待ち」を追いかけてきました。 最初は、なぜジョブの実行までこんなに時間がかかるのか、という疑問でした。しかし、待ち時間を観測し、気づいたことを「発見」として整理するうちに、考えるべきことが変わってきました。 それは、 待ち時間をどう短くするかだけで..."
+  },
+  {
+   "id": "98fe32900ba9",
+   "title": "【Oracle】新人エンジニアがData PumpのNETWORK_LINKを触ってみた",
+   "url": "https://qiita.com/haruta_r/items/52991976066e8aca84f5?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-22T00:14:20.000Z",
+   "excerpt": "1.はじめに Oracle Data PumpはOracle Database間でデータやメタデータ(表定義など)を高速に移行するための機能で、データベースの移行の際などによく用いられる手法の1つです。 Oracle Data Pumpのパラメータの一つにNETWORK_..."
+  },
+  {
+   "id": "9b5ce873149a",
+   "title": "誰も教えてくれない論文執筆・学会発表の「暗黙知」リスト",
+   "url": "https://qiita.com/lychee1223_Lab/items/1943231ecbc4fce68268?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-22T15:33:54.000Z",
+   "excerpt": "本記事は 法政大学理工学部 Advent Calendar 2026 12 日目の記事です. はじめに こんにちは！法政大学大学院 彌冨研究室 M2 の川田拓朗 (@lychee1223_Lab) です. 先日, 学会の歩き方 という記事を書きました. 今回はもう..."
+  },
+  {
+   "id": "e6b59f34be2a",
+   "title": "AIギャルが毎週AWSニュースを実況する全自動パイプライン",
+   "url": "https://qiita.com/kikuziro/items/e887fd2ecf3ed94f87b8?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-21T22:04:43.000Z",
+   "excerpt": "👋 はじめに 突然ですが、毎週土曜の夜9時にAWSのアップデートをしゃべり倒しているギャルがいるのをご存じですか？ YouTubeで「週間AWSアップデート情報」という番組をやっています。動画はほぼAIで作っています。MCを務めるのはAIキャラの「るな」です。「AIが読..."
+  },
+  {
+   "id": "05e650b46db9",
+   "title": "100切りを目指すゴルファーが、AIと対話してスイングチェックツールを自作してみた",
+   "url": "https://qiita.com/mtakada00/items/f4d36a01f4b69458333a?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-21T22:13:25.000Z",
+   "excerpt": "はじめに この記事はNRIxPaletteアドベントカレンダー22日目になります。 私は、月一ラウンドの100切りぐらいのアベレージゴルファーです。 普段、YouTubeでレッスン動画・ショート動画を色々観て、紹介されているドリルやスイングイメージを近所のインドア練..."
+  },
+  {
+   "id": "6a60b792d4fb",
+   "title": "LLMによる文章校正の修正理由を評価する ― 新聞の校閲コメントとの比較",
+   "url": "https://qiita.com/yamauchi-h3/items/3500cd0b9694ad6e6720?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-21T22:14:46.000Z",
+   "excerpt": "修正文が同じなら、理由も同じ？ LLMの説明と校閲者のコメントを比べてみた 朝日新聞社 Advent Calendar 2026の22日目の記事です。 こんにちは。 メディア研究開発センター所属の山内です。 普段は朝日新聞社の文章校正AI「Typoless（タイポレス）」..."
+  },
+  {
+   "id": "275315bd5a64",
+   "title": "ChatGPTとAWS SAPを勉強したら、教員時代に憧れた学習環境がそこにあった",
+   "url": "https://qiita.com/N_oka/items/8eb6634cda47587cb9de?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-22T06:48:31.000Z",
+   "excerpt": "1. はじめに 私は公立小学校で5年間、教員をしていました。今はソフトウェアエンジニアとして働いています。 同じ授業を受けていても、子どもたちがつまずくところはそれぞれ違います。一人ひとりが「ここが分からない」と思ったときに、その子に合った説明や教材を用意できたら。そんな..."
+  },
+  {
+   "id": "3302bf885a06",
+   "title": "エンジニアの皆さん聞いてください！相手に伝わる説明と今日からできる言語化トレーニング",
+   "url": "https://qiita.com/tks_1128/items/466d4f2fe6fa044a1eca?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-22T03:15:21.000Z",
+   "excerpt": "はじめに こんにちは。Tsukasaです！ この記事は 人が書きましたカレンダー - Qiita Advent Calendar 2026 シリーズ1 の22日目の記事です。 突然ですが、皆さん説明は得意でしょうか？ 中々説明が得意です！と堂々と言える人は多くないと思いま..."
+  },
+  {
+   "id": "9ca30d1f1e6b",
+   "title": "窓口DXは、まちを知る地場ベンダーがつくる時代へ？",
+   "url": "https://qiita.com/pons-info/items/d59e9a18d9120f1e67a5?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-21T22:15:09.000Z",
+   "excerpt": "システム標準化で構造化データが取得しやすくなった 引っ越しの手続きに必要なデータが標準化の流れで転入先に届くようになってきました。私が自治体にいた時代では考えられない進歩です。 マイナポータルから転出届を出した人: 転出証明書の情報が、来庁する前に住基ネットで届く ..."
   }
  ]
 }
