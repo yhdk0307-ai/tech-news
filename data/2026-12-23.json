@@ -1,14 +1,10 @@
 {
  "date": "2026-12-23",
- "fetched_at": "2026-12-23T10:25:32.847Z",
+ "fetched_at": "2026-12-23T16:54:19.965Z",
  "errors": [
   {
    "source": "offshore-energy",
    "error": "HTTP 429"
-  },
-  {
-   "source": "mit-tech-review-jp",
-   "error": "The operation was aborted due to timeout"
   }
  ],
  "items": [
@@ -7643,6 +7639,382 @@
    "source": "codezine",
    "published": "2026-12-23T02:00:00.000Z",
    "excerpt": ""
+  },
+  {
+   "id": "5d713b821a4a",
+   "title": "Agentic AI resilience requires more than automating SRE firefighting",
+   "url": "https://thenewstack.io/agentic-ai-sre-resilience/",
+   "source": "the-new-stack",
+   "published": "2026-12-23T15:00:00.000Z",
+   "excerpt": "Using artificial intelligence for site reliability engineering — AI SRE — is an obvious and increasingly popular use of the The post Agentic AI resilience requires more than automating SRE firefighting appeared first on The New Stack ."
+  },
+  {
+   "id": "07df8ac65ba6",
+   "title": "Hyrum’s law: When AI coding choices become dependencies",
+   "url": "https://thenewstack.io/inferred-behavior-ai-authored-code/",
+   "source": "the-new-stack",
+   "published": "2026-12-23T14:30:00.000Z",
+   "excerpt": "AI coding agents fill gaps in your specifications with their own decisions. Here's how to spot, ratify or override that inferred behavior before users depend on it. The post Hyrum’s law: When AI coding choices become dependencies appeared first on The New Stack ."
+  },
+  {
+   "id": "04267a1b341b",
+   "title": "The Download: Science’s existential AI crisis and the right to know",
+   "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+   "source": "mit-tech-review",
+   "published": "2026-12-23T13:10:00.000Z",
+   "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so…"
+  },
+  {
+   "id": "8870f878293a",
+   "title": "This astrophysicist’s techniques could reveal the very first stars",
+   "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+   "source": "mit-tech-review",
+   "published": "2026-12-23T10:00:00.000Z",
+   "excerpt": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.” But it was here—as a postdoctoral…"
+  },
+  {
+   "id": "2d139338b925",
+   "title": "A primer on additive manufacturing standards in aerospace",
+   "url": "https://www.engineering.com/a-primer-on-additive-manufacturing-standards-in-aerospace/",
+   "source": "engineering-com",
+   "published": "2026-12-23T15:00:00.000Z",
+   "excerpt": "Untangling the twisted path from prototypes to flight-qualified 3D printed parts. The post A primer on additive manufacturing standards in aerospace appeared first on Engineering.com® ."
+  },
+  {
+   "id": "64df509b3667",
+   "title": "Siemens, Georgia Tech launch digital engineering credential",
+   "url": "https://www.engineering.com/siemens-georgia-tech-launch-digital-engineering-credential/",
+   "source": "engineering-com",
+   "published": "2026-12-23T13:52:15.000Z",
+   "excerpt": "The self-paced online program offers about 52 hours covering MBSE, digital twins and data strategy for aerospace and defense. The post Siemens, Georgia Tech launch digital engineering credential appeared first on Engineering.com® ."
+  },
+  {
+   "id": "d025b0a71afb",
+   "title": "Honeywell to support UK biomass-to-renewable fuel project",
+   "url": "https://www.engineering.com/honeywell-to-support-uk-biomass-to-renewable-fuel-project/",
+   "source": "engineering-com",
+   "published": "2026-12-23T13:21:45.000Z",
+   "excerpt": "Abundia plans to convert forestry and agricultural residues into sustainable aviation fuel and other drop-in transportation fuels. The post Honeywell to support UK biomass-to-renewable fuel project appeared first on Engineering.com® ."
+  },
+  {
+   "id": "f9244adeb9d6",
+   "title": "Keysight and NVIDIA demonstrate agentic AI for 6G research",
+   "url": "https://www.engineering.com/keysight-and-nvidia-demonstrate-agentic-ai-for-6g-research/",
+   "source": "engineering-com",
+   "published": "2026-12-23T11:35:43.000Z",
+   "excerpt": "AI-generated channel estimators achieved 5% higher uplink throughput than an LMMSE baseline in hardware testing. The post Keysight and NVIDIA demonstrate agentic AI for 6G research appeared first on Engineering.com® ."
+  },
+  {
+   "id": "713ddaecef5e",
+   "title": "Guarding the Planet from Solar Storms",
+   "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+   "source": "ieee-spectrum",
+   "published": "2026-12-23T14:00:01.000Z",
+   "excerpt": "European engineers are readying a CubeSat jam-packed with innovative technologies for its mission to help protect Earth’s pipelines and power grids from the impacts of severe solar storms. The mission will also pave the way for cheaper, more agile deep-space exploration using CubeSats.…"
+  },
+  {
+   "id": "b98f270bbebe",
+   "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
+   "url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+   "source": "ieee-spectrum",
+   "published": "2026-12-23T12:17:45.000Z",
+   "excerpt": "This article is brought to you by The Lee Company . Cooling accounts for up to 40 percent of a data center’s overall energy consumption — and that share is rising as modern CPUs and GPUs push processor thermal loads to new heights. As AI workloads continue to scale, energy demand is rising fast enough to stress existing infrastructures.…"
+  },
+  {
+   "id": "dfd613cacfe8",
+   "title": "ADEPT FV in the AI Era: Who Checks the Proof Statement?",
+   "url": "https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement/",
+   "source": "semiengineering",
+   "published": "2026-12-23T16:04:32.000Z",
+   "excerpt": "AI can now write properties, models and proof scripts. A holistic formal flow has to say where the engineer’s judgement still decides. The post ADEPT FV in the AI Era: Who Checks the Proof Statement? appeared first on Semiconductor Engineering ."
+  },
+  {
+   "id": "1e9f8ffb3226",
+   "title": "Researchers Propose Self-Adjusting Laser for 3D Printing Implants Inside the Body",
+   "url": "https://3dprintingindustry.com/news/researchers-propose-self-adjusting-laser-for-3d-printing-implants-inside-the-body-290648/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-23T14:04:04.000Z",
+   "excerpt": "Researchers from Vilnius University (VU), the University of Stuttgart and the University of Milano-Bicocca have proposed a control framework that would let a laser adjust itself in real time while 3D printing implants directly inside living tissue. Published in Advanced Science, the perspective article sets out what still has to be solved before the process […]"
+  },
+  {
+   "id": "2f1865759f26",
+   "title": "ABB Robotics and Meltio Expand U.S. Partnership to Cut Metal Part Production From Three Days to Three Hours",
+   "url": "https://3dprintingindustry.com/news/abb-robotics-and-meltio-expand-u-s-partnership-to-cut-metal-part-production-from-three-days-to-three-hours-290595/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-23T13:29:34.000Z",
+   "excerpt": "ABB Robotics and metal additive manufacturing (metal AM) company Meltio are building on their partnership to help American manufacturers print and repair metal components at their own sites, so they rely less on overseas supply chains. The effort centers on the U.S.-assembled Meltio Robot Cell, which pairs Meltio’s wire-laser metal 3D printing technology with an […]"
+  },
+  {
+   "id": "c5036d816d77",
+   "title": "3D Printing Industry review of the year: March 2026",
+   "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-march-2026-290566/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-23T11:30:00.000Z",
+   "excerpt": "BASF’s start-up of a production plant for 3D printed catalysts in Ludwigshafen gave March one of its clearest examples of additive manufacturing entering an established industrial process. The chemical group had already supplied printed catalysts to internal and external customers for years. Its new facility was intended to widen access to the technology and accelerate […]"
+  },
+  {
+   "id": "81c691ef1dc1",
+   "title": "Mastrex and Autodesk collaborate to simplify metal 3D printing workflows",
+   "url": "https://3dprintingindustry.com/news/mastrex-and-autodesk-collaborate-to-simplify-metal-3d-printing-workflows-290191/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-23T10:54:40.000Z",
+   "excerpt": "Metal additive manufacturing company Mastrex has announced a collaboration with design and manufacturing software developer Autodesk to introduce Fusion and Netfabb compatibility across its MX Series laser powder bed fusion (LPBF) 3D printers.…"
+  },
+  {
+   "id": "c8c4a72cf9c9",
+   "title": "Icarus Medical Launches 3D Printed Hip Brace for Trendelenburg Gait",
+   "url": "https://3dprintingindustry.com/news/icarus-medical-launches-3d-printed-hip-brace-for-trendelenburg-gait-290589/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-23T10:40:14.000Z",
+   "excerpt": "Charlottesville, Virginia-based Icarus Medical has released Hypnos, a 3D printed nylon hip brace for people who limp, sway or use a cane because their hip abductor muscles are weak. Most hip braces work by holding the joint still. Hypnos instead applies an assist force in line with the gluteus medius and minimus, and the wearer […]"
+  },
+  {
+   "id": "2a5bae9a6469",
+   "title": "Review Finds 3D Printed Catalyst Raised Hydrogen Output From Biomass, but Scale-Up Remains Unresolved",
+   "url": "https://3dprintingindustry.com/news/review-finds-3d-printed-catalyst-raised-hydrogen-output-from-biomass-but-scale-up-remains-unresolved-290663/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-23T10:30:03.000Z",
+   "excerpt": "Researchers in Romania and Ecuador have reviewed how catalysts made through additive manufacturing (AM) perform when turning plant matter and other renewable organic material into fuels and chemicals.…"
+  },
+  {
+   "id": "6c5535dbf79f",
+   "title": "Pentagon Memo Blocks Purchases of Certain Foreign-Linked 3D Printers, With Three Exceptions",
+   "url": "https://3dprintingindustry.com/news/pentagon-memo-blocks-purchases-of-certain-foreign-linked-3d-printers-with-three-exceptions-290653/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-23T10:20:28.000Z",
+   "excerpt": "The U.S. Department of War (DOW) has told its contracting officers how to apply the ban on 3D printers tied to China, Russia, Iran, or North Korea. A memo signed on December 16, 2026, halts covered purchases immediately and requires any office seeking an exception to identify it in its requirements package. The document turns […]"
+  },
+  {
+   "id": "0c053602a131",
+   "title": "Idaho City Halts New Drone Delivery Facilities as Local Concerns Mount",
+   "url": "https://dronelife.com/2026/12/23/nampa-drone-delivery-moratorium/",
+   "source": "dronelife",
+   "published": "2026-12-23T15:29:34.000Z",
+   "excerpt": "Nampa’s six-month moratorium follows a similar move in Portland, Oregon, highlighting the growing role of local governments in commercial drone delivery expansion. The Nampa City Council in Idaho voted unanimously on December 21 to impose a 182-day emergency moratorium on new commercial drone launch and delivery facilities.…"
+  },
+  {
+   "id": "54a3054a5eaf",
+   "title": "U.S. Department of Transportation Launches $9 Million Drone Infrastructure Inspection Grant Program",
+   "url": "https://dronelife.com/2026/12/23/drone-infrastructure-inspection-grants/",
+   "source": "dronelife",
+   "published": "2026-12-23T15:14:08.000Z",
+   "excerpt": "Federal funding will help government agencies adopt drone technology, creating new opportunities for commercial drone manufacturers, software developers and service providers. The U.S. Department of Transportation (USDOT) announced the launch of its Drone Infrastructure Inspection Grant (DIIG) Program on December 22, 2026.…"
+  },
+  {
+   "id": "c5752a9731fb",
+   "title": "FCC Bans Sales and Imports of XAG Agricultural Drones, Rebranded DJI Products",
+   "url": "https://dronelife.com/2026/12/23/fcc-agricultural-drone-ban-xag/",
+   "source": "dronelife",
+   "published": "2026-12-23T14:57:16.000Z",
+   "excerpt": "New restrictions affect one of the world’s largest agricultural drone manufacturers, extending to previously authorized equipment and existing dealer inventory. One year after adding foreign-made drones to its Covered List, the Federal Communications Commission (FCC) has taken another significant step toward restricting their availability in the United States.…"
+  },
+  {
+   "id": "2d4a5ddbac45",
+   "title": "Czech Researchers Successfully Test Autonomous Tilt-Wing Drone Technology",
+   "url": "https://dronelife.com/2026/12/23/czech-autonomous-tilt-wing-drone-technology/",
+   "source": "dronelife",
+   "published": "2026-12-23T13:00:19.000Z",
+   "excerpt": "The MiYa project demonstrates a critical flight transition that could enable faster, longer-range unmanned cargo transport without conventional runways. Researchers at the Czech aerospace research organization VZLU AEROSPACE have successfully tested autonomous tilt-wing technology.…"
+  },
+  {
+   "id": "df40ccdb2cab",
+   "title": "Germany finalizes grid tariff reform, keeps battery storage deadline",
+   "url": "https://www.pv-magazine.com/2026/12/23/germany-finalizes-grid-tariff-reform-keeps-battery-storage-deadline/",
+   "source": "pv-magazine",
+   "published": "2026-12-23T15:05:00.000Z",
+   "excerpt": "Germany's Federal Network Agency (Bundesnetzagentur) has finalized new electricity network charging rules for 2029, retaining a Dec. 31, 2026, deadline for battery storage projects to reach a final investment decision to qualify for transitional protection. The post Germany finalizes grid tariff reform, keeps battery storage deadline appeared first on pv magazine Global ."
+  },
+  {
+   "id": "117ae8afa7ab",
+   "title": "Italy awards 12 GW of battery storage in record capacity auction",
+   "url": "https://www.pv-magazine.com/2026/12/23/italys-capacity-auction-awards-record-new-supply-led-by-batteries/",
+   "source": "pv-magazine",
+   "published": "2026-12-23T13:00:00.000Z",
+   "excerpt": "Battery energy storage systems have captured roughly 70% of all newly contracted capacity in Italy's 2028 capacity market auction, though under the new rating rules and award prices, a four-hour battery in the north can earn almost five times as much per megawatt as one in the south. The post Italy awards 12 GW of battery storage in record capacity auction appeared first on pv magazine Global ."
+  },
+  {
+   "id": "80a6509f756e",
+   "title": "SEG Solar plans automated HJT module factory in Texas",
+   "url": "https://www.pv-magazine.com/2026/12/23/seg-solar-plans-automated-hjt-module-factory-in-texas/",
+   "source": "pv-magazine",
+   "published": "2026-12-23T12:00:00.000Z",
+   "excerpt": "SEG Solar plans to invest $350 million in a new 700,000-square-foot module factory in Greater Houston, Texas, as it expands its US manufacturing capacity to a planned 14.6 GW. The post SEG Solar plans automated HJT module factory in Texas appeared first on pv magazine Global ."
+  },
+  {
+   "id": "c0fc50dc2d11",
+   "title": "Hail damages up to 70% of panels at 305 MW Argentine solar park",
+   "url": "https://www.pv-magazine.com/2026/12/23/hail-damages-up-to-70-of-panels-at-305-mw-argentine-solar-park/",
+   "source": "pv-magazine",
+   "published": "2026-12-23T10:30:00.000Z",
+   "excerpt": "YPF Luz says daily generation at its 305 MW El Quemado solar park in Mendoza, Argentina, fell 72% after a Dec. 7 hailstorm, with full operating capacity expected to be restored in the first quarter of 2027. The post Hail damages up to 70% of panels at 305 MW Argentine solar park appeared first on pv magazine Global ."
+  },
+  {
+   "id": "d249ea60033d",
+   "title": "Solaris to Deliver 20 Electric Buses to Gdynia",
+   "url": "https://fuelcellsworks.com/2026/12/22/battery/solaris-to-deliver-20-electric-buses-to-gdynia",
+   "source": "fuelcellsworks",
+   "published": "2026-12-22T16:17:51.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "57810e9db85e",
+   "title": "UK Puts £6 Million [$7.7 Million] Behind Motorway Charging",
+   "url": "https://fuelcellsworks.com/2026/12/22/battery/uk-puts-6-million-7-7-million-behind-motorway-charging",
+   "source": "fuelcellsworks",
+   "published": "2026-12-22T18:06:41.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "a8f7dfc4bab6",
+   "title": "OpenAI also becomes unusable – what next?",
+   "url": "https://news.ycombinator.com/item?id=51025085",
+   "source": "hacker-news",
+   "published": "2026-12-23T16:17:24.000Z",
+   "excerpt": "I'm maintaining a not-very-used-anymore tool for generating ext2 filesystems. I'd like it to continue to work well for people still interested. Today I was just trying to harden it a bit using Astra. My prompts got rejected and all my other (unrelated) sessions got failure messages.…"
+  },
+  {
+   "id": "8d83c6f157ba",
+   "title": "GLM-5.4 Weights Released",
+   "url": "https://huggingface.co/zai-org/GLM-5.4",
+   "source": "hacker-news",
+   "published": "2026-12-23T14:42:01.000Z",
+   "excerpt": "Article URL: https://huggingface.co/zai-org/GLM-5.4 Comments URL: https://news.ycombinator.com/item?id=51023701 Points: 209 # Comments: 47"
+  },
+  {
+   "id": "41cab709de40",
+   "title": "Calgary Compression Challenge",
+   "url": "https://mattmahoney.net/dc/calgary.html",
+   "source": "hacker-news",
+   "published": "2026-12-23T14:32:22.000Z",
+   "excerpt": "Article URL: https://mattmahoney.net/dc/calgary.html Comments URL: https://news.ycombinator.com/item?id=51023585 Points: 22 # Comments: 2"
+  },
+  {
+   "id": "af21fd9b9415",
+   "title": "What Claude 3D Builds produces",
+   "url": "https://compilecad.com/claude-3d-builds",
+   "source": "hacker-news",
+   "published": "2026-12-23T14:08:29.000Z",
+   "excerpt": "Article URL: https://compilecad.com/claude-3d-builds Comments URL: https://news.ycombinator.com/item?id=51023248 Points: 25 # Comments: 24"
+  },
+  {
+   "id": "4f9090b57bd9",
+   "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+   "url": "https://yle.fi/a/74-20263893",
+   "source": "hacker-news",
+   "published": "2026-12-23T14:00:19.000Z",
+   "excerpt": "Article URL: https://yle.fi/a/74-20263893 Comments URL: https://news.ycombinator.com/item?id=51023153 Points: 88 # Comments: 62"
+  },
+  {
+   "id": "caf11fb46704",
+   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+   "url": "https://github.com/erfanzar/inferrex",
+   "source": "hacker-news",
+   "published": "2026-12-23T13:43:24.000Z",
+   "excerpt": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 163 # Comments: 37"
+  },
+  {
+   "id": "5b086dd47614",
+   "title": "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
+   "url": "https://sunfield.dev/alexandria",
+   "source": "hacker-news",
+   "published": "2026-12-23T13:25:58.000Z",
+   "excerpt": "Article URL: https://sunfield.dev/alexandria Comments URL: https://news.ycombinator.com/item?id=51022771 Points: 19 # Comments: 9"
+  },
+  {
+   "id": "838522de5eff",
+   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+   "source": "hacker-news",
+   "published": "2026-12-23T13:19:20.000Z",
+   "excerpt": "Article URL: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html Comments URL: https://news.ycombinator.com/item?id=51022703 Points: 279 # Comments: 96"
+  },
+  {
+   "id": "d42adcb803fc",
+   "title": "Undocumented Hacker News Features",
+   "url": "https://github.com/minimaxir/hacker-news-undocumented",
+   "source": "hacker-news",
+   "published": "2026-12-23T13:18:34.000Z",
+   "excerpt": "Article URL: https://github.com/minimaxir/hacker-news-undocumented Comments URL: https://news.ycombinator.com/item?id=51022690 Points: 346 # Comments: 105"
+  },
+  {
+   "id": "d9b9c1be5ee8",
+   "title": "Making sense of Anthropic's crypto dump",
+   "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+   "source": "hacker-news",
+   "published": "2026-12-23T12:58:14.000Z",
+   "excerpt": "Article URL: https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/ Comments URL: https://news.ycombinator.com/item?id=51022452 Points: 75 # Comments: 21"
+  },
+  {
+   "id": "fce5b6c2268f",
+   "title": "The UK Web Archive: continuing our work behind the scenes",
+   "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+   "source": "hacker-news",
+   "published": "2026-12-23T12:33:51.000Z",
+   "excerpt": "Article URL: https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes Comments URL: https://news.ycombinator.com/item?id=51022194 Points: 69 # Comments: 4"
+  },
+  {
+   "id": "ace4e083f5cd",
+   "title": "Show HN: Cubicles",
+   "url": "https://karimmaassen.com/cubicles/",
+   "source": "hacker-news",
+   "published": "2026-12-23T11:58:33.000Z",
+   "excerpt": "A little web game that I designed 15 years ago (...) but finally got to build it thanks to AI (sigh). Heavily inspired by Yoshi's Cookie, for those who remember. Comments URL: https://news.ycombinator.com/item?id=51021826 Points: 42 # Comments: 21"
+  },
+  {
+   "id": "82987d83eb44",
+   "title": "Ask HN: What is your experience with DeepSeek harness?",
+   "url": "https://news.ycombinator.com/item?id=51021542",
+   "source": "hacker-news",
+   "published": "2026-12-23T11:29:39.000Z",
+   "excerpt": "It got a lot of hype when it was announced, but I haven't seen many mentions or opinions about it since then. I'm wondering if anyone has been using it for a long time and could share their experience. Comments URL: https://news.ycombinator.com/item?id=51021542 Points: 120 # Comments: 94"
+  },
+  {
+   "id": "0bc24f4eeb48",
+   "title": "How the Clipboard Works (2022)",
+   "url": "https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/",
+   "source": "hacker-news",
+   "published": "2026-12-23T10:34:21.000Z",
+   "excerpt": "Article URL: https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/ Comments URL: https://news.ycombinator.com/item?id=51021098 Points: 63 # Comments: 12"
+  },
+  {
+   "id": "d09cef7d11b6",
+   "title": "フロントエンドテストを速くしたいならVitestの設定を見直そう",
+   "url": "https://zenn.dev/socialplus/articles/a06277d632f76d",
+   "source": "zenn",
+   "published": "2026-12-23T09:00:08.000Z",
+   "excerpt": "どうもこんにちは、たくびーです。 ローカルでもCIでもテストは速いほうが効率が上がりますよね？ 最近はテストの実行時間を削減することに注力しています。 今回はVitestを使ったフロントエンドのテストで大幅な時間短縮が実現したので、備忘録兼紹介として記事に残そうと思います。 テストの高速化自体は数ヶ月前に行ったものですが、現在でも通用する内容となっています。 いつも通り記事の内容はたくびー本人が書いたものです。 調査などにはAIを使用しています。 忙しい方向けに3行で vitest のバージョンを5に上げる pool を vmThreads または vmForks に設定する 可能であれ..."
+  },
+  {
+   "id": "9e2f802b28de",
+   "title": "将棋で「双方負け」になる局面があることをLean 4で証明する",
+   "url": "https://zenn.dev/ymg_aq/articles/dd26b9afa43de4",
+   "source": "zenn",
+   "published": "2026-12-23T09:00:07.000Z",
+   "excerpt": "将棋は、情報科学において二人零和有限確定完全情報ゲームに分類されます。2人の対局者が偶然や隠し情報のない状態で交互に手を指し、有限の手数で決着がつき、双方の得点の和は常に0になる（零和）ゲームです。 しかし、実際の将棋のルールを厳密に見ていくと、この前提が成り立たず勝敗が一意に決まらない局面、さらには「双方負け」になる局面が存在することをご存知でしょうか？ 将棋では一般に日本将棋連盟の対局規則が公式ルールとして扱われています。 本規則は、公益社団法人日本将棋連盟が主催する棋士・女流棋士の公式棋戦における対局（以下「公式棋戦」）およびアマチュア大会（以下「大会」）において指針となるべき規則..."
+  },
+  {
+   "id": "7fbc8aae872d",
+   "title": "メタフレームワークと Hono",
+   "url": "https://zenn.dev/morinokami/articles/hono-as-a-building-block-for-metaframeworks",
+   "source": "zenn",
+   "published": "2026-12-23T08:54:25.000Z",
+   "excerpt": "この記事は Hono Advent Calendar 2026 の 23 日目の記事です。 この記事の読者の多くは、Hono をウェブアプリケーションを作るためのフレームワークとして認識していると思います。実際、筆者もこれまで Hono を使っていくつかのアプリケーションを作成してきました。しかし、こうした「ウェブアプリケーションフレームワークとしての Hono」という側面とは異なる、「メタフレームワークの構成要素としての Hono」という潮流が 2026 年に入って目立つようになってきたことに、筆者は関心をもっています。 この記事では、筆者が開発に携わっている Astro と Void..."
+  },
+  {
+   "id": "b7814409e8be",
+   "title": "その処理 wasm で書く？ JS で書く？",
+   "url": "https://zenn.dev/progate/articles/when-to-use-wasm",
+   "source": "zenn",
+   "published": "2026-12-23T07:14:35.000Z",
+   "excerpt": "ブラウザーで動くものを作っていると、ある処理を wasm で書くか JS で書くか、判断に迷う場面があります。 Progate では演習環境をブラウザーの中だけで動かしていて、git や Node.js もブラウザーの上で動かしています。 そのため wasm を使う場面が多く、何かを足すたびにこの選択をしてきました。wasm を動かすのが前提の環境なので、つい全部 wasm にしたくなるんですよね。でも実際に計ってみると、wasm にしても思ったほど速くならないものや、JS のままのほうが都合がいいものがかなりありました。 そこで、どちらで書くかの判断基準を Claude などから利用で..."
+  },
+  {
+   "id": "05ad35bb4474",
+   "title": "Google Cloud の FDE について紹介",
+   "url": "https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff",
+   "source": "zenn",
+   "published": "2026-12-23T04:22:47.000Z",
+   "excerpt": "この記事は Google Cloud Japan Advent Calendar 2026 の 23 日目の記事です。 Google Cloud Japan で Forward Deployed Engineer（FDE）として働いている中村一成です。 Google Cloud で FDE 組織が立ち上がってから、およそ半年が経ちました。Google Cloud Japan の FDE 組織でやってきた仕事について簡単に紹介していきます。 半年の経験から Google Cloud の FDE には以下の要素があると感じています。 お客様の本番システムを設計・実装する Google Clo..."
   }
  ]
 }
