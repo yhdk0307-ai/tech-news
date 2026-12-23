@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "fetched_at": "2026-12-23T16:54:19.965Z",
+ "fetched_at": "2026-12-23T20:45:37.959Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -8015,6 +8015,254 @@
    "source": "zenn",
    "published": "2026-12-23T04:22:47.000Z",
    "excerpt": "この記事は Google Cloud Japan Advent Calendar 2026 の 23 日目の記事です。 Google Cloud Japan で Forward Deployed Engineer（FDE）として働いている中村一成です。 Google Cloud で FDE 組織が立ち上がってから、およそ半年が経ちました。Google Cloud Japan の FDE 組織でやってきた仕事について簡単に紹介していきます。 半年の経験から Google Cloud の FDE には以下の要素があると感じています。 お客様の本番システムを設計・実装する Google Clo..."
+  },
+  {
+   "id": "1de1c85d6f10",
+   "title": "Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet",
+   "url": "https://gcaptain.com/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet/",
+   "source": "gcaptain",
+   "published": "2026-12-23T18:36:43.000Z",
+   "excerpt": "An increase in attacks on liquefied natural gas tankers in the Middle East is complicating efforts to restore exports from the region, with only a limited pool of aging carriers available to keep shipments flowing."
+  },
+  {
+   "id": "651321aded2c",
+   "title": "Five Stories That Shook the Maritime World in 2026",
+   "url": "https://gcaptain.com/five-stories-that-shook-the-maritime-world-in-2026/",
+   "source": "gcaptain",
+   "published": "2026-12-23T17:02:34.000Z",
+   "excerpt": "From war in the Strait of Hormuz to the political impasse over shipping’s landmark climate agreement, 2026 was a year in which geopolitics reshaped nearly every aspect of the maritime..."
+  },
+  {
+   "id": "fd46ce9828ad",
+   "title": "Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught",
+   "url": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/",
+   "source": "gcaptain",
+   "published": "2026-12-23T16:45:43.000Z",
+   "excerpt": "Attacks on commercial shipping in the Persian Gulf continued Wednesday, with fresh strikes on oil tankers off southern Iraq and confirmation of another attack on an LNG carrier, extending a..."
+  },
+  {
+   "id": "bd0133b6cb41",
+   "title": "Woodside Ships First LNG Cargo From $12.5 Billion Scarborough Project to Japan",
+   "url": "https://gcaptain.com/woodside-ships-first-lng-cargo-from-12-5-billion-scarborough-project-to-japan/",
+   "source": "gcaptain",
+   "published": "2026-12-23T16:38:02.000Z",
+   "excerpt": "Australia’s Woodside Energy has shipped the first liquefied natural gas (LNG) cargo from its $12.5 billion Scarborough Energy Project, bringing a major new source of LNG supply online as disruptions..."
+  },
+  {
+   "id": "bb6e65a2d01e",
+   "title": "India Advances Five Mega Shipbuilding Clusters in $10 Billion Industrial Push",
+   "url": "https://gcaptain.com/india-advances-five-mega-shipbuilding-clusters-in-10-billion-industrial-push/",
+   "source": "gcaptain",
+   "published": "2026-12-23T16:28:08.000Z",
+   "excerpt": "India is moving ahead with plans to develop five major shipbuilding clusters along its coastline as the country seeks to emerge as a global shipbuilding power and an alternative to..."
+  },
+  {
+   "id": "27ab0e5b88de",
+   "title": "Anthropic’s AI safeguards blocked just 15% of 861 simulated attacks in an independent security test",
+   "url": "https://thenewstack.io/metr-anthropic-agent-monitoring/",
+   "source": "the-new-stack",
+   "published": "2026-12-23T18:11:58.000Z",
+   "excerpt": "“We are no longer confident that internally deployed agents aren’t capable of exploiting these vulnerabilities undetected,” researchers at METR wrote The post Anthropic’s AI safeguards blocked just 15% of 861 simulated attacks in an independent security test appeared first on The New Stack ."
+  },
+  {
+   "id": "1118a48abfb9",
+   "title": "Claude Opus 5.6 vs. Opus 5.5: Anthropic said it’s substantially better, so we tested it",
+   "url": "https://thenewstack.io/claude-opus-5-6-tested/",
+   "source": "the-new-stack",
+   "published": "2026-12-23T17:00:00.000Z",
+   "excerpt": "Anthropic launched Claude Opus 5.6 on Monday, December 21st, calling it a substantial improvement over Claude Opus 5.5. With what The post Claude Opus 5.6 vs. Opus 5.5: Anthropic said it’s substantially better, so we tested it appeared first on The New Stack ."
+  },
+  {
+   "id": "77f2236660bf",
+   "title": "The problem with crop-based jet fuel",
+   "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+   "source": "mit-tech-review",
+   "published": "2026-12-23T17:00:00.000Z",
+   "excerpt": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…"
+  },
+  {
+   "id": "c400439ee7c4",
+   "title": "See the data behind our investigation of deaths at the border",
+   "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+   "source": "mit-tech-review",
+   "published": "2026-12-23T17:00:00.000Z",
+   "excerpt": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…"
+  },
+  {
+   "id": "394918179be1",
+   "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+   "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+   "source": "mit-tech-review",
+   "published": "2026-12-23T17:00:00.000Z",
+   "excerpt": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…"
+  },
+  {
+   "id": "d4358d66df50",
+   "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
+   "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+   "source": "hacker-news",
+   "published": "2026-12-23T20:02:11.000Z",
+   "excerpt": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 19 # Comments: 3"
+  },
+  {
+   "id": "3ac06279d1ef",
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "source": "hacker-news",
+   "published": "2026-12-23T19:56:25.000Z",
+   "excerpt": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 11 # Comments: 0"
+  },
+  {
+   "id": "bbc6e3d942aa",
+   "title": "The Technobenedictine Way",
+   "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
+   "source": "hacker-news",
+   "published": "2026-12-23T19:21:30.000Z",
+   "excerpt": "Article URL: https://longnow.org/ideas/digital-monasticism-benedict-john-last/ Comments URL: https://news.ycombinator.com/item?id=51027650 Points: 9 # Comments: 2"
+  },
+  {
+   "id": "67b74b64a53e",
+   "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+   "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+   "source": "hacker-news",
+   "published": "2026-12-23T19:02:35.000Z",
+   "excerpt": "Article URL: https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/ Comments URL: https://news.ycombinator.com/item?id=51027369 Points: 111 # Comments: 95"
+  },
+  {
+   "id": "e2f4c2f7ddb3",
+   "title": "What happened to SkyMall's IP addresses?",
+   "url": "https://quin.fyi/posts/skymall.html",
+   "source": "hacker-news",
+   "published": "2026-12-23T17:58:39.000Z",
+   "excerpt": "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 66 # Comments: 17"
+  },
+  {
+   "id": "2dddb68f8580",
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "source": "hacker-news",
+   "published": "2026-12-23T17:46:50.000Z",
+   "excerpt": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 180 # Comments: 85"
+  },
+  {
+   "id": "821f926bb467",
+   "title": "Inference engineering for decision models",
+   "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+   "source": "hacker-news",
+   "published": "2026-12-23T17:15:15.000Z",
+   "excerpt": "Article URL: https://www.baseten.co/blog/inference-engineering-for-decision-models/ Comments URL: https://news.ycombinator.com/item?id=51025904 Points: 68 # Comments: 7"
+  },
+  {
+   "id": "0157219599a9",
+   "title": "Shellvetica",
+   "url": "https://eieio.games/shellvetica/",
+   "source": "hacker-news",
+   "published": "2026-12-23T17:13:48.000Z",
+   "excerpt": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 584 # Comments: 96"
+  },
+  {
+   "id": "2bed31aabf7a",
+   "title": "OSS Scanner: Early results and updates",
+   "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+   "source": "hacker-news",
+   "published": "2026-12-23T16:41:44.000Z",
+   "excerpt": "Article URL: https://www.anthropic.com/research/oss-scanner-dec-2026 Comments URL: https://news.ycombinator.com/item?id=51025439 Points: 42 # Comments: 25"
+  },
+  {
+   "id": "56452d72f11b",
+   "title": "Beating optimized CUDA with ordinary Rust",
+   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+   "source": "hacker-news",
+   "published": "2026-12-23T16:29:20.000Z",
+   "excerpt": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ Comments URL: https://news.ycombinator.com/item?id=51025260 Points: 205 # Comments: 90"
+  },
+  {
+   "id": "60f947eb1342",
+   "title": "Is technological stagnation behind construction's poor productivity?",
+   "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+   "source": "hacker-news",
+   "published": "2026-12-23T14:52:28.000Z",
+   "excerpt": "Article URL: https://www.construction-physics.com/p/is-technological-stagnation-behind Comments URL: https://news.ycombinator.com/item?id=51023871 Points: 54 # Comments: 94"
+  },
+  {
+   "id": "766c9b9647f4",
+   "title": "PNG デコーダーを作って画像について考える",
+   "url": "https://zenn.dev/neet/articles/dcb479c6d0fd40",
+   "source": "zenn",
+   "published": "2026-12-23T15:00:49.000Z",
+   "excerpt": "これは ウェブサステナビリティ Advent Calendar 2026 の23日目の記事です。 この度、個人開発で PNG デコーダーを自作しました。 Rust を使って実装されており、 WebAssembly を使って JavaScript から呼び出すこともできます。 PNG デコーダーを実装するにあたり初めて PNG の仕様書を読みました。普段から使っている画像フォーマットでも、改めて読んでみるといろいろな新しい発見がありました。 ウェブサステナビリティとはあまり直接的な関係はないかもしれません。しかし、 Cloudflare が公開するトラフィックの統計によると、画像が占める転..."
+  },
+  {
+   "id": "73ccaf4b7ab2",
+   "title": "git worktree friendly なローカル開発環境を構築した話",
+   "url": "https://zenn.dev/knowledgework/articles/0cca970794f91c",
+   "source": "zenn",
+   "published": "2026-12-23T04:00:18.000Z",
+   "excerpt": "この記事は KNOWLEDGE WORK Advent Calendar 2026の17日目の記事です。 ナレッジワークでは、複数のプロダクトを 1 つのモノレポで開発しています。プロダクトは多数のマイクロサービスで構成されていて、1 つの機能を確かめるにも複数のサービスを起動する必要があります。これまではローカルだけで開発を完結させにくく、動作確認の多くを、クラウド上にある共有の開発環境で行っていました。 そこで、開発生産性を倍増させるために kaioken というツールを作り、ローカルだけで開発と動作確認ができるようにしました。kaioken は、サービスのビルドと起動、DB などの..."
+  },
+  {
+   "id": "6eebab1f7e52",
+   "title": "セキュリティの一次調査を AWS Ops Agent で自動化させた話",
+   "url": "https://zenn.dev/mixi/articles/90f6da7f10c25c",
+   "source": "zenn",
+   "published": "2026-12-22T10:31:58.000Z",
+   "excerpt": "この記事は MIXI DEVELOPERS Advent Calendar 2026 の 19 日目の記事です。 ライブエクスペリエンス事業本部 企画推進部の @putcho01 です。 ライブエクスペリエンス事業本部は、MIXI のスポーツや音楽などのエンターテインメント領域のリアル体験およびデジタル事業を推進する組織です。 普段はエンジニアとしてスポーツクラブの公式アプリの開発をメインに行なっています。 担当している公式アプリの AWS アカウントでは、IAM ユーザーでのサインインや、Terraform を介さない IAM・セキュリティグループ（SG）の変更などを検知して、Slac..."
+  },
+  {
+   "id": "0b5215eee96a",
+   "title": "社会人になっても勉強のやり方を教わっている話",
+   "url": "https://qiita.com/n0gu/items/be15bf4761d4e8e35556?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-22T12:49:40.000Z",
+   "excerpt": "今年4月に就職し学生から社会人となったわけですが、まだまだ「自立した社会人」と胸を張って言えないなぁと思います。 特に、自分の良くないクセに自分で気が付くのは難しいと思います。 私の現在の業務はこんな感じです。 銀行システムの運用保守 開発環境本番環境それぞれを動かして..."
+  },
+  {
+   "id": "980246a7a7e0",
+   "title": "Figma Makeを使いこなす｜2つの作品づくりで分かったコツ",
+   "url": "https://qiita.com/horiuchi_51/items/94667058ebe7a3bc2882?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-22T22:06:42.000Z",
+   "excerpt": "はじめに Figma Makeは「プロンプトを1回書けば完成するツール」ではなく、「作りながら原因を突き止めて、具体的に直してもらうツール」だと分かりました。 10月19日に開催されるFigma主催のハッカソン「Makeathon: Tokyo」に参加するため、練習として..."
+  },
+  {
+   "id": "4bc3e7213818",
+   "title": "Amazon Bedrock で、モデルごとに「入出力が AWS 側に保持されるか」を確かめる",
+   "url": "https://qiita.com/k-morita412/items/6d884d56d294f862b146?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-23T04:52:06.000Z",
+   "excerpt": "はじめに 皆さん、AI使ってますかー！！？ AI を業務で使う上で、入力と出力が学習に使われないこと、保持されないことは重要です。 最近 Amazon Bedrock を使っていて、1つ気になったことがありました。 Bedrock でモデルを呼ぶときに入出力が渡りうる先は..."
+  },
+  {
+   "id": "25e9be7520e3",
+   "title": "Gemini Decision 2 と生成モデル、問い合わせの振り分けで比べたら速さ19倍・料金30分の1だった",
+   "url": "https://qiita.com/fukagawahiroki/items/7538993e715464c27d48?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-21T22:04:41.000Z",
+   "excerpt": "この記事は KDDIアイレット Advent Calendar 2026 の 22 日目の記事です。 はじめに DX開発事業部の深川です。 Gemini Decisions API については、すでに何本も記事が出ています（末尾の「関連記事」にまとめました）。そして 20..."
+  },
+  {
+   "id": "323900e40a9c",
+   "title": "【OCIで考えるデータレジリエンス④】バックアップは「取れている」だけでなく「戻せる」まで ― ZRCVと導入事例で考える",
+   "url": "https://qiita.com/ymdtkops/items/e13ed49ebd3251f0e9b5?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-22T22:07:39.000Z",
+   "excerpt": "はじめに 日本オラクル株式会社主催の「寺子屋 Oracle Cloud：WinStory 研究会」の参加レポート、4本目です。本記事では、1本目で紹介した3本柱のうち「戻せる状態にする」を取り上げ、バックアップから確実に戻すための考え方と、それを支えるOCIのサービス、導..."
+  },
+  {
+   "id": "0c201a080dd3",
+   "title": "Google ADKを触ってみたら、Python1ファイルでAIエージェントが動いた",
+   "url": "https://qiita.com/evesquare/items/c8035421d201719a58e8?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-22T22:08:28.000Z",
+   "excerpt": "TL;DR ADK（Agent Development Kit）は、Google公式のAIエージェント開発フレームワーク pip install google-adk して、Pythonファイル1つ書けばエージェントが動く ツール連携は「ただのPython関数を渡すだ..."
+  },
+  {
+   "id": "56db4b749f2b",
+   "title": "バンドマン採用でエンジニアになってみた件について",
+   "url": "https://qiita.com/shoki_takahashi_bd/items/4af338b65b75ac79f7fe?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-21T11:50:09.000Z",
+   "excerpt": "まぁノリで書いてみよう どうも、26卒でバンドマン採用で入社した者です。 アドベントカレンダーなるものを書くことになり、さてどうしたものかと、、、 とはいっても新卒なのでこの記事を見てくださる人達に自分を知ってもらうため、最初は簡単な自己紹介をしておきます。 大学卒（情..."
   }
  ]
 }
