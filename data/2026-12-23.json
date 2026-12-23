@@ -1,0 +1,492 @@
+{
+ "date": "2026-12-23",
+ "fetched_at": "2026-12-23T00:49:30.785Z",
+ "errors": [
+  {
+   "source": "offshore-energy",
+   "error": "HTTP 429"
+  }
+ ],
+ "items": [
+  {
+   "id": "a851829e3f19",
+   "title": "EndoWAM: A Grounded World-Action Model for Generalizable Endoscopic Navigation",
+   "url": "https://arxiv.org/abs/2608.01221",
+   "source": "arxiv-cs-ro",
+   "published": "2026-12-22T05:00:00.000Z",
+   "excerpt": "Autonomous endoscopic navigation remains challenging due to tissue deformation, transient occlusions, and rapid viewpoint changes. Existing policies typically predict actions from current observations without explicitly modeling future anatomical dynamics, limiting robustness in safety-critical settings.…"
+  },
+  {
+   "id": "92912bd031f5",
+   "title": "SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients",
+   "url": "https://arxiv.org/abs/2612.18505",
+   "source": "arxiv-cs-ro",
+   "published": "2026-12-22T05:00:00.000Z",
+   "excerpt": "Imitating human motion helps humanoid robots learn diverse whole-body skills. Most reference motions are recorded on flat ground, but uneven terrain requires adjustments to foot placement and timing. We hypothesize that terrain- and contact-related gradients help the robot make these adjustments.…"
+  },
+  {
+   "id": "d7bf519c7bb2",
+   "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+   "url": "https://arxiv.org/abs/2612.18668",
+   "source": "arxiv-cs-ro",
+   "published": "2026-12-22T05:00:00.000Z",
+   "excerpt": "Building autonomous humanoid robots requires not only diverse motor skills but also the ability to reason, coordinate, and improve through experience. We introduce Thinker-RSI, a self-improving agentic robot harness that unifies high-level reasoning, skill orchestration, and real-time control for tabletop manipulation and whole-body loco-manipulation.…"
+  },
+  {
+   "id": "e33477e3afd4",
+   "title": "Before the Next Rollout: Diagnosing Skill Utility Shifts from Policy Updates",
+   "url": "https://arxiv.org/abs/2610.39358",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-22T05:00:00.000Z",
+   "excerpt": "Skill-evolution methods typically analyze execution trajectories to guide agent skill refinement. However, policy updates can change the behavioral effects and marginal utility of an unchanged skill. Attribution based on earlier trajectories may therefore no longer reflect the skill's contribution under the updated policy.…"
+  },
+  {
+   "id": "853e23379814",
+   "title": "KnitDraft: A Benchmark of Expert Revisions for Learning Industrial Knitting-Machine Programming",
+   "url": "https://arxiv.org/abs/2612.17594",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-22T05:00:00.000Z",
+   "excerpt": "Every new style knitted on a computerized flat-knitting machine needs a program, and that program is written by a specialist who converts garment measurements into needle and course counts, chooses stitch structures and settings, and revises the program after each knitted sample.…"
+  },
+  {
+   "id": "c21fae4c1fce",
+   "title": "ActiViM: From Visual Compression to Active Memory for Long-Horizon Agents",
+   "url": "https://arxiv.org/abs/2612.18158",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-22T05:00:00.000Z",
+   "excerpt": "Long-horizon agents need to retain evidence from earlier interactions for later decisions while limiting the cost of repeatedly processing their growing history. Optical memory offers a compact visual representation of this history, but existing pipelines rely on prescribed compression schedules. We introduce ActiViM, an active visual-memory framework that aligns memory use with task progress.…"
+  },
+  {
+   "id": "6f4b522abbd7",
+   "title": "How Much Delegation State Must Language Model Agents Carry Across CLI and MCP Calls?",
+   "url": "https://arxiv.org/abs/2612.18401",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-22T05:00:00.000Z",
+   "excerpt": "Language model agents combine local tools with remote services. A command-line interface (CLI) supports file, shell and Git operations. The Model Context Protocol (MCP) connects agents to services such as email, calendars and cloud storage. Operating system permissions and service tokens may both allow a second delivery when the user authorized only one.…"
+  },
+  {
+   "id": "9d5c361dbb95",
+   "title": "MotifRole-Diff: Risk-Optimal Role-Aware Corruption for Masked Molecular Graph Diffusion",
+   "url": "https://arxiv.org/abs/2607.21634",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-22T05:00:00.000Z",
+   "excerpt": "Masked discrete diffusion for molecular graph generation typically applies a uniform corruption schedule to all tokens in a lossless graph-to-sequence representation, implicitly treating structurally heterogeneous molecular components as equally difficult and equally important to reconstruct.…"
+  },
+  {
+   "id": "17ccbe5473cf",
+   "title": "Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges",
+   "url": "https://arxiv.org/abs/2612.18928",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-22T05:00:00.000Z",
+   "excerpt": "Agentic intelligence has emerged as a promising paradigm for distributed environments, offering autonomous and adaptive decision-making capabilities.…"
+  },
+  {
+   "id": "7cab7df3c570",
+   "title": "Tool-Augmented Fetal Ultrasound Interpretation with Multi-Agent Orchestration",
+   "url": "https://arxiv.org/abs/2605.25357",
+   "source": "arxiv-cs-ma",
+   "published": "2026-12-22T05:00:00.000Z",
+   "excerpt": "Automated fetal ultrasound interpretation requires a workflow from visual perception, including plane recognition and anatomical segmentation, to clinical understanding, including biometric measurement and diagnostic reporting. However, the prevailing \"one-task, one-model\" paradigm limits systematic integration of evidence across this multi-step process.…"
+  },
+  {
+   "id": "210b41cb9099",
+   "title": "Nash Equilibrium Realization in Nonlinear Multi-Agent Systems: A Unified Decision and Control Framework",
+   "url": "https://arxiv.org/abs/2612.18109",
+   "source": "arxiv-eess-sy",
+   "published": "2026-12-22T05:00:00.000Z",
+   "excerpt": "Nash equilibrium seeking provides a distributed computational mechanism for determining rational operating points in multi-agent systems with competing objectives. In physical multi-agent systems, however, these computed equilibria cannot be imposed directly: agents evolve according to nonlinear dynamics and must realize the strategic solution through feedback control.…"
+  },
+  {
+   "id": "7f0cb42f4719",
+   "title": "Trump Rolls Back Biden-Era Financial Safeguards for Offshore Oil and Gas Decommissioning",
+   "url": "https://gcaptain.com/trump-rolls-back-biden-era-financial-safeguards-for-offshore-oil-and-gas-decommissioning/",
+   "source": "gcaptain",
+   "published": "2026-12-22T22:19:27.000Z",
+   "excerpt": "The Trump administration on Tuesday finalized a rule easing financial assurance requirements for offshore oil and gas companies, rolling back Biden-era safeguards designed to protect taxpayers from the cost of..."
+  },
+  {
+   "id": "53253b645559",
+   "title": "U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July",
+   "url": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/",
+   "source": "gcaptain",
+   "published": "2026-12-22T21:26:10.000Z",
+   "excerpt": "U.S. forces struck and disabled a Panama-flagged commercial cargo vessel in the Gulf of Oman on Tuesday after its crew ignored repeated warnings and attempted to evade the ongoing U.S...."
+  },
+  {
+   "id": "d6142cab156d",
+   "title": "EU Expands Shadow Fleet Crackdown With Russian Tanker Insurance Restrictions",
+   "url": "https://gcaptain.com/eu-expands-shadow-fleet-crackdown-with-russian-tanker-insurance-restrictions/",
+   "source": "gcaptain",
+   "published": "2026-12-22T20:19:08.000Z",
+   "excerpt": "The European Union is moving to cut oil and LNG tankers carrying Russian protection and indemnity (P&I) insurance off from European ports and maritime services, significantly expanding its sanctions regime..."
+  },
+  {
+   "id": "e60fe44a8e58",
+   "title": "Supertanker Rates Likely to Stay Elevated After Soaring in 2026",
+   "url": "https://gcaptain.com/supertanker-rates-likely-to-stay-elevated-after-soaring-in-2026/",
+   "source": "gcaptain",
+   "published": "2026-12-22T20:09:49.000Z",
+   "excerpt": "The cost of shipping oil on the largest tankers has stabilized at historically high levels after October's record peaks and will likely remain above pre-war levels in 2027 as attacks on ships continue around the Strait of Hormuz."
+  },
+  {
+   "id": "4907b08cbd7a",
+   "title": "China-Bound Tankers With Venezuelan Oil Pivot to Southeast Asia",
+   "url": "https://gcaptain.com/china-bound-tankers-with-venezuelan-oil-pivot-to-southeast-asia/",
+   "source": "gcaptain",
+   "published": "2026-12-22T20:09:08.000Z",
+   "excerpt": "Two tankers carrying Venezuelan oil are heading toward Southeast Asia, after previously signaling they would deliver the first cargoes from the country to China since the ouster of Nicolás Maduro."
+  },
+  {
+   "id": "c16bc30b6a3c",
+   "title": "Jones Act Waiver Shipments Top 100 Million Barrels as Debate Intensifies",
+   "url": "https://gcaptain.com/jones-act-waiver-shipments-top-100-million-barrels-as-debate-intensifies/",
+   "source": "gcaptain",
+   "published": "2026-12-22T20:08:13.000Z",
+   "excerpt": "Foreign-flagged vessels have transported more than 100 million barrels of energy and fertilizer products between U.S. ports under the Trump administration’s emergency Jones Act waiver, according to a new analysis..."
+  },
+  {
+   "id": "c20500de61ff",
+   "title": "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations for LLM Agents",
+   "url": "https://arxiv.org/abs/2612.17597",
+   "source": "arxiv-cs-cl",
+   "published": "2026-12-22T05:00:00.000Z",
+   "excerpt": "Typed decisions have emerged for large language model agents to make frequent decisions efficiently in dynamically changing contexts. This efficiency comes from fast prefill-based option scoring instead of slow generation, but the scoring is largely biased by the option order. Permutation at runtime reduces this bias error by averaging the scores over several option orders (Layouts).…"
+  },
+  {
+   "id": "c77424dd170c",
+   "title": "The Semantic Structure of Frame-Based Embedding Spaces",
+   "url": "https://arxiv.org/abs/2612.17773",
+   "source": "arxiv-cs-cl",
+   "published": "2026-12-22T05:00:00.000Z",
+   "excerpt": "Distributional semantic models typically represent lexical meaning through co-occurrence with other lexical items. In this study, we explore an alternative definition of distributional context based on semantic frames, constructing lexical representations solely from word-frame co-occurrences.…"
+  },
+  {
+   "id": "ca692c1f1b63",
+   "title": "MinCPSD: Contrastive On-Policy Self-Distillation for Thinking Models via Black-Box Failure Diagnosis",
+   "url": "https://arxiv.org/abs/2612.17933",
+   "source": "arxiv-cs-cl",
+   "published": "2026-12-22T05:00:00.000Z",
+   "excerpt": "The strongest reasoning models are served as black boxes that expose neither token probabilities nor their chains of thought, so distilling them usually means fine-tuning a student on text it did not generate.…"
+  },
+  {
+   "id": "13d91337b091",
+   "title": "Loss generation and energy budgets in the embedded rows of a multistage axial compressor",
+   "url": "https://arxiv.org/abs/2612.18286",
+   "source": "arxiv-physics-flu-dyn",
+   "published": "2026-12-22T05:00:00.000Z",
+   "excerpt": "The loss of an embedded compressor row is generated partly on the blade and partly by the mixing of the wakes and the turbulence that the row receives from upstream. Design methods treat the two parts separately, with a mixing plane for the inflow and a transition correlation for the blade, because resolved data for a row with neighbours on both sides were not available.…"
+  },
+  {
+   "id": "7d395b9e6f0d",
+   "title": "A Computer-Assisted Existence Proof of Three-Dimensional Traveling Waves in Circular Hagen-Poiseuille Pipe Flow",
+   "url": "https://arxiv.org/abs/2612.18061",
+   "source": "arxiv-physics-flu-dyn",
+   "published": "2026-12-22T05:00:00.000Z",
+   "excerpt": "We prove the existence of five smooth, non-laminar, strictly three-dimensional traveling-wave solutions of the incompressible Navier-Stokes equations in a unit-radius circular pipe driven by a constant axial pressure gradient with no body force.…"
+  },
+  {
+   "id": "7f15cb68b05b",
+   "title": "CRRC Sifang’s Hydrogen Train Clears 59 Tests, Hits 176 Km/H With 825 Passengers",
+   "url": "https://fuelcellsworks.com/2026/12/20/fuel-cells/crrc-sifang-s-hydrogen-train-clears-59-tests-hits-176-km-h-with-825-passengers",
+   "source": "fuelcellsworks",
+   "published": "2026-12-22T17:55:15.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "3a67286b4ee8",
+   "title": "EU Drafts Rules to Count Natural Hydrogen, Ease Nuclear-Powered Hydrogen and Rework Blue and Turquoise Rules",
+   "url": "https://fuelcellsworks.com/2026/12/22/h2/eu-drafts-rules-to-count-natural-hydrogen-ease-nuclear-powered-hydrogen-and-rework-blue-and-turquoise-rules",
+   "source": "fuelcellsworks",
+   "published": "2026-12-22T17:06:22.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "229839dcc090",
+   "title": "Hyundai Launches 1,130Km Elec City Low-Floor Hydrogen Regional Bus in South Korea",
+   "url": "https://fuelcellsworks.com/2026/12/22/fuel-cells/hyundai-launches-1-130km-elec-city-low-floor-hydrogen-regional-bus-in-south-korea",
+   "source": "fuelcellsworks",
+   "published": "2026-12-22T16:52:12.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "c6e1117c91c6",
+   "title": "Dutch Farm Hydrogen Pilot Targets 50 Installations After Five-Site Trial",
+   "url": "https://fuelcellsworks.com/2026/12/21/h2/dutch-farmers-launch-five-site-hydrogen-storage-trial-with-conditional-plan-to-scale-to-50",
+   "source": "fuelcellsworks",
+   "published": "2026-12-22T16:46:35.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "9bb43cc6dcf1",
+   "title": "Hydrogen Pioneers Choose Washington for New R&D Facility",
+   "url": "https://fuelcellsworks.com/2026/12/22/electrolyzer/hydrogen-pioneers-choose-washington-for-new-r-and-d-facility",
+   "source": "fuelcellsworks",
+   "published": "2026-12-22T16:36:52.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "919dfe2cb5ff",
+   "title": "Czech Coal Region to Use Spanish Land-Mapping Tool to Identify Green Hydrogen Sites",
+   "url": "https://fuelcellsworks.com/2026/12/22/clean-energy/czech-coal-region-to-use-spanish-land-mapping-tool-to-identify-green-hydrogen-sites",
+   "source": "fuelcellsworks",
+   "published": "2026-12-22T16:30:43.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "5fef88388b55",
+   "title": "U.S. Senator Alex Padilla Statement on Hydrogen Hub Ruling",
+   "url": "https://fuelcellsworks.com/2026/12/21/h2/u-s-senator-alex-padilla-statement-on-hydrogen-hub-ruling",
+   "source": "fuelcellsworks",
+   "published": "2026-12-22T16:21:45.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "23ed4e59c752",
+   "title": "AKTOR Buys 50% of Greek LNG Project with Hydrogen-Ready Pipeline",
+   "url": "https://fuelcellsworks.com/2026/12/22/h2/aktor-buys-50-percent-of-greek-lng-project-with-hydrogen-ready-pipeline",
+   "source": "fuelcellsworks",
+   "published": "2026-12-22T16:20:56.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "567f685111d3",
+   "title": "SunHydrogen Brings All 16 Hydrogen Panels Into Operation at Austin Pilot Plant",
+   "url": "https://fuelcellsworks.com/2026/12/22/clean-energy/sunhydrogen-brings-all-16-hydrogen-panels-into-operation-at-austin-pilot-plant",
+   "source": "fuelcellsworks",
+   "published": "2026-12-22T16:06:32.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "ec73813b31c8",
+   "title": "Oman Launches 4,304Km² Natural Hydrogen Exploration Round for Three Concession Areas",
+   "url": "https://fuelcellsworks.com/2026/12/21/green-hydrogen/oman-launches-4-304km-natural-hydrogen-exploration-round-for-three-concession-areas",
+   "source": "fuelcellsworks",
+   "published": "2026-12-22T15:54:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "000bf36074b9",
+   "title": "PowerCell and Bosch Sign MOU on 15MW-Plus Hydrogen Fuel Cell Power Projects",
+   "url": "https://fuelcellsworks.com/2026/12/22/electrolyzer/powercell-and-bosch-sign-mou-on-15mw-plus-hydrogen-fuel-cell-power-projects",
+   "source": "fuelcellsworks",
+   "published": "2026-12-22T15:45:40.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "71ae2e081e10",
+   "title": "German Researchers Find Steel Sample Preparation Affects Hydrogen Embrittlement Test Results",
+   "url": "https://fuelcellsworks.com/2026/12/21/h2/german-researchers-find-steel-sample-preparation-affects-hydrogen-embrittlement-test-results",
+   "source": "fuelcellsworks",
+   "published": "2026-12-22T15:35:14.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "812382e1163d",
+   "title": "MIT Engineers Use AI to Reduce Wear and Tear in Green Hydrogen Production",
+   "url": "https://fuelcellsworks.com/2026/12/22/h2/mit-engineers-use-ai-to-reduce-wear-and-tear-in-green-hydrogen-production",
+   "source": "fuelcellsworks",
+   "published": "2026-12-22T15:32:46.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "4bbc5cf8154d",
+   "title": "US Scientist Awarded €3M to Develop PFAS-Free Hydrogen Technologies in Germany",
+   "url": "https://fuelcellsworks.com/2026/12/21/h2/us-scientist-awarded-3m-to-develop-pfas-free-hydrogen-technologies-in-germany",
+   "source": "fuelcellsworks",
+   "published": "2026-12-22T14:33:58.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "683b711cdb31",
+   "title": "Leitwolf E-Motion: Electric Performance Hits the Slopes",
+   "url": "https://fuelcellsworks.com/2026/12/21/battery/leitwolf-e-motion-electric-performance-hits-the-slopes",
+   "source": "fuelcellsworks",
+   "published": "2026-12-22T16:31:23.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "1f2a872a86ba",
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+   "url": "https://news.ycombinator.com/item?id=51016411",
+   "source": "hacker-news",
+   "published": "2026-12-23T00:28:03.000Z",
+   "excerpt": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloudflare.com/trust-hub/responsible-ai/ By December 15 (the next archive.org snapshot), that sentence had been removed.…"
+  },
+  {
+   "id": "573a21ef7867",
+   "title": "Letting Go of an Identity",
+   "url": "https://jaronpate.com/writing/2026/letting-go",
+   "source": "hacker-news",
+   "published": "2026-12-23T00:22:09.000Z",
+   "excerpt": "Article URL: https://jaronpate.com/writing/2026/letting-go Comments URL: https://news.ycombinator.com/item?id=51016339 Points: 5 # Comments: 0"
+  },
+  {
+   "id": "83d58393e4d9",
+   "title": "What made Bell Labs special? (2012) [pdf]",
+   "url": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
+   "source": "hacker-news",
+   "published": "2026-12-23T00:16:32.000Z",
+   "excerpt": "Article URL: https://sites.stat.columbia.edu/gelman/research/published/bell.pdf Comments URL: https://news.ycombinator.com/item?id=51016262 Points: 8 # Comments: 3"
+  },
+  {
+   "id": "b3db24d3d368",
+   "title": "A woman who mapped the moon",
+   "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+   "source": "hacker-news",
+   "published": "2026-12-23T00:08:06.000Z",
+   "excerpt": "Article URL: https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/ Comments URL: https://news.ycombinator.com/item?id=51016173 Points: 26 # Comments: 0"
+  },
+  {
+   "id": "c5d2bc958a30",
+   "title": "I love you, William Morris",
+   "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
+   "source": "hacker-news",
+   "published": "2026-12-23T00:06:52.000Z",
+   "excerpt": "Article URL: https://www.deadlanguagesociety.com/p/i-love-you-william-morris Comments URL: https://news.ycombinator.com/item?id=51016158 Points: 15 # Comments: 1"
+  },
+  {
+   "id": "59a652793baa",
+   "title": "Insectothopter, a tiny robot from the 70s by the CIA",
+   "url": "https://www.cia.gov/legacy/museum/artifact/insectothopter/",
+   "source": "hacker-news",
+   "published": "2026-12-22T23:19:13.000Z",
+   "excerpt": "Article URL: https://www.cia.gov/legacy/museum/artifact/insectothopter/ Comments URL: https://news.ycombinator.com/item?id=51015578 Points: 20 # Comments: 6"
+  },
+  {
+   "id": "8629d2b375bd",
+   "title": "Web images leak private information",
+   "url": "https://johnaugust.com/2026/web-images-quietly-leak-private-information",
+   "source": "hacker-news",
+   "published": "2026-12-22T22:58:55.000Z",
+   "excerpt": "Article URL: https://johnaugust.com/2026/web-images-quietly-leak-private-information Comments URL: https://news.ycombinator.com/item?id=51015316 Points: 22 # Comments: 6"
+  },
+  {
+   "id": "bb9f69ed0fd2",
+   "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+   "url": "https://tellviolet.com/",
+   "source": "hacker-news",
+   "published": "2026-12-22T22:48:24.000Z",
+   "excerpt": "Article URL: https://tellviolet.com/ Comments URL: https://news.ycombinator.com/item?id=51015197 Points: 59 # Comments: 12"
+  },
+  {
+   "id": "589d91e60ecd",
+   "title": "An update on OpenAI's approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update/",
+   "source": "hacker-news",
+   "published": "2026-12-22T22:40:46.000Z",
+   "excerpt": "Article URL: https://openai.com/index/openai-safety-cases-update/ Comments URL: https://news.ycombinator.com/item?id=51015090 Points: 38 # Comments: 3"
+  },
+  {
+   "id": "0a7c00abd1b2",
+   "title": "Forgejo source repository compromised by disgruntled contributor",
+   "url": "https://social.anoxinon.de/@Codeberg/117831508891479730",
+   "source": "hacker-news",
+   "published": "2026-12-22T22:36:08.000Z",
+   "excerpt": "Article URL: https://social.anoxinon.de/@Codeberg/117831508891479730 Comments URL: https://news.ycombinator.com/item?id=51015022 Points: 26 # Comments: 2"
+  },
+  {
+   "id": "a6e8715b5822",
+   "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+   "url": "https://mistral.ai/pricing/",
+   "source": "hacker-news",
+   "published": "2026-12-22T22:02:33.000Z",
+   "excerpt": "Article URL: https://mistral.ai/pricing/ Comments URL: https://news.ycombinator.com/item?id=51014479 Points: 114 # Comments: 29"
+  },
+  {
+   "id": "8399e17d178b",
+   "title": "Post-Millennium Problems",
+   "url": "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/",
+   "source": "hacker-news",
+   "published": "2026-12-22T21:39:26.000Z",
+   "excerpt": "Article URL: https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/ Comments URL: https://news.ycombinator.com/item?id=51014113 Points: 35 # Comments: 20"
+  },
+  {
+   "id": "f4c805d9862d",
+   "title": "Making AI represent knowledge more accurately using less space",
+   "url": "https://arxiv.org/abs/2612.32595",
+   "source": "hacker-news",
+   "published": "2026-12-22T21:20:14.000Z",
+   "excerpt": "Article URL: https://arxiv.org/abs/2612.32595 Comments URL: https://news.ycombinator.com/item?id=51013783 Points: 50 # Comments: 8"
+  },
+  {
+   "id": "5bc965fbf3e5",
+   "title": "Google got Gemini back to the frontier",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "source": "hacker-news",
+   "published": "2026-12-22T19:47:35.000Z",
+   "excerpt": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ Comments URL: https://news.ycombinator.com/item?id=51012173 Points: 214 # Comments: 80"
+  },
+  {
+   "id": "9013f2b20586",
+   "title": "I do not consent to be governed by AI corporations",
+   "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+   "source": "hacker-news",
+   "published": "2026-12-22T19:28:08.000Z",
+   "excerpt": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 353 # Comments: 140"
+  },
+  {
+   "id": "208533fee8c5",
+   "title": "AIが発見する時代、科学者が向き合う5つの根源的な問い",
+   "url": "https://www.technologyreview.jp/s/396574/ai-in-science-5-existential-questions-answered/",
+   "source": "mit-tech-review-jp",
+   "published": "2026-12-22T21:59:49.000Z",
+   "excerpt": "AIが次々と科学的発見を記録する中、研究者たちは発見における自らの役割を問い直している。人間に残る役割とは何か、若手科学者は不要になるのか、そして科学の目的は何なのか。AIが科学にもたらした5つの根源的な問いに答える。"
+  },
+  {
+   "id": "085cbed07e80",
+   "title": "AIデータセンター建設ラッシュに潜む、メタン漏出という盲点",
+   "url": "https://www.technologyreview.jp/s/396433/the-shocking-methane-math-of-the-data-center-boom/",
+   "source": "mit-tech-review-jp",
+   "published": "2026-12-22T21:42:42.000Z",
+   "excerpt": "AIデータセンターの建設ラッシュが続く中、送電網への接続を待てない開発業者は、敷地内のガスエンジンで電力をまかなおうとしている。だがこのエンジンは、燃え残ったメタンが大気中に出る「メタンスリップ」で知られる。送電網の電力を使う場合より、排出量が最大7割増えるとの分析もある。"
+  },
+  {
+   "id": "7ee6d406ea16",
+   "title": "さようならRails",
+   "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
+   "source": "zenn",
+   "published": "2026-12-22T09:10:40.000Z",
+   "excerpt": "13年間Railsで動かしてきた落し物ドットコムを、Codexに頼んでGoに書き換えた。 全面移行を指示してから本番で動くまでに約2時間半程度しかかからず、画面デザインの軽微な不具合も翌日までに解消された。 Webもバックグラウンド処理も、Fargateの最小構成（0.25 vCPU、512 MiB）のタスク1つに収まった。CPUとメモリの割り当てはともに80%減り、Savings Plansの単価で月に約4,570円分の削減になる。 移行前後の各8時間で比べると、平均メモリ使用量は2,200 MiBから65 MiBに減り、平均CPU使用量は98.4%減った。 落し物ドットコムを、Rub..."
+  },
+  {
+   "id": "e2728f4bacc7",
+   "title": "Google、新モデル「Gemini Helium」をGoogle Workspaceに導入",
+   "url": "https://codezine.jp/article/detail/30772",
+   "source": "codezine",
+   "published": "2026-12-23T00:30:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "5317acfa4f39",
+   "title": "無料で受講できる注目のITエンジニア向け講座5選",
+   "url": "https://codezine.jp/article/detail/30699",
+   "source": "codezine",
+   "published": "2026-12-23T00:00:00.000Z",
+   "excerpt": "2026年12月現在、IT企業や教育機関、公的機関ではITエンジニア向けの無料講座を開講しています。最新技術や開発トレンドを習得し、自身の開発に活用する絶好の機会です。今回は、その中でも特に注目すべき5つの講座をご紹介します。（※なお、掲載情報は2026年12月15日時点の公開情報に基づくため、講座内容は変更される可能性があります。公式サイトの最新情報を参照してください）"
+  },
+  {
+   "id": "5b932a0e5eaa",
+   "title": "「いい話でした」で終わってもいい──失敗談も含めた発信で「相談される人」への入口を作る",
+   "url": "https://codezine.jp/article/detail/30721",
+   "source": "codezine",
+   "published": "2026-12-22T23:00:00.000Z",
+   "excerpt": "自分のチームで効果のあった取り組みを、社内の発表やSlackで紹介する。発表の後には「いい話でした」と言ってもらえる。Slackの投稿にもリアクションがつく。その場では、好意的に受け取ってもらえる。でも、次の日から他チームの仕事のやり方が変わるわけではない。筆者は、何度もそういう経験をしました。そこで、発信の役割を「その場で導入してもらうこと」から、「困ったときに、あの人に相談できそうだと思い出してもらうこと」へ変えました。発信をきっかけに、他チームとの個別の対話や支援を重ねた結果、転職して入社してから1年で、20人以上から個別に相談され、紹介した知見は10を超えるチームで活用されました。今回は、その第一歩として、発信で「このテーマなら相談できそう」と思ってもらう方法を紹介します。"
+  },
+  {
+   "id": "c03313d96cf0",
+   "title": "「Git 2.98」がリリース、大規模リポジトリへのプッシュを高速化",
+   "url": "https://codezine.jp/article/detail/30771",
+   "source": "codezine",
+   "published": "2026-12-22T23:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "08d4e1570da8",
+   "title": "AWSとGoogle Cloudを実際に操作して学ぶ入門書『おうちで学べる クラウドのきほん』発売",
+   "url": "https://codezine.jp/article/detail/30553",
+   "source": "codezine",
+   "published": "2026-12-22T22:00:00.000Z",
+   "excerpt": ""
+  }
+ ]
+}
