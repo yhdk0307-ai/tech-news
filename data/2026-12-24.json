@@ -1,0 +1,420 @@
+{
+ "date": "2026-12-24",
+ "fetched_at": "2026-12-24T00:55:30.043Z",
+ "errors": [
+  {
+   "source": "offshore-energy",
+   "error": "HTTP 429"
+  }
+ ],
+ "items": [
+  {
+   "id": "67a63d2dbe10",
+   "title": "Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention",
+   "url": "https://arxiv.org/abs/2612.24820",
+   "source": "arxiv-cs-ro",
+   "published": "2026-12-23T05:00:00.000Z",
+   "excerpt": "Early failure detection for frozen vision-language-action (VLA) policies remains a key challenge for enabling timely intervention by upper-level robot-use agents (RUAs), as existing monitors rely on monotonic accumulation or time-varying conformal bands that drift or destabilize across unseen tasks.…"
+  },
+  {
+   "id": "ad6c874aa0cb",
+   "title": "Learning When to Abstain: Jury Theorems for Epistemic Filtering",
+   "url": "https://arxiv.org/abs/2602.22413",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-23T05:00:00.000Z",
+   "excerpt": "The Condorcet Jury Theorem illustrates how a group of individually fallible agents can become increasingly reliable by pooling their judgments. Yet, can a group benefit from some of its members remaining silent? While abstention reduces the number of judgments aggregated, it may improve their epistemic quality.…"
+  },
+  {
+   "id": "01aa3c6c96f3",
+   "title": "FIELD: A Prospective Cross-Sport Benchmark for Language-Model Forecasting and Information Use",
+   "url": "https://arxiv.org/abs/2612.23783",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-23T05:00:00.000Z",
+   "excerpt": "Forecasting unresolved events requires models to use evolving evidence, express uncertainty, and update beliefs, yet how observable information use and belief updating relate to forecast quality remains unclear. Sports provide a natural testbed for studying these relationships, with scheduled events, verifiable outcomes, and meaningful intermediate states.…"
+  },
+  {
+   "id": "89877f7d9f6a",
+   "title": "Evaluating Confidence Scores for LLM Entity Extraction from Cyber Threat Reports",
+   "url": "https://arxiv.org/abs/2610.20417",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-23T05:00:00.000Z",
+   "excerpt": "When a threat report names several groups that used the same exploit, a language model may confidently extract all of them. An analyst reviewing a single campaign needs to know which names belong in that campaign's record. We evaluated three models against records for 93 campaigns drawn from 73 documents.…"
+  },
+  {
+   "id": "73a1a0faafa4",
+   "title": "PoFormer: Recurrent Pointer Addressing for Length Generalization",
+   "url": "https://arxiv.org/abs/2612.19518",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-23T05:00:00.000Z",
+   "excerpt": "Length generalization requires a model trained on short sequences to reuse the same computation on longer inputs. Looped Transformers provide recurrent computation but do not explicitly retain previously attended locations, making precise traversal difficult when repeated symbols render content matching ambiguous or when the next address depends on the current state or retrieved content.…"
+  },
+  {
+   "id": "5525b8f1937c",
+   "title": "Will a cuter robot get physical AI into homes faster?",
+   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+   "source": "techcrunch-robotics",
+   "published": "2026-12-15T20:28:45.000Z",
+   "excerpt": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator."
+  },
+  {
+   "id": "0c4147f04f08",
+   "title": "Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch",
+   "url": "https://thenewstack.io/rust-beats-cuda-gpus/",
+   "source": "the-new-stack",
+   "published": "2026-12-23T22:25:48.000Z",
+   "excerpt": "On Wednesday, VectorWare published its first performance benchmarks for running ordinary Rust code on Nvidia GPUs. The startup says that The post Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch appeared first on The New Stack ."
+  },
+  {
+   "id": "0a53828ac41d",
+   "title": "Celebrating the IEEE Future Tech Explorers Challenge Champions",
+   "url": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
+   "source": "ieee-spectrum",
+   "published": "2026-12-16T19:00:01.000Z",
+   "excerpt": "What’s an engaging way to motivate IEEE’s global community to develop innovative educational programs for youngsters, sparking their interest in engineering and inspiring them to solve real-world problems? Hold a challenge to solicit their ideas. That is the aim of the IEEE Future Tech Explorers Challenge , which debuted this year.…"
+  },
+  {
+   "id": "8d47848fd503",
+   "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+   "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+   "source": "ieee-spectrum",
+   "published": "2026-12-15T09:00:02.000Z",
+   "excerpt": "This article is brought to you by TARSBOT . For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. However, a more consequential transition is now underway elsewhere: on real production lines.…"
+  },
+  {
+   "id": "915b17b95162",
+   "title": "IEEE TryEngineering At 20 Continues to Inspire Future Engineers",
+   "url": "https://spectrum.ieee.org/tryengineering-at-20",
+   "source": "ieee-spectrum",
+   "published": "2026-12-14T19:00:01.000Z",
+   "excerpt": "IEEE launched TryEngineering in 2006, administered by IEEE Educational Activities , with a simple but ambitious goal: make engineering more accessible, understandable, and engaging for preuniversity students and educators.…"
+  },
+  {
+   "id": "376e83447b9e",
+   "title": "Hyundai Motor's Fuel Cell Vehicle \"Nexo\" To Be Introduced by Nihon Kotsu, Taxi Service",
+   "url": "https://fuelcellsworks.com/2026/12/20/fuel-cells/nihon-kotsu-introduces-five-hydrogen-vehicles-nexo-with-zero-co-emissions-while-driving-as-taxi-vehicle",
+   "source": "fuelcellsworks",
+   "published": "2026-12-23T16:45:10.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "767302d9d057",
+   "title": "Hydrogen Afloat Consortium Secures £703,000 [US$900,000] UK Grant for Hydrogen Canal Boat",
+   "url": "https://fuelcellsworks.com/2026/12/16/clean-energy/hydrogen-afloat-consortium-secures-703-000-us-900-000-uk-grant-for-hydrogen-canal-boat",
+   "source": "fuelcellsworks",
+   "published": "2026-12-23T16:21:30.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "3ee3291a1375",
+   "title": "Germany Backs India’s Pudimadaka Green Ammonia Plant With a €29.97 Million Grant",
+   "url": "https://fuelcellsworks.com/2026/12/23/h2/germany-backs-india-s-pudimadaka-green-ammonia-plant-with-a-29-97-million-grant",
+   "source": "fuelcellsworks",
+   "published": "2026-12-23T16:17:55.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "bb8dd14419db",
+   "title": "Uniper Successfully Completes the Sale of Its 20 Percent Stake in the OPAL Gas Pipeline to Hy24",
+   "url": "https://fuelcellsworks.com/2026/12/21/h2/uniper-successfully-completes-the-sale-of-its-20-percent-stake-in-the-opal-gas-pipeline-to-hy24",
+   "source": "fuelcellsworks",
+   "published": "2026-12-23T16:17:03.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "25ba0ce09234",
+   "title": "FRV Pecém Green Ammonia Plant Gets Brazil Export Zone Status",
+   "url": "https://fuelcellsworks.com/2026/12/23/h2/frv-pecem-green-ammonia-plant-gets-brazil-export-zone-status",
+   "source": "fuelcellsworks",
+   "published": "2026-12-23T16:00:57.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "9e8f65368b54",
+   "title": "Penn Jet Propulsion at the UPenn and Valworx Announce Partnership for Developing a Hydrogen Feed System and Test Stand",
+   "url": "https://fuelcellsworks.com/2026/12/21/h2/penn-jet-propulsion-at-the-upenn-and-valworx-announce-partnership-for-developing-a-hydrogen-feed-system-and-test-stand",
+   "source": "fuelcellsworks",
+   "published": "2026-12-23T15:53:28.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "1c1f7113a2b7",
+   "title": "GH Power Secures C$4 Million to Expand Hydrogen Production From Recycled Aluminium in Ontario",
+   "url": "https://fuelcellsworks.com/2026/12/07/green-investment/gh-power-secures-c-4-million-to-expand-hydrogen-production-from-recycled-aluminium-in-ontario",
+   "source": "fuelcellsworks",
+   "published": "2026-12-23T15:19:34.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "feb353aca5d7",
+   "title": "RealHyFC Presents Its Final Results in Paris!",
+   "url": "https://fuelcellsworks.com/2026/12/21/fuel-cells/realhyfc-presents-its-final-results-in-paris",
+   "source": "fuelcellsworks",
+   "published": "2026-12-23T15:16:59.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "eb2aa6e62b83",
+   "title": "Hydrogen Europe Welcomes EU Plan to Relax Green H2 Rules",
+   "url": "https://fuelcellsworks.com/2026/12/23/h2/industry-association-hydrogen-europe-has-welcomed-the-european-commission-s-proposals-to-relax-the-eu-s-controversial-rules-on-green-hydrogen-production-following-years-of-lobbying-by-the-sector-while-calling-for-further-measures-to-stimulate-industrial-demand-for-clean-hydrogen",
+   "source": "fuelcellsworks",
+   "published": "2026-12-23T15:13:28.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "979bd0088bd1",
+   "title": "Indian Start-Up Hylan Power One Raises ₹100M ($1.08M) to Develop Reversible Hydrogen Fuel Cell Technology",
+   "url": "https://fuelcellsworks.com/2026/12/17/clean-energy/indian-start-up-hylan-power-one-raises-100m-1-08m-to-develop-reversible-hydrogen-fuel-cell-technology",
+   "source": "fuelcellsworks",
+   "published": "2026-12-23T15:01:12.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "6a46938d0798",
+   "title": "South Korea’s 2026 Hydrogen Reckoning: The Policy Finally Got Serious, but the Market Kept Shrinking",
+   "url": "https://fuelcellsworks.com/2026/12/19/h2/south-korea-s-2026-hydrogen-reckoning-the-policy-finally-got-serious-but-the-market-kept-shrinking",
+   "source": "fuelcellsworks",
+   "published": "2026-12-23T14:58:50.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "73d5c192fbe0",
+   "title": "HVR Energy and Grupo Omega to Install Two Hydrogen Refuelling Stations in Spain’s Murcia",
+   "url": "https://fuelcellsworks.com/2026/12/22/h2/hvr-energy-and-grupo-omega-to-install-two-hydrogen-refuelling-stations-in-spain-s-murcia",
+   "source": "fuelcellsworks",
+   "published": "2026-12-23T14:50:34.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "015f815ba51b",
+   "title": "Green Hydrogen Marginal Costs Fall to €9.67/Kg as Wind Generation Rises",
+   "url": "https://fuelcellsworks.com/2026/12/23/green-hydrogen/green-hydrogen-marginal-costs-fall-to-9-67-kg-as-wind-generation-rises",
+   "source": "fuelcellsworks",
+   "published": "2026-12-23T13:55:38.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "ee8cdbe54213",
+   "title": "Power2X and Advario Secure Nature Permit for eFuels Rotterdam",
+   "url": "https://fuelcellsworks.com/2026/12/22/clean-energy/power2x-and-advario-secure-nature-permit-for-efuels-rotterdam",
+   "source": "fuelcellsworks",
+   "published": "2026-12-23T13:22:07.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "190b82852e0c",
+   "title": "Rejlers Selected as Owner's Engineering Partner for Ren-Gas' Hydrogen Based E-Methane Plant in Finland",
+   "url": "https://fuelcellsworks.com/2026/12/14/clean-energy/rejlers-selected-as-owner-s-engineering-partner-for-ren-gas-hydrogen-based-e-methane-plant-in-finland",
+   "source": "fuelcellsworks",
+   "published": "2026-12-14T14:50:06.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "b965a7e2f760",
+   "title": "VOYAH Launches New-Generation DREAM MPV in Hong Kong as Right-Hand-Drive Expansion Begins",
+   "url": "https://fuelcellsworks.com/2026/12/22/battery/voyah-launches-new-generation-dream-mpv-in-hong-kong-as-right-hand-drive-expansion-begins",
+   "source": "fuelcellsworks",
+   "published": "2026-12-23T17:29:57.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "30c219e4f76a",
+   "title": "InstaVolt Brings 25 Ultra-Rapid Chargers Online at 16 Premier Inn Hotels",
+   "url": "https://fuelcellsworks.com/2026/12/22/electric/instavolt-powers-ahead-with-nationwide-premier-inn-ultra-rapid-charging-upgrades",
+   "source": "fuelcellsworks",
+   "published": "2026-12-23T16:42:57.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "19e31c1d63ba",
+   "title": "Hugging Face Memo Series",
+   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "source": "hf-blog",
+   "published": "2026-12-16T12:20:44.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "f258e33b5eb5",
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "source": "hf-blog",
+   "published": "2026-12-16T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "ba2aeecae33d",
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "source": "hf-blog",
+   "published": "2026-12-15T15:47:52.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "7b1a45eb0a6a",
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "source": "hf-blog",
+   "published": "2026-12-15T15:13:08.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "1c1029e3ac6a",
+   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "source": "hf-blog",
+   "published": "2026-12-15T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "a914997cff1f",
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "url": "https://huggingface.co/blog/phonon-small",
+   "source": "hf-blog",
+   "published": "2026-12-15T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "8190fc6149ec",
+   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+   "source": "hacker-news",
+   "published": "2026-12-23T23:53:32.000Z",
+   "excerpt": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 53 # Comments: 22"
+  },
+  {
+   "id": "6c91f7592eaf",
+   "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+   "url": "https://devin.ai/blog/neon-vs-opus",
+   "source": "hacker-news",
+   "published": "2026-12-23T23:51:07.000Z",
+   "excerpt": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 43 # Comments: 15"
+  },
+  {
+   "id": "7f692f8f6128",
+   "title": "I Stand with ASML",
+   "url": "https://lithowar.com/stand-with-asml/",
+   "source": "hacker-news",
+   "published": "2026-12-23T23:10:10.000Z",
+   "excerpt": "Article URL: https://lithowar.com/stand-with-asml/ Comments URL: https://news.ycombinator.com/item?id=51030446 Points: 37 # Comments: 12"
+  },
+  {
+   "id": "eff1e3cd2885",
+   "title": "Ono-Sendai Model 7",
+   "url": "https://runbeyondreality.com/",
+   "source": "hacker-news",
+   "published": "2026-12-23T23:06:06.000Z",
+   "excerpt": "Article URL: https://runbeyondreality.com/ Comments URL: https://news.ycombinator.com/item?id=51030392 Points: 22 # Comments: 10"
+  },
+  {
+   "id": "cdd6bdd70462",
+   "title": "The Tragedy of WebRTC",
+   "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+   "source": "hacker-news",
+   "published": "2026-12-23T22:12:22.000Z",
+   "excerpt": "Article URL: https://pion.ly/blog/the-tragedy-of-webrtc/ Comments URL: https://news.ycombinator.com/item?id=51029680 Points: 37 # Comments: 7"
+  },
+  {
+   "id": "89534d454640",
+   "title": "Ironies of Automation [pdf]",
+   "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
+   "source": "hacker-news",
+   "published": "2026-12-23T21:53:41.000Z",
+   "excerpt": "Article URL: https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf Comments URL: https://news.ycombinator.com/item?id=51029408 Points: 36 # Comments: 6"
+  },
+  {
+   "id": "b54de68aeb69",
+   "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+   "source": "hacker-news",
+   "published": "2026-12-23T21:18:15.000Z",
+   "excerpt": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 79 # Comments: 39"
+  },
+  {
+   "id": "0caaf9054e5e",
+   "title": "Exercise does not cause Atrial Fibrillation in men",
+   "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+   "source": "hacker-news",
+   "published": "2026-12-23T21:04:41.000Z",
+   "excerpt": "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ Comments URL: https://news.ycombinator.com/item?id=51028871 Points: 61 # Comments: 23"
+  },
+  {
+   "id": "c6aedf67deb0",
+   "title": "Paged Out Issue #10 [pdf]",
+   "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+   "source": "hacker-news",
+   "published": "2026-12-23T20:57:30.000Z",
+   "excerpt": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 129 # Comments: 11"
+  },
+  {
+   "id": "b25b0c7bdc80",
+   "title": "Ask HN: Books where one page holds what took you years to learn?",
+   "url": "https://news.ycombinator.com/item?id=51028704",
+   "source": "hacker-news",
+   "published": "2026-12-23T20:49:18.000Z",
+   "excerpt": "I'm looking for books where almost every paragraph and paragraph teaches you something. And if you already know the subject well, you read the page and can't believe the author fit into it what took you years to figure out. It doesn't have to be about tech. I'd also like to know how well you knew the subject before you read it.…"
+  },
+  {
+   "id": "ca1f60f2fe74",
+   "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+   "url": "https://hexagonmath.org/2612.06298v1",
+   "source": "hacker-news",
+   "published": "2026-12-23T20:45:35.000Z",
+   "excerpt": "Article URL: https://hexagonmath.org/2612.06298v1 Comments URL: https://news.ycombinator.com/item?id=51028661 Points: 56 # Comments: 7"
+  },
+  {
+   "id": "041cb7ac78ea",
+   "title": "Perplexity for Engineering",
+   "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+   "source": "hacker-news",
+   "published": "2026-12-23T20:41:53.000Z",
+   "excerpt": "Article URL: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering Comments URL: https://news.ycombinator.com/item?id=51028620 Points: 44 # Comments: 17"
+  },
+  {
+   "id": "a2b4d40c2b16",
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "url": "https://news.ycombinator.com/item?id=51027707",
+   "source": "hacker-news",
+   "published": "2026-12-23T19:26:21.000Z",
+   "excerpt": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2.…"
+  },
+  {
+   "id": "fa4b72d6e156",
+   "title": "植物由来なら環境に優しい？「持続可能な航空燃料」の落とし穴",
+   "url": "https://www.technologyreview.jp/s/396658/the-problem-with-crop-based-jet-fuel/",
+   "source": "mit-tech-review-jp",
+   "published": "2026-12-23T21:45:04.000Z",
+   "excerpt": "飛行機の脱炭素化の手段として期待される「持続可能な航空燃料（SAF）」には、トウモロコシや大豆から作るものもある。だが、燃料用の作物を育てる農地のために森林などが切り開かれれば、蓄えられていた炭素が放出される。作物由来の燃料は、化石燃料より排出が多くなる場合さえある。"
+  },
+  {
+   "id": "6691690c57cc",
+   "title": "宇宙最初の恒星を追う、比類なき仕事量で知られる日本人天文学者",
+   "url": "https://www.technologyreview.jp/s/396663/this-astrophysicists-techniques-could-reveal-the-very-first-stars/",
+   "source": "mit-tech-review-jp",
+   "published": "2026-12-23T21:27:11.000Z",
+   "excerpt": "京都の洋菓子店に生まれた藤本征史は、冬の日照が数時間しかないコペンハーゲンで、コロナ禍の間に研究に没頭した。トロント大学の助教授となった今もその仕事量は衰えず、ジェイムズ・ウェッブ宇宙望遠鏡を使って、宇宙最初の銀河と恒星を探す大規模プロジェクトを進めている。"
+  },
+  {
+   "id": "73d3c578df58",
+   "title": "100年続くハードウェアメーカーに、アジャイルをどうインストールするか？ 三菱電機の経営・CoE・現場が語った変革の現在地",
+   "url": "https://codezine.jp/article/detail/30614",
+   "source": "codezine",
+   "published": "2026-12-24T00:00:00.000Z",
+   "excerpt": "家電製品から人工衛星までを手がけ、2021年に100周年を迎えた三菱電機。同社では2001年ごろから現場でアジャイル開発が実践されてきたが、近年はその推進役が現場のリーダーから経営陣へと広がっている。2026年9月28日、同社は横浜の共創拠点でイベント「三菱電機のアジャイル変革」を開き、経営、全社のアジャイルCoE、2つの現場、そして2年半にわたり変革を支援してきたアジャイルの専門家が登壇した。ウォーターフォールに最適化された組織にアジャイルを根づかせるため、何を変え、どこでつまずいたのか。実践者たちが語るこれまでの軌跡をレポートする。"
+  },
+  {
+   "id": "c1370a03fa56",
+   "title": "GitHub Copilot、OpenAIの「GPT-Ada」をプライベートプレビューで提供開始",
+   "url": "https://codezine.jp/article/detail/30791",
+   "source": "codezine",
+   "published": "2026-12-24T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "2e24112ffcd3",
+   "title": "承認を減らすな、承認する場所を決めろ。Auto mode時代に何を守るか",
+   "url": "https://codezine.jp/article/detail/30659",
+   "source": "codezine",
+   "published": "2026-12-23T23:00:00.000Z",
+   "excerpt": "2026年8月から、Claude Codeの既定の権限モードは段階的にAuto modeへ切り替わりました。Auto modeを活かすには、手順を細かく指示する代わりに、AIが自分で判断して作業を進められるよう、基準を示す必要があります。本連載では、Claude Codeに任せる範囲を少しずつ広げながら、そのつど人がどんな基準を示せばよいかを考えていきます。"
+  }
+ ]
+}
