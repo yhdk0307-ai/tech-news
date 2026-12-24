@@ -1,10 +1,14 @@
 {
  "date": "2026-12-24",
- "fetched_at": "2026-12-24T10:40:20.969Z",
+ "fetched_at": "2026-12-24T16:54:00.691Z",
  "errors": [
   {
    "source": "offshore-energy",
    "error": "HTTP 429"
+  },
+  {
+   "source": "mit-tech-review-jp",
+   "error": "The operation was aborted due to timeout"
   }
  ],
  "items": [
@@ -7071,6 +7075,230 @@
    "source": "codezine",
    "published": "2026-12-24T02:45:00.000Z",
    "excerpt": ""
+  },
+  {
+   "id": "be761b05e6fd",
+   "title": "Two Tankers Attacked Off Oman, UKMTO Says",
+   "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/",
+   "source": "gcaptain",
+   "published": "2026-12-24T13:14:33.000Z",
+   "excerpt": "Two tankers were attacked off Oman, with one strike resulting in multiple casualties, the United Kingdom Maritime Trade Operations (UKMTO) agency said on Thursday, as shipping attacks intensify in the Gulf during a stalemate in the Iran war."
+  },
+  {
+   "id": "a44beafee120",
+   "title": "US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says",
+   "url": "https://gcaptain.com/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says/",
+   "source": "gcaptain",
+   "published": "2026-12-24T13:12:07.000Z",
+   "excerpt": "The US expects to sell $45 billion worth of liquefied natural gas to Europe over the next 13 years as an upcoming ban on Russian supplies creates opportunities for American exporters, the Financial Times reported."
+  },
+  {
+   "id": "980ac5b4b1d7",
+   "title": "2027 Is the Year Robotics Leaves the Pilot Phase. Is Your Supply Chain Ready?",
+   "url": "https://www.engineering.com/2027-is-the-year-robotics-leaves-the-pilot-phase-is-your-supply-chain-ready/",
+   "source": "engineering-com",
+   "published": "2026-12-24T15:02:21.000Z",
+   "excerpt": "The companies that redesign the process around what robots do well will pull ahead. The post 2027 Is the Year Robotics Leaves the Pilot Phase. Is Your Supply Chain Ready? appeared first on Engineering.com® ."
+  },
+  {
+   "id": "3d47c2339fb4",
+   "title": "Humanoid Robots Take a Step Back From Legs",
+   "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+   "source": "ieee-spectrum",
+   "published": "2026-12-24T14:00:03.000Z",
+   "excerpt": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-scale commercial setting.…"
+  },
+  {
+   "id": "ef1b08d9c152",
+   "title": "Jacobs Institute receives FDA clearance for 3D printed anatomical models",
+   "url": "https://3dprintingindustry.com/news/jacobs-institute-receives-fda-clearance-for-3d-printed-anatomical-models-290683/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-24T13:55:00.000Z",
+   "excerpt": "The Jacobs Institute (JI), a nonprofit medical device innovation center based in Buffalo, New York, has received US Food and Drug Administration (FDA) 510(k) clearance for its patient-specific 3D printed anatomical models. The models are intended for diagnostic purposes in cardiovascular and neurological anatomy. Announced on December 1, the clearance marks the institute’s first FDA […]"
+  },
+  {
+   "id": "1d5d18150cb4",
+   "title": "DARPA awards $6.4M to develop plant-derived 3D printing resins",
+   "url": "https://3dprintingindustry.com/news/darpa-awards-6-4m-to-develop-plant-derived-3d-printing-resins-290705/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-24T13:50:00.000Z",
+   "excerpt": "A research consortium led by Pennsylvania State University (Penn State) has received a $6.4 million multi-year funding agreement from the Defense Advanced Research Projects Agency (DARPA) to develop plant-derived resins for 3D printing and reduce reliance on petroleum-based chemicals in defense manufacturing.…"
+  },
+  {
+   "id": "130680e1854d",
+   "title": "Babcock’s £8 billion submarine maintenance deal: where additive manufacturing fits",
+   "url": "https://3dprintingindustry.com/news/babcocks-8-billion-submarine-maintenance-deal-where-additive-manufacturing-fits-290173/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-24T13:45:00.000Z",
+   "excerpt": "The UK Ministry of Defence has awarded Babcock an £8 billion agreement covering submarine maintenance, engineering and naval base support at Devonport and Clyde. Announced on November 26, the five-year Gateway Agreement introduces incentives to accelerate maintenance and return submarines to operational service.…"
+  },
+  {
+   "id": "be79f107dea0",
+   "title": "3D Printing Industry review of the year: April 2026",
+   "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-april-2026-290579/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-24T11:30:00.000Z",
+   "excerpt": "EOS took full ownership of Austrian powder manufacturer Metalpine in April, bringing its patented atomisation technology more directly into the industrial printer maker’s business. The completed acquisition followed several years of investment and gave EOS greater control over a material input that influences both part performance and the work required to qualify a manufacturing process. […]"
+  },
+  {
+   "id": "163c05dc4e47",
+   "title": "Christmas Comes Early for the Drone Industry: Part 108 Clears White House Review",
+   "url": "https://dronelife.com/2026/12/24/faa-part-108-bvlos-white-house-review/",
+   "source": "dronelife",
+   "published": "2026-12-24T13:58:02.000Z",
+   "excerpt": "The long-awaited FAA BVLOS rule clears a major regulatory hurdle, setting the stage for publication of the final regulations The commercial drone industry is one step closer to a comprehensive regulatory framework for flights beyond visual line of sight (BVLOS).…"
+  },
+  {
+   "id": "05167658c0ef",
+   "title": "Why hail risk matters for solar projects worldwide",
+   "url": "https://www.pv-magazine.com/2026/12/24/why-hail-risk-matters-for-solar-projects-worldwide/",
+   "source": "pv-magazine",
+   "published": "2026-12-24T14:09:41.000Z",
+   "excerpt": "As solar capacity continues to expand, understanding local hail exposure is increasingly important to protecting long-term performance. The post Why hail risk matters for solar projects worldwide appeared first on pv magazine Global ."
+  },
+  {
+   "id": "d2708b330c9f",
+   "title": "SpaceX employee died after pressured to work 80 hrs/wk, denied medical leave",
+   "url": "https://www.nbcnews.com/news/us-news/spacex-employee-died-pressured-work-80-hours-week-denied-medical-leave-rcna616169",
+   "source": "hacker-news",
+   "published": "2026-12-24T16:31:38.000Z",
+   "excerpt": "Article URL: https://www.nbcnews.com/news/us-news/spacex-employee-died-pressured-work-80-hours-week-denied-medical-leave-rcna616169 Comments URL: https://news.ycombinator.com/item?id=51039616 Points: 37 # Comments: 1"
+  },
+  {
+   "id": "d2d3b7129bf9",
+   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+   "url": "https://news.ycombinator.com/item?id=51039208",
+   "source": "hacker-news",
+   "published": "2026-12-24T15:58:39.000Z",
+   "excerpt": "Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision. The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can buy the hardware by paying the purchase price + sales tax - lease payments.…"
+  },
+  {
+   "id": "9385db998b2e",
+   "title": "Merry Christmas!",
+   "url": "https://news.ycombinator.com/item?id=51039205",
+   "source": "hacker-news",
+   "published": "2026-12-24T15:58:26.000Z",
+   "excerpt": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 01…"
+  },
+  {
+   "id": "c820671ce05e",
+   "title": "The Hackintosh Is Back",
+   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+   "source": "hacker-news",
+   "published": "2026-12-24T15:42:51.000Z",
+   "excerpt": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 104 # Comments: 44"
+  },
+  {
+   "id": "4db8d3602c3a",
+   "title": "Rust 1.101.0",
+   "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+   "source": "hacker-news",
+   "published": "2026-12-24T14:10:34.000Z",
+   "excerpt": "Article URL: https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/ Comments URL: https://news.ycombinator.com/item?id=51037898 Points: 101 # Comments: 13"
+  },
+  {
+   "id": "d7b04f0e5a16",
+   "title": "Loyal Puli 1.5",
+   "url": "https://loyal.ai/puli1.5",
+   "source": "hacker-news",
+   "published": "2026-12-24T13:33:24.000Z",
+   "excerpt": "Article URL: https://loyal.ai/puli1.5 Comments URL: https://news.ycombinator.com/item?id=51037432 Points: 111 # Comments: 33"
+  },
+  {
+   "id": "19a060372fef",
+   "title": "Show HN: BUSE – Block Devices in Userspace",
+   "url": "https://github.com/guilt/buse",
+   "source": "hacker-news",
+   "published": "2026-12-24T13:12:45.000Z",
+   "excerpt": "Article URL: https://github.com/guilt/buse Comments URL: https://news.ycombinator.com/item?id=51037202 Points: 32 # Comments: 17"
+  },
+  {
+   "id": "136f15c289a8",
+   "title": "OpenAI has banned composing music in Codex",
+   "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+   "source": "hacker-news",
+   "published": "2026-12-24T12:47:51.000Z",
+   "excerpt": "Article URL: https://www.reddit.com/r/codex/s/Tgrc4tzo4a Comments URL: https://news.ycombinator.com/item?id=51036911 Points: 259 # Comments: 134"
+  },
+  {
+   "id": "0821cff6d99f",
+   "title": "French court forces public DNS providers to censor data visualization site [pdf]",
+   "url": "https://mafrance.app/jugementOVMF.pdf",
+   "source": "hacker-news",
+   "published": "2026-12-24T12:13:57.000Z",
+   "excerpt": "Article URL: https://mafrance.app/jugementOVMF.pdf Comments URL: https://news.ycombinator.com/item?id=51036536 Points: 41 # Comments: 24"
+  },
+  {
+   "id": "c0a3720a89ed",
+   "title": "Meta Glasses Banned in the Netherlands",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+   "source": "hacker-news",
+   "published": "2026-12-24T11:45:46.000Z",
+   "excerpt": "Article URL: https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602 Comments URL: https://news.ycombinator.com/item?id=51036267 Points: 534 # Comments: 92"
+  },
+  {
+   "id": "7e080304ea3d",
+   "title": "Judge bans Meta glasses in the Netherlands",
+   "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+   "source": "hacker-news",
+   "published": "2026-12-24T11:35:41.000Z",
+   "excerpt": "Article URL: https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct Comments URL: https://news.ycombinator.com/item?id=51036197 Points: 1092 # Comments: 549"
+  },
+  {
+   "id": "d259095bd86a",
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "source": "hacker-news",
+   "published": "2026-12-24T11:33:09.000Z",
+   "excerpt": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 679 # Comments: 417"
+  },
+  {
+   "id": "721b371fe84c",
+   "title": "Sale of Meta glasses banned in the Netherlands",
+   "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+   "source": "hacker-news",
+   "published": "2026-12-24T11:28:35.000Z",
+   "excerpt": "Article URL: https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden Comments URL: https://news.ycombinator.com/item?id=51036136 Points: 207 # Comments: 26"
+  },
+  {
+   "id": "ba8fd74d4c41",
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+   "source": "hacker-news",
+   "published": "2026-12-24T11:23:22.000Z",
+   "excerpt": "Article URL: https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/ Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 286 # Comments: 96"
+  },
+  {
+   "id": "8097098cc0a4",
+   "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+   "url": "https://mackgrenfell.com/berlin-wall",
+   "source": "hacker-news",
+   "published": "2026-12-24T11:07:04.000Z",
+   "excerpt": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 118 # Comments: 61"
+  },
+  {
+   "id": "634390f098f1",
+   "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+   "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+   "source": "hacker-news",
+   "published": "2026-12-24T10:20:46.000Z",
+   "excerpt": "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 134 # Comments: 63"
+  },
+  {
+   "id": "497e32caf4c8",
+   "title": "社内でローカルLLMを構築して使ってみた話",
+   "url": "https://zenn.dev/genda_jp/articles/fbf3d38427d8cc",
+   "source": "zenn",
+   "published": "2026-12-24T02:39:11.000Z",
+   "excerpt": "ど根性〜 VCRSTORY面白いですよね。 ケンシロウです。 この記事は \"株式会社GENDA アドベントカレンダー2026 24日目\" の記事です。 7月末にありました情シスSlack7周年でお話しした内容です。 1.背景 2.構築 3.使ってみた 4.まとめ 夏頃に、社内でいろんなモデルが使われてたころ、 「ローカルLLMって実際どうなんだ」みたいな話になりました。 当時は現在のようなテンペストや読み込ませるデータをどうするかみたいな話はあまり無かったのですが、今後のために用意して試そうという話になりました。 社内でローカルLLMを検証するために、GMKtec EVO-X2（AMD ..."
+  },
+  {
+   "id": "7f798170994f",
+   "title": "コーディングエージェントとライブラリの進化",
+   "url": "https://zenn.dev/sisiodos/articles/25b075a80f269f",
+   "source": "zenn",
+   "published": "2026-12-24T01:21:11.000Z",
+   "excerpt": "コーディングエージェントを使って複数のソフトウェアを並行して開発していると、興味深い問題に遭遇する。 エージェントは既存のライブラリを利用するよりも、直接実装することを選ぶ場合がある。 従来、ソフトウェア開発において、ライブラリによるコードの再利用には強い経済的な動機があった。同じ処理を何度も実装することには、人間の時間と労力が必要だったからだ。 しかし、コーディングエージェントによってコード生成の限界費用が低下すると、この前提が変わる。 既存ライブラリの仕様を調べ、制約を理解し、必要に応じてライブラリを拡張するよりも、直接実装した方が効率的な場合があるのだ。 これは個々の開発タスクにお..."
   }
  ]
 }
