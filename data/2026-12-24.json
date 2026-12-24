@@ -1,14 +1,10 @@
 {
  "date": "2026-12-24",
- "fetched_at": "2026-12-24T16:54:00.691Z",
+ "fetched_at": "2026-12-24T20:42:52.439Z",
  "errors": [
   {
    "source": "offshore-energy",
    "error": "HTTP 429"
-  },
-  {
-   "source": "mit-tech-review-jp",
-   "error": "The operation was aborted due to timeout"
   }
  ],
  "items": [
@@ -7299,6 +7295,190 @@
    "source": "zenn",
    "published": "2026-12-24T01:21:11.000Z",
    "excerpt": "コーディングエージェントを使って複数のソフトウェアを並行して開発していると、興味深い問題に遭遇する。 エージェントは既存のライブラリを利用するよりも、直接実装することを選ぶ場合がある。 従来、ソフトウェア開発において、ライブラリによるコードの再利用には強い経済的な動機があった。同じ処理を何度も実装することには、人間の時間と労力が必要だったからだ。 しかし、コーディングエージェントによってコード生成の限界費用が低下すると、この前提が変わる。 既存ライブラリの仕様を調べ、制約を理解し、必要に応じてライブラリを拡張するよりも、直接実装した方が効率的な場合があるのだ。 これは個々の開発タスクにお..."
+  },
+  {
+   "id": "c9440563d0e1",
+   "title": "Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it",
+   "url": "https://thenewstack.io/letta-frontiermemory-kimi-benchmark/",
+   "source": "the-new-stack",
+   "published": "2026-12-24T20:17:09.000Z",
+   "excerpt": "Moonshot AI’s Kimi K3.1 Pro passed only three out of 45 trials on Letta’s FrontierMemory benchmark, with or without access The post Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it appeared first on The New Stack ."
+  },
+  {
+   "id": "e797f67b0b2f",
+   "title": "A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air",
+   "url": "https://thenewstack.io/fermion-neutrino-2-local/",
+   "source": "the-new-stack",
+   "published": "2026-12-24T19:09:02.000Z",
+   "excerpt": "On Wednesday, Fermion Research released Neutrino-2. This compressed version of Thinking Machines Lab’s 26.4-billion-parameter reasoning model, Inkling-2-Mini, lowers the model’s The post A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air appeared first on The New Stack ."
+  },
+  {
+   "id": "4c02d80ad466",
+   "title": "HeyGears shows the G1X for full-colour desktop printing and the A3D for dental labs at Formnext",
+   "url": "https://3dprintingindustry.com/news/heygears-shows-the-g1x-for-full-colour-desktop-printing-and-the-a3d-for-dental-labs-at-formnext-290753/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-24T17:28:22.000Z",
+   "excerpt": "At Formnext 2026 in Frankfurt, Wayne Liu, product manager at HeyGears, described how the team behind the G1X set out to put full-colour digital material jetting within reach of a small studio when a single industrial printhead can cost tens of thousands of dollars. His colleague, dental product manager Zarah Zuo, explained how a dental […]"
+  },
+  {
+   "id": "b37816112f40",
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "url": "https://github.com/openai/codex/issues/70477",
+   "source": "hacker-news",
+   "published": "2026-12-24T20:02:13.000Z",
+   "excerpt": "Article URL: https://github.com/openai/codex/issues/70477 Comments URL: https://news.ycombinator.com/item?id=51042083 Points: 40 # Comments: 9"
+  },
+  {
+   "id": "d7e0467025cc",
+   "title": "An Ode to Header Files",
+   "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+   "source": "hacker-news",
+   "published": "2026-12-24T18:33:57.000Z",
+   "excerpt": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 62 # Comments: 39"
+  },
+  {
+   "id": "c58ab1301747",
+   "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+   "url": "https://github.com/margelo/nitro-ui",
+   "source": "hacker-news",
+   "published": "2026-12-24T18:29:22.000Z",
+   "excerpt": "Article URL: https://github.com/margelo/nitro-ui Comments URL: https://news.ycombinator.com/item?id=51041036 Points: 23 # Comments: 14"
+  },
+  {
+   "id": "f723a10a3f87",
+   "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+   "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+   "source": "hacker-news",
+   "published": "2026-12-24T17:05:01.000Z",
+   "excerpt": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 118 # Comments: 45"
+  },
+  {
+   "id": "49b082ed425e",
+   "title": "I built a live commentator for my kids' table hockey game",
+   "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+   "source": "hacker-news",
+   "published": "2026-12-24T10:33:33.000Z",
+   "excerpt": "Article URL: https://simedw.com/2026/12/23/tinyrink-ice-hockey/ Comments URL: https://news.ycombinator.com/item?id=51035762 Points: 34 # Comments: 6"
+  },
+  {
+   "id": "1d9714cc59c3",
+   "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+   "url": "https://wikimile.com/",
+   "source": "hacker-news",
+   "published": "2026-12-24T07:51:17.000Z",
+   "excerpt": "Hey HN! I've been working for the past 2 months on Wikimile. It takes Wikipedia articles that have coordinates and turns them into secret cards on a map. To get a card you have to actually walk to the place! It started in Tokyo: I kept walking around and realizing later that I'd passed places with great stories without knowing.…"
+  },
+  {
+   "id": "d169be521bf2",
+   "title": "The IBM mainframe: How it runs and why it survives (2023)",
+   "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+   "source": "hacker-news",
+   "published": "2026-12-24T03:58:11.000Z",
+   "excerpt": "Article URL: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/ Comments URL: https://news.ycombinator.com/item?id=51032936 Points: 52 # Comments: 11"
+  },
+  {
+   "id": "4cd4f5fc8977",
+   "title": "A surgery could help prosthetics feel like a natural extension of the body",
+   "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
+   "source": "hacker-news",
+   "published": "2026-12-24T00:09:53.000Z",
+   "excerpt": "https://archive.ph/O9Qpw https://web.archive.org/web/20261223205211/https://www.statn... Comments URL: https://news.ycombinator.com/item?id=51031019 Points: 28 # Comments: 0"
+  },
+  {
+   "id": "0412a1533ed2",
+   "title": "The hard problem of consciousness doesn't correlate with anything",
+   "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+   "source": "hacker-news",
+   "published": "2026-12-23T23:50:16.000Z",
+   "excerpt": "Article URL: https://www.astralcodexten.com/p/the-hard-problem-of-consciousness Comments URL: https://news.ycombinator.com/item?id=51030842 Points: 69 # Comments: 82"
+  },
+  {
+   "id": "ecbb83b5e626",
+   "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+   "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+   "source": "hacker-news",
+   "published": "2026-12-23T20:50:59.000Z",
+   "excerpt": "https://archive.ph/oKuMH Comments URL: https://news.ycombinator.com/item?id=51028723 Points: 59 # Comments: 33"
+  },
+  {
+   "id": "eca306d25fee",
+   "title": "Show HN: Say Sans – see how English sounds",
+   "url": "https://adam.am/saysans/",
+   "source": "hacker-news",
+   "published": "2026-12-23T20:34:29.000Z",
+   "excerpt": "Article URL: https://adam.am/saysans/ Comments URL: https://news.ycombinator.com/item?id=51028540 Points: 79 # Comments: 46"
+  },
+  {
+   "id": "026de195031c",
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "source": "hacker-news",
+   "published": "2026-12-23T19:17:45.000Z",
+   "excerpt": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 445 # Comments: 190"
+  },
+  {
+   "id": "01c003fc8fcd",
+   "title": "GitHub Copilot Evals 入門：自作の Agent Skills を VS Code でテストする",
+   "url": "https://qiita.com/shahin0809/items/662f4ddafac261257a78?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-24T13:51:01.000Z",
+   "excerpt": "はじめに こんにちは！一人アドカレ24日目のロホマン シャヒンです！ この記事は、次の Advent Calendar 2026 の 24 日目です。 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 ..."
+  },
+  {
+   "id": "62209fdfc139",
+   "title": "ADK？LangGraph？今さら聞けないAIエージェントのフレームワーク11種を比べてみた【Google Cloud】",
+   "url": "https://qiita.com/na-tamura/items/f5df5b80a3ecc6fce4f4?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-23T22:23:37.000Z",
+   "excerpt": "はじめに こんにちは！ AI エージェントを作ろうと思って調べると、フレームワークがたくさん出てきます。 正直どれを使えばいいのか分からないので、主な11種を並べて比べてみました。 使われ方やクラウドとの相性のほかに、放っておくとどこまで動き続けるのかも試しています。 ..."
+  },
+  {
+   "id": "0fa4133ffd65",
+   "title": "IXIAとCalnex Paragon-Xは何を測っている？Ciscoルーターと学ぶネットワーク測定器入門",
+   "url": "https://qiita.com/yumin4141/items/8195e42d9a526d2656c4?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-23T02:54:29.000Z",
+   "excerpt": "はじめに ※この記事はシスコの有志による Cisco Systems Japan Advent Calendar 2026 の 23 日目 (シリーズ 2) として投稿しています。 社内ラボでCisco 8000シリーズを使ってSR-MPLSやPTPの検証環境を作っている..."
+  },
+  {
+   "id": "35d94893d917",
+   "title": "設計の重要性、むしろ高まっていませんか？",
+   "url": "https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-24T03:23:28.000Z",
+   "excerpt": "この記事は「CyberAgent AI Lab Advent Calendar 2026」の24日目の記事です。 エージェントによる開発においてこそ、古典的な設計技法が重要である AIエージェントがコードを書くようになってから、やや時間が経ちました。最近は減ったようですが..."
+  },
+  {
+   "id": "7025ef31058e",
+   "title": "異なるマルチキャストIPなのにMACアドレスが同じ？ CMLでスイッチの転送を確認してみた",
+   "url": "https://qiita.com/dahina_cisco/items/33518d951c828d2eb011?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-23T22:07:47.000Z",
+   "excerpt": "免責事項 本サイトおよび対応するコメントにおいて表明される意見は、投稿者本人の個人的意見であり、シスコの意見ではありません。本サイトの内容は、情報の提供のみを目的として掲載されており、シスコや他の関係者による推奨や表明を目的としたものではありません。各利用者は、本Webサ..."
+  },
+  {
+   "id": "212e0e466e4f",
+   "title": "Meraki DashboardのAI アシスタントに自宅ネットワークのトラブルシュートをさせてみた",
+   "url": "https://qiita.com/masoba/items/bce949c25b20a88a5b2c?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-22T04:09:06.000Z",
+   "excerpt": "はじめに Cisco Merakiダッシュボードに搭載されている AI Assistant を使って、自宅ネットワークのトラブルシュートを実際にやらせてみた記録を紹介します。 ネットワーク運用の現場では、AIアシスタントのようなAI運用支援の存在自体は知っていても、「実際..."
+  },
+  {
+   "id": "967fa994c16d",
+   "title": "iPhone Duoから考える、アクセシビリティとこれからのデザイン",
+   "url": "https://qiita.com/horiuchi_51/items/41d2ef6884b1a2c84e41?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-21T22:09:27.000Z",
+   "excerpt": "はじめに 2026年10月23日、Apple初の折りたたみ（フォルダブル）iPhone「iPhone Duo」が発売されました。画面が2枚あり、開いたり閉じたり、半分折って置いたりと、使われ方が一気に増えた端末です。 この記事では、このDuoを題材に「アクセシビリティ（..."
+  },
+  {
+   "id": "45cdaa833b46",
+   "title": "[OracleDB セキュリティ対策] 毎月30分のDB停止で買える社会的信頼",
+   "url": "https://qiita.com/nisshii0/items/2808566083365fc78a0d?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-23T23:54:31.000Z",
+   "excerpt": "「パッチは戻せる。漏れたものは戻せない。」 OCI BaseDB 月次パッチの実測値から考えるパッチ運用 結論を先に書くと、「30分/月の計画停止」は、ケチって起きる事象の対応に比べれば圧倒的に安い、というのが本記事の主張です。 言い換えれば、月30分のDB停止で買..."
   }
  ]
 }
