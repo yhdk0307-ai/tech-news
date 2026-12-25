@@ -2,9 +2,6 @@ name: trends-patents
 # 特許（米国の公開出願）の分野別の件数を作り直す。元データは更新されないので、分野の語を変えたときだけ手で回す
 on:
   workflow_dispatch: {}
-  push:
-    branches: [claude/project-thread-6v9f3n]
-    paths: ["scripts/trends_patents.mjs", ".github/workflows/trends_patents.yml"]
 permissions: { contents: write }
 jobs:
   build:
