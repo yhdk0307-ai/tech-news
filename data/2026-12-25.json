@@ -1,0 +1,332 @@
+{
+ "date": "2026-12-25",
+ "fetched_at": "2026-12-25T00:52:19.193Z",
+ "errors": [
+  {
+   "source": "offshore-energy",
+   "error": "HTTP 429"
+  }
+ ],
+ "items": [
+  {
+   "id": "546501f30a43",
+   "title": "HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction",
+   "url": "https://arxiv.org/abs/2612.26246",
+   "source": "arxiv-cs-ro",
+   "published": "2026-12-24T05:00:00.000Z",
+   "excerpt": "Teaching humanoids human-like whole-body interactions in everyday rooms is bottlenecked by data: robot teleoperation is costly to scale, and motion capture covers few objects and scenes. Two recent advances could lift this bottleneck.…"
+  },
+  {
+   "id": "b57b3dfab928",
+   "title": "RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science",
+   "url": "https://arxiv.org/abs/2612.10785",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-24T05:00:00.000Z",
+   "excerpt": "Large language model agents can now complete many scientific tasks independently. Whether they can also improve their research methods through practice, as human scientists do, remains an open question. Existing benchmarks rarely separate optimizing a scientific solution from improving the research process.…"
+  },
+  {
+   "id": "6fb1d55ca0df",
+   "title": "Data-driven Characterization of Multivariable LTI System Zeros",
+   "url": "https://arxiv.org/abs/2612.25556",
+   "source": "arxiv-eess-sy",
+   "published": "2026-12-24T05:00:00.000Z",
+   "excerpt": "This paper investigates the zero structure of multivariable linear time-invariant systems, with particular emphasis on data-driven characterization. The zero structure is studied through a finite-horizon output-zeroing problem formulated in terms of the null space of the data equation, which naturally arises in data-driven control and estimation.…"
+  },
+  {
+   "id": "4dbfecb42e16",
+   "title": "Small pipes could be a big business — if Autofac can automate it",
+   "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+   "source": "techcrunch-robotics",
+   "published": "2026-12-17T19:30:32.000Z",
+   "excerpt": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries critical […]"
+  },
+  {
+   "id": "25a057d30396",
+   "title": "Korean Researchers Develop Titanium Nitride Coating that Speeds up Hydrogen Absorption From Impure Gas by Nearly 100-Fold",
+   "url": "https://fuelcellsworks.com/2026/12/21/h2/korean-researchers-develop-titanium-nitride-coating-that-speeds-up-hydrogen-absorption-from-impure-gas-by-nearly-100-fold",
+   "source": "fuelcellsworks",
+   "published": "2026-12-24T17:37:37.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "8db39549e765",
+   "title": "5 Million Euro Funding for Hydrogen-Powered Special Vehicles in Schleswig-Holstein",
+   "url": "https://fuelcellsworks.com/2026/12/22/green-investment/5-million-euro-funding-for-hydrogen-powered-special-vehicles-in-schleswig-holstein",
+   "source": "fuelcellsworks",
+   "published": "2026-12-24T17:31:07.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "c476b5c5fa47",
+   "title": "Pulsenics Completes Stack Quality Rollout at Europe’s Largest SOEC Manufacturing Facility",
+   "url": "https://fuelcellsworks.com/2026/12/09/electrolyzer/pulsenics-completes-stack-quality-rollout-at-europe-s-largest-soec-manufacturing-facility",
+   "source": "fuelcellsworks",
+   "published": "2026-12-24T17:16:01.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "ebf1092f6693",
+   "title": "Hydrogen Train Christened \"Burghausen\"",
+   "url": "https://fuelcellsworks.com/2026/12/23/fuel-cells/hydrogen-train-christened-burghausen",
+   "source": "fuelcellsworks",
+   "published": "2026-12-24T16:28:12.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "f0f4028308fa",
+   "title": "Ruhr University Bochum Develops Autonomous System to Speed Hydrogen Catalyst Discovery",
+   "url": "https://fuelcellsworks.com/2026/12/03/h2/ruhr-university-bochum-develops-autonomous-system-to-speed-hydrogen-catalyst-discovery",
+   "source": "fuelcellsworks",
+   "published": "2026-12-24T16:10:41.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "ade081eda540",
+   "title": "Stadler’s First Hydrogen Trains for Italy’s Calabria Enter Testing Ahead of Regional Deployment",
+   "url": "https://fuelcellsworks.com/2026/12/24/fuel-cells/stadler-s-first-hydrogen-trains-for-italy-s-calabria-enter-testing-ahead-of-regional-deployment",
+   "source": "fuelcellsworks",
+   "published": "2026-12-24T16:02:03.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "578aae70454d",
+   "title": "Turning Waste Materials Into Hydrogen: Fraunhofer IST and Fraunhofer UMSICHT Continues to Develop Membrane Technologies",
+   "url": "https://fuelcellsworks.com/2026/12/16/h2/turning-waste-materials-into-hydrogen-fraunhofer-ist-and-fraunhofer-umsicht-continues-to-develop-membrane-technologies",
+   "source": "fuelcellsworks",
+   "published": "2026-12-24T15:56:34.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "8e9e6b74af80",
+   "title": "Spain Opens New Consultation on 130MW Jaulón Green Hydrogen Project",
+   "url": "https://fuelcellsworks.com/2026/12/24/green-hydrogen/spain-opens-new-consultation-on-130mw-jaulon-green-hydrogen-project",
+   "source": "fuelcellsworks",
+   "published": "2026-12-24T15:41:17.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "ce8c4ff26de7",
+   "title": "Dutch Project to Store Renewable Energy as Hydrogen and E-Methane",
+   "url": "https://fuelcellsworks.com/2026/12/23/h2/dutch-project-to-store-renewable-energy-as-hydrogen-and-e-methane",
+   "source": "fuelcellsworks",
+   "published": "2026-12-24T15:35:25.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "782ecc8e1288",
+   "title": "EnergyPathways Says UK Hydrogen-to-Power Plan Gives MESH a Third Route to Subsidy",
+   "url": "https://fuelcellsworks.com/2026/12/21/h2/energypathways-says-uk-hydrogen-to-power-plan-gives-mesh-a-third-route-to-subsidy",
+   "source": "fuelcellsworks",
+   "published": "2026-12-24T15:28:30.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "68f814f430ab",
+   "title": "FDE Moves 49.6%-Hydrogen Discovery in Lorraine Into Make-or-Break Production Tests",
+   "url": "https://fuelcellsworks.com/2026/12/22/green-hydrogen/fde-moves-49-6-percent-hydrogen-discovery-in-lorraine-into-make-or-break-production-tests",
+   "source": "fuelcellsworks",
+   "published": "2026-12-24T15:19:31.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "b2601c4942f5",
+   "title": "Duos Technologies Signs Five-Year, $127 Million Agreement with Axe Compute for 10 MW Columbus Expansion with On-Site Fuel Cell Power",
+   "url": "https://fuelcellsworks.com/2026/12/24/clean-energy/duos-technologies-signs-five-year-127-million-agreement-with-axe-compute-for-10-mw-columbus-expansion-with-on-site-fuel-cell-power",
+   "source": "fuelcellsworks",
+   "published": "2026-12-24T15:11:17.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "773a59e2f155",
+   "title": "New Research Examines How Hydrogen Markets Can Scale Beyond Technology",
+   "url": "https://fuelcellsworks.com/2026/12/10/h2/new-research-examines-how-hydrogen-markets-can-scale-beyond-technology",
+   "source": "fuelcellsworks",
+   "published": "2026-12-24T14:51:43.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "4317581f5a22",
+   "title": "Daewoo E&C Targets Hydrogen Fuel Cell Power Expansion in South Korea Under Boryeong Agreement",
+   "url": "https://fuelcellsworks.com/2026/12/24/electrolyzer/daewoo-e-and-c-targets-hydrogen-fuel-cell-power-expansion-in-south-korea-under-boryeong-agreement",
+   "source": "fuelcellsworks",
+   "published": "2026-12-24T13:37:15.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "3ad96fd77e96",
+   "title": "Namibia Opens First Green Ammonia Plant at Dâures",
+   "url": "https://fuelcellsworks.com/2026/12/24/clean-energy/namibia-opens-first-green-ammonia-plant-at-daures",
+   "source": "fuelcellsworks",
+   "published": "2026-12-24T13:57:35.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "441bb0ca3a11",
+   "title": "Kia EV3 Outsells EV6 in November as US Sales Reach 2,392",
+   "url": "https://fuelcellsworks.com/2026/12/23/electric/kia-ev3-outsells-ev6-in-november-as-us-sales-reach-2-392",
+   "source": "fuelcellsworks",
+   "published": "2026-12-24T16:09:01.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "17dfd82b1007",
+   "title": "Toyota’s US Electric Vehicle Sales Surge 183% Despite Wider Market Downturn",
+   "url": "https://fuelcellsworks.com/2026/12/23/electric/toyota-s-us-electric-vehicle-sales-surge-183-percent-despite-wider-market-downturn",
+   "source": "fuelcellsworks",
+   "published": "2026-12-24T16:03:58.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "826ff95d406e",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "source": "hf-blog",
+   "published": "2026-12-17T19:24:18.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "f4110be563fa",
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "source": "hf-blog",
+   "published": "2026-12-17T17:52:43.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "2521eacaea28",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "source": "hf-blog",
+   "published": "2026-12-17T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "824bc9422260",
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "url": "https://huggingface.co/blog/smolswarm",
+   "source": "hf-blog",
+   "published": "2026-12-17T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "22ab347e2a32",
+   "title": "Ombrine – a web browser written from scratch in Go",
+   "url": "https://github.com/ombrine/ombrine",
+   "source": "hacker-news",
+   "published": "2026-12-24T22:37:23.000Z",
+   "excerpt": "Article URL: https://github.com/ombrine/ombrine Comments URL: https://news.ycombinator.com/item?id=51043687 Points: 39 # Comments: 32"
+  },
+  {
+   "id": "c617be984197",
+   "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+   "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+   "source": "hacker-news",
+   "published": "2026-12-24T21:58:46.000Z",
+   "excerpt": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 108 # Comments: 29"
+  },
+  {
+   "id": "a2c3e55d182c",
+   "title": "A full 0-click AirDrop chain from a TLS bug",
+   "url": "https://calif.io/research/airdrop",
+   "source": "hacker-news",
+   "published": "2026-12-24T21:42:31.000Z",
+   "excerpt": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 100 # Comments: 26"
+  },
+  {
+   "id": "e858143899b7",
+   "title": "Roc is sans-io",
+   "url": "https://arjunbajaj.com/roc-is-sans-io/",
+   "source": "hacker-news",
+   "published": "2026-12-24T20:40:16.000Z",
+   "excerpt": "Article URL: https://arjunbajaj.com/roc-is-sans-io/ Comments URL: https://news.ycombinator.com/item?id=51042528 Points: 75 # Comments: 14"
+  },
+  {
+   "id": "ed71a8a4f38b",
+   "title": "Backdoor in upstream anacron since Dec 2025",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+   "source": "hacker-news",
+   "published": "2026-12-24T19:48:05.000Z",
+   "excerpt": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 267 # Comments: 56"
+  },
+  {
+   "id": "cee5bc5a9a9b",
+   "title": "The App Store and the end of software scarcity",
+   "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+   "source": "hacker-news",
+   "published": "2026-12-24T17:56:56.000Z",
+   "excerpt": "Article URL: https://www.manton.org/2026/12/24/the-app-store-and-the.html Comments URL: https://news.ycombinator.com/item?id=51040683 Points: 78 # Comments: 57"
+  },
+  {
+   "id": "30060c764298",
+   "title": "山本憲二郎：耐震をコストから価値へ、研究者から転じた起業家の現在",
+   "url": "https://www.technologyreview.jp/s/395463/trajectory-of-u35-innovators-kenjiro-yamamoto/",
+   "source": "mit-tech-review-jp",
+   "published": "2026-12-24T21:58:34.000Z",
+   "excerpt": "AsterのCOO（最高執行責任者）山本憲二郎は、地震に弱い組積造の建物に塗る耐震塗料を手がける。寝室1室だけを補強する「シェルタールーム」の提案で、フィリピンなどの新興国に導入が広がり始めた。"
+  },
+  {
+   "id": "c14340f4fc5e",
+   "title": "AIの変化に社会は追いつけるか、新著から読むテクノロジー史の教訓",
+   "url": "https://www.technologyreview.jp/s/396715/ai-is-giving-people-an-extreme-case-of-future-shock/",
+   "source": "mit-tech-review-jp",
+   "published": "2026-12-24T21:51:13.000Z",
+   "excerpt": "T型フォードの発売から、米国で連邦自動車基準ができるまでに58年かかった。規制は後手に回りがちだが、それでも改革の波は繰り返し訪れてきた。AIへの不安が広がるいま、ドクトロウらの新著からテクノロジーと社会の関係を読み解く。"
+  },
+  {
+   "id": "7b2fdad243b3",
+   "title": "2026年末、AI コーディング環境の現在地",
+   "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
+   "source": "zenn",
+   "published": "2026-12-24T02:23:26.000Z",
+   "excerpt": "2026年もたくさんのツールを試しました。AI コーディングのワークフローも作っては捨ての繰り返しでした。移り変わりが目まぐるしくて陳腐化も早いのですが、魚拓のつもりで2026年末の自分の AI コーディング環境を残しておきます。 Rex は tmux のようにサーバー上にセッションを残しておける機能をアプリ標準に組み込んでくれています。専用のキーバインドを覚えたり、アタッチやデタッチを意識したりしなくても、普段のターミナルと同じ感覚で tmux の恩恵を受けられます。 Rex は本当に細かなところまで UI/UX が磨き込まれています。使っていて楽しい！スマホアプリもあってリモートのセ..."
+  },
+  {
+   "id": "dbc08ed519c9",
+   "title": "AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制",
+   "url": "https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856",
+   "source": "zenn",
+   "published": "2026-12-24T00:00:07.000Z",
+   "excerpt": "こんにちは、SOMPO Digital Labの穴原です。SOMPOグループ内の損保ジャパンでは変革プロジェクト（SJ-R）を進めています。私はその中核的な取り組みである保険金サービス部門の変革で大規模開発の仕様策定とQAを担当しています。 私たちのチームでは実装するエンジニアのほとんどが仕様書も書いています。テストケースを作るエンジニアも増えてきました。この記事ではそうなるまでの経緯と変わったこと、そのうえで明らかになった課題を書きます。 先に要点だけ知りたい方へ。 エンジニアが仕様・実装・テストを通して担当すると特定の人に頼らずに開発をスケールできる 仕様書どうしの不整合をAIが指摘..."
+  },
+  {
+   "id": "a6482076585a",
+   "title": "開発者が見た「GodotCon Tokyo」、ゲーム機対応の無償化とAI時代のOSSエンジン",
+   "url": "https://codezine.jp/article/detail/30691",
+   "source": "codezine",
+   "published": "2026-12-25T00:00:00.000Z",
+   "excerpt": "2026年12月4日、ゲームエンジン「Godot Engine」の開発者やクリエイターが集う国際イベント「GodotCon Tokyo」が東京・田町で開催されました。レポートするのは、CodeZineで「Godot Engine 2Dゲーム開発入門」を執筆し、現在もGodotでSRPGを開発している柳井政和氏です。家庭用ゲーム機向け移植技術の無償化から、AIを使ったゲーム開発、エンジンを改造した製品づくりまで、10本の講演の概要を柳井氏の感想を交えて紹介します。（編集部）"
+  },
+  {
+   "id": "61ec569e578f",
+   "title": "GitHubがIssueの新タイムラインを既定で有効化、下書きステータスも追加",
+   "url": "https://codezine.jp/article/detail/30792",
+   "source": "codezine",
+   "published": "2026-12-25T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "81198e7249a0",
+   "title": "AIのUI自動マージ時代に備える「デザインハーネス」実践論 ──他職種との役割分担と体験の負債を防ぐ仕組みづくり",
+   "url": "https://codezine.jp/article/detail/30454",
+   "source": "codezine",
+   "published": "2026-12-24T23:00:00.000Z",
+   "excerpt": "AIエージェントによるコード生成やレビューの自動化が進むなか、画面デザインの領域でも「事前に人間がレビューせず自動でマージする」運用が現実味を帯びています。しかし、自動マージには「体験の負債」の蓄積や、事故発生時の説明責任の所在といった課題が伴います。連載第4回となる本記事では、AIのふるまいを制約と検証で包み込む「デザインハーネス」を構築するエンジニアの視点から、他職種との具体的な連携方法を解説します。プロダクト責任者とのRACIに基づく責任分界や事故時に備える3つの記録、チームトポロジーを踏まえたデザイナーとの協業プロセス、さらに「AGENTS.md」を活用した運用ルールまで、現場で機能する仕組みづくりの実践知を紹介します。"
+  },
+  {
+   "id": "a9257f6ab2dc",
+   "title": "Agentic時代の基盤再設計と、Trust in Depthの全貌—AWS re:Invent 2026 現地レポート",
+   "url": "https://codezine.jp/article/detail/30530",
+   "source": "codezine",
+   "published": "2026-12-24T22:00:00.000Z",
+   "excerpt": "2026年11月30日から12月4日まで、米国ラスベガスで「AWS re:Invent 2026」が開催されました。CEOキーノートで示されたのは、AIエージェントを前提にクラウド基盤を作り直し、本番運用に耐える信頼を仕組みで支える方針です。本記事では、現地に参加した大島悠司氏が、新モデル「Amazon Ergo」やセキュリティの考え方「Trust in Depth」を中心に解説します。会場の歩き方や、自動運転タクシー「Zoox」の乗車体験も紹介します。"
+  },
+  {
+   "id": "99bc2120e2c5",
+   "title": "翔泳社、1/4まで「福を呼ぶ」電書セールで技術書が40％ポイント還元",
+   "url": "https://codezine.jp/article/detail/30516",
+   "source": "codezine",
+   "published": "2026-12-24T22:00:00.000Z",
+   "excerpt": ""
+  }
+ ]
+}
