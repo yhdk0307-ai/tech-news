@@ -6,8 +6,10 @@ const cfg = JSON.parse(readFileSync('trends/fields.json', 'utf8'));
 const prev = existsSync(OUT) ? JSON.parse(readFileSync(OUT, 'utf8')) : null;
 const now = new Date(), thisYear = now.getUTCFullYear();
 const prevOf = (f) => prev?.fields?.find((p) => p.id === f.id && p.query === f.query);
-const same = (f) => { const p = prevOf(f); return p && JSON.stringify(p.company || []) === JSON.stringify(f.company || []) && p.ja === f.ja; };
-if (prev && !process.env.FORCE && now - Date.parse(prev.fetched_at) < MIN_DAYS * 864e5 && cfg.fields.every(same) && !prev.errors?.length) {
+if (prev && !process.env.FORCE && now - Date.parse(prev.fetched_at) < MIN_DAYS * 864e5 && cfg.fields.every(prevOf) && cfg.fields.length === prev.fields.length && !prev.errors?.length) {
+  // 取り直さない。名前や社名の語だけ変わったときは、その写しだけ直す
+  const next = { ...prev, groups: cfg.groups, fields: cfg.fields.map((f) => ({ ...prevOf(f), ja: f.ja, en: f.en, group: f.group, company: f.company || [] })) };
+  if (JSON.stringify(next) !== JSON.stringify(prev)) writeFileSync(OUT, JSON.stringify(next, null, 1) + '\n');
   console.log(`skip: fetched ${prev.fetched_at} (within ${MIN_DAYS} days)`); process.exit(0);
 }
 const key = process.env.OPENALEX_API_KEY || '';
