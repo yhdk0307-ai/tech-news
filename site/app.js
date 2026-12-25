@@ -200,8 +200,8 @@ function ramp(stops, t) { const x = Math.min(1, Math.max(0, t)) * (stops.length 
 function heat() {
   const box = $('#heat'), W = Math.max(300, box.clientWidth), ys = years(), lw = Math.min(170, Math.max(92, W * 0.26)), rh = 20, gap = 2, gh = 20, top = 18;
   const cw = (W - lw) / ys.length, dk = dark();
-  const seq = dk ? ['#0e2a4f', '#0e3d7e', '#1757ac', '#257de0', '#6aabf1', '#b6d5f8'] : ['#eaf3fe', '#b6d5f8', '#6aabf1', '#257de0', '#1757ac', '#0e3d7e'];
-  const mid = dk ? '#383838' : '#efefef', up = dk ? '#338ced' : '#257de0', dn = dk ? '#eb6263' : '#ec4647', CL = 0.5;
+  const seq = dk ? ['#0e2a4f', '#0e3d7e', '#1757ac', '#257de0', '#6aabf1', '#b6d5f8'] : ['#f0f6f3', '#cfe8dc', '#9fd3bb', '#4fa884', '#1f6f50', '#0e3a29'];
+  const mid = '#f3f5f3', up = '#1f6f50', dn = '#dd8a1c', CL = 0.5;
   const sh = (f, y) => (P.totals[y] ? cnt(f, y) / P.totals[y] : 0); // データベース全体の増減をならすため、全論文に占める割合で色を付ける
   const yoy = (f, y) => (cnt(f, y - 1) >= MINC && cnt(f, y) >= MINC && sh(f, y - 1) ? sh(f, y) / sh(f, y - 1) - 1 : null);
   const fill = (f, y) => {
@@ -220,7 +220,7 @@ function heat() {
     let name = f.ja; while (tw(name, 11.5) > lw - 18 && name.length > 3) name = `${name.slice(0, -2)}…`;
     const t = Object.assign(svg('text', { x: 14, y: r.y + 14, class: on ? 'strong' : null, style: 'cursor:pointer' }), { textContent: name }); t.onclick = () => toggle(f.id); g.append(t);
     ys.forEach((y, i) => {
-      const c = fill(f, y), rect = svg('rect', { x: lw + i * cw + gap / 2, y: r.y + gap / 2, width: Math.max(1, cw - gap), height: rh - gap, rx: 2, fill: c || 'var(--wash)', style: 'cursor:pointer' });
+      const c = fill(f, y), rect = svg('rect', { x: lw + i * cw + gap / 2, y: r.y + gap / 2, width: Math.max(1, cw - gap), height: rh - gap, fill: c || 'var(--wash)', style: 'cursor:pointer' });
       hover(rect, () => { const r = yoy(f, y); return `<b>${f.ja}</b>（${y} 年）<div class="r"><span>論文数</span><span>${num(cnt(f, y))} 本</span></div><div class="r"><span>全論文に占める割合</span><span>${(sh(f, y) * 100).toFixed(3)}%</span></div>${r != null ? `<div class="r"><span>割合の前年比</span><span>${pct(r)}</span></div>` : ''}`; });
       rect.onclick = () => toggle(f.id); g.append(rect);
     });
@@ -269,7 +269,7 @@ function notes() {
   $('#notes').replaceChildren(
     mk(`論文数の出典は <a href="https://openalex.org" target="_blank" rel="noopener noreferrer">OpenAlex</a>（CC0）。${day} に取得しました。分野ごとの検索語が題か要旨に出る文献を、出版年ごとに数えています（論文のほか、プレプリント・書籍の章なども含みます）。`),
     mk(`直近の年の数字は後から変わります。${P.last_year} 年は集計の途中で、${P.complete_through} 年も収録が遅れている分が後から足されます。伸び率は ${P.complete_through} 年までで計算しています。`),
-    mk(`データベース全体の収録数も年によって大きく変わります（全分野の合計は ${P.complete_through - 1} 年 ${compact(P.totals[P.complete_through - 1])} 本、${P.complete_through} 年 ${compact(P.totals[P.complete_through])} 本、${P.last_year} 年 ${compact(P.totals[P.last_year])} 本）。論文数だけで見ると、どの分野も伸びて見える年があります。①は破線（全分野の論文の伸び）より上かどうかで、②と③は「全論文に占める割合」で見てください。`),
+    mk(`データベース全体の収録数も年によって大きく変わります（全分野の合計は ${P.complete_through - 1} 年 ${compact(P.totals[P.complete_through - 1])} 本、${P.complete_through} 年 ${compact(P.totals[P.complete_through])} 本、${P.last_year} 年 ${compact(P.totals[P.last_year])} 本）。論文数だけで見ると、どの分野も伸びて見える年があります。01 は破線（全分野の論文の伸び）より上かどうかで、02 と 03 は「全論文に占める割合」で見てください。`),
     mk(`伸び率は、直近 ${WIN} 年の論文数の年平均の伸びです（${WIN} 年前も ${MINC} 本以上ある分野だけ）。`),
     mk('分野は検索語で決めているので、1 本の論文が複数の分野に入ることがあります。語の選び方で数は変わります（検索語は下の表）。'),
     mk('ニュースと新着論文の件数は、このリポジトリが毎日集めている公開フィードから数えています。集め始めてからの日数が短く、取得の時刻によって当日分は少なく出ます。'),
