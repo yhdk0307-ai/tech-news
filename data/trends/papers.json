@@ -1,6 +1,6 @@
 {
  "source": "OpenAlex (https://openalex.org), CC0",
- "fetched_at": "2026-12-25T06:00:15.688Z",
+ "fetched_at": "2026-12-25T06:12:17.165Z",
  "first_year": 2000,
  "last_year": 2026,
  "complete_through": 2025,
@@ -64,7 +64,7 @@
     "machine learning"
    ],
    "mode": "search.title_and_abstract",
-   "fetched_at": "2026-12-25T06:00:15.688Z",
+   "fetched_at": "2026-12-25T06:12:17.165Z",
    "counts": {
     "2000": 2035,
     "2001": 2371,
@@ -102,12 +102,12 @@
    "group": "info",
    "query": "\"large language model\" OR \"generative AI\" OR \"generative artificial intelligence\" OR ChatGPT",
    "company": [
-    "generative",
+    "\\bgenerative\\b",
     "\\bLLMs?\\b",
     "\\bGPT"
    ],
    "mode": "search.title_and_abstract",
-   "fetched_at": "2026-12-25T06:00:15.688Z",
+   "fetched_at": "2026-12-25T06:12:17.165Z",
    "counts": {
     "2000": 3,
     "2001": 7,
@@ -148,7 +148,7 @@
     "deep learning"
    ],
    "mode": "search.title_and_abstract",
-   "fetched_at": "2026-12-25T06:00:15.688Z",
+   "fetched_at": "2026-12-25T06:12:17.165Z",
    "counts": {
     "2000": 86,
     "2001": 75,
@@ -969,8 +969,72 @@
  ],
  "errors": [
   {
-   "id": "graphene",
+   "id": "big_data",
    "error": "search.title_and_abstract: HTTP 429/5xx (retries exhausted)"
+  },
+  {
+   "id": "cloud",
+   "error": "skipped (service busy or daily budget used)"
+  },
+  {
+   "id": "iot",
+   "error": "skipped (service busy or daily budget used)"
+  },
+  {
+   "id": "blockchain",
+   "error": "skipped (service busy or daily budget used)"
+  },
+  {
+   "id": "quantum",
+   "error": "skipped (service busy or daily budget used)"
+  },
+  {
+   "id": "xr",
+   "error": "skipped (service busy or daily budget used)"
+  },
+  {
+   "id": "comm_5g",
+   "error": "skipped (service busy or daily budget used)"
+  },
+  {
+   "id": "robotics",
+   "error": "skipped (service busy or daily budget used)"
+  },
+  {
+   "id": "drone",
+   "error": "skipped (service busy or daily budget used)"
+  },
+  {
+   "id": "autonomous_driving",
+   "error": "skipped (service busy or daily budget used)"
+  },
+  {
+   "id": "additive",
+   "error": "skipped (service busy or daily budget used)"
+  },
+  {
+   "id": "digital_twin",
+   "error": "skipped (service busy or daily budget used)"
+  },
+  {
+   "id": "li_battery",
+   "error": "skipped (service busy or daily budget used)"
+  },
+  {
+   "id": "hydrogen",
+   "error": "skipped (service busy or daily budget used)"
+  },
+  {
+   "id": "perovskite",
+   "error": "skipped (service busy or daily budget used)"
+  },
+  {
+   "id": "ccs",
+   "error": "skipped (service busy or daily budget used)"
+  },
+  {
+   "id": "graphene",
+   "error": "skipped (service busy or daily budget used)"
   },
   {
    "id": "crispr",
