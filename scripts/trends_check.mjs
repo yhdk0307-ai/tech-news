@@ -17,7 +17,7 @@ for (const e of JSON.parse(readFileSync('trends/events.json', 'utf8')).events) {
 }
 const key = process.env.OPENALEX_API_KEY;
 const contact = process.env.SEC_USER_AGENT; // SEC へ名乗る連絡先。公開するファイルに入っていたら止める
-for (const f of ['data/trends/papers.json', 'data/trends/news.json', 'data/trends/patents.json', 'data/trends/funding.json']) {
+for (const f of ['data/trends/papers.json', 'data/trends/news.json', 'data/trends/patents.json', 'data/trends/funding.json', 'data/trends/forecast.json']) {
   if (!existsSync(f)) continue;
   const t = readFileSync(f, 'utf8');
   if (key && t.includes(key)) bad.push(`${f}: 鍵が入っている`);

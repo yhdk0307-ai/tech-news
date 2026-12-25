@@ -24,7 +24,7 @@ async function call(params) {
     if (r.status === 429 || r.status >= 500) { await sleep(20000 * (i + 1)); continue; }
     const e = new Error(`HTTP ${r.status}`); e.status = r.status; throw e;
   }
-  throw new Error('HTTP 429/5xx (retries exhausted)');
+  const e = new Error('HTTP 429/5xx (retries exhausted)'); e.busy = true; throw e;
 }
 const BASE = `from_publication_date:${FIRST}-01-01`;
 const byYear = (j) => {
@@ -44,11 +44,11 @@ let totals;
 try { totals = byYear(await call({ filter: BASE, group_by: 'publication_year' })); if (!sum(totals)) throw new Error('empty totals'); }
 catch (e) { if (!prev) { console.error(`totals failed: ${e.message}`); process.exit(1); } totals = prev.totals; errors.push({ id: '_totals', error: e.message }); }
 const total = sum(totals), fields = [];
-let first = 0;
+let first = 0, busy = false; // 断られ続けたら（1 日の枠切れなど）残りは前回の値のままにして、次の回に取り直す
 for (const f of cfg.fields) {
   const base = { id: f.id, ja: f.ja, en: f.en, group: f.group, query: f.query, company: f.company || [] };
-  let done = null, last = '';
-  for (let k = 0; k < MODES.length && !done; k++) {
+  let done = null, last = busy ? 'skipped (service busy or daily budget used)' : '';
+  for (let k = 0; k < MODES.length && !done && !busy; k++) {
     const [name, build] = MODES[(first + k) % MODES.length];
     try {
       const counts = byYear(await call({ ...build(f.query), group_by: 'publication_year' }));
@@ -56,7 +56,7 @@ for (const f of cfg.fields) {
       if (!s) { last = `${name}: empty`; continue; }
       if (s > total * 0.5) { last = `${name}: search was ignored`; continue; } // 検索が効かず全件が返った
       done = { ...base, mode: name, fetched_at: now.toISOString(), counts }; first = (first + k) % MODES.length;
-    } catch (e) { last = `${name}: ${e.message}`; if (e.status !== 400 && e.status !== 403 && e.status !== 404) break; }
+    } catch (e) { last = `${name}: ${e.message}`; if (e.busy) busy = true; if (e.status !== 400 && e.status !== 403 && e.status !== 404) break; }
   }
   if (done) fields.push(done);
   else { errors.push({ id: f.id, error: last.slice(0, 120) }); const p = prevOf(f); if (p) fields.push({ ...p, ...base }); }

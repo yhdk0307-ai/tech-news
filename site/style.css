@@ -86,3 +86,6 @@ td.q { text-align: left; white-space: normal; min-width: 280px; }
 .panel svg { display: block; width: 100%; height: auto; touch-action: pan-y; }
 .facts { display: flex; flex-direction: column; font-size: 12.5px; color: var(--body); margin-top: 4px; }
 .facts b { display: inline-block; min-width: 4.6em; font-weight: 600; }
+.facts.wide span { display: block; padding-left: 5.4em; text-indent: -5.4em; }
+.facts.wide b { min-width: 5.4em; text-indent: 0; }
+.facts u { text-decoration-color: var(--axis); text-underline-offset: 3px; }

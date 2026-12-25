@@ -20,9 +20,12 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: node scripts/trends_papers.mjs
+        timeout-minutes: 10
+        continue-on-error: true
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           FORCE: ${{ inputs.force && '1' || '' }}
+      - run: node scripts/trends_forecast.mjs
       - run: node scripts/trends_news.mjs
       - run: node scripts/trends_funding.mjs
         continue-on-error: true
