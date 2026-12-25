@@ -1,32 +1,366 @@
 {
- "note": "Broad, general technology fields. query = OpenAlex title/abstract search. match = regular expressions (case-insensitive) applied to the titles and excerpts under data/.",
+ "note": "Broad, general technology fields. query = OpenAlex title/abstract search. match = regular expressions (case-insensitive) applied to the titles and excerpts under data/. company = regular expressions applied to issuer names in SEC Form D notices. Patent matching reuses the query terms.",
  "groups": [
-  {"id": "info", "ja": "情報・AI"},
-  {"id": "machine", "ja": "機械・移動"},
-  {"id": "energy", "ja": "エネルギー・材料"},
-  {"id": "bio", "ja": "バイオ"}
+  {
+   "id": "info",
+   "ja": "情報・AI"
+  },
+  {
+   "id": "machine",
+   "ja": "機械・移動"
+  },
+  {
+   "id": "energy",
+   "ja": "エネルギー・材料"
+  },
+  {
+   "id": "bio",
+   "ja": "バイオ"
+  }
  ],
  "fields": [
-  {"id": "gen_ai", "group": "info", "ja": "生成 AI・大規模言語モデル", "en": "Generative AI / LLM", "query": "\"large language model\" OR \"generative AI\" OR \"generative artificial intelligence\" OR ChatGPT", "match": ["large language model", "\\bLLMs?\\b", "generative AI", "ChatGPT", "生成\\s?AI", "大規模言語モデル"]},
-  {"id": "deep_learning", "group": "info", "ja": "深層学習", "en": "Deep learning", "query": "\"deep learning\" OR \"deep neural network\" OR \"convolutional neural network\"", "match": ["deep learning", "deep neural network", "convolutional neural", "深層学習", "ディープラーニング"]},
-  {"id": "big_data", "group": "info", "ja": "ビッグデータ", "en": "Big data", "query": "\"big data\"", "match": ["big data", "ビッグデータ"]},
-  {"id": "cloud", "group": "info", "ja": "クラウド", "en": "Cloud computing", "query": "\"cloud computing\"", "match": ["cloud computing", "cloud[- ]native", "クラウドネイティブ", "クラウドコンピューティング"]},
-  {"id": "iot", "group": "info", "ja": "IoT", "en": "Internet of Things", "query": "\"internet of things\" OR IoT", "match": ["internet of things", "\\bIoT\\b"]},
-  {"id": "blockchain", "group": "info", "ja": "ブロックチェーン", "en": "Blockchain", "query": "blockchain OR \"distributed ledger\"", "match": ["blockchain", "distributed ledger", "ブロックチェーン"]},
-  {"id": "quantum", "group": "info", "ja": "量子コンピュータ", "en": "Quantum computing", "query": "\"quantum computing\" OR \"quantum computer\" OR qubit", "match": ["quantum comput", "qubit", "量子コンピュ"]},
-  {"id": "xr", "group": "info", "ja": "VR・AR", "en": "VR / AR", "query": "\"virtual reality\" OR \"augmented reality\" OR metaverse", "match": ["virtual reality", "augmented reality", "mixed reality", "metaverse", "メタバース", "\\b[VAX]R\\b"]},
-  {"id": "comm_5g", "group": "info", "ja": "5G・6G", "en": "5G / 6G", "query": "5G OR 6G", "match": ["\\b[56]G\\b"]},
-  {"id": "robotics", "group": "machine", "ja": "ロボット", "en": "Robotics", "query": "robot OR robotics OR robotic", "match": ["robot", "ロボット"]},
-  {"id": "drone", "group": "machine", "ja": "ドローン", "en": "Drones / UAV", "query": "\"unmanned aerial vehicle\" OR UAV OR quadrotor OR \"unmanned aircraft\"", "match": ["unmanned aerial", "\\bUAVs?\\b", "\\bdrones?\\b", "quadrotor", "ドローン"]},
-  {"id": "autonomous_driving", "group": "machine", "ja": "自動運転", "en": "Autonomous driving", "query": "\"autonomous driving\" OR \"autonomous vehicle\" OR \"self-driving\"", "match": ["autonomous driving", "autonomous vehicle", "self-driving", "robotaxi", "自動運転"]},
-  {"id": "additive", "group": "machine", "ja": "3D プリント", "en": "Additive manufacturing", "query": "\"additive manufacturing\" OR \"3D printing\"", "match": ["additive manufactur", "3D[- ]print", "3D\\s?プリン"]},
-  {"id": "digital_twin", "group": "machine", "ja": "デジタルツイン", "en": "Digital twin", "query": "\"digital twin\"", "match": ["digital twin", "デジタルツイン"]},
-  {"id": "li_battery", "group": "energy", "ja": "リチウムイオン電池", "en": "Lithium-ion batteries", "query": "\"lithium-ion battery\" OR \"lithium ion battery\" OR \"solid-state battery\"", "match": ["lithium[- ]ion", "solid[- ]state batter", "リチウムイオン", "全固体電池"]},
-  {"id": "hydrogen", "group": "energy", "ja": "水素・燃料電池", "en": "Hydrogen / fuel cells", "query": "\"hydrogen production\" OR \"fuel cell\" OR \"water electrolysis\" OR \"green hydrogen\"", "match": ["hydrogen", "fuel cell", "electroly[sz]er", "水素", "燃料電池"]},
-  {"id": "perovskite", "group": "energy", "ja": "ペロブスカイト太陽電池", "en": "Perovskite solar cells", "query": "\"perovskite solar cell\" OR \"perovskite solar cells\" OR \"perovskite photovoltaic\"", "match": ["perovskite", "ペロブスカイト"]},
-  {"id": "ccs", "group": "energy", "ja": "CO2 回収", "en": "Carbon capture", "query": "\"carbon capture\" OR \"CO2 capture\" OR \"direct air capture\"", "match": ["carbon capture", "CO2 capture", "direct air capture", "\\bCCUS?\\b"]},
-  {"id": "graphene", "group": "energy", "ja": "グラフェン", "en": "Graphene", "query": "graphene", "match": ["graphene", "グラフェン"]},
-  {"id": "crispr", "group": "bio", "ja": "ゲノム編集", "en": "Genome editing", "query": "CRISPR OR \"genome editing\" OR \"gene editing\"", "match": ["CRISPR", "genome editing", "gene editing", "ゲノム編集"]},
-  {"id": "mrna", "group": "bio", "ja": "mRNA ワクチン", "en": "mRNA vaccines", "query": "\"mRNA vaccine\" OR \"mRNA vaccines\"", "match": ["mRNA vaccin", "mRNA\\s?ワクチン"]}
+  {
+   "id": "gen_ai",
+   "group": "info",
+   "ja": "生成 AI・大規模言語モデル",
+   "en": "Generative AI / LLM",
+   "query": "\"large language model\" OR \"generative AI\" OR \"generative artificial intelligence\" OR ChatGPT",
+   "match": [
+    "large language model",
+    "\\bLLMs?\\b",
+    "generative AI",
+    "ChatGPT",
+    "生成\\s?AI",
+    "大規模言語モデル"
+   ],
+   "company": [
+    "\\bA\\.?I\\b",
+    "artificial intelligence"
+   ]
+  },
+  {
+   "id": "deep_learning",
+   "group": "info",
+   "ja": "深層学習",
+   "en": "Deep learning",
+   "query": "\"deep learning\" OR \"deep neural network\" OR \"convolutional neural network\"",
+   "match": [
+    "deep learning",
+    "deep neural network",
+    "convolutional neural",
+    "深層学習",
+    "ディープラーニング"
+   ],
+   "company": [
+    "deep learning"
+   ]
+  },
+  {
+   "id": "big_data",
+   "group": "info",
+   "ja": "ビッグデータ",
+   "en": "Big data",
+   "query": "\"big data\"",
+   "match": [
+    "big data",
+    "ビッグデータ"
+   ],
+   "company": [
+    "big data"
+   ]
+  },
+  {
+   "id": "cloud",
+   "group": "info",
+   "ja": "クラウド",
+   "en": "Cloud computing",
+   "query": "\"cloud computing\"",
+   "match": [
+    "cloud computing",
+    "cloud[- ]native",
+    "クラウドネイティブ",
+    "クラウドコンピューティング"
+   ],
+   "company": [
+    "\\bcloud"
+   ]
+  },
+  {
+   "id": "iot",
+   "group": "info",
+   "ja": "IoT",
+   "en": "Internet of Things",
+   "query": "\"internet of things\" OR IoT",
+   "match": [
+    "internet of things",
+    "\\bIoT\\b"
+   ],
+   "company": [
+    "\\bIoT\\b",
+    "internet of things"
+   ]
+  },
+  {
+   "id": "blockchain",
+   "group": "info",
+   "ja": "ブロックチェーン",
+   "en": "Blockchain",
+   "query": "blockchain OR \"distributed ledger\"",
+   "match": [
+    "blockchain",
+    "distributed ledger",
+    "ブロックチェーン"
+   ],
+   "company": [
+    "blockchain",
+    "crypto",
+    "bitcoin",
+    "web3"
+   ]
+  },
+  {
+   "id": "quantum",
+   "group": "info",
+   "ja": "量子コンピュータ",
+   "en": "Quantum computing",
+   "query": "\"quantum computing\" OR \"quantum computer\" OR qubit",
+   "match": [
+    "quantum comput",
+    "qubit",
+    "量子コンピュ"
+   ],
+   "company": [
+    "quantum"
+   ]
+  },
+  {
+   "id": "xr",
+   "group": "info",
+   "ja": "VR・AR",
+   "en": "VR / AR",
+   "query": "\"virtual reality\" OR \"augmented reality\" OR metaverse",
+   "match": [
+    "virtual reality",
+    "augmented reality",
+    "mixed reality",
+    "metaverse",
+    "メタバース",
+    "\\b[VAX]R\\b"
+   ],
+   "company": [
+    "\\b[VX]R\\b",
+    "virtual reality",
+    "augmented reality",
+    "metaverse"
+   ]
+  },
+  {
+   "id": "comm_5g",
+   "group": "info",
+   "ja": "5G・6G",
+   "en": "5G / 6G",
+   "query": "5G OR 6G",
+   "match": [
+    "\\b[56]G\\b"
+   ],
+   "company": [
+    "\\b5G\\b"
+   ]
+  },
+  {
+   "id": "robotics",
+   "group": "machine",
+   "ja": "ロボット",
+   "en": "Robotics",
+   "query": "robot OR robotics OR robotic",
+   "match": [
+    "robot",
+    "ロボット"
+   ],
+   "company": [
+    "robot"
+   ]
+  },
+  {
+   "id": "drone",
+   "group": "machine",
+   "ja": "ドローン",
+   "en": "Drones / UAV",
+   "query": "\"unmanned aerial vehicle\" OR UAV OR quadrotor OR \"unmanned aircraft\"",
+   "match": [
+    "unmanned aerial",
+    "\\bUAVs?\\b",
+    "\\bdrones?\\b",
+    "quadrotor",
+    "ドローン"
+   ],
+   "company": [
+    "drone",
+    "\\bUA[VS]\\b",
+    "unmanned"
+   ]
+  },
+  {
+   "id": "autonomous_driving",
+   "group": "machine",
+   "ja": "自動運転",
+   "en": "Autonomous driving",
+   "query": "\"autonomous driving\" OR \"autonomous vehicle\" OR \"self-driving\"",
+   "match": [
+    "autonomous driving",
+    "autonomous vehicle",
+    "self-driving",
+    "robotaxi",
+    "自動運転"
+   ],
+   "company": [
+    "autonomous",
+    "self[- ]driving",
+    "driverless"
+   ]
+  },
+  {
+   "id": "additive",
+   "group": "machine",
+   "ja": "3D プリント",
+   "en": "Additive manufacturing",
+   "query": "\"additive manufacturing\" OR \"3D printing\"",
+   "match": [
+    "additive manufactur",
+    "3D[- ]print",
+    "3D\\s?プリン"
+   ],
+   "company": [
+    "3D[- ]?print",
+    "additive manufactur"
+   ]
+  },
+  {
+   "id": "digital_twin",
+   "group": "machine",
+   "ja": "デジタルツイン",
+   "en": "Digital twin",
+   "query": "\"digital twin\"",
+   "match": [
+    "digital twin",
+    "デジタルツイン"
+   ],
+   "company": [
+    "digital twin"
+   ]
+  },
+  {
+   "id": "li_battery",
+   "group": "energy",
+   "ja": "リチウムイオン電池",
+   "en": "Lithium-ion batteries",
+   "query": "\"lithium-ion battery\" OR \"lithium ion battery\" OR \"solid-state battery\"",
+   "match": [
+    "lithium[- ]ion",
+    "solid[- ]state batter",
+    "リチウムイオン",
+    "全固体電池"
+   ],
+   "company": [
+    "batter(y|ies)",
+    "lithium"
+   ]
+  },
+  {
+   "id": "hydrogen",
+   "group": "energy",
+   "ja": "水素・燃料電池",
+   "en": "Hydrogen / fuel cells",
+   "query": "\"hydrogen production\" OR \"fuel cell\" OR \"water electrolysis\" OR \"green hydrogen\"",
+   "match": [
+    "hydrogen",
+    "fuel cell",
+    "electroly[sz]er",
+    "水素",
+    "燃料電池"
+   ],
+   "company": [
+    "hydrogen",
+    "fuel cell"
+   ]
+  },
+  {
+   "id": "perovskite",
+   "group": "energy",
+   "ja": "ペロブスカイト太陽電池",
+   "en": "Perovskite solar cells",
+   "query": "\"perovskite solar cell\" OR \"perovskite solar cells\" OR \"perovskite photovoltaic\"",
+   "match": [
+    "perovskite",
+    "ペロブスカイト"
+   ],
+   "company": [
+    "perovskite"
+   ]
+  },
+  {
+   "id": "ccs",
+   "group": "energy",
+   "ja": "CO2 回収",
+   "en": "Carbon capture",
+   "query": "\"carbon capture\" OR \"CO2 capture\" OR \"direct air capture\"",
+   "match": [
+    "carbon capture",
+    "CO2 capture",
+    "direct air capture",
+    "\\bCCUS?\\b"
+   ],
+   "company": [
+    "carbon capture",
+    "carbon removal",
+    "direct air"
+   ]
+  },
+  {
+   "id": "graphene",
+   "group": "energy",
+   "ja": "グラフェン",
+   "en": "Graphene",
+   "query": "graphene",
+   "match": [
+    "graphene",
+    "グラフェン"
+   ],
+   "company": [
+    "graphene"
+   ]
+  },
+  {
+   "id": "crispr",
+   "group": "bio",
+   "ja": "ゲノム編集",
+   "en": "Genome editing",
+   "query": "CRISPR OR \"genome editing\" OR \"gene editing\"",
+   "match": [
+    "CRISPR",
+    "genome editing",
+    "gene editing",
+    "ゲノム編集"
+   ],
+   "company": [
+    "crispr",
+    "gene[- ]edit",
+    "genome"
+   ]
+  },
+  {
+   "id": "mrna",
+   "group": "bio",
+   "ja": "mRNA ワクチン",
+   "en": "mRNA vaccines",
+   "query": "\"mRNA vaccine\" OR \"mRNA vaccines\"",
+   "match": [
+    "mRNA vaccin",
+    "mRNA\\s?ワクチン"
+   ],
+   "company": [
+    "\\bm?RNA\\b"
+   ]
+  }
  ]
 }
