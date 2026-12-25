@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav class="side"><a class="brand" href="#top">TECH TRENDS</a><div class="toc"><a href="#s1">位置</a><a href="#s2">推移と出来事</a><a href="#s3" id="orderNav">論文・特許</a><a href="#s4">移り変わり</a><a href="#s5">ニュース</a><a href="#s6">数え方</a></div></nav>
+<nav class="side"><a class="brand" href="#top">TECH TRENDS</a><div class="toc"><a href="#s1">位置</a><a href="#s2">推移と出来事</a><a href="#s3" id="orderNav">論文・特許</a><a href="#s4" id="fcNav">見通し</a><a href="#s5">移り変わり</a><a href="#s6">ニュース</a><a href="#s7">数え方</a></div></nav>
 <main class="viz-root" id="top">
   <header>
     <div class="kicker">TECHNOLOGY FIELDS</div>
@@ -51,20 +51,27 @@
   </section>
 
   <section class="card" id="s4">
-    <h2><span class="no">04</span>盛り上がりの移り変わり</h2>
+    <h2><span class="no">04</span>先の見通し</h2>
+    <p class="sub">論文の「全論文に占める割合」が、この先 5 年でどう動きそうかを幅で示します。過去に似た伸び方をした分野のその後を当てはめたもので、起点の年を 100 としています。実線が実績、点線が中央、色の帯が幅です。</p>
+    <p class="sub" id="fcSum"></p>
+    <div id="fc" class="panels"></div>
+  </section>
+
+  <section class="card" id="s5">
+    <h2><span class="no">05</span>盛り上がりの移り変わり</h2>
     <div class="filters"><div class="seg" role="group" aria-label="指標" id="hmSeg"></div><div class="seg" role="group" aria-label="色の意味" id="heatSeg"></div><div id="heatLegend" class="heatlegend"></div></div>
     <div id="heat" class="chart"></div>
   </section>
 
-  <section class="card" id="s5">
-    <h2><span class="no">05</span>直近のニュースと新着論文</h2>
+  <section class="card" id="s6">
+    <h2><span class="no">06</span>直近のニュースと新着論文</h2>
     <p class="sub" id="newsSub"></p>
     <div id="news" class="chart"></div>
     <div id="heads" class="heads"></div>
   </section>
 
-  <section class="card notes" id="s6">
-    <h2><span class="no">06</span>数え方と出典</h2>
+  <section class="card notes" id="s7">
+    <h2><span class="no">07</span>数え方と出典</h2>
     <ul id="notes"></ul>
     <details><summary>数字の表（分野 × 年の論文数）</summary><div class="tablewrap" id="table"></div></details>
     <details><summary>数字の表（分野 × 年の特許の件数）</summary><div class="tablewrap" id="tablePat"></div></details>

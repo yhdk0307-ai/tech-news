@@ -3,7 +3,7 @@
 const NS = 'http://www.w3.org/2000/svg';
 const $ = (s) => document.querySelector(s);
 const S = { sel: [], slot: {}, from: 2010, year: null, mode: 'share', align: false, heat: 'peak', hm: 'papers' };
-let P, N, E, T, D, F = {}, MET = {}; // papers / news / events / id → field
+let P, N, E, T, D, FC, F = {}, MET = {}; // papers / news / events / id → field
 const SLOTS = ['--s1', '--s2', '--s3'], MAXSEL = 3, WIN = 3, MINC = 20, TAKEOFF = 1000;
 
 const svg = (tag, a = {}, ...kids) => { const e = document.createElementNS(NS, tag); for (const k in a) if (a[k] != null) e.setAttribute(k, a[k]); for (const c of kids) e.append(c); return e; };
@@ -252,7 +252,55 @@ function order() {
   box.replaceChildren(...out);
 }
 
-// ---- ④ 色分け表 ----
+// ---- ④ 先の見通し（論文の割合。過去の似た動きから幅で出す）----
+const times = (x) => `${x.toFixed(2)} 倍`, errp = (e) => `±${Math.round((Math.exp(e) - 1) * 100)}%`;
+function forecast() {
+  const box = $('#fc'), ids = S.sel.filter((id) => F[id]);
+  if (!FC?.fields) { $('#s4').hidden = true; $('#fcNav').hidden = true; return; }
+  const O = FC.overall?.[3], T0 = FC.origin;
+  $('#fcSum').innerHTML = O ? `過去の各年を起点にやり直した結果（3 年先・全分野で ${O.n} 回）: 外れ方の中央値は、この方法 ${errp(O.analog)}、「今のまま横ばい」${errp(O.flat)}、「直近 3 年の伸びが続く」${errp(O.trend)}。実際の値が幅に入ったのは ${Math.round(O.hit * 100)}% でした。` : '';
+  if (!ids.length) { box.replaceChildren(el('p', { class: 'err' }, '分野を選ぶと、ここに出ます。')); return; }
+  const out = [];
+  for (const id of ids) {
+    const fc = FC.fields.find((x) => x.id === id), f = F[id], h3 = el('h3'); h3.innerHTML = `${sw(id)}${f.ja}`;
+    if (!fc?.forecast?.length) { out.push(el('div', { class: 'panel' }, h3, el('p', { class: 'err' }, '見通しなし（年ごとの件数が少ない、または似た例が足りない）'))); continue; }
+    const W = Math.max(280, Math.min(520, box.clientWidth / Math.min(ids.length, box.clientWidth > 900 ? 3 : box.clientWidth > 600 ? 2 : 1) - 16)), H = 210, m = { l: 34, r: 20, t: 10, b: 22 };
+    const sh = (y) => (P.totals[y] && f.counts[y] ? f.counts[y] / P.totals[y] : null), base = sh(T0), x0 = T0 - 8, x1 = T0 + fc.forecast.length;
+    const hist = []; for (let y = x0; y <= T0; y++) { const v = sh(y); if (v != null) hist.push({ y, v: (v / base) * 100 }); }
+    const band = fc.forecast.map((p) => ({ y: p.year, lo: p.lo * 100, mid: p.mid * 100, hi: p.hi * 100 }));
+    const top = Math.max(...hist.map((p) => p.v), ...band.map((p) => p.hi)) * 1.05, yt = ticks(0, top, 4);
+    const X = (y) => m.l + ((y - x0) / (x1 - x0)) * (W - m.l - m.r), Y = (v) => m.t + (1 - v / top) * (H - m.t - m.b);
+    const g = svg('svg', { viewBox: `0 0 ${W} ${H}`, width: W, height: H, role: 'img', 'aria-label': `${f.ja} の見通し` });
+    for (const v of yt) { g.append(svg('line', { x1: m.l, x2: W - m.r, y1: Y(v), y2: Y(v), stroke: v ? 'var(--grid)' : 'var(--axis)' })); g.append(Object.assign(svg('text', { x: m.l - 6, y: Y(v) + 4, 'text-anchor': 'end' }), { textContent: v })); }
+    const step = Math.max(1, Math.ceil((x1 - x0) / Math.max(2, Math.floor((W - m.l - m.r) / 48))));
+    for (let y = x0; y <= x1; y++) if ((y - x0) % step === 0) g.append(Object.assign(svg('text', { x: X(y), y: H - 6, 'text-anchor': 'middle' }), { textContent: y }));
+    g.append(svg('line', { x1: X(T0), x2: X(T0), y1: m.t, y2: H - m.b, stroke: 'var(--axis)' }));
+    const edge = [{ y: T0, lo: 100, mid: 100, hi: 100 }, ...band];
+    g.append(svg('path', { d: `${edge.map((p, i) => `${i ? 'L' : 'M'}${X(p.y).toFixed(1)},${Y(p.hi).toFixed(1)}`).join('')}${[...edge].reverse().map((p) => `L${X(p.y).toFixed(1)},${Y(p.lo).toFixed(1)}`).join('')}Z`, fill: color(id), opacity: 0.14 }));
+    g.append(svg('path', { d: edge.map((p, i) => `${i ? 'L' : 'M'}${X(p.y).toFixed(1)},${Y(p.mid).toFixed(1)}`).join(''), fill: 'none', stroke: color(id), 'stroke-width': 2, 'stroke-dasharray': '2 5', 'stroke-linecap': 'round' }));
+    g.append(svg('path', { d: hist.map((p, i) => `${i ? 'L' : 'M'}${X(p.y).toFixed(1)},${Y(p.v).toFixed(1)}`).join(''), fill: 'none', stroke: color(id), 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }));
+    g.append(svg('circle', { cx: X(T0), cy: Y(100), r: 4, fill: color(id), stroke: 'var(--surface)', 'stroke-width': 2 }));
+    const cross = svg('line', { y1: m.t, y2: H - m.b, stroke: 'var(--text2)', visibility: 'hidden' }), hit = svg('rect', { x: m.l, y: 0, width: W - m.l - m.r, height: H - m.b, fill: 'transparent' });
+    hit.addEventListener('pointermove', (ev) => {
+      const r = g.getBoundingClientRect(), y = Math.round(x0 + ((((ev.clientX - r.left) / r.width) * W - m.l) / (W - m.l - m.r)) * (x1 - x0)); if (y < x0 || y > x1) return;
+      cross.setAttribute('x1', X(y)); cross.setAttribute('x2', X(y)); cross.setAttribute('visibility', 'visible');
+      const b = band.find((p) => p.y === y), hp = hist.find((p) => p.y === y);
+      showTip(ev, `<b>${f.ja}</b>（${y} 年）${b ? `<div class="r"><span>見通しの幅</span><span>${b.lo.toFixed(0)}〜${b.hi.toFixed(0)}</span></div><div class="r"><span>中央</span><span>${b.mid.toFixed(0)}</span></div>` : hp ? `<div class="r"><span>実績（${T0} 年 = 100）</span><span>${hp.v.toFixed(0)}</span></div><div class="r"><span>論文数</span><span>${num(f.counts[y])} 本</span></div>` : ''}`);
+    });
+    hit.addEventListener('pointerleave', () => { hideTip(); cross.setAttribute('visibility', 'hidden'); });
+    g.append(cross, hit);
+    const p3 = fc.forecast.find((p) => p.h === 3) || fc.forecast[fc.forecast.length - 1], b = fc.backtest?.[3], facts = [];
+    facts.push(`<span><b>${p3.year} 年</b> ${T0} 年の ${times(p3.lo)}〜${times(p3.hi)}（中央 ${times(p3.mid)}）</span>`);
+    facts.push(`<span><b>似た例</b> ${fc.analogs.slice(0, 3).map((a) => `${F[a.id]?.ja || a.id} ${a.year} 年`).join('、')}${fc.far ? '。ただし、過去にここまで近い動きの例はありません' : ''}</span>`);
+    if (b) { const best = Math.min(b.flat, b.trend); facts.push(`<span><b>過去の当たり</b> 3 年先 ${b.n} 回の外れ方: この方法 ${errp(b.analog)}・横ばい ${errp(b.flat)}・伸びが続く ${errp(b.trend)}。${b.analog < best ? '単純な見込みより良い' : '<u>単純な見込みより良くない</u>'}（幅に入ったのは ${Math.round(b.hit * 100)}%）</span>`); }
+    else facts.push('<span><b>過去の当たり</b> 確かめられる年数が足りません</span>');
+    const fx = el('div', { class: 'facts wide' }); fx.innerHTML = facts.join('');
+    out.push(el('div', { class: 'panel' }, h3, g, fx));
+  }
+  box.replaceChildren(...out);
+}
+
+// ---- ⑤ 色分け表 ----
 const hex = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
 const mix = (a, b, t) => { const A = hex(a), B = hex(b); return `rgb(${A.map((v, i) => Math.round(v + (B[i] - v) * t)).join(',')})`; };
 function ramp(stops, t) { const x = Math.min(1, Math.max(0, t)) * (stops.length - 1), i = Math.min(stops.length - 2, Math.floor(x)); return mix(stops[i], stops[i + 1], x - i); }
@@ -332,7 +380,7 @@ function notes() {
   $('#notes').replaceChildren(
     mk(`論文数の出典は <a href="https://openalex.org" target="_blank" rel="noopener noreferrer">OpenAlex</a>（CC0）。${day} に取得しました。分野ごとの検索語が題か要旨に出る文献を、出版年ごとに数えています（論文のほか、プレプリント・書籍の章なども含みます）。`),
     mk(`直近の年の数字は後から変わります。${P.last_year} 年は集計の途中で、${P.complete_through} 年も収録が遅れている分が後から足されます。伸び率は ${P.complete_through} 年までで計算しています。`),
-    mk(`データベース全体の収録数も年によって大きく変わります（全分野の合計は ${P.complete_through - 1} 年 ${compact(P.totals[P.complete_through - 1])} 本、${P.complete_through} 年 ${compact(P.totals[P.complete_through])} 本、${P.last_year} 年 ${compact(P.totals[P.last_year])} 本）。論文数だけで見ると、どの分野も伸びて見える年があります。01 は破線（全分野の論文の伸び）より上かどうかで、02〜04 は「全論文に占める割合」で見てください。`),
+    mk(`データベース全体の収録数も年によって大きく変わります（全分野の合計は ${P.complete_through - 1} 年 ${compact(P.totals[P.complete_through - 1])} 本、${P.complete_through} 年 ${compact(P.totals[P.complete_through])} 本、${P.last_year} 年 ${compact(P.totals[P.last_year])} 本）。論文数だけで見ると、どの分野も伸びて見える年があります。01 は破線（全分野の論文の伸び）より上かどうかで、02〜05 は「全論文に占める割合」で見てください。`),
     mk(`伸び率は、直近 ${WIN} 年の論文数の年平均の伸びです（${WIN} 年前も ${MINC} 本以上ある分野だけ）。`),
     mk('分野は検索語で決めているので、1 本の論文が複数の分野に入ることがあります。語の選び方で数は変わります（検索語は下の表）。'),
     mk('ニュースと新着論文の件数は、このリポジトリが毎日集めている公開フィードから数えています。集め始めてからの日数が短く、取得の時刻によって当日分は少なく出ます。'),
@@ -341,6 +389,7 @@ function notes() {
   );
   if (MET.patents) $('#notes').append(mk(`特許の出典は米国特許商標庁の <a href="https://zenodo.org/records/15783125" target="_blank" rel="noopener noreferrer">PatentsView 最終版（2024-12-31）</a>（CC BY 4.0）。米国で公開された特許出願のうち、題か要旨に論文と同じ検索語が出るものを、公開された年ごとに数えています（${T.first_year}〜${T.last_year} 年）。出願から公開まで約 1 年半かかるので、実際の動きより遅れて見えます。配布元の更新が止まっているため、${T.last_year} 年より後はありません。米国以外の出願は入っていません。`));
   if (MET.funding) $('#notes').append(mk(`資金調達（会社が投資家から新しく集めたお金）の出典は米国証券取引委員会の <a href="https://www.sec.gov/dera/data/form-d" target="_blank" rel="noopener noreferrer">Form D データ</a>（私募での資金調達の届け出）。データは ${MET.funding.lastQ.replace('q', ' 年 第 ')} 四半期まで取得していますが、グラフと表は 4 つの四半期がそろった年（${MET.funding.first}〜${MET.funding.complete} 年）だけを使っています。社名に分野の語を含む会社の、新しい届け出の件数です（訂正とファンドは除く）。社名だけで拾うので、数は実際よりかなり少なく、関係のない会社も混ざります。論文・特許と範囲がそろう語だけを使い、そろえられない分野は「データなし」にしています（語は下の表）。届け出をしない調達と、米国以外の調達は入りません。全期間で ${MIN_TOTAL} 件に届かない分野は「データなし」にしています。件数が年に数十件より少ない分野は、年ごとの上下が大きく出ます。`));
+  if (FC?.fields) $('#notes').append(mk(`04 の見通しは、論文の「全論文に占める割合」について、直近 ${FC.window} 年の伸び方がいちばん似ている過去の例（ほかの分野・ほかの年）を ${FC.k} つ選び、その後の実際の動きの ${FC.band[0] * 100}〜${FC.band[1] * 100}% の範囲を幅として出しています。起点は ${FC.origin} 年で、先は 5 年までです。割合で計算するので、データベース全体の件数の増減は直接には入りませんが、収録される文献の種類が変わると割合も動きます。特許（${T?.last_year ?? 2024} 年まで）と資金調達は見通しに使っていません。過去の動きの当てはめで、当たる保証はありません。`));
   if (MET.patents || MET.funding) $('#notes').append(mk('03 の「立ち上がり」は、全体に占める割合が、その分野のピークの 25% に初めて届いた年です。論文・特許・資金調達は数え方も国の範囲も違うので、順番は目安として見てください。'));
   const tbl = (M, node) => { const ys2 = []; for (let y = M.first; y <= M.complete; y++) ys2.push(y); const t2 = el('table'); t2.append(el('tr', {}, el('th', {}, '分野'), ...ys2.map((y) => el('th', {}, String(y)))), ...P.fields.map((f) => el('tr', {}, el('td', {}, f.ja), ...ys2.map((y) => el('td', {}, M.none.has(f.id) ? '' : num(M.counts[f.id]?.[y] ?? 0))))), el('tr', {}, el('td', {}, '全体'), ...ys2.map((y) => el('td', {}, num(M.totals[y] ?? 0))))); node.replaceChildren(t2); };
   for (const [k, sel] of [['patents', '#tablePat'], ['funding', '#tableFund']]) { if (MET[k]) tbl(MET[k], $(sel)); else $(sel).closest('details').hidden = true; }
@@ -360,12 +409,12 @@ function render() {
   seg($('#alignSeg'), [[false, '年で並べる'], [true, '立ち上がりをそろえる']], () => S.align, (v) => { S.align = v; });
   seg($('#hmSeg'), Object.keys(MET).map((k) => [k, MET[k].label]), () => S.hm, (v) => { S.hm = v; });
   seg($('#heatSeg'), [['peak', 'ピーク比'], ['yoy', '前の年との比']], () => S.heat, (v) => { S.heat = v; });
-  chips(); scatter(); lineChart(); order(); heat(); news();
+  chips(); scatter(); lineChart(); order(); forecast(); heat(); news();
 }
 
 async function main() {
   const get = (f) => fetch(`data/${f}`).then((r) => (r.ok ? r.json() : null)).catch(() => null);
-  [P, N, E, T, D] = await Promise.all(['papers', 'news', 'events', 'patents', 'funding'].map((f) => get(`${f}.json`)));
+  [P, N, E, T, D, FC] = await Promise.all(['papers', 'news', 'events', 'patents', 'funding', 'forecast'].map((f) => get(`${f}.json`)));
   if (!P?.fields?.length) { $('#fresh').textContent = 'まだ集計がありません。最初の集計が終わると表示されます。'; return; }
   N ||= { days: {} }; E = E?.events || []; F = Object.fromEntries(P.fields.map((f) => [f.id, f]));
   for (const id of ['gen_ai', 'blockchain', 'additive']) if (F[id]) { S.slot[id] = S.sel.length; S.sel.push(id); }
