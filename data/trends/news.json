@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T06:29:03.443Z",
+ "updated_at": "2026-12-25T11:48:04.889Z",
  "note": "counts per day: fields[id] = [arXiv listings, news articles]",
  "days": {
   "2026-12-12": {
@@ -667,28 +667,52 @@
    }
   },
   "2026-12-25": {
-   "paper": 3,
-   "news": 37,
+   "paper": 677,
+   "news": 80,
    "fields": {
     "robotics": [
-     1,
+     75,
      0
     ],
     "gen_ai": [
-     1,
-     0
+     169,
+     2
     ],
     "hydrogen": [
-     0,
+     1,
      13
     ],
     "ai": [
-     0,
-     7
+     95,
+     21
     ],
     "autonomous_driving": [
-     0,
+     8,
      1
+    ],
+    "drone": [
+     5,
+     0
+    ],
+    "deep_learning": [
+     9,
+     0
+    ],
+    "li_battery": [
+     1,
+     0
+    ],
+    "digital_twin": [
+     2,
+     0
+    ],
+    "quantum": [
+     2,
+     0
+    ],
+    "xr": [
+     1,
+     0
     ]
    },
    "partial": true
@@ -698,42 +722,54 @@
   "ai": [
    {
     "date": "2026-12-25",
-    "title": "Agentic時代の基盤再設計と、Trust in Depthの全貌—AWS re:Invent 2026 現地レポート",
-    "url": "https://codezine.jp/article/detail/30530",
+    "title": "AIが高速に生成する時代において、開発者が握るべき「UIの品質標準」とは？ 使い続けられるUIの合格ラインを語る",
+    "url": "https://codezine.jp/article/detail/30387",
     "source": "codezine"
    },
    {
     "date": "2026-12-25",
-    "title": "AIのUI自動マージ時代に備える「デザインハーネス」実践論 ──他職種との役割分担と体験の負債を防ぐ仕組みづくり",
-    "url": "https://codezine.jp/article/detail/30454",
+    "title": "生成AI時代の設計・開発の判断材料に、549名調査の「BtoB UI/UX白書 2026」が公開",
+    "url": "https://codezine.jp/article/detail/30837",
     "source": "codezine"
    },
    {
     "date": "2026-12-25",
-    "title": "開発者が見た「GodotCon Tokyo」、ゲーム機対応の無償化とAI時代のOSSエンジン",
-    "url": "https://codezine.jp/article/detail/30691",
+    "title": "数百〜数千人に理由まで聞く調査設計を解説、Kikuviがホワイトペーパー「AIヒアリングが変えるリサーチ」を無料公開",
+    "url": "https://codezine.jp/article/detail/30839",
     "source": "codezine"
    },
    {
     "date": "2026-12-25",
-    "title": "AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制",
-    "url": "https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856",
-    "source": "zenn"
+    "title": "Perplexity、複数モデルを切り替えられるAIコーディングエージェントを提供開始",
+    "url": "https://codezine.jp/article/detail/30842",
+    "source": "codezine"
    },
    {
     "date": "2026-12-25",
-    "title": "2026年末、AI コーディング環境の現在地",
-    "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
-    "source": "zenn"
+    "title": "AIが書いたコードの説明が読めないので、「読める形」にする skill を作って比べてみた",
+    "url": "https://qiita.com/27am/items/fdef6cceff9d38c28e50?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
    },
    {
     "date": "2026-12-25",
-    "title": "AIの変化に社会は追いつけるか、新著から読むテクノロジー史の教訓",
-    "url": "https://www.technologyreview.jp/s/396715/ai-is-giving-people-an-extreme-case-of-future-shock/",
-    "source": "mit-tech-review-jp"
+    "title": "Jira AI「Rovo」が結構やるやつだった",
+    "url": "https://qiita.com/QA_Demon/items/dd1d5574732dd8c50dbb?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
    }
   ],
   "gen_ai": [
+   {
+    "date": "2026-12-25",
+    "title": "生成AI時代の設計・開発の判断材料に、549名調査の「BtoB UI/UX白書 2026」が公開",
+    "url": "https://codezine.jp/article/detail/30837",
+    "source": "codezine"
+   },
+   {
+    "date": "2026-12-25",
+    "title": "GeminiはExcelやPowerPointをそのまま読めるのか？PDFに変換した場合と比べてみた",
+    "url": "https://qiita.com/y-miyake/items/c147793e293dfc984f54?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
+   },
    {
     "date": "2026-12-24",
     "title": "社内でローカルLLMを構築して使ってみた話",
@@ -757,18 +793,6 @@
     "title": "生成 AI の使いすぎ、Google Cloud ではどう防ぐ? 気づく・止める・絞るで整理した",
     "url": "https://qiita.com/ta-ito0611/items/16e9df0af3c04e80c1e9?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
     "source": "qiita-popular"
-   },
-   {
-    "date": "2026-12-23",
-    "title": "Chip Industry Technical Paper Roundup: Dec. 23",
-    "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
-    "source": "semiengineering"
-   },
-   {
-    "date": "2026-12-23",
-    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-    "url": "https://news.ycombinator.com/item?id=51016411",
-    "source": "hacker-news"
    }
   ],
   "deep_learning": [
