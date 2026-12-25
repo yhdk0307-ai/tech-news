@@ -1,6 +1,6 @@
 {
  "source": "OpenAlex (https://openalex.org), CC0",
- "fetched_at": "2026-12-25T06:12:17.165Z",
+ "fetched_at": "2026-12-25T06:25:35.808Z",
  "first_year": 2000,
  "last_year": 2026,
  "complete_through": 2025,
@@ -969,8 +969,20 @@
  ],
  "errors": [
   {
-   "id": "big_data",
+   "id": "ai",
    "error": "search.title_and_abstract: HTTP 429/5xx (retries exhausted)"
+  },
+  {
+   "id": "gen_ai",
+   "error": "skipped (service busy or daily budget used)"
+  },
+  {
+   "id": "deep_learning",
+   "error": "skipped (service busy or daily budget used)"
+  },
+  {
+   "id": "big_data",
+   "error": "skipped (service busy or daily budget used)"
   },
   {
    "id": "cloud",
