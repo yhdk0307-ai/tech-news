@@ -1,11 +1,15 @@
 {
- "updated_at": "2026-12-25T05:25:21.262Z",
+ "updated_at": "2026-12-25T06:07:44.075Z",
  "note": "counts per day: fields[id] = [arXiv listings, news articles]",
  "days": {
   "2026-12-12": {
    "paper": 403,
    "news": 78,
    "fields": {
+    "ai": [
+     59,
+     39
+    ],
     "gen_ai": [
      102,
      4
@@ -68,6 +72,10 @@
    "paper": 0,
    "news": 1153,
    "fields": {
+    "ai": [
+     0,
+     174
+    ],
     "drone": [
      0,
      10
@@ -138,6 +146,10 @@
      10,
      3
     ],
+    "ai": [
+     81,
+     27
+    ],
     "digital_twin": [
      1,
      0
@@ -192,6 +204,10 @@
      9,
      0
     ],
+    "ai": [
+     101,
+     91
+    ],
     "digital_twin": [
      1,
      0
@@ -238,6 +254,10 @@
    "paper": 702,
    "news": 194,
    "fields": {
+    "ai": [
+     84,
+     54
+    ],
     "gen_ai": [
      147,
      10
@@ -316,6 +336,10 @@
      14,
      0
     ],
+    "ai": [
+     99,
+     38
+    ],
     "digital_twin": [
      3,
      2
@@ -350,6 +374,10 @@
    "paper": 0,
    "news": 95,
    "fields": {
+    "ai": [
+     0,
+     21
+    ],
     "additive": [
      0,
      1
@@ -372,6 +400,10 @@
    "paper": 0,
    "news": 98,
    "fields": {
+    "ai": [
+     0,
+     24
+    ],
     "robotics": [
      0,
      2
@@ -401,6 +433,10 @@
     "digital_twin": [
      5,
      0
+    ],
+    "ai": [
+     82,
+     49
     ],
     "autonomous_driving": [
      6,
@@ -452,6 +488,10 @@
    "paper": 1655,
    "news": 279,
    "fields": {
+    "ai": [
+     185,
+     59
+    ],
     "gen_ai": [
      397,
      12
@@ -518,6 +558,10 @@
      1,
      15
     ],
+    "ai": [
+     87,
+     43
+    ],
     "additive": [
      1,
      9
@@ -571,6 +615,10 @@
     "gen_ai": [
      180,
      2
+    ],
+    "ai": [
+     108,
+     25
     ],
     "hydrogen": [
      1,
@@ -634,6 +682,10 @@
      0,
      13
     ],
+    "ai": [
+     0,
+     7
+    ],
     "autonomous_driving": [
      0,
      1
@@ -643,6 +695,44 @@
   }
  },
  "headlines": {
+  "ai": [
+   {
+    "date": "2026-12-25",
+    "title": "Agentic時代の基盤再設計と、Trust in Depthの全貌—AWS re:Invent 2026 現地レポート",
+    "url": "https://codezine.jp/article/detail/30530",
+    "source": "codezine"
+   },
+   {
+    "date": "2026-12-25",
+    "title": "AIのUI自動マージ時代に備える「デザインハーネス」実践論 ──他職種との役割分担と体験の負債を防ぐ仕組みづくり",
+    "url": "https://codezine.jp/article/detail/30454",
+    "source": "codezine"
+   },
+   {
+    "date": "2026-12-25",
+    "title": "開発者が見た「GodotCon Tokyo」、ゲーム機対応の無償化とAI時代のOSSエンジン",
+    "url": "https://codezine.jp/article/detail/30691",
+    "source": "codezine"
+   },
+   {
+    "date": "2026-12-25",
+    "title": "AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制",
+    "url": "https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856",
+    "source": "zenn"
+   },
+   {
+    "date": "2026-12-25",
+    "title": "2026年末、AI コーディング環境の現在地",
+    "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
+    "source": "zenn"
+   },
+   {
+    "date": "2026-12-25",
+    "title": "AIの変化に社会は追いつけるか、新著から読むテクノロジー史の教訓",
+    "url": "https://www.technologyreview.jp/s/396715/ai-is-giving-people-an-extreme-case-of-future-shock/",
+    "source": "mit-tech-review-jp"
+   }
+  ],
   "gen_ai": [
    {
     "date": "2026-12-24",

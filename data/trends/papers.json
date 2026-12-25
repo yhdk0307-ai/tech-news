@@ -1,6 +1,6 @@
 {
  "source": "OpenAlex (https://openalex.org), CC0",
- "fetched_at": "2026-12-25T03:31:46.724Z",
+ "fetched_at": "2026-12-25T06:00:15.688Z",
  "first_year": 2000,
  "last_year": 2026,
  "complete_through": 2025,
@@ -53,13 +53,61 @@
  },
  "fields": [
   {
+   "id": "ai",
+   "ja": "AI 全般",
+   "en": "Artificial intelligence",
+   "group": "info",
+   "query": "\"artificial intelligence\" OR \"machine learning\"",
+   "company": [
+    "\\bA\\.?I\\b",
+    "artificial intelligence",
+    "machine learning"
+   ],
+   "mode": "search.title_and_abstract",
+   "fetched_at": "2026-12-25T06:00:15.688Z",
+   "counts": {
+    "2000": 2035,
+    "2001": 2371,
+    "2002": 3976,
+    "2003": 3800,
+    "2004": 4029,
+    "2005": 4909,
+    "2006": 5547,
+    "2007": 6096,
+    "2008": 6906,
+    "2009": 7878,
+    "2010": 8603,
+    "2011": 9749,
+    "2012": 10983,
+    "2013": 12150,
+    "2014": 14048,
+    "2015": 16713,
+    "2016": 21876,
+    "2017": 31818,
+    "2018": 52362,
+    "2019": 79061,
+    "2020": 108326,
+    "2021": 136508,
+    "2022": 161969,
+    "2023": 220252,
+    "2024": 314543,
+    "2025": 476431,
+    "2026": 635861
+   }
+  },
+  {
    "id": "gen_ai",
    "ja": "生成 AI・大規模言語モデル",
    "en": "Generative AI / LLM",
    "group": "info",
    "query": "\"large language model\" OR \"generative AI\" OR \"generative artificial intelligence\" OR ChatGPT",
+   "company": [
+    "generative",
+    "\\bLLMs?\\b",
+    "\\bGPT"
+   ],
    "mode": "search.title_and_abstract",
-   "fetched_at": "2026-12-25T03:31:46.724Z",
+   "fetched_at": "2026-12-25T06:00:15.688Z",
    "counts": {
     "2000": 3,
     "2001": 7,
@@ -96,8 +144,11 @@
    "en": "Deep learning",
    "group": "info",
    "query": "\"deep learning\" OR \"deep neural network\" OR \"convolutional neural network\"",
+   "company": [
+    "deep learning"
+   ],
    "mode": "search.title_and_abstract",
-   "fetched_at": "2026-12-25T03:31:46.724Z",
+   "fetched_at": "2026-12-25T06:00:15.688Z",
    "counts": {
     "2000": 86,
     "2001": 75,
@@ -134,8 +185,11 @@
    "en": "Big data",
    "group": "info",
    "query": "\"big data\"",
+   "company": [
+    "big data"
+   ],
    "mode": "search.title_and_abstract",
-   "fetched_at": "2026-12-25T03:31:46.724Z",
+   "fetched_at": "2026-12-25T06:00:15.688Z",
    "counts": {
     "2000": 12,
     "2001": 17,
@@ -172,8 +226,11 @@
    "en": "Cloud computing",
    "group": "info",
    "query": "\"cloud computing\"",
+   "company": [
+    "\\bcloud"
+   ],
    "mode": "search.title_and_abstract",
-   "fetched_at": "2026-12-25T03:31:46.724Z",
+   "fetched_at": "2026-12-25T06:00:15.688Z",
    "counts": {
     "2000": 6,
     "2001": 4,
@@ -210,8 +267,12 @@
    "en": "Internet of Things",
    "group": "info",
    "query": "\"internet of things\" OR IoT",
+   "company": [
+    "\\bIoT\\b",
+    "internet of things"
+   ],
    "mode": "search.title_and_abstract",
-   "fetched_at": "2026-12-25T03:31:46.724Z",
+   "fetched_at": "2026-12-25T06:00:15.688Z",
    "counts": {
     "2000": 53,
     "2001": 41,
@@ -248,8 +309,14 @@
    "en": "Blockchain",
    "group": "info",
    "query": "blockchain OR \"distributed ledger\"",
+   "company": [
+    "blockchain",
+    "crypto",
+    "bitcoin",
+    "web3"
+   ],
    "mode": "search.title_and_abstract",
-   "fetched_at": "2026-12-25T03:31:46.724Z",
+   "fetched_at": "2026-12-25T06:00:15.688Z",
    "counts": {
     "2000": 11,
     "2001": 5,
@@ -286,8 +353,12 @@
    "en": "Quantum computing",
    "group": "info",
    "query": "\"quantum computing\" OR \"quantum computer\" OR qubit",
+   "company": [
+    "quantum comput",
+    "qubit"
+   ],
    "mode": "search.title_and_abstract",
-   "fetched_at": "2026-12-25T03:31:46.724Z",
+   "fetched_at": "2026-12-25T06:00:15.688Z",
    "counts": {
     "2000": 550,
     "2001": 767,
@@ -324,8 +395,14 @@
    "en": "VR / AR",
    "group": "info",
    "query": "\"virtual reality\" OR \"augmented reality\" OR metaverse",
+   "company": [
+    "\\b[VX]R\\b",
+    "virtual reality",
+    "augmented reality",
+    "metaverse"
+   ],
    "mode": "search.title_and_abstract",
-   "fetched_at": "2026-12-25T03:31:46.724Z",
+   "fetched_at": "2026-12-25T06:00:15.688Z",
    "counts": {
     "2000": 1430,
     "2001": 1732,
@@ -362,8 +439,11 @@
    "en": "5G / 6G",
    "group": "info",
    "query": "5G OR 6G",
+   "company": [
+    "\\b5G\\b"
+   ],
    "mode": "search.title_and_abstract",
-   "fetched_at": "2026-12-25T03:31:46.724Z",
+   "fetched_at": "2026-12-25T06:00:15.688Z",
    "counts": {
     "2000": 348,
     "2001": 368,
@@ -400,8 +480,11 @@
    "en": "Robotics",
    "group": "machine",
    "query": "robot OR robotics OR robotic",
+   "company": [
+    "robot"
+   ],
    "mode": "search.title_and_abstract",
-   "fetched_at": "2026-12-25T03:31:46.724Z",
+   "fetched_at": "2026-12-25T06:00:15.688Z",
    "counts": {
     "2000": 5917,
     "2001": 6402,
@@ -438,8 +521,13 @@
    "en": "Drones / UAV",
    "group": "machine",
    "query": "\"unmanned aerial vehicle\" OR UAV OR quadrotor OR \"unmanned aircraft\"",
+   "company": [
+    "drone",
+    "\\bUA[VS]\\b",
+    "unmanned"
+   ],
    "mode": "search.title_and_abstract",
-   "fetched_at": "2026-12-25T03:31:46.724Z",
+   "fetched_at": "2026-12-25T06:00:15.688Z",
    "counts": {
     "2000": 205,
     "2001": 207,
@@ -476,8 +564,14 @@
    "en": "Autonomous driving",
    "group": "machine",
    "query": "\"autonomous driving\" OR \"autonomous vehicle\" OR \"self-driving\"",
+   "company": [
+    "self[- ]driving",
+    "driverless",
+    "autonomous (vehicle|driving)",
+    "robotaxi"
+   ],
    "mode": "search.title_and_abstract",
-   "fetched_at": "2026-12-25T03:31:46.724Z",
+   "fetched_at": "2026-12-25T06:00:15.688Z",
    "counts": {
     "2000": 130,
     "2001": 133,
@@ -514,8 +608,12 @@
    "en": "Additive manufacturing",
    "group": "machine",
    "query": "\"additive manufacturing\" OR \"3D printing\"",
+   "company": [
+    "3D[- ]?print",
+    "additive manufactur"
+   ],
    "mode": "search.title_and_abstract",
-   "fetched_at": "2026-12-25T03:31:46.724Z",
+   "fetched_at": "2026-12-25T06:00:15.688Z",
    "counts": {
     "2000": 29,
     "2001": 40,
@@ -552,8 +650,11 @@
    "en": "Digital twin",
    "group": "machine",
    "query": "\"digital twin\"",
+   "company": [
+    "digital twin"
+   ],
    "mode": "search.title_and_abstract",
-   "fetched_at": "2026-12-25T03:31:46.724Z",
+   "fetched_at": "2026-12-25T06:00:15.688Z",
    "counts": {
     "2001": 3,
     "2002": 1,
@@ -588,8 +689,11 @@
    "en": "Lithium-ion batteries",
    "group": "energy",
    "query": "\"lithium-ion battery\" OR \"lithium ion battery\" OR \"solid-state battery\"",
+   "company": [
+    "batter(y|ies)"
+   ],
    "mode": "search.title_and_abstract",
-   "fetched_at": "2026-12-25T03:31:46.724Z",
+   "fetched_at": "2026-12-25T06:00:15.688Z",
    "counts": {
     "2000": 253,
     "2001": 305,
@@ -626,8 +730,12 @@
    "en": "Hydrogen / fuel cells",
    "group": "energy",
    "query": "\"hydrogen production\" OR \"fuel cell\" OR \"water electrolysis\" OR \"green hydrogen\"",
+   "company": [
+    "hydrogen",
+    "fuel cell"
+   ],
    "mode": "search.title_and_abstract",
-   "fetched_at": "2026-12-25T03:31:46.724Z",
+   "fetched_at": "2026-12-25T06:00:15.688Z",
    "counts": {
     "2000": 1595,
     "2001": 1928,
@@ -664,8 +772,11 @@
    "en": "Perovskite solar cells",
    "group": "energy",
    "query": "\"perovskite solar cell\" OR \"perovskite solar cells\" OR \"perovskite photovoltaic\"",
+   "company": [
+    "perovskite"
+   ],
    "mode": "search.title_and_abstract",
-   "fetched_at": "2026-12-25T03:31:46.724Z",
+   "fetched_at": "2026-12-25T06:00:15.688Z",
    "counts": {
     "2002": 2,
     "2005": 1,
@@ -696,8 +807,13 @@
    "en": "Carbon capture",
    "group": "energy",
    "query": "\"carbon capture\" OR \"CO2 capture\" OR \"direct air capture\"",
+   "company": [
+    "carbon capture",
+    "carbon removal",
+    "direct air"
+   ],
    "mode": "search.title_and_abstract",
-   "fetched_at": "2026-12-25T03:31:46.724Z",
+   "fetched_at": "2026-12-25T06:00:15.688Z",
    "counts": {
     "2000": 29,
     "2001": 56,
@@ -764,7 +880,10 @@
     "2024": 27650,
     "2025": 29476,
     "2026": 30456
-   }
+   },
+   "company": [
+    "graphene"
+   ]
   },
   {
    "id": "crispr",
@@ -802,7 +921,12 @@
     "2024": 16181,
     "2025": 21814,
     "2026": 27476
-   }
+   },
+   "company": [
+    "crispr",
+    "gene[- ]edit",
+    "genome[- ]edit"
+   ]
   },
   {
    "id": "mrna",
@@ -837,8 +961,24 @@
     "2024": 1971,
     "2025": 2049,
     "2026": 2086
-   }
+   },
+   "company": [
+    "\\bm?RNA\\b"
+   ]
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "id": "graphene",
+   "error": "search.title_and_abstract: HTTP 429/5xx (retries exhausted)"
+  },
+  {
+   "id": "crispr",
+   "error": "skipped (service busy or daily budget used)"
+  },
+  {
+   "id": "mrna",
+   "error": "skipped (service busy or daily budget used)"
+  }
+ ]
 }
