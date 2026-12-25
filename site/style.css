@@ -44,6 +44,7 @@ svg text.strong { fill: var(--text); font-weight: 600; }
 .slider output { color: var(--text); font-weight: 600; min-width: 3em; font-variant-numeric: tabular-nums; }
 .legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12.5px; margin-bottom: 2px; }
 .legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend .m { color: var(--text2); }
 .events { margin: 8px 0 0; padding-left: 0; list-style: none; font-size: 12.5px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2px 18px; }
 .events li { display: flex; gap: 8px; align-items: baseline; }
 .events .n { flex: none; width: 18px; height: 18px; border-radius: 50%; border: 1px solid var(--axis); font-size: 10.5px; display: inline-flex; align-items: center; justify-content: center; color: var(--text2); }

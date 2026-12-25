@@ -6,7 +6,7 @@ on:
     inputs:
       force: { description: "論文数を取り直す", type: boolean, default: false }
   push:
-    branches: [main, claude/project-thread-6v9f3n]
+    branches: [main]
     paths: ["site/**", "trends/**", "scripts/trends_*.mjs", "scripts/build_site.mjs", ".github/workflows/trends.yml"]
 permissions: { contents: write }
 concurrency: { group: "trends-${{ github.ref }}", cancel-in-progress: false }

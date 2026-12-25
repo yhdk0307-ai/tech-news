@@ -2,7 +2,7 @@
 'use strict';
 const NS = 'http://www.w3.org/2000/svg';
 const $ = (s) => document.querySelector(s);
-const S = { sel: [], slot: {}, from: 2010, year: null, mode: 'count', align: false, heat: 'peak' };
+const S = { sel: [], slot: {}, from: 2010, year: null, mode: 'share', align: false, heat: 'peak' };
 let P, N, E, F = {}; // papers / news / events / id → field
 const SLOTS = ['--s1', '--s2', '--s3'], MAXSEL = 3, WIN = 3, MINC = 20, TAKEOFF = 1000;
 
@@ -83,11 +83,12 @@ function scatter() {
   let cLo = Infinity, cHi = 0, gLo = -0.1, gHi = 0.3;
   for (const f of P.fields) for (let y = yMin; y <= yMax; y++) { const c = cnt(f, y), g = growth(f.counts, y); if (g == null) continue; cLo = Math.min(cLo, c); cHi = Math.max(cHi, c); gLo = Math.min(gLo, g); gHi = Math.max(gHi, g); }
   if (!cHi) { box.replaceChildren(el('p', { class: 'err' }, 'データがありません')); return; }
-  const CAP = 1.2; gHi = Math.min(CAP, gHi); gLo = Math.max(-0.5, gLo);
+  gLo = Math.max(-0.5, gLo); // 縦は倍率の対数の目盛り（+100% と −50% が同じ幅）。数倍に伸びる分野があっても他がつぶれない
   const lx0 = Math.floor(Math.log10(cLo)), lx1 = Math.ceil(Math.log10(cHi));
   const X = (c) => m.l + ((Math.log10(c) - lx0) / (lx1 - lx0)) * (W - m.l - m.r);
-  const yt = ticks(gLo, gHi, 5), y0 = Math.min(gLo, yt[0]), y1 = Math.max(gHi, yt[yt.length - 1]);
-  const Y = (g) => m.t + (1 - (Math.min(g, y1) - y0) / (y1 - y0)) * (H - m.t - m.b);
+  const L = (v) => Math.log(1 + v), y0 = gLo - 0.03, y1 = gHi * 1.12 + 0.03;
+  const yt = [-0.4, -0.2, 0, 0.25, 0.5, 1, 2, 4, 8, 16].filter((v) => v >= y0 && v <= y1);
+  const Y = (g) => m.t + (1 - (L(Math.max(y0, Math.min(g, y1))) - L(y0)) / (L(y1) - L(y0))) * (H - m.t - m.b);
   const g = svg('svg', { viewBox: `0 0 ${W} ${H}`, width: W, height: H, role: 'img', 'aria-label': `${S.year} 年の論文数と伸び率` });
   for (const v of yt) { g.append(svg('line', { x1: m.l, x2: W - m.r, y1: Y(v), y2: Y(v), stroke: v === 0 ? 'var(--axis)' : 'var(--grid)' })); g.append(Object.assign(svg('text', { x: m.l - 6, y: Y(v) + 4, 'text-anchor': 'end' }), { textContent: pct(v) })); }
   for (let p = lx0; p <= lx1; p++) { const x = X(10 ** p); g.append(svg('line', { x1: x, x2: x, y1: m.t, y2: H - m.b, stroke: 'var(--grid)' })); g.append(Object.assign(svg('text', { x, y: H - m.b + 15, 'text-anchor': p === lx1 ? 'end' : 'middle' }), { textContent: compact(10 ** p) })); }
@@ -114,10 +115,10 @@ function scatter() {
     }
   }
   for (const p of pts) {
-    const on = p.f.id in S.slot, over = p.g > y1;
+    const on = p.f.id in S.slot;
     const c = svg('circle', { cx: X(p.c), cy: Y(p.g), r: on ? 7 : 5, fill: color(p.f.id), stroke: 'var(--surface)', 'stroke-width': 2, style: 'cursor:pointer' });
     const hit = svg('circle', { cx: X(p.c), cy: Y(p.g), r: 14, fill: 'transparent', style: 'cursor:pointer', tabindex: 0, role: 'button', 'aria-label': `${p.f.ja} ${num(p.c)} 本 ${pct(p.g)}` });
-    hover(hit, () => `<b>${p.f.ja}</b>（${S.year} 年）<div class="r"><span>論文数</span><span>${num(p.c)} 本</span></div><div class="r"><span>直近 ${WIN} 年の年平均</span><span>${pct(p.g)}${over ? '（枠の上限より上）' : ''}</span></div>`);
+    hover(hit, () => `<b>${p.f.ja}</b>（${S.year} 年）<div class="r"><span>論文数</span><span>${num(p.c)} 本</span></div><div class="r"><span>直近 ${WIN} 年の年平均</span><span>${pct(p.g)}</span></div>`);
     hit.onclick = () => toggle(p.f.id); hit.onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(p.f.id); } };
     g.append(c, hit);
   }
@@ -129,7 +130,7 @@ function scatter() {
 function lineChart() {
   const box = $('#line'), W = Math.max(300, box.clientWidth), H = Math.min(380, Math.max(260, W * 0.42));
   const ids = S.sel.filter((id) => F[id]);
-  $('#legend').replaceChildren(...ids.map((id) => { const s = el('span'); s.innerHTML = `${sw(id)}${F[id].ja}`; return s; }));
+  $('#legend').replaceChildren(...ids.map((id) => { const s = el('span'); s.innerHTML = `${sw(id)}${F[id].ja}`; return s; }), el('span', { class: 'm' }, `破線は ${P.last_year} 年（集計の途中）`));
   if (!ids.length) { box.replaceChildren(el('p', { class: 'err' }, '分野を選ぶと、ここに推移が出ます。')); $('#events').replaceChildren(); return; }
   const val = (f, y) => { const c = f.counts[y]; if (c == null) return null; if (S.mode === 'share') return P.totals[y] ? (c / P.totals[y]) * 100 : null; if (S.mode === 'index') { let mx = 0; for (let k = P.first_year; k <= P.complete_through; k++) mx = Math.max(mx, cnt(f, k)); return mx ? (c / mx) * 100 : null; } return c; };
   const fmt = (v) => (S.mode === 'count' ? `${num(v)} 本` : S.mode === 'share' ? `${v.toFixed(v < 1 ? 3 : 2)}%` : v.toFixed(0));
@@ -152,7 +153,7 @@ function lineChart() {
   for (const v of yt) { g.append(svg('line', { x1: m.l, x2: W - m.r, y1: Y(v), y2: Y(v), stroke: v === 0 ? 'var(--axis)' : 'var(--grid)' })); g.append(Object.assign(svg('text', { x: m.l - 6, y: Y(v) + 4, 'text-anchor': 'end' }), { textContent: lab(v) })); }
   const stepX = Math.max(1, Math.ceil((xHi - xLo) / Math.max(2, Math.floor((W - m.l - m.r) / 52))));
   for (let x = xLo; x <= xHi; x++) if ((x - xLo) % stepX === 0) g.append(Object.assign(svg('text', { x: X(x), y: H - m.b + 15, 'text-anchor': 'middle' }), { textContent: S.align ? `${x} 年目` : x }));
-  g.append(Object.assign(svg('text', { x: W - m.r, y: H - 4, 'text-anchor': 'end' }), { textContent: S.align ? `論文が年 ${num(TAKEOFF)} 本を超えた年を 0 年目とした年数 →` : `${P.last_year} 年は途中（破線）` }));
+  g.append(Object.assign(svg('text', { x: W - m.r, y: H - 4, 'text-anchor': 'end' }), { textContent: S.align ? `論文が年 ${num(TAKEOFF)} 本を超えた年を 0 年目とした年数 →` : '' }));
   // 出来事
   const evs = S.align ? [] : E.filter((e) => e.year >= S.from && e.year <= P.last_year && e.fields.some((id) => id in S.slot)).sort((a, b) => a.year - b.year);
   const byYear = new Map(); for (const e of evs) (byYear.get(e.year) || byYear.set(e.year, []).get(e.year)).push(e);
@@ -201,9 +202,11 @@ function heat() {
   const cw = (W - lw) / ys.length, dk = dark();
   const seq = dk ? ['#0e2a4f', '#0e3d7e', '#1757ac', '#257de0', '#6aabf1', '#b6d5f8'] : ['#eaf3fe', '#b6d5f8', '#6aabf1', '#257de0', '#1757ac', '#0e3d7e'];
   const mid = dk ? '#383838' : '#efefef', up = dk ? '#338ced' : '#257de0', dn = dk ? '#eb6263' : '#ec4647', CL = 0.5;
+  const sh = (f, y) => (P.totals[y] ? cnt(f, y) / P.totals[y] : 0); // データベース全体の増減をならすため、全論文に占める割合で色を付ける
+  const yoy = (f, y) => (cnt(f, y - 1) >= MINC && cnt(f, y) >= MINC && sh(f, y - 1) ? sh(f, y) / sh(f, y - 1) - 1 : null);
   const fill = (f, y) => {
-    if (S.heat === 'peak') { let mx = 0; for (let k = P.first_year; k <= P.complete_through; k++) mx = Math.max(mx, cnt(f, k)); return mx ? ramp(seq, cnt(f, y) / mx) : mid; }
-    const a = cnt(f, y - 1), b = cnt(f, y); if (a < MINC || b < MINC) return null; const r = Math.max(-CL, Math.min(CL, b / a - 1)); return mix(mid, r >= 0 ? up : dn, Math.abs(r) / CL);
+    if (S.heat === 'peak') { let mx = 0; for (let k = P.first_year; k <= P.complete_through; k++) mx = Math.max(mx, sh(f, k)); return mx ? ramp(seq, sh(f, y) / mx) : mid; }
+    const r0 = yoy(f, y); if (r0 == null) return null; const r = Math.max(-CL, Math.min(CL, r0)); return mix(mid, r >= 0 ? up : dn, Math.abs(r) / CL);
   };
   let H = top; const rows = [];
   for (const grp of P.groups) { rows.push({ grp, y: H }); H += gh; for (const f of P.fields.filter((f) => f.group === grp.id)) { rows.push({ f, y: H }); H += rh; } }
@@ -218,14 +221,14 @@ function heat() {
     const t = Object.assign(svg('text', { x: 14, y: r.y + 14, class: on ? 'strong' : null, style: 'cursor:pointer' }), { textContent: name }); t.onclick = () => toggle(f.id); g.append(t);
     ys.forEach((y, i) => {
       const c = fill(f, y), rect = svg('rect', { x: lw + i * cw + gap / 2, y: r.y + gap / 2, width: Math.max(1, cw - gap), height: rh - gap, rx: 2, fill: c || 'var(--wash)', style: 'cursor:pointer' });
-      hover(rect, () => { const a = cnt(f, y - 1), b = cnt(f, y); return `<b>${f.ja}</b>（${y} 年）<div class="r"><span>論文数</span><span>${num(b)} 本</span></div>${a >= MINC ? `<div class="r"><span>前の年から</span><span>${pct(b / a - 1)}</span></div>` : ''}`; });
+      hover(rect, () => { const r = yoy(f, y); return `<b>${f.ja}</b>（${y} 年）<div class="r"><span>論文数</span><span>${num(cnt(f, y))} 本</span></div><div class="r"><span>全論文に占める割合</span><span>${(sh(f, y) * 100).toFixed(3)}%</span></div>${r != null ? `<div class="r"><span>割合の前年比</span><span>${pct(r)}</span></div>` : ''}`; });
       rect.onclick = () => toggle(f.id); g.append(rect);
     });
   }
   box.replaceChildren(g);
   const lg = $('#heatLegend');
-  if (S.heat === 'peak') lg.innerHTML = `<span>少ない</span><i style="background:linear-gradient(90deg,${seq.join(',')})"></i><span>その分野のピーク</span>`;
-  else lg.innerHTML = `<span>−${CL * 100}% 以下</span><i style="background:linear-gradient(90deg,${dn},${mid},${up})"></i><span>+${CL * 100}% 以上（前の年との比）</span>`;
+  if (S.heat === 'peak') lg.innerHTML = `<span>少ない</span><i style="background:linear-gradient(90deg,${seq.join(',')})"></i><span>その分野のピーク（全論文に占める割合）</span>`;
+  else lg.innerHTML = `<span>−${CL * 100}% 以下</span><i style="background:linear-gradient(90deg,${dn},${mid},${up})"></i><span>+${CL * 100}% 以上（割合の前年比）</span>`;
 }
 
 // ---- ④ ニュース ----
@@ -265,12 +268,13 @@ function notes() {
   $('#fresh').textContent = `論文数・ニュース・出来事で、分野の盛り上がりを見る。論文数は ${day} 取得、${P.first_year}〜${P.last_year} 年。`;
   $('#notes').replaceChildren(
     mk(`論文数の出典は <a href="https://openalex.org" target="_blank" rel="noopener noreferrer">OpenAlex</a>（CC0）。${day} に取得しました。分野ごとの検索語が題か要旨に出る文献を、出版年ごとに数えています（論文のほか、プレプリント・書籍の章なども含みます）。`),
-    mk(`直近の年は少なく出ます。${P.last_year} 年は途中で、${P.complete_through} 年もデータベースへの収録が遅れている分が後から増えます。伸び率は ${P.complete_through} 年までで計算しています。`),
-    mk(`伸び率は、直近 ${WIN} 年の論文数の年平均の伸びです。データベース全体も毎年増えるので、①の破線（全分野の論文の伸び）より上にあるかどうかで見てください。`),
+    mk(`直近の年の数字は後から変わります。${P.last_year} 年は集計の途中で、${P.complete_through} 年も収録が遅れている分が後から足されます。伸び率は ${P.complete_through} 年までで計算しています。`),
+    mk(`データベース全体の収録数も年によって大きく変わります（全分野の合計は ${P.complete_through - 1} 年 ${compact(P.totals[P.complete_through - 1])} 本、${P.complete_through} 年 ${compact(P.totals[P.complete_through])} 本、${P.last_year} 年 ${compact(P.totals[P.last_year])} 本）。論文数だけで見ると、どの分野も伸びて見える年があります。①は破線（全分野の論文の伸び）より上かどうかで、②と③は「全論文に占める割合」で見てください。`),
+    mk(`伸び率は、直近 ${WIN} 年の論文数の年平均の伸びです（${WIN} 年前も ${MINC} 本以上ある分野だけ）。`),
     mk('分野は検索語で決めているので、1 本の論文が複数の分野に入ることがあります。語の選び方で数は変わります（検索語は下の表）。'),
     mk('ニュースと新着論文の件数は、このリポジトリが毎日集めている公開フィードから数えています。集め始めてからの日数が短く、取得の時刻によって当日分は少なく出ます。'),
     mk('出来事は、広く知られたものを年の単位で手作業でまとめたものです。網羅はしていません。論文数の動きとの因果を示すものでもありません。'),
-    mk(`色分け表の「ピーク比」は、その分野でいちばん多かった年を最大として色を付けています（${P.first_year}〜${P.complete_through} 年の中で）。`),
+    mk(`色分け表は、全論文に占める割合で色を付けています。「ピーク比」は、その分野の割合がいちばん高かった年を最大にしています（${P.first_year}〜${P.complete_through} 年の中で）。`),
   );
   if (P.errors?.length) $('#notes').append(mk(`今回取得できなかった分野があり、前回の値を表示しています: ${P.errors.map((e) => F[e.id]?.ja || e.id).join('、')}`));
   const ys = []; for (let y = P.first_year; y <= P.last_year; y++) ys.push(y);
@@ -284,7 +288,7 @@ function notes() {
 function render() {
   hideTip();
   seg($('#fromSeg'), [[2000, '2000 年〜'], [2010, '2010 年〜'], [2015, '2015 年〜']], () => S.from, (v) => { S.from = v; });
-  seg($('#modeSeg'), [['count', '論文数'], ['share', '全論文に占める割合'], ['index', 'ピーク = 100']], () => S.mode, (v) => { S.mode = v; });
+  seg($('#modeSeg'), [['share', '全論文に占める割合'], ['count', '論文数'], ['index', 'ピーク = 100']], () => S.mode, (v) => { S.mode = v; });
   seg($('#alignSeg'), [[false, '年で並べる'], [true, '立ち上がりをそろえる']], () => S.align, (v) => { S.align = v; });
   seg($('#heatSeg'), [['peak', 'ピーク比'], ['yoy', '前の年との比']], () => S.heat, (v) => { S.heat = v; });
   chips(); scatter(); lineChart(); heat(); news();
