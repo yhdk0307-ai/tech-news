@@ -53,7 +53,7 @@
     "大規模言語モデル"
    ],
    "company": [
-    "generative",
+    "\\bgenerative\\b",
     "\\bLLMs?\\b",
     "\\bGPT"
    ]
