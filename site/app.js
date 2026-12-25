@@ -326,7 +326,9 @@ function news() {
 // ---- 数え方・表 ----
 function notes() {
   const day = (P.fetched_at || '').slice(0, 10), mk = (h) => { const li = el('li'); li.innerHTML = h; return li; };
-  $('#fresh').textContent = `論文・特許・資金・ニュース・出来事で、分野の盛り上がりを見る。論文数は ${day} 取得、${P.first_year}〜${P.last_year} 年。`;
+  const names = Object.values(MET).map((m) => m.label).join('・');
+  $('#orderTitle').textContent = `${names}の順番`; $('#orderSub').textContent = `選んだ分野ごとに、${names}のどれが先に動いたかを見ます。丸はそれぞれのピークの年です。`; $('#orderNav').textContent = names;
+  $('#fresh').textContent = `${names}・ニュース・出来事で、分野の盛り上がりを見る。論文数は ${day} 取得、${P.first_year}〜${P.last_year} 年。`;
   $('#notes').replaceChildren(
     mk(`論文数の出典は <a href="https://openalex.org" target="_blank" rel="noopener noreferrer">OpenAlex</a>（CC0）。${day} に取得しました。分野ごとの検索語が題か要旨に出る文献を、出版年ごとに数えています（論文のほか、プレプリント・書籍の章なども含みます）。`),
     mk(`直近の年の数字は後から変わります。${P.last_year} 年は集計の途中で、${P.complete_through} 年も収録が遅れている分が後から足されます。伸び率は ${P.complete_through} 年までで計算しています。`),

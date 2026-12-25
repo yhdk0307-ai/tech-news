@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav class="side"><a class="brand" href="#top">TECH TRENDS</a><div class="toc"><a href="#s1">位置</a><a href="#s2">推移と出来事</a><a href="#s3">論文・特許・資金</a><a href="#s4">移り変わり</a><a href="#s5">ニュース</a><a href="#s6">数え方</a></div></nav>
+<nav class="side"><a class="brand" href="#top">TECH TRENDS</a><div class="toc"><a href="#s1">位置</a><a href="#s2">推移と出来事</a><a href="#s3" id="orderNav">論文・特許</a><a href="#s4">移り変わり</a><a href="#s5">ニュース</a><a href="#s6">数え方</a></div></nav>
 <main class="viz-root" id="top">
   <header>
     <div class="kicker">TECHNOLOGY FIELDS</div>
@@ -44,8 +44,8 @@
   </section>
 
   <section class="card" id="s3">
-    <h2><span class="no">03</span>論文・特許・資金の順番</h2>
-    <p class="sub">選んだ分野ごとに、論文・特許・資金のどれが先に動いたかを見ます。丸はそれぞれのピークの年です。</p>
+    <h2><span class="no">03</span><span id="orderTitle">論文・特許の順番</span></h2>
+    <p class="sub" id="orderSub"></p>
     <div id="orderLegend" class="legend"></div>
     <div id="order" class="panels"></div>
   </section>
