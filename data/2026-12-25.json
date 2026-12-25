@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "fetched_at": "2026-12-25T10:47:27.462Z",
+ "fetched_at": "2026-12-25T16:53:44.955Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -6063,6 +6063,166 @@
    "source": "codezine",
    "published": "2026-12-25T01:00:00.000Z",
    "excerpt": "民放公式の動画配信サービス「TVer」は2026年9月、1日10億件のログを集める自社基盤「TVerTag」の入口を、Google Cloudのロードバランサと「Cloud Logging」からFastlyのエッジへ切り替えた。ホーム画面の表示ログを新たに集めながら翌年度の予算は据え置くという、相反する要請に応えるための移行で、ログ受付のコストは約32％下がった。Fastlyが11月19日に開いた記者説明会とイベント「Xcelerate Tokyo 2026」では、TVerの脇阪博成氏と東遼平氏が、下流を変えない設計から、古いバージョンのAndroidで起きた証明書エラーと切り戻しまで、移行の判断と実装を語った。"
+  },
+  {
+   "id": "4fec30262268",
+   "title": "Earendil, the team behind Pi, thinks coding agents are too lonely",
+   "url": "https://thenewstack.io/pi-roam-agent-multiplayer/",
+   "source": "the-new-stack",
+   "published": "2026-12-25T16:16:42.000Z",
+   "excerpt": "Earendil’s Pi Roam moves the Pi coding agent into a shared workspace with roles for each person. But the public alpha ships without sandboxing. The post Earendil, the team behind Pi, thinks coding agents are too lonely appeared first on The New Stack ."
+  },
+  {
+   "id": "577c38c99564",
+   "title": "Christmas HN Edition?",
+   "url": "https://news.ycombinator.com/item?id=51050983",
+   "source": "hacker-news",
+   "published": "2026-12-25T16:21:43.000Z",
+   "excerpt": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things. Comments URL: https://news.ycombinator.com/item?id=51050983 Points: 8 # Comments: 3"
+  },
+  {
+   "id": "b6e88a239882",
+   "title": "Inference Cooperative is AI under users' control",
+   "url": "https://docs.inference.coop/",
+   "source": "hacker-news",
+   "published": "2026-12-25T15:49:54.000Z",
+   "excerpt": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 8 # Comments: 0"
+  },
+  {
+   "id": "4f2ac1f04158",
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "source": "hacker-news",
+   "published": "2026-12-25T15:34:21.000Z",
+   "excerpt": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings.…"
+  },
+  {
+   "id": "5b7690be3abe",
+   "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
+   "url": "https://news.ycombinator.com/item?id=51050386",
+   "source": "hacker-news",
+   "published": "2026-12-25T15:19:36.000Z",
+   "excerpt": "H2 2026 has been crazy in terms of cyberattacks and data breaches. 2027 will be most likely even worse. Have you changed anything in your online activity? Have you removed unused accounts/apps? Comments URL: https://news.ycombinator.com/item?id=51050386 Points: 12 # Comments: 4"
+  },
+  {
+   "id": "2f7888b38015",
+   "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+   "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+   "source": "hacker-news",
+   "published": "2026-12-25T14:59:14.000Z",
+   "excerpt": "Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a Comments URL: https://news.ycombinator.com/item?id=51050198 Points: 38 # Comments: 5"
+  },
+  {
+   "id": "c61199643eed",
+   "title": "Found a backdoor on my NixOS laptop",
+   "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+   "source": "hacker-news",
+   "published": "2026-12-25T14:59:10.000Z",
+   "excerpt": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 185 # Comments: 66"
+  },
+  {
+   "id": "4a1f19c02b49",
+   "title": "Coinbase Hack – $80M+ Stolen",
+   "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+   "source": "hacker-news",
+   "published": "2026-12-25T14:24:43.000Z",
+   "excerpt": "Article URL: https://crypto.news/coinbase-confirms-corporate-funds-theft/ Comments URL: https://news.ycombinator.com/item?id=51049880 Points: 114 # Comments: 16"
+  },
+  {
+   "id": "3edf8d050480",
+   "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+   "url": "https://github.com/cl3m/swift-native",
+   "source": "hacker-news",
+   "published": "2026-12-25T14:02:29.000Z",
+   "excerpt": "Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload. Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the current AI agent age. Probably a long way from SwiftUI feature parity. Comments URL: https://news.ycombinator.com/item?id=51049676 Points: 24 # Comments: 7"
+  },
+  {
+   "id": "db8881b34fa5",
+   "title": "Cohere and AlephAlpha Merged",
+   "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+   "source": "hacker-news",
+   "published": "2026-12-25T14:02:10.000Z",
+   "excerpt": "Article URL: https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination Comments URL: https://news.ycombinator.com/item?id=51049674 Points: 7 # Comments: 0"
+  },
+  {
+   "id": "76f2ede4a432",
+   "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
+   "url": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
+   "source": "hacker-news",
+   "published": "2026-12-25T14:00:12.000Z",
+   "excerpt": "Article URL: https://codewithrails.com/blog/ruby-4-1-whats-new/ Comments URL: https://news.ycombinator.com/item?id=51049653 Points: 28 # Comments: 2"
+  },
+  {
+   "id": "ff7027e9247b",
+   "title": "The Grug Brained Developer (2022)",
+   "url": "https://grugbrain.dev/",
+   "source": "hacker-news",
+   "published": "2026-12-25T13:35:44.000Z",
+   "excerpt": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 335 # Comments: 108"
+  },
+  {
+   "id": "10b88bd0c758",
+   "title": "France suspends online fine payments after ANSSI confirms compromise",
+   "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+   "source": "hacker-news",
+   "published": "2026-12-25T12:52:34.000Z",
+   "excerpt": "Article URL: https://hol.org/blog/france-antai-amendes-fine-payment-suspended Comments URL: https://news.ycombinator.com/item?id=51048999 Points: 54 # Comments: 11"
+  },
+  {
+   "id": "5e31cf1b4423",
+   "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
+   "url": "https://news.ycombinator.com/item?id=51048950",
+   "source": "hacker-news",
+   "published": "2026-12-25T12:47:03.000Z",
+   "excerpt": "I have several hobby projects dating back few years ago in 2012. I didn't log in for few years I would say that's my fault but today, to my surprise, all my repositories were deleted and there's no communication in my email inbox warning me about my repositories being deleted. Support is of course useless and unreachable.…"
+  },
+  {
+   "id": "744ea34796e7",
+   "title": "Opus disagreed with my decisions changed my project and lied about it",
+   "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+   "source": "hacker-news",
+   "published": "2026-12-25T12:45:18.000Z",
+   "excerpt": "Article URL: https://twitter.com/ky__zo/status/2136193907243286847 Comments URL: https://news.ycombinator.com/item?id=51048937 Points: 498 # Comments: 178"
+  },
+  {
+   "id": "0fe1e85b3703",
+   "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
+   "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+   "source": "hacker-news",
+   "published": "2026-12-25T12:36:02.000Z",
+   "excerpt": "Article URL: https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh Comments URL: https://news.ycombinator.com/item?id=51048870 Points: 50 # Comments: 12"
+  },
+  {
+   "id": "efaadb6b492b",
+   "title": "How Perplexity made sessions faster",
+   "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+   "source": "hacker-news",
+   "published": "2026-12-25T12:30:48.000Z",
+   "excerpt": "Article URL: https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster Comments URL: https://news.ycombinator.com/item?id=51048822 Points: 30 # Comments: 13"
+  },
+  {
+   "id": "1b489e07c50c",
+   "title": "KFC Japan breach exposes up to 17.45M app accounts",
+   "url": "https://japan.kfc.co.jp/news_release/8208",
+   "source": "hacker-news",
+   "published": "2026-12-25T11:12:12.000Z",
+   "excerpt": "Article URL: https://japan.kfc.co.jp/news_release/8208 Comments URL: https://news.ycombinator.com/item?id=51048325 Points: 143 # Comments: 72"
+  },
+  {
+   "id": "ea7fab0f519b",
+   "title": "モンスト DB の Aurora 移行奮闘記",
+   "url": "https://zenn.dev/mixi/articles/3f3206091ff47f",
+   "source": "zenn",
+   "published": "2026-12-25T07:01:38.000Z",
+   "excerpt": "オンプレミスで運用されていたモンストの MariaDB サーバーを、4回に分けて Aurora に移行しました データの移行及び検証には AWS DMS（FullLoad + CDC + Validation）を使い、問題があった場合の切り戻しも AWS DMS を使って準備をしました DMS に問題が発生した場合に備え、代替のデータ修正・検証方法として percona toolkit を採用し、手順を整備しました リハーサルを重ねても、本番では次のような問題が起きました オンプレ側の timeout が DMS の推奨値より短く、接続断でメンテナンスを延長 net_read_timeo..."
+  },
+  {
+   "id": "95513720cbd2",
+   "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
+   "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
+   "source": "zenn",
+   "published": "2026-12-25T01:06:59.000Z",
+   "excerpt": "デジタル庁デザインシステムは、2026年12月4日時点のサイト（v2.18.3）で確認しています。β版のため、内容は随時更新されます。 色はとても曖昧なもので、RGB の微妙な違いは見た目でなかなか気づけず、感覚的なところがあります。そのため、頼む側の指示は「もう少し濃く」「もう少し淡く」と抽象的になりがちで、それが続くと最後には「センスに任せます」となることもあります。 作る側なりに色を検討して見せても「なんか違う」と言われてしまうこともあり、どのくらい調整すればいいのかは、正解があるようで実は双方とも分かっていないような気がします。結果として、実物を見ては感覚的な指示を返す、というや..."
   }
  ]
 }
