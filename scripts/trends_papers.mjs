@@ -6,7 +6,8 @@ const cfg = JSON.parse(readFileSync('trends/fields.json', 'utf8'));
 const prev = existsSync(OUT) ? JSON.parse(readFileSync(OUT, 'utf8')) : null;
 const now = new Date(), thisYear = now.getUTCFullYear();
 const prevOf = (f) => prev?.fields?.find((p) => p.id === f.id && p.query === f.query);
-if (prev && !process.env.FORCE && now - Date.parse(prev.fetched_at) < MIN_DAYS * 864e5 && cfg.fields.every(prevOf) && !prev.errors?.length) {
+const same = (f) => { const p = prevOf(f); return p && JSON.stringify(p.company || []) === JSON.stringify(f.company || []) && p.ja === f.ja; };
+if (prev && !process.env.FORCE && now - Date.parse(prev.fetched_at) < MIN_DAYS * 864e5 && cfg.fields.every(same) && !prev.errors?.length) {
   console.log(`skip: fetched ${prev.fetched_at} (within ${MIN_DAYS} days)`); process.exit(0);
 }
 const key = process.env.OPENALEX_API_KEY || '';
@@ -45,7 +46,7 @@ catch (e) { if (!prev) { console.error(`totals failed: ${e.message}`); process.e
 const total = sum(totals), fields = [];
 let first = 0;
 for (const f of cfg.fields) {
-  const base = { id: f.id, ja: f.ja, en: f.en, group: f.group, query: f.query };
+  const base = { id: f.id, ja: f.ja, en: f.en, group: f.group, query: f.query, company: f.company || [] };
   let done = null, last = '';
   for (let k = 0; k < MODES.length && !done; k++) {
     const [name, build] = MODES[(first + k) % MODES.length];

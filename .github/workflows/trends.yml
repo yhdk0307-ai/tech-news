@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       force: { description: "論文数を取り直す", type: boolean, default: false }
+  workflow_run: { workflows: [trends-patents], types: [completed] } # 特許を作り直したら画面も出し直す
   push:
     branches: [main]
     paths: ["site/**", "trends/**", "scripts/trends_*.mjs", "scripts/build_site.mjs", ".github/workflows/trends.yml"]

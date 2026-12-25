@@ -1,7 +1,10 @@
 name: trends-patents
-# 特許（米国の公開出願）の分野別の件数を作り直す。元データは更新されないので、分野の語を変えたときだけ手で回す
+# 特許（米国の公開出願）の分野別の件数を作り直す。元データは更新されないので、分野の語を変えたときだけ回す（約 15 分）
 on:
   workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["trends/fields.json", "scripts/trends_patents.mjs"]
 permissions: { contents: write }
 jobs:
   build:
