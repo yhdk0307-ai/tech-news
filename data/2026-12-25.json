@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "fetched_at": "2026-12-25T16:53:44.955Z",
+ "fetched_at": "2026-12-25T20:37:41.107Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -6223,6 +6223,238 @@
    "source": "zenn",
    "published": "2026-12-25T01:06:59.000Z",
    "excerpt": "デジタル庁デザインシステムは、2026年12月4日時点のサイト（v2.18.3）で確認しています。β版のため、内容は随時更新されます。 色はとても曖昧なもので、RGB の微妙な違いは見た目でなかなか気づけず、感覚的なところがあります。そのため、頼む側の指示は「もう少し濃く」「もう少し淡く」と抽象的になりがちで、それが続くと最後には「センスに任せます」となることもあります。 作る側なりに色を検討して見せても「なんか違う」と言われてしまうこともあり、どのくらい調整すればいいのかは、正解があるようで実は双方とも分かっていないような気がします。結果として、実物を見ては感覚的な指示を返す、というや..."
+  },
+  {
+   "id": "88bc7e15a17b",
+   "title": "An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead",
+   "url": "https://thenewstack.io/ruby-ai-agent-debugger/",
+   "source": "the-new-stack",
+   "published": "2026-12-25T20:09:27.000Z",
+   "excerpt": "AI coding agents can run into a peculiar problem when debugging Ruby applications. If the agent’s shell tool waits for The post An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead appeared first on The New Stack ."
+  },
+  {
+   "id": "1f76b7fe38f6",
+   "title": "IEEE Commemorates 150 Years of the Telephone",
+   "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+   "source": "ieee-spectrum",
+   "published": "2026-12-24T19:00:03.000Z",
+   "excerpt": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might have taken weeks or months to be delivered. It wasn’t until 1876 that Alexander Graham Bell made the first phone call using his harmonic telegraph.…"
+  },
+  {
+   "id": "441f6bbde9c8",
+   "title": "I Built a Ruby Compiler",
+   "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+   "source": "hacker-news",
+   "published": "2026-12-25T20:05:39.000Z",
+   "excerpt": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 11 # Comments: 5"
+  },
+  {
+   "id": "ed76c0b96ecd",
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "source": "hacker-news",
+   "published": "2026-12-25T19:58:31.000Z",
+   "excerpt": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 35 # Comments: 13"
+  },
+  {
+   "id": "2b362ec4f711",
+   "title": "Hy4.1 Flash",
+   "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+   "source": "hacker-news",
+   "published": "2026-12-25T19:50:33.000Z",
+   "excerpt": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 9 # Comments: 1"
+  },
+  {
+   "id": "df397f7f5b0a",
+   "title": "Jev 1.16 Released",
+   "url": "https://typesafe.ai/blog/jev-1-16",
+   "source": "hacker-news",
+   "published": "2026-12-25T19:15:02.000Z",
+   "excerpt": "Article URL: https://typesafe.ai/blog/jev-1-16 Comments URL: https://news.ycombinator.com/item?id=51052794 Points: 68 # Comments: 29"
+  },
+  {
+   "id": "9eeccbcb000b",
+   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+   "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+   "source": "hacker-news",
+   "published": "2026-12-25T18:32:19.000Z",
+   "excerpt": "Article URL: https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/ Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 24 # Comments: 0"
+  },
+  {
+   "id": "9d43953e1118",
+   "title": "Challenging projects every programmer should try (2019)",
+   "url": "https://austinhenley.com/blog/challengingprojects.html",
+   "source": "hacker-news",
+   "published": "2026-12-25T18:26:27.000Z",
+   "excerpt": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 52 # Comments: 18"
+  },
+  {
+   "id": "3fe32946a05e",
+   "title": "LiveWhere: What is it like to live there?",
+   "url": "https://livewhere.ilias.in/",
+   "source": "hacker-news",
+   "published": "2026-12-25T18:06:58.000Z",
+   "excerpt": "Article URL: https://livewhere.ilias.in/ Comments URL: https://news.ycombinator.com/item?id=51052117 Points: 11 # Comments: 4"
+  },
+  {
+   "id": "eb119aff021b",
+   "title": "Freenet 1.0",
+   "url": "https://freenet.org/about/news/freenet-1-0/",
+   "source": "hacker-news",
+   "published": "2026-12-25T18:01:56.000Z",
+   "excerpt": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 252 # Comments: 74"
+  },
+  {
+   "id": "debcf0c86130",
+   "title": "What Makes a Quantum Programming Language?",
+   "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+   "source": "hacker-news",
+   "published": "2026-12-25T17:59:16.000Z",
+   "excerpt": "Article URL: https://abhamra.com/blog/what-makes-a-quantum-pl/ Comments URL: https://news.ycombinator.com/item?id=51052017 Points: 21 # Comments: 2"
+  },
+  {
+   "id": "806696c0c08d",
+   "title": "Is Your API Latin or Mandarin?",
+   "url": "https://truelathe.com/blog/is-your-API-Latin-or-Mandarin",
+   "source": "hacker-news",
+   "published": "2026-12-25T17:56:10.000Z",
+   "excerpt": "Article URL: https://truelathe.com/blog/is-your-API-Latin-or-Mandarin Comments URL: https://news.ycombinator.com/item?id=51051982 Points: 56 # Comments: 9"
+  },
+  {
+   "id": "43919d176085",
+   "title": "Show HN: Rogue edits open-weight language models without using a refusal vector",
+   "url": "https://github.com/italianconcerto/roguelm",
+   "source": "hacker-news",
+   "published": "2026-12-25T17:48:18.000Z",
+   "excerpt": "Article URL: https://github.com/italianconcerto/roguelm Comments URL: https://news.ycombinator.com/item?id=51051890 Points: 26 # Comments: 2"
+  },
+  {
+   "id": "52fa28a560e8",
+   "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+   "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+   "source": "hacker-news",
+   "published": "2026-12-25T17:35:19.000Z",
+   "excerpt": "Article URL: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/ Comments URL: https://news.ycombinator.com/item?id=51051727 Points: 13 # Comments: 1"
+  },
+  {
+   "id": "63d5c09d54da",
+   "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+   "url": "https://microsprite.com/",
+   "source": "hacker-news",
+   "published": "2026-12-25T17:03:56.000Z",
+   "excerpt": "Article URL: https://microsprite.com/ Comments URL: https://news.ycombinator.com/item?id=51051388 Points: 35 # Comments: 7"
+  },
+  {
+   "id": "b4d02b51c327",
+   "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+   "url": "https://rejigged.app/",
+   "source": "hacker-news",
+   "published": "2026-12-25T16:49:28.000Z",
+   "excerpt": "I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it to generate a new design for me. I started with the Yellow Front Loader set I got when I was a kid.…"
+  },
+  {
+   "id": "e2bea0ece511",
+   "title": "CI/CD をコツコツ改善したら、半分の時間になった",
+   "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
+   "source": "zenn",
+   "published": "2026-12-25T07:41:16.000Z",
+   "excerpt": "MyVision で EM をしている@_necocoaです。日々ゴリゴリ開発しています。 今月のテーマはサブプロジェクトをいかに片手間に AI でやらせておくかでした。 ちょうど CI/CD のフラストレーションがたまってきたので、それらを改善した成果発表です！ システム構成の全体像はこちら。 最近は Claude Code の Projects を使い、いったん動くものまで PR ベースで作らせて動画や差分を GitHub で見るコードレビュー形式として開発することが多いです。 私が 2026 年に作った PR は 1,165 件で、うち Merge 874 件 Close 258 ..."
+  },
+  {
+   "id": "f6690ae3a966",
+   "title": "Slackの通知がここまで変わる。文字だけのメッセージを、Block Kitで表とボタン付きに作り直してみた",
+   "url": "https://qiita.com/sakakitani/items/1bb394fa53b15b60572a?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-25T01:03:14.000Z",
+   "excerpt": "Slackの通知がここまで変わる。文字だけの通知を、Block Kitで表とボタン付きに作り直してみた はじめに Slackに流れてくる通知が文字だけで、パッと見て何が書かれているのか見づらいと感じたことはありませんか。 たとえば、CIのテストが落ちたときの通知です。画..."
+  },
+  {
+   "id": "29c66c30bedd",
+   "title": "12,800コミット回して壊れたハーネスと、2026年に見つけたAI活用の道筋",
+   "url": "https://qiita.com/nyarlathotep/items/7a908a69f23eab8e1258?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-23T17:32:29.000Z",
+   "excerpt": "AI をルールで囲い込み続けた 2026年と、12,800コミットの結論 Visionary AI の Qiita Advent Calendar 2026、シリーズ2の24日目です。 2026年は Claude Code や Codex CLI の動きをルール・スキル・..."
+  },
+  {
+   "id": "21efa9ebd4c0",
+   "title": "ロブロックスでゲーム開発に触れてみた",
+   "url": "https://qiita.com/ryo-ka-notti/items/40d5ca4a52e985ea4fa2?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-23T22:06:48.000Z",
+   "excerpt": "はじめに 最近ゲーム開発の仕事をしている知人にゲーム開発について話を聞くことがありました。 せっかくプログラミングをやっているのだからゲーム開発をいつかやってみようと思ってはいたものの、中々重い腰が上がらなかったのですが、詳しい話を聞くにつれてすこし触ってみたくなり、実際..."
+  },
+  {
+   "id": "c01deca8c4a9",
+   "title": "ZOZO開発組織の2026年の振り返りと現状",
+   "url": "https://qiita.com/sonots/items/74df0913decf87828dce?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-24T22:11:28.000Z",
+   "excerpt": "株式会社ZOZO 執行役員 兼 CTO の @sonots です。 この記事は「ZOZO Advent Calendar 2026」シリーズ1の最終回（25日目）です。 2025年の振り返り記事では「次の挑戦への入口に立った年」と書きましたが、2026年はその入口から一歩踏..."
+  },
+  {
+   "id": "e2dfef8953bf",
+   "title": "ターミナルでの「探す」を快適にする2つのコマンド",
+   "url": "https://qiita.com/daikt/items/eb07d4b0d8764a57b845?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-24T22:14:56.000Z",
+   "excerpt": "1. はじめに LinuxやmacOSのターミナルを使っていると、ファイル内の文字列を検索するgrepや、ファイルを検索するfindといったコマンドを日常的に使用すると思います。 これらは長年使われてきた非常に便利なコマンドですが、操作性や処理速度を改善したモダンなCLI..."
+  },
+  {
+   "id": "9c30c24417b8",
+   "title": "GPSプラグインを入れずに「伝書バト（Pigeon）」だけで現在地の天気を取る仕組み",
+   "url": "https://qiita.com/raphael-kawabata/items/5ace22f233eab4041be1?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-24T22:08:26.000Z",
+   "excerpt": "GPSプラグインを入れずに「伝書バト（Pigeon）」だけで現在地の天気を取る仕組み はじめに これまでのシリーズでは、Flutterアプリとホーム画面ウィジェットをつなぐために、外部ツール（home_widget）をやめて 「伝書バト（Pigeon）」 を使う仕組み（..."
+  },
+  {
+   "id": "9d98b58857e0",
+   "title": "2026年振り返り：コミュニティでもらった Give を、今度は自分から【一人アドカレ最終日】",
+   "url": "https://qiita.com/shahin0809/items/c699a9bdd69c1b6e5960?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-25T13:44:16.000Z",
+   "excerpt": "はじめに メリークリスマス🎄 一人アドカレ25日目ロホマン シャヒンです、 ついに最終日です！ この記事は、次の Advent Calendar 2026 の25日目です。 VS Code × GitHub Copilot × GitHub の DevOps Tips・..."
+  },
+  {
+   "id": "8d7271958039",
+   "title": "「ドパるダーツ」を作らせた",
+   "url": "https://qiita.com/piro_to9854/items/6d2b889aa350e5c64581?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-25T04:07:41.000Z",
+   "excerpt": "はじめに この記事はクソアプリ Advent Calendar 2026の23日目の記事です。 大遅刻してすみませんでした🙇‍♂️ 今年一年はダーツにハマって、ダーツの一年と言ってもいいほどダーツばかりしていました。それで、AI に 3D の「クソドパるダーツゲーム」を作..."
+  },
+  {
+   "id": "8cfaea1559d3",
+   "title": "GPM主衛星が観測した降水を3Dで可視化してみる",
+   "url": "https://qiita.com/satoshi7190/items/f2630fa8c3304f63e0b5?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-24T22:56:40.000Z",
+   "excerpt": "これは MIERUNE Advent Calendar 2026 の25日目の記事です。 昨日は @LocationTech さんによる 論文 “On the Detectability of Conflict” を再現してみた (1/3) — 火災検出編 でした。 ..."
+  },
+  {
+   "id": "c87605b7b2c0",
+   "title": "学生諸君、Linuxを使うのだ",
+   "url": "https://qiita.com/sorai/items/d2da820de253489d45ea?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-24T14:07:23.000Z",
+   "excerpt": "Linuxでも大学生活はやっていける マジです。 大丈夫、私が保証します。 これまで私のアドベントカレンダーではLinuxとWindowsのデュアルブート構成の作成、Caelestiaの導入と初期設定、仮想環境でレポートをやる方法などなど...ArchLinuxにまつわる記..."
+  },
+  {
+   "id": "bb036cd3db6d",
+   "title": "これであなたもSpannerのインターリーブの使い手に",
+   "url": "https://qiita.com/k-nakatani/items/ac5948d6f1546d954ebd?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-24T11:38:20.000Z",
+   "excerpt": "Spannerには、親テーブルと子テーブルの行を近くに保存する、インターリーブという機能があります。以前の記事でSpannerの癖の1つとして紹介したのですが、あらためて調べてみると、私の理解はかなりあいまいでした。 この記事では、インターリーブで行がどう保存されるのかを整..."
+  },
+  {
+   "id": "0d2cd2dcff21",
+   "title": "スクラム開発って実際どう？約1年間経験して感じたこと",
+   "url": "https://qiita.com/Inu1225/items/277dcc35d5f7a3d233eb?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-22T22:05:24.000Z",
+   "excerpt": "■はじめに 「スクラム開発」はアジャイル開発の代表的な手法のひとつですが、実際どのように開発を進めるのか、イメージしづらい方もいるかもしれません。 私は約1年間、スクラムチームの一員として開発業務に携わってきました。 この記事では、スクラム開発の基本的な仕組みを紹介しなが..."
   }
  ]
 }
