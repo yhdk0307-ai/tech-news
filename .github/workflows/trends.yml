@@ -1,0 +1,46 @@
+name: trends
+# 分野ごとの論文数（週 1 回）とニュース件数（毎日）を集計し、ダッシュボードを GitHub Pages に出す。AI は使わない
+on:
+  schedule: [{ cron: "37 4 * * *" }]
+  workflow_dispatch:
+    inputs:
+      force: { description: "論文数を取り直す", type: boolean, default: false }
+  push:
+    branches: [main]
+    paths: ["site/**", "trends/**", "scripts/trends_*.mjs", "scripts/build_site.mjs", ".github/workflows/trends.yml"]
+permissions: { contents: write }
+concurrency: { group: "trends-${{ github.ref }}", cancel-in-progress: false }
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/trends_papers.mjs
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          FORCE: ${{ inputs.force && '1' || '' }}
+      - run: node scripts/trends_news.mjs
+      - run: node scripts/trends_check.mjs
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/trends
+          git diff --cached --quiet || { git commit -m "trends $(date -u +%F)"; git pull --rebase; git push; }
+      - run: node scripts/build_site.mjs
+      - if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v3
+        with: { path: _site }
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: collect
+    runs-on: ubuntu-latest
+    permissions: { pages: write, id-token: write }
+    environment: { name: github-pages, url: "${{ steps.d.outputs.page_url }}" }
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4

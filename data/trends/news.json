@@ -1,0 +1,1060 @@
+{
+ "updated_at": "2026-12-25T03:35:40.247Z",
+ "note": "counts per day: fields[id] = [arXiv listings, news articles]",
+ "days": {
+  "2026-12-12": {
+   "paper": 403,
+   "news": 78,
+   "fields": {
+    "gen_ai": [
+     102,
+     4
+    ],
+    "digital_twin": [
+     3,
+     0
+    ],
+    "li_battery": [
+     1,
+     0
+    ],
+    "comm_5g": [
+     1,
+     0
+    ],
+    "deep_learning": [
+     6,
+     0
+    ],
+    "blockchain": [
+     1,
+     0
+    ],
+    "iot": [
+     1,
+     0
+    ],
+    "robotics": [
+     24,
+     16
+    ],
+    "quantum": [
+     1,
+     0
+    ],
+    "hydrogen": [
+     1,
+     0
+    ],
+    "xr": [
+     1,
+     0
+    ],
+    "additive": [
+     1,
+     0
+    ],
+    "autonomous_driving": [
+     1,
+     2
+    ],
+    "drone": [
+     0,
+     1
+    ]
+   }
+  },
+  "2026-12-13": {
+   "paper": 0,
+   "news": 1153,
+   "fields": {
+    "drone": [
+     0,
+     10
+    ],
+    "gen_ai": [
+     0,
+     99
+    ],
+    "robotics": [
+     0,
+     26
+    ],
+    "comm_5g": [
+     0,
+     2
+    ],
+    "iot": [
+     0,
+     1
+    ],
+    "deep_learning": [
+     0,
+     3
+    ],
+    "quantum": [
+     0,
+     1
+    ],
+    "additive": [
+     0,
+     8
+    ],
+    "hydrogen": [
+     0,
+     30
+    ],
+    "autonomous_driving": [
+     0,
+     2
+    ],
+    "graphene": [
+     0,
+     1
+    ]
+   }
+  },
+  "2026-12-14": {
+   "paper": 732,
+   "news": 117,
+   "fields": {
+    "robotics": [
+     93,
+     0
+    ],
+    "gen_ai": [
+     152,
+     4
+    ],
+    "autonomous_driving": [
+     6,
+     0
+    ],
+    "xr": [
+     5,
+     0
+    ],
+    "drone": [
+     10,
+     3
+    ],
+    "digital_twin": [
+     1,
+     0
+    ],
+    "deep_learning": [
+     11,
+     0
+    ],
+    "iot": [
+     3,
+     0
+    ],
+    "quantum": [
+     4,
+     1
+    ],
+    "hydrogen": [
+     2,
+     1
+    ],
+    "additive": [
+     1,
+     7
+    ],
+    "blockchain": [
+     1,
+     0
+    ]
+   }
+  },
+  "2026-12-16": {
+   "paper": 850,
+   "news": 290,
+   "fields": {
+    "robotics": [
+     91,
+     10
+    ],
+    "gen_ai": [
+     196,
+     14
+    ],
+    "autonomous_driving": [
+     14,
+     0
+    ],
+    "drone": [
+     7,
+     9
+    ],
+    "xr": [
+     9,
+     0
+    ],
+    "digital_twin": [
+     1,
+     0
+    ],
+    "iot": [
+     1,
+     0
+    ],
+    "deep_learning": [
+     8,
+     0
+    ],
+    "big_data": [
+     2,
+     0
+    ],
+    "comm_5g": [
+     1,
+     0
+    ],
+    "blockchain": [
+     1,
+     0
+    ],
+    "quantum": [
+     1,
+     0
+    ],
+    "hydrogen": [
+     1,
+     32
+    ],
+    "additive": [
+     0,
+     9
+    ],
+    "perovskite": [
+     0,
+     2
+    ]
+   }
+  },
+  "2026-12-17": {
+   "paper": 702,
+   "news": 194,
+   "fields": {
+    "gen_ai": [
+     147,
+     10
+    ],
+    "robotics": [
+     75,
+     0
+    ],
+    "drone": [
+     6,
+     3
+    ],
+    "autonomous_driving": [
+     7,
+     0
+    ],
+    "xr": [
+     8,
+     0
+    ],
+    "digital_twin": [
+     4,
+     0
+    ],
+    "big_data": [
+     1,
+     0
+    ],
+    "deep_learning": [
+     4,
+     0
+    ],
+    "quantum": [
+     2,
+     0
+    ],
+    "comm_5g": [
+     1,
+     0
+    ],
+    "additive": [
+     1,
+     6
+    ],
+    "hydrogen": [
+     0,
+     1
+    ],
+    "perovskite": [
+     0,
+     1
+    ]
+   }
+  },
+  "2026-12-18": {
+   "paper": 815,
+   "news": 217,
+   "fields": {
+    "robotics": [
+     89,
+     1
+    ],
+    "drone": [
+     8,
+     7
+    ],
+    "xr": [
+     2,
+     0
+    ],
+    "additive": [
+     2,
+     7
+    ],
+    "autonomous_driving": [
+     14,
+     0
+    ],
+    "digital_twin": [
+     3,
+     2
+    ],
+    "gen_ai": [
+     169,
+     8
+    ],
+    "deep_learning": [
+     8,
+     0
+    ],
+    "blockchain": [
+     1,
+     0
+    ],
+    "quantum": [
+     3,
+     0
+    ],
+    "hydrogen": [
+     1,
+     29
+    ],
+    "perovskite": [
+     0,
+     2
+    ]
+   }
+  },
+  "2026-12-19": {
+   "paper": 0,
+   "news": 95,
+   "fields": {
+    "additive": [
+     0,
+     1
+    ],
+    "drone": [
+     0,
+     1
+    ],
+    "deep_learning": [
+     0,
+     1
+    ],
+    "gen_ai": [
+     0,
+     3
+    ]
+   }
+  },
+  "2026-12-20": {
+   "paper": 0,
+   "news": 98,
+   "fields": {
+    "robotics": [
+     0,
+     2
+    ],
+    "gen_ai": [
+     0,
+     3
+    ],
+    "drone": [
+     0,
+     1
+    ]
+   }
+  },
+  "2026-12-21": {
+   "paper": 680,
+   "news": 191,
+   "fields": {
+    "gen_ai": [
+     162,
+     8
+    ],
+    "robotics": [
+     76,
+     16
+    ],
+    "digital_twin": [
+     5,
+     0
+    ],
+    "autonomous_driving": [
+     6,
+     1
+    ],
+    "deep_learning": [
+     4,
+     0
+    ],
+    "drone": [
+     5,
+     4
+    ],
+    "comm_5g": [
+     1,
+     1
+    ],
+    "xr": [
+     3,
+     0
+    ],
+    "iot": [
+     1,
+     0
+    ],
+    "quantum": [
+     2,
+     0
+    ],
+    "hydrogen": [
+     2,
+     11
+    ],
+    "li_battery": [
+     1,
+     0
+    ],
+    "perovskite": [
+     1,
+     0
+    ],
+    "additive": [
+     0,
+     5
+    ]
+   }
+  },
+  "2026-12-22": {
+   "paper": 1655,
+   "news": 279,
+   "fields": {
+    "gen_ai": [
+     397,
+     12
+    ],
+    "robotics": [
+     172,
+     4
+    ],
+    "comm_5g": [
+     0,
+     1
+    ],
+    "deep_learning": [
+     26,
+     1
+    ],
+    "quantum": [
+     1,
+     2
+    ],
+    "hydrogen": [
+     0,
+     10
+    ],
+    "autonomous_driving": [
+     14,
+     0
+    ],
+    "drone": [
+     9,
+     4
+    ],
+    "xr": [
+     10,
+     0
+    ],
+    "digital_twin": [
+     4,
+     0
+    ],
+    "iot": [
+     1,
+     1
+    ],
+    "additive": [
+     1,
+     8
+    ]
+   }
+  },
+  "2026-12-23": {
+   "paper": 847,
+   "news": 185,
+   "fields": {
+    "robotics": [
+     99,
+     2
+    ],
+    "gen_ai": [
+     214,
+     4
+    ],
+    "hydrogen": [
+     1,
+     15
+    ],
+    "additive": [
+     1,
+     9
+    ],
+    "autonomous_driving": [
+     12,
+     0
+    ],
+    "drone": [
+     4,
+     5
+    ],
+    "deep_learning": [
+     3,
+     0
+    ],
+    "iot": [
+     2,
+     0
+    ],
+    "comm_5g": [
+     2,
+     1
+    ],
+    "xr": [
+     5,
+     0
+    ],
+    "quantum": [
+     2,
+     0
+    ],
+    "digital_twin": [
+     1,
+     1
+    ],
+    "perovskite": [
+     0,
+     1
+    ]
+   }
+  },
+  "2026-12-24": {
+   "paper": 787,
+   "news": 147,
+   "fields": {
+    "robotics": [
+     70,
+     5
+    ],
+    "gen_ai": [
+     180,
+     2
+    ],
+    "hydrogen": [
+     1,
+     11
+    ],
+    "iot": [
+     3,
+     0
+    ],
+    "drone": [
+     10,
+     1
+    ],
+    "autonomous_driving": [
+     9,
+     0
+    ],
+    "xr": [
+     5,
+     0
+    ],
+    "digital_twin": [
+     4,
+     0
+    ],
+    "deep_learning": [
+     8,
+     0
+    ],
+    "quantum": [
+     3,
+     0
+    ],
+    "blockchain": [
+     1,
+     0
+    ],
+    "additive": [
+     0,
+     10
+    ],
+    "li_battery": [
+     0,
+     1
+    ]
+   }
+  },
+  "2026-12-25": {
+   "paper": 3,
+   "news": 37,
+   "fields": {
+    "robotics": [
+     1,
+     0
+    ],
+    "gen_ai": [
+     1,
+     0
+    ],
+    "hydrogen": [
+     0,
+     13
+    ],
+    "autonomous_driving": [
+     0,
+     1
+    ]
+   },
+   "partial": true
+  }
+ },
+ "headlines": {
+  "gen_ai": [
+   {
+    "date": "2026-12-24",
+    "title": "社内でローカルLLMを構築して使ってみた話",
+    "url": "https://zenn.dev/genda_jp/articles/fbf3d38427d8cc",
+    "source": "zenn"
+   },
+   {
+    "date": "2026-12-24",
+    "title": "【AI vs サンタ】1歳の娘へのクリスマスプレゼント対決！サンタ（親）がAIに負けるわけないよね（フラグ）",
+    "url": "https://qiita.com/Kuroyanagi96/items/010a5d7afcba97bd522e?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
+   },
+   {
+    "date": "2026-12-23",
+    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "url": "https://github.com/erfanzar/inferrex",
+    "source": "hacker-news"
+   },
+   {
+    "date": "2026-12-23",
+    "title": "生成 AI の使いすぎ、Google Cloud ではどう防ぐ? 気づく・止める・絞るで整理した",
+    "url": "https://qiita.com/ta-ito0611/items/16e9df0af3c04e80c1e9?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
+   },
+   {
+    "date": "2026-12-23",
+    "title": "Chip Industry Technical Paper Roundup: Dec. 23",
+    "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
+    "source": "semiengineering"
+   },
+   {
+    "date": "2026-12-23",
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "url": "https://news.ycombinator.com/item?id=51016411",
+    "source": "hacker-news"
+   }
+  ],
+  "deep_learning": [
+   {
+    "date": "2026-12-22",
+    "title": "Andrew Ng: Unbiggen AI",
+    "url": "https://spectrum.ieee.org/andrew-ng-data-centric-ai",
+    "source": "ieee-spectrum"
+   },
+   {
+    "date": "2026-12-19",
+    "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+    "url": "https://news.ycombinator.com/item?id=50968353",
+    "source": "hacker-news"
+   },
+   {
+    "date": "2026-12-13",
+    "title": "Deep Learning over the Internet: Training Language Models Collaboratively",
+    "url": "https://huggingface.co/blog/collaborative-training",
+    "source": "hf-blog"
+   },
+   {
+    "date": "2026-12-13",
+    "title": "Deep Learning with Proteins",
+    "url": "https://huggingface.co/blog/deep-learning-with-proteins",
+    "source": "hf-blog"
+   },
+   {
+    "date": "2026-12-13",
+    "title": "Andrew Ng: Unbiggen AI",
+    "url": "https://spectrum.ieee.org/andrew-ng-data-centric-ai",
+    "source": "ieee-spectrum"
+   }
+  ],
+  "big_data": [],
+  "cloud": [],
+  "iot": [
+   {
+    "date": "2026-12-22",
+    "title": "Mouser stocks Telit Cinterion CMB100 embedded modems",
+    "url": "https://www.engineering.com/mouser-stocks-telit-cinterion-cmb100-embedded-modems/",
+    "source": "engineering-com"
+   },
+   {
+    "date": "2026-12-13",
+    "title": "Understand How Satellite Links Shape IoT Device Design and Testing",
+    "url": "https://content.knowledgehub.wiley.com/5g-nr-ntn-design-and-test-challenges-for-satellite-connected-iot/",
+    "source": "ieee-spectrum"
+   }
+  ],
+  "blockchain": [],
+  "quantum": [
+   {
+    "date": "2026-12-22",
+    "title": "The missing layer between quantum computers and real business value",
+    "url": "https://www.engineering.com/the-missing-layer-between-quantum-computers-and-real-business-value/",
+    "source": "engineering-com"
+   },
+   {
+    "date": "2026-12-22",
+    "title": "Atomically Thin Materials Significantly Shrink Qubits",
+    "url": "https://spectrum.ieee.org/2d-hbn-qubit",
+    "source": "ieee-spectrum"
+   },
+   {
+    "date": "2026-12-14",
+    "title": "IBMと米国商務省が各10億ドルを出資、量子チップ専業ファウンドリー「Anderon」が日本企業との協業に意欲",
+    "url": "https://codezine.jp/article/detail/30680",
+    "source": "codezine"
+   },
+   {
+    "date": "2026-12-13",
+    "title": "Atomically Thin Materials Significantly Shrink Qubits",
+    "url": "https://spectrum.ieee.org/2d-hbn-qubit",
+    "source": "ieee-spectrum"
+   }
+  ],
+  "xr": [],
+  "comm_5g": [
+   {
+    "date": "2026-12-23",
+    "title": "Keysight and NVIDIA demonstrate agentic AI for 6G research",
+    "url": "https://www.engineering.com/keysight-and-nvidia-demonstrate-agentic-ai-for-6g-research/",
+    "source": "engineering-com"
+   },
+   {
+    "date": "2026-12-22",
+    "title": "Learn How 5G NTN Architecture, Mobility, and Testing Shape 6G",
+    "url": "https://content.knowledgehub.wiley.com/5g-ntn-takes-flight-a-deep-dive-into-nr-ntn-technology-and-testing-aspects/",
+    "source": "ieee-spectrum"
+   },
+   {
+    "date": "2026-12-21",
+    "title": "Mouser offers PCTEL VenU panel antennas",
+    "url": "https://www.engineering.com/mouser-offers-pctel-venu-panel-antennas/",
+    "source": "engineering-com"
+   },
+   {
+    "date": "2026-12-13",
+    "title": "Understand How Satellite Links Shape IoT Device Design and Testing",
+    "url": "https://content.knowledgehub.wiley.com/5g-nr-ntn-design-and-test-challenges-for-satellite-connected-iot/",
+    "source": "ieee-spectrum"
+   },
+   {
+    "date": "2026-12-13",
+    "title": "Learn How 5G NTN Architecture, Mobility, and Testing Shape 6G",
+    "url": "https://content.knowledgehub.wiley.com/5g-ntn-takes-flight-a-deep-dive-into-nr-ntn-technology-and-testing-aspects/",
+    "source": "ieee-spectrum"
+   }
+  ],
+  "robotics": [
+   {
+    "date": "2026-12-24",
+    "title": "Humanoid Robots Take a Step Back From Legs",
+    "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+    "source": "ieee-spectrum"
+   },
+   {
+    "date": "2026-12-24",
+    "title": "2027 Is the Year Robotics Leaves the Pilot Phase. Is Your Supply Chain Ready?",
+    "url": "https://www.engineering.com/2027-is-the-year-robotics-leaves-the-pilot-phase-is-your-supply-chain-ready/",
+    "source": "engineering-com"
+   },
+   {
+    "date": "2026-12-24",
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "source": "hf-blog"
+   },
+   {
+    "date": "2026-12-24",
+    "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+    "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+    "source": "ieee-spectrum"
+   },
+   {
+    "date": "2026-12-24",
+    "title": "Will a cuter robot get physical AI into homes faster?",
+    "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+    "source": "techcrunch-robotics"
+   },
+   {
+    "date": "2026-12-23",
+    "title": "ABB Robotics and Meltio Expand U.S. Partnership to Cut Metal Part Production From Three Days to Three Hours",
+    "url": "https://3dprintingindustry.com/news/abb-robotics-and-meltio-expand-u-s-partnership-to-cut-metal-part-production-from-three-days-to-three-hours-290595/",
+    "source": "3dprinting-industry"
+   }
+  ],
+  "drone": [
+   {
+    "date": "2026-12-24",
+    "title": "Christmas Comes Early for the Drone Industry: Part 108 Clears White House Review",
+    "url": "https://dronelife.com/2026/12/24/faa-part-108-bvlos-white-house-review/",
+    "source": "dronelife"
+   },
+   {
+    "date": "2026-12-23",
+    "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+    "url": "https://yle.fi/a/74-20263893",
+    "source": "hacker-news"
+   },
+   {
+    "date": "2026-12-23",
+    "title": "Czech Researchers Successfully Test Autonomous Tilt-Wing Drone Technology",
+    "url": "https://dronelife.com/2026/12/23/czech-autonomous-tilt-wing-drone-technology/",
+    "source": "dronelife"
+   },
+   {
+    "date": "2026-12-23",
+    "title": "FCC Bans Sales and Imports of XAG Agricultural Drones, Rebranded DJI Products",
+    "url": "https://dronelife.com/2026/12/23/fcc-agricultural-drone-ban-xag/",
+    "source": "dronelife"
+   },
+   {
+    "date": "2026-12-23",
+    "title": "U.S. Department of Transportation Launches $9 Million Drone Infrastructure Inspection Grant Program",
+    "url": "https://dronelife.com/2026/12/23/drone-infrastructure-inspection-grants/",
+    "source": "dronelife"
+   },
+   {
+    "date": "2026-12-23",
+    "title": "Idaho City Halts New Drone Delivery Facilities as Local Concerns Mount",
+    "url": "https://dronelife.com/2026/12/23/nampa-drone-delivery-moratorium/",
+    "source": "dronelife"
+   }
+  ],
+  "autonomous_driving": [
+   {
+    "date": "2026-12-25",
+    "title": "Agentic時代の基盤再設計と、Trust in Depthの全貌—AWS re:Invent 2026 現地レポート",
+    "url": "https://codezine.jp/article/detail/30530",
+    "source": "codezine"
+   },
+   {
+    "date": "2026-12-21",
+    "title": "Tesla starts Optimus robot production in California as profit falls 43%",
+    "url": "https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/",
+    "source": "techcrunch-robotics"
+   },
+   {
+    "date": "2026-12-13",
+    "title": "富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術",
+    "url": "https://zenn.dev/turing_motors/articles/60be102bac7cb4",
+    "source": "zenn"
+   },
+   {
+    "date": "2026-12-13",
+    "title": "LeRobot goes to driving school: World’s largest open-source self-driving dataset",
+    "url": "https://huggingface.co/blog/lerobot-goes-to-driving-school",
+    "source": "hf-blog"
+   },
+   {
+    "date": "2026-12-12",
+    "title": "Laplace Intelligence red-teams robots and self-driving cars before they hit the real world",
+    "url": "https://techcrunch.com/2026/10/19/laplace-intelligence-red-teams-robots-and-self-driving-cars-before-they-hit-the-real-world/",
+    "source": "techcrunch-robotics"
+   },
+   {
+    "date": "2026-12-12",
+    "title": "Tesla starts Optimus robot production in California as profit falls 43%",
+    "url": "https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/",
+    "source": "techcrunch-robotics"
+   }
+  ],
+  "additive": [
+   {
+    "date": "2026-12-24",
+    "title": "3D Printing Industry review of the year: April 2026",
+    "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-april-2026-290579/",
+    "source": "3dprinting-industry"
+   },
+   {
+    "date": "2026-12-24",
+    "title": "Babcock’s £8 billion submarine maintenance deal: where additive manufacturing fits",
+    "url": "https://3dprintingindustry.com/news/babcocks-8-billion-submarine-maintenance-deal-where-additive-manufacturing-fits-290173/",
+    "source": "3dprinting-industry"
+   },
+   {
+    "date": "2026-12-24",
+    "title": "DARPA awards $6.4M to develop plant-derived 3D printing resins",
+    "url": "https://3dprintingindustry.com/news/darpa-awards-6-4m-to-develop-plant-derived-3d-printing-resins-290705/",
+    "source": "3dprinting-industry"
+   },
+   {
+    "date": "2026-12-24",
+    "title": "Jacobs Institute receives FDA clearance for 3D printed anatomical models",
+    "url": "https://3dprintingindustry.com/news/jacobs-institute-receives-fda-clearance-for-3d-printed-anatomical-models-290683/",
+    "source": "3dprinting-industry"
+   },
+   {
+    "date": "2026-12-24",
+    "title": "3D-printed lithium-ion battery anodes made from waste solar cells, household plastics",
+    "url": "https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics/",
+    "source": "pv-magazine"
+   },
+   {
+    "date": "2026-12-24",
+    "title": "TNO marks Dutch first for 3D printed medicine",
+    "url": "https://3dprintingindustry.com/news/tno-marks-dutch-first-for-3d-printed-medicine-290731/",
+    "source": "3dprinting-industry"
+   }
+  ],
+  "digital_twin": [
+   {
+    "date": "2026-12-23",
+    "title": "Siemens, Georgia Tech launch digital engineering credential",
+    "url": "https://www.engineering.com/siemens-georgia-tech-launch-digital-engineering-credential/",
+    "source": "engineering-com"
+   },
+   {
+    "date": "2026-12-18",
+    "title": "NASA and Johns Hopkins Partner on Five-Year Program to Make 3D Printed Superalloys Tougher",
+    "url": "https://3dprintingindustry.com/news/nasa-and-johns-hopkins-partner-on-five-year-program-to-make-3d-printed-superalloys-tougher-290434/",
+    "source": "3dprinting-industry"
+   },
+   {
+    "date": "2026-12-18",
+    "title": "Emerson and SOCAR sign strategic cooperation agreement",
+    "url": "https://www.engineering.com/emerson-and-socar-sign-strategic-cooperation-agreement/",
+    "source": "engineering-com"
+   }
+  ],
+  "li_battery": [
+   {
+    "date": "2026-12-24",
+    "title": "3D-printed lithium-ion battery anodes made from waste solar cells, household plastics",
+    "url": "https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics/",
+    "source": "pv-magazine"
+   }
+  ],
+  "hydrogen": [
+   {
+    "date": "2026-12-25",
+    "title": "Daewoo E&C Targets Hydrogen Fuel Cell Power Expansion in South Korea Under Boryeong Agreement",
+    "url": "https://fuelcellsworks.com/2026/12/24/electrolyzer/daewoo-e-and-c-targets-hydrogen-fuel-cell-power-expansion-in-south-korea-under-boryeong-agreement",
+    "source": "fuelcellsworks"
+   },
+   {
+    "date": "2026-12-25",
+    "title": "New Research Examines How Hydrogen Markets Can Scale Beyond Technology",
+    "url": "https://fuelcellsworks.com/2026/12/10/h2/new-research-examines-how-hydrogen-markets-can-scale-beyond-technology",
+    "source": "fuelcellsworks"
+   },
+   {
+    "date": "2026-12-25",
+    "title": "Duos Technologies Signs Five-Year, $127 Million Agreement with Axe Compute for 10 MW Columbus Expansion with On-Site Fuel Cell Power",
+    "url": "https://fuelcellsworks.com/2026/12/24/clean-energy/duos-technologies-signs-five-year-127-million-agreement-with-axe-compute-for-10-mw-columbus-expansion-with-on-site-fuel-cell-power",
+    "source": "fuelcellsworks"
+   },
+   {
+    "date": "2026-12-25",
+    "title": "FDE Moves 49.6%-Hydrogen Discovery in Lorraine Into Make-or-Break Production Tests",
+    "url": "https://fuelcellsworks.com/2026/12/22/green-hydrogen/fde-moves-49-6-percent-hydrogen-discovery-in-lorraine-into-make-or-break-production-tests",
+    "source": "fuelcellsworks"
+   },
+   {
+    "date": "2026-12-25",
+    "title": "EnergyPathways Says UK Hydrogen-to-Power Plan Gives MESH a Third Route to Subsidy",
+    "url": "https://fuelcellsworks.com/2026/12/21/h2/energypathways-says-uk-hydrogen-to-power-plan-gives-mesh-a-third-route-to-subsidy",
+    "source": "fuelcellsworks"
+   },
+   {
+    "date": "2026-12-25",
+    "title": "Dutch Project to Store Renewable Energy as Hydrogen and E-Methane",
+    "url": "https://fuelcellsworks.com/2026/12/23/h2/dutch-project-to-store-renewable-energy-as-hydrogen-and-e-methane",
+    "source": "fuelcellsworks"
+   }
+  ],
+  "perovskite": [
+   {
+    "date": "2026-12-23",
+    "title": "Chip Industry Technical Paper Roundup: Dec. 23",
+    "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
+    "source": "semiengineering"
+   },
+   {
+    "date": "2026-12-18",
+    "title": "BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)",
+    "url": "https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory/",
+    "source": "semiengineering"
+   },
+   {
+    "date": "2026-12-18",
+    "title": "Japan funds perovskite control and battery inspection startup studies",
+    "url": "https://www.pv-magazine.com/2026/12/18/japan-funds-perovskite-control-and-battery-inspection-startup-studies/",
+    "source": "pv-magazine"
+   },
+   {
+    "date": "2026-12-17",
+    "title": "EPFL researchers push perovskite solar cell stability to new heights",
+    "url": "https://www.pv-magazine.com/2026/12/17/epfl-researchers-push-perovskite-solar-cell-stability-to-new-heights/",
+    "source": "pv-magazine"
+   },
+   {
+    "date": "2026-12-16",
+    "title": "First international round-robin test validates wafer-scale perovskite-silicon tandem efficiency measurements",
+    "url": "https://www.pv-magazine.com/2026/12/16/first-international-round-robin-test-validates-wafer-scale-perovskite-silicon-tandem-efficiency-measurements/",
+    "source": "pv-magazine"
+   },
+   {
+    "date": "2026-12-16",
+    "title": "Roll-to-roll printed tin oxide layers enable 19.52%-efficient perovskite solar cells",
+    "url": "https://www.pv-magazine.com/2026/12/16/roll-to-roll-printed-tin-oxide-layers-enable-19-52-efficient-perovskite-solar-cells/",
+    "source": "pv-magazine"
+   }
+  ],
+  "ccs": [],
+  "graphene": [
+   {
+    "date": "2026-12-13",
+    "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+    "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+    "source": "hacker-news"
+   }
+  ],
+  "crispr": [],
+  "mrna": []
+ }
+}

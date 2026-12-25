@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>技術分野の動き</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="viz-root">
+  <header>
+    <h1>技術分野の動き</h1>
+    <p class="sub" id="fresh">読み込み中…</p>
+  </header>
+
+  <section class="tiles" id="tiles" aria-label="要約"></section>
+
+  <section class="card">
+    <div class="filters">
+      <div class="seg" role="group" aria-label="期間" id="fromSeg"></div>
+      <span class="hint">分野は 3 つまで選べます（グラフの点や行を押しても選べます）</span>
+    </div>
+    <div id="chips" class="chips"></div>
+  </section>
+
+  <section class="card">
+    <h2>① いまどこが熱いか</h2>
+    <p class="sub">横は 1 年の論文数（右ほど大きい分野）、縦は直近 3 年の年平均の伸び率（上ほど伸びている分野）。破線より上なら、全分野の平均より速く伸びています。尾は過去 5 年の動きです。</p>
+    <div id="scatter" class="chart"></div>
+    <div class="slider"><label for="year">年</label><input type="range" id="year" step="1"><output id="yearOut"></output></div>
+  </section>
+
+  <section class="card">
+    <h2>② 推移と出来事</h2>
+    <div class="filters">
+      <div class="seg" role="group" aria-label="縦軸" id="modeSeg"></div>
+      <div class="seg" role="group" aria-label="横軸" id="alignSeg"></div>
+    </div>
+    <div id="legend" class="legend"></div>
+    <div id="line" class="chart"></div>
+    <ol id="events" class="events"></ol>
+  </section>
+
+  <section class="card">
+    <h2>③ 盛り上がりの移り変わり</h2>
+    <div class="filters"><div class="seg" role="group" aria-label="色の意味" id="heatSeg"></div><div id="heatLegend" class="heatlegend"></div></div>
+    <div id="heat" class="chart"></div>
+  </section>
+
+  <section class="card">
+    <h2>④ 直近のニュースと新着論文</h2>
+    <p class="sub" id="newsSub"></p>
+    <div id="news" class="chart"></div>
+    <div id="heads" class="heads"></div>
+  </section>
+
+  <section class="card notes">
+    <h2>数え方と出典</h2>
+    <ul id="notes"></ul>
+    <details><summary>数字の表（分野 × 年の論文数）</summary><div class="tablewrap" id="table"></div></details>
+    <details><summary>分野ごとの検索語</summary><div class="tablewrap" id="queries"></div></details>
+  </section>
+</main>
+<div id="tip" class="tip" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
