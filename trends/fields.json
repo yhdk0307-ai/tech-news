@@ -20,6 +20,25 @@
  ],
  "fields": [
   {
+   "id": "ai",
+   "group": "info",
+   "ja": "AI 全般",
+   "en": "Artificial intelligence",
+   "query": "\"artificial intelligence\" OR \"machine learning\"",
+   "match": [
+    "artificial intelligence",
+    "\\bAI\\b",
+    "machine learning",
+    "人工知能",
+    "機械学習"
+   ],
+   "company": [
+    "\\bA\\.?I\\b",
+    "artificial intelligence",
+    "machine learning"
+   ]
+  },
+  {
    "id": "gen_ai",
    "group": "info",
    "ja": "生成 AI・大規模言語モデル",
@@ -34,8 +53,9 @@
     "大規模言語モデル"
    ],
    "company": [
-    "\\bA\\.?I\\b",
-    "artificial intelligence"
+    "generative",
+    "\\bLLMs?\\b",
+    "\\bGPT"
    ]
   },
   {
@@ -130,7 +150,8 @@
     "量子コンピュ"
    ],
    "company": [
-    "quantum"
+    "quantum comput",
+    "qubit"
    ]
   },
   {
@@ -214,9 +235,10 @@
     "自動運転"
    ],
    "company": [
-    "autonomous",
     "self[- ]driving",
-    "driverless"
+    "driverless",
+    "autonomous (vehicle|driving)",
+    "robotaxi"
    ]
   },
   {
@@ -262,8 +284,7 @@
     "全固体電池"
    ],
    "company": [
-    "batter(y|ies)",
-    "lithium"
+    "batter(y|ies)"
    ]
   },
   {
@@ -345,7 +366,7 @@
    "company": [
     "crispr",
     "gene[- ]edit",
-    "genome"
+    "genome[- ]edit"
    ]
   },
   {

@@ -5,7 +5,7 @@ import { execFileSync } from 'node:child_process';
 import { join } from 'node:path';
 const OUT = 'data/trends/funding.json', FIRST = 2008, TMP = '/tmp/formd';
 const cfg = JSON.parse(readFileSync('trends/fields.json', 'utf8'));
-const res = cfg.fields.map((f) => [f.id, new RegExp(f.company.join('|'), 'i')]);
+const res = cfg.fields.filter((f) => f.company?.length).map((f) => [f.id, new RegExp(f.company.join('|'), 'i')]); // 社名の語が無い分野は数えない
 const sig = JSON.stringify(cfg.fields.map((f) => [f.id, f.company]));
 let prev = existsSync(OUT) ? JSON.parse(readFileSync(OUT, 'utf8')) : null;
 if (prev && prev.sig !== sig) prev = null; // 語を変えたら全部取り直す
