@@ -1,5 +1,5 @@
 // 米 SEC の Form D（私募の届け出）の四半期データから、社名に分野の語を含む会社の新しい届け出を数え、data/trends/funding.json に書く。
-// 取得済みの四半期は取り直さない（直近 2 つだけ取り直す）。curl と unzip を使う
+// 取得済みの四半期は取り直さない（直近 2 つだけ取り直す）。展開に unzip を使う
 import { readFileSync, writeFileSync, existsSync, mkdirSync, rmSync, readdirSync, statSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { join } from 'node:path';
@@ -16,6 +16,13 @@ const all = []; for (let y = FIRST; y <= now.getUTCFullYear(); y++) for (let q =
 const quarters = { ...(prev?.quarters || {}) };
 const redo = new Set(all.slice(-2));
 const todo = all.filter((q) => !quarters[q] || redo.has(q));
+// 連絡先はヘッダで送る（コマンドの引数に置かない）。エラーの文とログからは必ず取り除く
+const clean = (t) => { let x = String(t ?? '').replace(/\s+/g, ' '); if (process.env.SEC_USER_AGENT) x = x.split(process.env.SEC_USER_AGENT).join('[contact]'); return x.replace(/[\w.+-]+@[\w-]+\.[\w.-]+/g, '[contact]').slice(0, 160); };
+async function download(url, to) {
+  const r = await fetch(url, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(180000) });
+  if (!r.ok) throw new Error(`HTTP ${r.status}`);
+  writeFileSync(to, Buffer.from(await r.arrayBuffer()));
+}
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const walk = (d) => readdirSync(d).flatMap((n) => { const p = join(d, n); return statSync(p).isDirectory() ? walk(p) : [p]; });
 function table(dir, name) {
@@ -30,11 +37,11 @@ for (const q of todo) {
   let ok = false, last = '';
   for (const [dir, suf] of [['structureddata', '_d'], ['structureddata', '_d_0'], ['datastandardsinnovation', '_d'], ['datastandardsinnovation', '_d_0']]) {
     try {
-      execFileSync('curl', ['-sS', '-f', '-L', '--max-time', '180', '-A', UA, '-o', `${TMP}/q.zip`, `https://www.sec.gov/files/${dir}/data/form-d-data-sets/${q}${suf}.zip`], { stdio: ['ignore', 'ignore', 'pipe'] });
-      execFileSync('unzip', ['-o', '-q', `${TMP}/q.zip`, '-d', TMP]); ok = true; break;
-    } catch (e) { last = String(e.stderr || e.message).replace(/\s+/g, ' ').slice(0, 120); await sleep(400); }
+      await download(`https://www.sec.gov/files/${dir}/data/form-d-data-sets/${q}${suf}.zip`, `${TMP}/q.zip`);
+      execFileSync('unzip', ['-o', '-q', `${TMP}/q.zip`, '-d', TMP], { stdio: 'ignore' }); ok = true; break;
+    } catch (e) { last = /^HTTP \d+$/.test(e.message) ? e.message : `failed: ${clean(e.name)}`; await sleep(400); }
   }
-  if (!ok) { errors.push({ quarter: q, error: last }); if (/\b403\b/.test(last) && !got) break; continue; } // 最初から 403 なら名乗り方が足りない
+  if (!ok) { errors.push({ quarter: q, error: last }); if (!got) break; continue; } // 最初の四半期から取れないなら、続けても同じなので止める
   try {
     const sub = table(TMP, 'FORMDSUBMISSION'), iss = table(TMP, 'ISSUERS'), off = table(TMP, 'OFFERING');
     if (!shown) { shown = true; console.log(`columns: ${sub.head.join(',')} | ${iss.head.join(',')} | ${off.head.slice(0, 30).join(',')}`); }
@@ -55,12 +62,12 @@ for (const q of todo) {
     }
     if (!d.all[0]) throw new Error('no rows counted');
     quarters[q] = d; got++;
-  } catch (e) { errors.push({ quarter: q, error: String(e.message).slice(0, 160) }); }
+  } catch (e) { errors.push({ quarter: q, error: clean(e.message) }); }
   await sleep(300);
 }
 rmSync(TMP, { recursive: true, force: true });
-if (!Object.keys(quarters).length) { console.error(`nothing fetched: ${errors.slice(0, 3).map((e) => `${e.quarter} ${e.error}`).join(' / ')}`); process.exit(1); }
+if (!Object.keys(quarters).length) { console.error(clean(`nothing fetched: ${errors.slice(0, 3).map((e) => `${e.quarter} ${e.error}`).join(' / ')}`)); process.exit(1); }
 mkdirSync('data/trends', { recursive: true });
 writeFileSync(OUT, JSON.stringify({ source: 'SEC Form D data sets (https://www.sec.gov/dera/data/form-d)', unit: 'new Form D notices (not amendments), pooled investment funds excluded, issuer name matched; [count, total amount sold in USD]', updated_at: now.toISOString(), sig, quarters: Object.fromEntries(Object.entries(quarters).sort()), errors }, null, 1) + '\n');
 console.log(`${got} quarters fetched, ${Object.keys(quarters).length} stored, ${errors.length} errors`);
-for (const e of errors.slice(0, 8)) console.log(`  ${e.quarter}: ${e.error}`);
+for (const e of errors.slice(0, 8)) console.log(clean(`  ${e.quarter}: ${e.error}`));

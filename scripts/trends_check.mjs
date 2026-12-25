@@ -16,10 +16,13 @@ for (const e of JSON.parse(readFileSync('trends/events.json', 'utf8')).events) {
   for (const id of e.fields) if (!ids.has(id)) bad.push(`events.json: 分野が無い ${id}`);
 }
 const key = process.env.OPENALEX_API_KEY;
+const contact = process.env.SEC_USER_AGENT; // SEC へ名乗る連絡先。公開するファイルに入っていたら止める
 for (const f of ['data/trends/papers.json', 'data/trends/news.json', 'data/trends/patents.json', 'data/trends/funding.json']) {
   if (!existsSync(f)) continue;
   const t = readFileSync(f, 'utf8');
   if (key && t.includes(key)) bad.push(`${f}: 鍵が入っている`);
+  if (contact && (t.includes(contact) || contact.split(/\s+/).some((w) => w.includes('@') && t.includes(w)))) bad.push(`${f}: 連絡先が入っている`);
+  if (f.endsWith('funding.json') && /[\w.+-]+@[\w-]+\.[\w.-]+/.test(t)) bad.push(`${f}: メールアドレスらしい文字`);
   if (/api_key|authorization|bearer /i.test(t)) bad.push(`${f}: 鍵らしい文字`);
   const j = JSON.parse(t);
   if (f.endsWith('papers.json')) for (const x of j.fields) for (const [y, n] of Object.entries(x.counts)) if (!/^\d{4}$/.test(y) || !Number.isInteger(n) || n < 0) bad.push(`${f}: 数が変 ${x.id} ${y}`);

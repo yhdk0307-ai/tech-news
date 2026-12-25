@@ -204,7 +204,7 @@ function buildMetrics() {
     for (const q of qs) { const y = +q.slice(0, 4), d = D.quarters[q]; nq[y] = (nq[y] || 0) + 1; totals[y] = (totals[y] || 0) + d.all[0]; for (const [id, v] of Object.entries(d.fields)) (counts[id] ||= {})[y] = (counts[id][y] || 0) + v[0]; }
     const ys = Object.keys(nq).map(Number).sort(), full = ys.filter((y) => nq[y] === 4);
     for (const f of P.fields) { counts[f.id] ||= {}; for (const y of ys) counts[f.id][y] ||= 0; }
-    if (full.length) MET.funding = Object.assign(mk('資金', '件', ys[0], full[full.length - 1], totals, counts), { lastQ: qs[qs.length - 1] });
+    if (full.length) MET.funding = Object.assign(mk('資金調達', '件', ys[0], full[full.length - 1], totals, counts), { lastQ: qs[qs.length - 1] });
   }
 }
 const mshare = (m, id, y) => (m.totals[y] ? (m.counts[id]?.[y] ?? 0) / m.totals[y] : null);
@@ -327,7 +327,7 @@ function news() {
 function notes() {
   const day = (P.fetched_at || '').slice(0, 10), mk = (h) => { const li = el('li'); li.innerHTML = h; return li; };
   const names = Object.values(MET).map((m) => m.label).join('・');
-  $('#orderTitle').textContent = `${names}の順番`; $('#orderSub').textContent = `選んだ分野ごとに、${names}のどれが先に動いたかを見ます。丸はそれぞれのピークの年です。`; $('#orderNav').textContent = names;
+  $('#orderTitle').textContent = `${names}の順番`; $('#orderSub').textContent = `選んだ分野ごとに、${names}のどれが先に動いたかを見ます。丸はそれぞれのピークの年です。${MET.funding ? '資金調達は、会社が投資家から新しくお金を集めたときの米国での届け出の件数です（会社の資金力ではありません）。社名に分野の語がある会社だけを数えています。' : ''}`; $('#orderNav').textContent = names;
   $('#fresh').textContent = `${names}・ニュース・出来事で、分野の盛り上がりを見る。論文数は ${day} 取得、${P.first_year}〜${P.last_year} 年。`;
   $('#notes').replaceChildren(
     mk(`論文数の出典は <a href="https://openalex.org" target="_blank" rel="noopener noreferrer">OpenAlex</a>（CC0）。${day} に取得しました。分野ごとの検索語が題か要旨に出る文献を、出版年ごとに数えています（論文のほか、プレプリント・書籍の章なども含みます）。`),
@@ -340,8 +340,8 @@ function notes() {
     mk(`色分け表は、全論文に占める割合で色を付けています。「ピーク比」は、その分野の割合がいちばん高かった年を最大にしています（${P.first_year}〜${P.complete_through} 年の中で）。`),
   );
   if (MET.patents) $('#notes').append(mk(`特許の出典は米国特許商標庁の <a href="https://zenodo.org/records/15783125" target="_blank" rel="noopener noreferrer">PatentsView 最終版（2024-12-31）</a>（CC BY 4.0）。米国で公開された特許出願のうち、題か要旨に論文と同じ検索語が出るものを、公開された年ごとに数えています（${T.first_year}〜${T.last_year} 年）。出願から公開まで約 1 年半かかるので、実際の動きより遅れて見えます。配布元の更新が止まっているため、${T.last_year} 年より後はありません。米国以外の出願は入っていません。`));
-  if (MET.funding) $('#notes').append(mk(`資金の出典は米国証券取引委員会の <a href="https://www.sec.gov/dera/data/form-d" target="_blank" rel="noopener noreferrer">Form D データ</a>（私募での資金調達の届け出、${MET.funding.first} 年〜${D && MET.funding.lastQ ? MET.funding.lastQ.replace('q', ' 年 第 ') + ' 四半期' : ''}）。社名に分野の語を含む会社の、新しい届け出の件数です（訂正とファンドは除く）。社名だけで拾うので、数は実際よりかなり少なく、関係のない会社も混ざります。届け出をしない調達と、米国以外の調達は入りません。全期間で ${MIN_TOTAL} 件に届かない分野は「データなし」にしています。`));
-  if (MET.patents || MET.funding) $('#notes').append(mk('03 の「立ち上がり」は、全体に占める割合が、その分野のピークの 25% に初めて届いた年です。論文・特許・資金は数え方も国の範囲も違うので、順番は目安として見てください。'));
+  if (MET.funding) $('#notes').append(mk(`資金調達（会社が投資家から新しく集めたお金）の出典は米国証券取引委員会の <a href="https://www.sec.gov/dera/data/form-d" target="_blank" rel="noopener noreferrer">Form D データ</a>（私募での資金調達の届け出、${MET.funding.first} 年〜${D && MET.funding.lastQ ? MET.funding.lastQ.replace('q', ' 年 第 ') + ' 四半期' : ''}）。社名に分野の語を含む会社の、新しい届け出の件数です（訂正とファンドは除く）。社名だけで拾うので、数は実際よりかなり少なく、関係のない会社も混ざります。届け出をしない調達と、米国以外の調達は入りません。全期間で ${MIN_TOTAL} 件に届かない分野は「データなし」にしています。`));
+  if (MET.patents || MET.funding) $('#notes').append(mk('03 の「立ち上がり」は、全体に占める割合が、その分野のピークの 25% に初めて届いた年です。論文・特許・資金調達は数え方も国の範囲も違うので、順番は目安として見てください。'));
   const tbl = (M, node) => { const ys2 = []; for (let y = M.first; y <= M.complete; y++) ys2.push(y); const t2 = el('table'); t2.append(el('tr', {}, el('th', {}, '分野'), ...ys2.map((y) => el('th', {}, String(y)))), ...P.fields.map((f) => el('tr', {}, el('td', {}, f.ja), ...ys2.map((y) => el('td', {}, M.none.has(f.id) ? '' : num(M.counts[f.id]?.[y] ?? 0))))), el('tr', {}, el('td', {}, '全体'), ...ys2.map((y) => el('td', {}, num(M.totals[y] ?? 0))))); node.replaceChildren(t2); };
   for (const [k, sel] of [['patents', '#tablePat'], ['funding', '#tableFund']]) { if (MET[k]) tbl(MET[k], $(sel)); else $(sel).closest('details').hidden = true; }
   if (P.errors?.length) $('#notes').append(mk(`今回取得できなかった分野があり、前回の値を表示しています: ${P.errors.map((e) => F[e.id]?.ja || e.id).join('、')}`));
