@@ -9,7 +9,7 @@ const SLOTS = ['--s1', '--s2', '--s3'], MAXSEL = 3, WIN = 3, MINC = 20, TAKEOFF 
 const svg = (tag, a = {}, ...kids) => { const e = document.createElementNS(NS, tag); for (const k in a) if (a[k] != null) e.setAttribute(k, a[k]); for (const c of kids) e.append(c); return e; };
 const el = (tag, a = {}, ...kids) => { const e = document.createElement(tag); for (const k in a) if (a[k] != null) { if (k === 'class') e.className = a[k]; else e.setAttribute(k, a[k]); } for (const c of kids) e.append(c); return e; };
 const css = (v) => getComputedStyle($('.viz-root')).getPropertyValue(v).trim();
-const dark = () => matchMedia('(prefers-color-scheme: dark)').matches;
+const dark = () => false; // 端末の設定によらず明るい画面で出す
 const num = (n) => Math.round(n).toLocaleString('ja-JP');
 const compact = (n) => (n >= 1e4 ? `${+(n / 1e4).toPrecision(2)}万` : num(n));
 const pct = (g, d = 0) => `${g >= 0 ? '+' : '−'}${Math.abs(g * 100).toFixed(d)}%`;
@@ -303,6 +303,5 @@ async function main() {
   tiles(); notes(); render();
   $('#year').addEventListener('input', (e) => { S.year = +e.target.value; scatter(); });
   let w = innerWidth; addEventListener('resize', () => { if (innerWidth !== w) { w = innerWidth; render(); } });
-  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', render);
 }
 main();

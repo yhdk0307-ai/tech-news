@@ -1,18 +1,11 @@
-:root { color-scheme: light dark; }
+:root { color-scheme: light; }
 .viz-root {
   --page: #f9f9f9; --surface: #ffffff; --text: #191919; --text2: #666666; --grid: #e7e7e7; --axis: #c2c2c2; --border: rgba(11,11,11,.10);
   --s1: #257de0; --s2: #f47230; --s3: #00b894; --mute: #b5b5b5; --wash: rgba(11,11,11,.05);
 }
-@media (prefers-color-scheme: dark) {
-  .viz-root {
-    --page: #0b0b0b; --surface: #191919; --text: #efefef; --text2: #9c9c9c; --grid: #303030; --axis: #474747; --border: rgba(255,255,255,.10);
-    --s1: #338ced; --s2: #e76624; --s3: #00a888; --mute: #5c5c5c; --wash: rgba(255,255,255,.07);
-  }
-}
 * { box-sizing: border-box; }
 html, body { margin: 0; }
 body { background: #f9f9f9; font: 14px/1.6 system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Noto Sans JP", sans-serif; }
-@media (prefers-color-scheme: dark) { body { background: #0b0b0b; } }
 .viz-root { color: var(--text); max-width: 1080px; margin: 0 auto; padding: 20px 14px 60px; }
 h1 { font-size: 22px; margin: 0; font-weight: 650; }
 h2 { font-size: 16px; margin: 0 0 2px; font-weight: 650; }
