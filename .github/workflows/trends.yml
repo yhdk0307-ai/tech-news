@@ -13,7 +13,7 @@ concurrency: { group: "trends-${{ github.ref }}", cancel-in-progress: false }
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -23,6 +23,10 @@ jobs:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           FORCE: ${{ inputs.force && '1' || '' }}
       - run: node scripts/trends_news.mjs
+      - run: node scripts/trends_funding.mjs
+        continue-on-error: true
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
       - run: node scripts/trends_check.mjs
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}

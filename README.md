@@ -7,9 +7,10 @@ and writes `data/YYYY-MM-DD.json`. No API keys, no scoring. Titles and excerpts 
 ## Trends dashboard
 
 `trends.yml` builds a small dashboard on GitHub Pages: yearly paper counts per technology field (OpenAlex, refreshed weekly),
-counts of matching items in the daily feeds, and a hand-curated list of well-known events.
+patent and funding counts, counts of matching items in the daily feeds, and a hand-curated list of well-known events.
 
 - `trends/fields.json`: the fields, their OpenAlex search terms and the feed match patterns. `trends/events.json`: the events.
 - `scripts/trends_papers.mjs`, `scripts/trends_news.mjs`: write `data/trends/*.json`. `site/`: the static page (no external libraries).
+- Patents: `trends-patents` (manual run) counts US published applications from the final PatentsView release on Zenodo (static, through 2024). Funding: `scripts/trends_funding.mjs` counts new SEC Form D notices whose issuer name matches a field; SEC requires a declared contact, so set the repository secret `SEC_USER_AGENT` (for example `Name contact@example.com`). Without it the funding step is skipped and the page shows no funding data.
 - Optional repository secret `OPENALEX_API_KEY` raises the daily OpenAlex budget; one run costs about $0.02 and works without it.
 - Preview locally: `node scripts/build_site.mjs && python3 -m http.server -d _site`.

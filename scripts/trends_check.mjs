@@ -2,7 +2,7 @@
 import { readFileSync, existsSync } from 'node:fs';
 const bad = [];
 const cfg = JSON.parse(readFileSync('trends/fields.json', 'utf8'));
-const ok = ['id', 'group', 'ja', 'en', 'query', 'match'];
+const ok = ['id', 'group', 'ja', 'en', 'query', 'match', 'company'];
 const ids = new Set(), groups = new Set(cfg.groups.map((g) => g.id));
 for (const f of cfg.fields) {
   for (const k of Object.keys(f)) if (!ok.includes(k)) bad.push(`fields.json: 置かない項目 ${k}`);
@@ -16,7 +16,7 @@ for (const e of JSON.parse(readFileSync('trends/events.json', 'utf8')).events) {
   for (const id of e.fields) if (!ids.has(id)) bad.push(`events.json: 分野が無い ${id}`);
 }
 const key = process.env.OPENALEX_API_KEY;
-for (const f of ['data/trends/papers.json', 'data/trends/news.json']) {
+for (const f of ['data/trends/papers.json', 'data/trends/news.json', 'data/trends/patents.json', 'data/trends/funding.json']) {
   if (!existsSync(f)) continue;
   const t = readFileSync(f, 'utf8');
   if (key && t.includes(key)) bad.push(`${f}: 鍵が入っている`);
