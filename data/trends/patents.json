@@ -1,7 +1,7 @@
 {
  "source": "PatentsView final release 2024-12-31 (USPTO), CC BY 4.0, https://zenodo.org/records/15783125",
  "unit": "US pre-grant published applications, by publication year, matched on title or abstract",
- "built_at": "2026-12-25T05:10:29.739Z",
+ "built_at": "2026-12-25T05:45:34.953Z",
  "first_year": 2001,
  "last_year": 2024,
  "complete_through": 2024,
@@ -32,6 +32,36 @@
   "2024": 430777
  },
  "fields": [
+  {
+   "id": "ai",
+   "query": "\"artificial intelligence\" OR \"machine learning\"",
+   "counts": {
+    "2001": 8,
+    "2002": 54,
+    "2003": 60,
+    "2004": 60,
+    "2005": 70,
+    "2006": 82,
+    "2007": 93,
+    "2008": 132,
+    "2009": 146,
+    "2010": 136,
+    "2011": 116,
+    "2012": 175,
+    "2013": 192,
+    "2014": 273,
+    "2015": 344,
+    "2016": 553,
+    "2017": 932,
+    "2018": 1873,
+    "2019": 3443,
+    "2020": 5632,
+    "2021": 7377,
+    "2022": 8665,
+    "2023": 10041,
+    "2024": 11362
+   }
+  },
   {
    "id": "gen_ai",
    "query": "\"large language model\" OR \"generative AI\" OR \"generative artificial intelligence\" OR ChatGPT",
