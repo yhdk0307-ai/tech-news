@@ -1,7 +1,7 @@
 {
  "source": "PatentsView final release 2024-12-31 (USPTO), CC BY 4.0, https://zenodo.org/records/15783125",
  "unit": "US pre-grant published applications, by publication year, matched on title or abstract",
- "built_at": "2026-12-25T05:45:34.953Z",
+ "built_at": "2026-12-25T06:25:20.612Z",
  "first_year": 2001,
  "last_year": 2024,
  "complete_through": 2024,
