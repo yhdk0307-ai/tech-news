@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "fetched_at": "2026-12-26T10:24:54.835Z",
+ "fetched_at": "2026-12-26T16:03:29.226Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -479,6 +479,150 @@
    "source": "codezine",
    "published": "2026-12-26T04:00:00.000Z",
    "excerpt": ""
+  },
+  {
+   "id": "494cf5a88c84",
+   "title": "Perplexity’s AI agents audit its code every morning — session switching is now 37% faster",
+   "url": "https://thenewstack.io/perplexity-agents-faster-sessions/",
+   "source": "the-new-stack",
+   "published": "2026-12-26T15:00:00.000Z",
+   "excerpt": "While investigating the reason why Perplexity’s web app was running slower in Safari, one of the company’s coding agents exposed The post Perplexity’s AI agents audit its code every morning — session switching is now 37% faster appeared first on The New Stack ."
+  },
+  {
+   "id": "cb65798e3410",
+   "title": "KrateoSky Launches With a New Model for Building an American Drone Giant",
+   "url": "https://dronelife.com/2026/12/26/american-drone-manufacturing-krateosky/",
+   "source": "dronelife",
+   "published": "2026-12-26T13:00:19.000Z",
+   "excerpt": "The company aims to combine established drone businesses, allied technology and U.S. manufacturing to compete at a global scale. American drone manufacturing has no shortage of innovative technology. Building the industrial capacity to compete in a global market, however, presents a different challenge.…"
+  },
+  {
+   "id": "b26dd95c8a71",
+   "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+   "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+   "source": "hacker-news",
+   "published": "2026-12-26T15:33:02.000Z",
+   "excerpt": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 29 # Comments: 2"
+  },
+  {
+   "id": "2dd5cb59a388",
+   "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+   "url": "https://github.com/CyberTofue/Superintelligence-1",
+   "source": "hacker-news",
+   "published": "2026-12-26T15:29:30.000Z",
+   "excerpt": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 47 # Comments: 19"
+  },
+  {
+   "id": "b22f0f4dfc6c",
+   "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
+   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+   "source": "hacker-news",
+   "published": "2026-12-26T15:20:23.000Z",
+   "excerpt": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna Comments URL: https://news.ycombinator.com/item?id=51062008 Points: 67 # Comments: 24"
+  },
+  {
+   "id": "de209298bd32",
+   "title": "US warship spotted off Cuba as fears of military strike mount",
+   "url": "https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/",
+   "source": "hacker-news",
+   "published": "2026-12-26T15:18:05.000Z",
+   "excerpt": "Article URL: https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/ Comments URL: https://news.ycombinator.com/item?id=51061973 Points: 48 # Comments: 38"
+  },
+  {
+   "id": "76ae0a6247fe",
+   "title": "Everyone is building something and no one is using anything",
+   "url": "https://news.ycombinator.com/item?id=51061881",
+   "source": "hacker-news",
+   "published": "2026-12-26T15:10:46.000Z",
+   "excerpt": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it.…"
+  },
+  {
+   "id": "c0e7367c6d10",
+   "title": "The Bitter Lesson of Biology",
+   "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+   "source": "hacker-news",
+   "published": "2026-12-26T14:51:39.000Z",
+   "excerpt": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 25 # Comments: 12"
+  },
+  {
+   "id": "b710b3c04639",
+   "title": "We are investigating a security incident affecting the Gem platform",
+   "url": "https://status.gem.com/",
+   "source": "hacker-news",
+   "published": "2026-12-26T14:28:07.000Z",
+   "excerpt": "Article URL: https://status.gem.com Comments URL: https://news.ycombinator.com/item?id=51061402 Points: 39 # Comments: 30"
+  },
+  {
+   "id": "cf890c362a4b",
+   "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
+   "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
+   "source": "hacker-news",
+   "published": "2026-12-26T14:19:02.000Z",
+   "excerpt": "Article URL: https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives Comments URL: https://news.ycombinator.com/item?id=51061295 Points: 56 # Comments: 12"
+  },
+  {
+   "id": "21b7aca2df56",
+   "title": "Ask HN: Why are phone networks not compromised yet?",
+   "url": "https://news.ycombinator.com/item?id=51061126",
+   "source": "hacker-news",
+   "published": "2026-12-26T14:04:54.000Z",
+   "excerpt": "Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe / how haven't we heard of any major incidents yet? Comments URL: https://news.ycombinator.com/item?id=51061126 Points: 46 # Comments: 55"
+  },
+  {
+   "id": "9d4c2af1e8bf",
+   "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
+   "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
+   "source": "hacker-news",
+   "published": "2026-12-26T13:43:39.000Z",
+   "excerpt": "Article URL: https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305 Comments URL: https://news.ycombinator.com/item?id=51060935 Points: 59 # Comments: 38"
+  },
+  {
+   "id": "6d574da462dd",
+   "title": "Simpler, Faster, Alternative to Nix",
+   "url": "https://namios.dev/",
+   "source": "hacker-news",
+   "published": "2026-12-26T13:08:10.000Z",
+   "excerpt": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 156 # Comments: 82"
+  },
+  {
+   "id": "885238e4d948",
+   "title": "Lost our home in Georgia to eminent domain for a data center",
+   "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+   "source": "hacker-news",
+   "published": "2026-12-26T13:05:59.000Z",
+   "excerpt": "Article URL: https://twitter.com/Ansleysgarden/status/2135831753877016946 Comments URL: https://news.ycombinator.com/item?id=51060623 Points: 199 # Comments: 181"
+  },
+  {
+   "id": "7380769e2e6a",
+   "title": "A Year of GrapheneOS",
+   "url": "https://mossward.li/articles/a-year-of-grapheneos/",
+   "source": "hacker-news",
+   "published": "2026-12-26T12:09:13.000Z",
+   "excerpt": "Article URL: https://mossward.li/articles/a-year-of-grapheneos/ Comments URL: https://news.ycombinator.com/item?id=51060211 Points: 48 # Comments: 28"
+  },
+  {
+   "id": "3b758437e174",
+   "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+   "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+   "source": "hacker-news",
+   "published": "2026-12-26T10:26:18.000Z",
+   "excerpt": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 163 # Comments: 43"
+  },
+  {
+   "id": "ec3e9f9e102f",
+   "title": "Glibc cbrt is not monotonic",
+   "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+   "source": "hacker-news",
+   "published": "2026-12-26T08:55:13.000Z",
+   "excerpt": "Article URL: https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic Comments URL: https://news.ycombinator.com/item?id=51058956 Points: 48 # Comments: 14"
+  },
+  {
+   "id": "cfca8237cd0c",
+   "title": "マネージャーからプレイヤーに転生した僕が、2027 年に向けて押さえておきたい Google Cloud の 4 つの技術領域",
+   "url": "https://zenn.dev/google_cloud_jp/articles/82a7572741c218",
+   "source": "zenn",
+   "published": "2026-12-25T09:26:38.000Z",
+   "excerpt": "みなさん、こんにちは！Google Cloud の高田です。 この記事は Google Cloud Japan Advent Calendar 2026 の 25 日目（最終日）の記事です。メリークリスマス！ということで、24 日の夜に、いそいそとブログを書いております。 ※この記事の内容は筆者個人の見解であり、所属組織の公式見解を代表するものではありません。 今年のアドベントカレンダーは、1 日目の「2027年、AI をどう捉えるか」から始まりました。モデル自体が前提の基盤になっていく中で、これからはその周りの仕組みや仕事の進め方が問われる、というお話です。 最終日の今日は、2026 ..."
   }
  ]
 }
