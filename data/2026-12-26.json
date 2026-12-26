@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "fetched_at": "2026-12-26T16:03:29.226Z",
+ "fetched_at": "2026-12-26T19:35:13.397Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -623,6 +623,94 @@
    "source": "zenn",
    "published": "2026-12-25T09:26:38.000Z",
    "excerpt": "みなさん、こんにちは！Google Cloud の高田です。 この記事は Google Cloud Japan Advent Calendar 2026 の 25 日目（最終日）の記事です。メリークリスマス！ということで、24 日の夜に、いそいそとブログを書いております。 ※この記事の内容は筆者個人の見解であり、所属組織の公式見解を代表するものではありません。 今年のアドベントカレンダーは、1 日目の「2027年、AI をどう捉えるか」から始まりました。モデル自体が前提の基盤になっていく中で、これからはその周りの仕組みや仕事の進め方が問われる、というお話です。 最終日の今日は、2026 ..."
+  },
+  {
+   "id": "f97e61c545ad",
+   "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+   "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+   "source": "hacker-news",
+   "published": "2026-12-26T17:35:31.000Z",
+   "excerpt": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 55 # Comments: 14"
+  },
+  {
+   "id": "209d3e29d40f",
+   "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+   "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+   "source": "hacker-news",
+   "published": "2026-12-26T17:32:50.000Z",
+   "excerpt": "Article URL: https://surgehq.ai/blog/amazon-ergo-coding-benchmarks Comments URL: https://news.ycombinator.com/item?id=51063915 Points: 42 # Comments: 9"
+  },
+  {
+   "id": "cba9a4f4f7ff",
+   "title": "Ask HN: How are you hoping build a business in the AI era?",
+   "url": "https://news.ycombinator.com/item?id=51063812",
+   "source": "hacker-news",
+   "published": "2026-12-26T17:23:59.000Z",
+   "excerpt": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 33 # Comments: 31"
+  },
+  {
+   "id": "975068d68d41",
+   "title": "My blog does not have DNSSEC any more",
+   "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+   "source": "hacker-news",
+   "published": "2026-12-26T16:48:44.000Z",
+   "excerpt": "Article URL: https://www.ralfj.de/blog/2026/12/22/dnssec.html Comments URL: https://news.ycombinator.com/item?id=51063338 Points: 31 # Comments: 9"
+  },
+  {
+   "id": "8fa88aba7f82",
+   "title": "Ask HN: What is with the whole stop reading code posts?",
+   "url": "https://news.ycombinator.com/item?id=51063238",
+   "source": "hacker-news",
+   "published": "2026-12-26T16:42:17.000Z",
+   "excerpt": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has been full of “programming is dead”, “don’t read code”, “just prompt the LLM”, etc posts and speeches.…"
+  },
+  {
+   "id": "a9af9ae6594c",
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "source": "hacker-news",
+   "published": "2026-12-26T16:19:19.000Z",
+   "excerpt": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 383 # Comments: 147"
+  },
+  {
+   "id": "771e6c0b0161",
+   "title": "Global Blackboard service outage due to security incident",
+   "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+   "source": "hacker-news",
+   "published": "2026-12-26T16:09:16.000Z",
+   "excerpt": "Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq Comments URL: https://news.ycombinator.com/item?id=51062716 Points: 82 # Comments: 24"
+  },
+  {
+   "id": "d60159c1cc86",
+   "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+   "url": "https://9mothers.com/careers",
+   "source": "hacker-news",
+   "published": "2026-12-26T12:00:09.000Z",
+   "excerpt": "Article URL: https://9mothers.com/careers Comments URL: https://news.ycombinator.com/item?id=51060154 Points: 0 # Comments: 0"
+  },
+  {
+   "id": "e5aa7e4c1e58",
+   "title": "Logic Theorist",
+   "url": "https://en.wikipedia.org/wiki/Logic_Theorist",
+   "source": "hacker-news",
+   "published": "2026-12-26T10:52:03.000Z",
+   "excerpt": "Article URL: https://en.wikipedia.org/wiki/Logic_Theorist Comments URL: https://news.ycombinator.com/item?id=51059688 Points: 17 # Comments: 1"
+  },
+  {
+   "id": "eca09f0621bc",
+   "title": "Moonotype: A font that runs Lua",
+   "url": "https://moonotype.jross.dev/",
+   "source": "hacker-news",
+   "published": "2026-12-26T08:22:22.000Z",
+   "excerpt": "Article URL: https://moonotype.jross.dev/ Comments URL: https://news.ycombinator.com/item?id=51058779 Points: 27 # Comments: 3"
+  },
+  {
+   "id": "2a7ae0152cf0",
+   "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+   "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+   "source": "hacker-news",
+   "published": "2026-12-26T06:07:48.000Z",
+   "excerpt": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 67 # Comments: 2"
   }
  ]
 }
