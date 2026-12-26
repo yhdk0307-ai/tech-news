@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T11:48:04.889Z",
+ "updated_at": "2026-12-26T11:15:20.174Z",
  "note": "counts per day: fields[id] = [arXiv listings, news articles]",
  "days": {
   "2026-12-12": {
@@ -668,7 +668,7 @@
   },
   "2026-12-25": {
    "paper": 677,
-   "news": 80,
+   "news": 129,
    "fields": {
     "robotics": [
      75,
@@ -676,7 +676,7 @@
     ],
     "gen_ai": [
      169,
-     2
+     3
     ],
     "hydrogen": [
      1,
@@ -684,7 +684,7 @@
     ],
     "ai": [
      95,
-     21
+     32
     ],
     "autonomous_driving": [
      8,
@@ -714,6 +714,28 @@
      1,
      0
     ]
+   }
+  },
+  "2026-12-26": {
+   "paper": 12,
+   "news": 47,
+   "fields": {
+    "gen_ai": [
+     6,
+     2
+    ],
+    "ai": [
+     1,
+     9
+    ],
+    "additive": [
+     0,
+     1
+    ],
+    "hydrogen": [
+     0,
+     1
+    ]
    },
    "partial": true
   }
@@ -721,43 +743,61 @@
  "headlines": {
   "ai": [
    {
-    "date": "2026-12-25",
-    "title": "AIが高速に生成する時代において、開発者が握るべき「UIの品質標準」とは？ 使い続けられるUIの合格ラインを語る",
-    "url": "https://codezine.jp/article/detail/30387",
+    "date": "2026-12-26",
+    "title": "AnthropicがClaudeの「憲法」を改訂、AIエージェントとの協働指針を追加",
+    "url": "https://codezine.jp/article/detail/30803",
     "source": "codezine"
    },
    {
-    "date": "2026-12-25",
-    "title": "生成AI時代の設計・開発の判断材料に、549名調査の「BtoB UI/UX白書 2026」が公開",
-    "url": "https://codezine.jp/article/detail/30837",
-    "source": "codezine"
-   },
-   {
-    "date": "2026-12-25",
-    "title": "数百〜数千人に理由まで聞く調査設計を解説、Kikuviがホワイトペーパー「AIヒアリングが変えるリサーチ」を無料公開",
-    "url": "https://codezine.jp/article/detail/30839",
-    "source": "codezine"
-   },
-   {
-    "date": "2026-12-25",
-    "title": "Perplexity、複数モデルを切り替えられるAIコーディングエージェントを提供開始",
-    "url": "https://codezine.jp/article/detail/30842",
-    "source": "codezine"
-   },
-   {
-    "date": "2026-12-25",
-    "title": "AIが書いたコードの説明が読めないので、「読める形」にする skill を作って比べてみた",
-    "url": "https://qiita.com/27am/items/fdef6cceff9d38c28e50?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "date": "2026-12-26",
+    "title": "AIに「可」の成績をつけられた自社HPを「優」にした話",
+    "url": "https://qiita.com/yume0112/items/1e7d5f04ae5a13228a71?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
     "source": "qiita-popular"
    },
    {
-    "date": "2026-12-25",
-    "title": "Jira AI「Rovo」が結構やるやつだった",
-    "url": "https://qiita.com/QA_Demon/items/dd1d5574732dd8c50dbb?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "date": "2026-12-26",
+    "title": "Power BI の今年、2027年に向けてちょっと未来のお話",
+    "url": "https://qiita.com/yugoes1021/items/640dcdc2c69a03ba2022?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
+   },
+   {
+    "date": "2026-12-26",
+    "title": "AWS Greenlight for Agentsの公式サンプルを動かして、作られたポリシーを読んでみた",
+    "url": "https://qiita.com/ohina/items/e491fd22dd3509cb9504?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
+   },
+   {
+    "date": "2026-12-26",
+    "title": "Copilot Cowork や Claude Desktop の Computer Use で 技術検証を自動化",
+    "url": "https://qiita.com/katohiro_fi/items/e13fffc573fbaa22c485?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
+   },
+   {
+    "date": "2026-12-26",
+    "title": "新人ClaudeCodeにサンタを呼んだ話 ～新人AI制御ハーネスの振り返り～",
+    "url": "https://qiita.com/WdknWdkn/items/6a662c824d907dc8120a?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
     "source": "qiita-popular"
    }
   ],
   "gen_ai": [
+   {
+    "date": "2026-12-26",
+    "title": "Evil Attractor States in LLMs",
+    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "source": "hacker-news"
+   },
+   {
+    "date": "2026-12-26",
+    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+    "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+    "source": "hacker-news"
+   },
+   {
+    "date": "2026-12-25",
+    "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+    "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+    "source": "hacker-news"
+   },
    {
     "date": "2026-12-25",
     "title": "生成AI時代の設計・開発の判断材料に、549名調査の「BtoB UI/UX白書 2026」が公開",
@@ -775,24 +815,6 @@
     "title": "社内でローカルLLMを構築して使ってみた話",
     "url": "https://zenn.dev/genda_jp/articles/fbf3d38427d8cc",
     "source": "zenn"
-   },
-   {
-    "date": "2026-12-24",
-    "title": "【AI vs サンタ】1歳の娘へのクリスマスプレゼント対決！サンタ（親）がAIに負けるわけないよね（フラグ）",
-    "url": "https://qiita.com/Kuroyanagi96/items/010a5d7afcba97bd522e?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
-    "source": "qiita-popular"
-   },
-   {
-    "date": "2026-12-23",
-    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-    "url": "https://github.com/erfanzar/inferrex",
-    "source": "hacker-news"
-   },
-   {
-    "date": "2026-12-23",
-    "title": "生成 AI の使いすぎ、Google Cloud ではどう防ぐ? 気づく・止める・絞るで整理した",
-    "url": "https://qiita.com/ta-ito0611/items/16e9df0af3c04e80c1e9?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
-    "source": "qiita-popular"
    }
   ],
   "deep_learning": [
@@ -1019,6 +1041,12 @@
   ],
   "additive": [
    {
+    "date": "2026-12-26",
+    "title": "【エニプラボ】MakerChip作成プロジェクト",
+    "url": "https://qiita.com/kbysnbt/items/0244d86d1c0d8708fa23?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
+   },
+   {
     "date": "2026-12-24",
     "title": "3D Printing Industry review of the year: April 2026",
     "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-april-2026-290579/",
@@ -1047,12 +1075,6 @@
     "title": "3D-printed lithium-ion battery anodes made from waste solar cells, household plastics",
     "url": "https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics/",
     "source": "pv-magazine"
-   },
-   {
-    "date": "2026-12-24",
-    "title": "TNO marks Dutch first for 3D printed medicine",
-    "url": "https://3dprintingindustry.com/news/tno-marks-dutch-first-for-3d-printed-medicine-290731/",
-    "source": "3dprinting-industry"
    }
   ],
   "digital_twin": [
@@ -1085,6 +1107,12 @@
   ],
   "hydrogen": [
    {
+    "date": "2026-12-26",
+    "title": "Gemini Helium の「出力トークン40%以上削減」を読み解く",
+    "url": "https://qiita.com/m-ieiri/items/8052a05b1f295d99d4b9?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
+   },
+   {
     "date": "2026-12-25",
     "title": "Daewoo E&C Targets Hydrogen Fuel Cell Power Expansion in South Korea Under Boryeong Agreement",
     "url": "https://fuelcellsworks.com/2026/12/24/electrolyzer/daewoo-e-and-c-targets-hydrogen-fuel-cell-power-expansion-in-south-korea-under-boryeong-agreement",
@@ -1112,12 +1140,6 @@
     "date": "2026-12-25",
     "title": "EnergyPathways Says UK Hydrogen-to-Power Plan Gives MESH a Third Route to Subsidy",
     "url": "https://fuelcellsworks.com/2026/12/21/h2/energypathways-says-uk-hydrogen-to-power-plan-gives-mesh-a-third-route-to-subsidy",
-    "source": "fuelcellsworks"
-   },
-   {
-    "date": "2026-12-25",
-    "title": "Dutch Project to Store Renewable Energy as Hydrogen and E-Methane",
-    "url": "https://fuelcellsworks.com/2026/12/23/h2/dutch-project-to-store-renewable-energy-as-hydrogen-and-e-methane",
     "source": "fuelcellsworks"
    }
   ],

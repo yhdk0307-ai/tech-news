@@ -1,7 +1,7 @@
 {
  "source": "SEC Form D data sets (https://www.sec.gov/dera/data/form-d)",
  "unit": "new Form D notices (not amendments), pooled investment funds excluded, issuer name matched; [count, total amount sold in USD]",
- "updated_at": "2026-12-25T11:48:04.938Z",
+ "updated_at": "2026-12-26T11:15:20.417Z",
  "sig": "[[\"ai\",[\"\\\\bA\\\\.?I\\\\b\",\"artificial intelligence\",\"machine learning\"]],[\"gen_ai\",[\"\\\\bgenerative\\\\b\",\"\\\\bLLMs?\\\\b\",\"\\\\bGPT\"]],[\"deep_learning\",[\"deep learning\"]],[\"big_data\",[\"big data\"]],[\"cloud\",[\"\\\\bcloud\"]],[\"iot\",[\"\\\\bIoT\\\\b\",\"internet of things\"]],[\"blockchain\",[\"blockchain\",\"crypto\",\"bitcoin\",\"web3\"]],[\"quantum\",[\"quantum comput\",\"qubit\"]],[\"xr\",[\"\\\\b[VX]R\\\\b\",\"virtual reality\",\"augmented reality\",\"metaverse\"]],[\"comm_5g\",[\"\\\\b5G\\\\b\"]],[\"robotics\",[\"robot\"]],[\"drone\",[\"drone\",\"\\\\bUA[VS]\\\\b\",\"unmanned\"]],[\"autonomous_driving\",[\"self[- ]driving\",\"driverless\",\"autonomous (vehicle|driving)\",\"robotaxi\"]],[\"additive\",[\"3D[- ]?print\",\"additive manufactur\"]],[\"digital_twin\",[\"digital twin\"]],[\"li_battery\",[\"batter(y|ies)\"]],[\"hydrogen\",[\"hydrogen\",\"fuel cell\"]],[\"perovskite\",[\"perovskite\"]],[\"ccs\",[\"carbon capture\",\"carbon removal\",\"direct air\"]],[\"graphene\",[\"graphene\"]],[\"crispr\",[\"crispr\",\"gene[- ]edit\",\"genome[- ]edit\"]],[\"mrna\",[\"\\\\bm?RNA\\\\b\"]]]",
  "quarters": {
   "2008q1": {
