@@ -1,0 +1,204 @@
+{
+ "date": "2026-12-26",
+ "fetched_at": "2026-12-26T00:39:40.525Z",
+ "errors": [
+  {
+   "source": "offshore-energy",
+   "error": "HTTP 429"
+  }
+ ],
+ "items": [
+  {
+   "id": "d96d1161f84f",
+   "title": "Amortizing Both Levels of Hierarchical JEPA Planning with Learned Macro-Action Proposals and Action Decoders",
+   "url": "https://arxiv.org/abs/2612.27272",
+   "source": "arxiv-cs-ro",
+   "published": "2026-12-25T05:00:00.000Z",
+   "excerpt": "Two-level H-JEPA (Zhang et al., 2026) learns a separate latent space per level and pla ns via top-down gradient-based MPC. However, iterative gradient search at both levels is slow (25 s/task on an H200 GPU for Push-T s42, 68% in level-2 search) and can explo it world-model errors.…"
+  },
+  {
+   "id": "149433f1609d",
+   "title": "BAP-SQL: Budget-Aware Planning for Agentic Text-to-SQL",
+   "url": "https://arxiv.org/abs/2608.02876",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-25T05:00:00.000Z",
+   "excerpt": "Tool-using agents do not merely consume observations: their actions determine what arrives next. In agentic text-to-SQL, a broad query can spend context and database work before useful evidence appears, while post-hoc compression cannot recover omitted rows or expended work.…"
+  },
+  {
+   "id": "1b344614ea5f",
+   "title": "Rethinking Probability-Based Reinforcement Learning From Posterior Concentration",
+   "url": "https://arxiv.org/abs/2610.01458",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-25T05:00:00.000Z",
+   "excerpt": "Verifier-free reinforcement learning with probability-based rewards offers a promising way to train LLMs on general reasoning tasks where external verifiers are unavailable. Yet the reliability of these rewards, especially in long-horizon reasoning, remains underexplored.…"
+  },
+  {
+   "id": "8ec5900269bf",
+   "title": "The Information Cost of Finite-Alphabet Policy Evaluation",
+   "url": "https://arxiv.org/abs/2612.27533",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-25T05:00:00.000Z",
+   "excerpt": "What must an experiment retain when outcomes arrive after the data used to choose actions have expired? We study policy comparisons from pooled counts of a finite label assigned before each binary outcome. A policy minimizing variance with complete records can force a larger alphabet than a policy designed for the available storage.…"
+  },
+  {
+   "id": "48e52c153581",
+   "title": "VERGE-Mem: Counterfactual Policy Learning for Action-Conditioned Memory Intervention",
+   "url": "https://arxiv.org/abs/2612.27839",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-25T05:00:00.000Z",
+   "excerpt": "Long-horizon LLM agents increasingly reuse experience from prior interactions to guide later decisions. Prior work has explored conditional guidance, selective reminders, and utility-aware memory selection. However, even relevant and verified memories may not warrant intervention; applying them unnecessarily can incur additional costs without improving the current decision.…"
+  },
+  {
+   "id": "ff7ab5c00620",
+   "title": "Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems",
+   "url": "https://arxiv.org/abs/2612.28144",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-25T05:00:00.000Z",
+   "excerpt": "Agent memory systems consolidate information from many sources into one persistent store that an agent later consults when answering. However, consolidation also makes revocation hard. Most memory systems only offer a delete function, which can leave revoked content in place (over-retention) or remove content that other sources still support (over-redaction).…"
+  },
+  {
+   "id": "07f5afb780ee",
+   "title": "PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription",
+   "url": "https://arxiv.org/abs/2612.28470",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-25T05:00:00.000Z",
+   "excerpt": "Safe exercise guidance requires large language models (LLMs) to combine exercise-science reasoning, medical risk triage, and actionable program design. Static multiple-choice exams permit guessing shortcuts, and additive rubrics can mask unsafe advice. We introduce PACE-Bench to evaluate exercise-science reasoning (Track 1) and clinical exercise prescription (Track 2).…"
+  },
+  {
+   "id": "312d9547478c",
+   "title": "DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression",
+   "url": "https://arxiv.org/abs/2612.28907",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-25T05:00:00.000Z",
+   "excerpt": "Context compression can reduce language model inference costs, but a fixed retention budget may discard essential evidence in one input while retaining redundant passages in another. We introduce Differentiated Context Compression (DiffContext), a controller that selects a budget for each input while keeping the compressor and task model frozen.…"
+  },
+  {
+   "id": "b72064791072",
+   "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
+   "url": "https://arxiv.org/abs/2612.29341",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-25T05:00:00.000Z",
+   "excerpt": "Language models are commonly trained with reinforcement learning (RL) using reward signals that can unintentionally incentivize undesirable behaviors. We investigate whether chain-of-thought (CoT) monitoring and white-box interpretability methods can detect hidden biases learned through RL.…"
+  },
+  {
+   "id": "4c33a01de9d6",
+   "title": "Human and GenAI Responses to Newcomers: From First Pull Requests to Subsequent Contributions",
+   "url": "https://arxiv.org/abs/2612.28893",
+   "source": "arxiv-cs-se",
+   "published": "2026-12-25T05:00:00.000Z",
+   "excerpt": "The response to a newcomer's first pull request (PR) has long been linked to their subsequent contributions. Generative AI (GenAI) review tools are increasingly providing such responses. Yet it remains unclear whether GenAI responses can support newcomers as human responses do.…"
+  },
+  {
+   "id": "87b8a3bacb0f",
+   "title": "Judging Without Gold: Gold-Free Estimation of LLM-Judge Accuracy and Its Failure Modes",
+   "url": "https://arxiv.org/abs/2612.28080",
+   "source": "arxiv-cs-cl",
+   "published": "2026-12-25T05:00:00.000Z",
+   "excerpt": "LLM judges are how evaluation scales, but the judges' own accuracy is usually asserted rather than measured, because gold labels are exactly what the judge was meant to replace.…"
+  },
+  {
+   "id": "8edcfb93dd45",
+   "title": "How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory",
+   "url": "https://arxiv.org/abs/2612.28608",
+   "source": "arxiv-cs-cl",
+   "published": "2026-12-25T05:00:00.000Z",
+   "excerpt": "Hybrid language models combine a few softmax-attention layers, which store the context token by token in a KV cache, with many linear-attention layers, which compress it into a fixed-size recurrent state.…"
+  },
+  {
+   "id": "6ce5fb37d4f4",
+   "title": "Powering Progress With Renewable Energy",
+   "url": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
+   "source": "ieee-spectrum",
+   "published": "2026-12-18T19:00:01.000Z",
+   "excerpt": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now. That’s why Wei Jen Lee says he became a power engineer.…"
+  },
+  {
+   "id": "5e8123047fa4",
+   "title": "Why Tonga Is Betting on Underwater Volcano Power",
+   "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+   "source": "ieee-spectrum",
+   "published": "2026-12-18T14:00:01.000Z",
+   "excerpt": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity. But the South Pacific island nation’s lack of land and frequent storms discourage building new energy generation above ground—or even above water.…"
+  },
+  {
+   "id": "2bce7c1a0227",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "source": "hf-blog",
+   "published": "2026-12-18T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "dee40b7f206d",
+   "title": "End of an Era",
+   "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+   "source": "hacker-news",
+   "published": "2026-12-25T21:29:57.000Z",
+   "excerpt": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 110 # Comments: 79"
+  },
+  {
+   "id": "b9f41ff57616",
+   "title": "Show HN: Zr – Ruby compiler written in Ruby",
+   "url": "https://github.com/ryanseys/zr",
+   "source": "hacker-news",
+   "published": "2026-12-25T21:17:37.000Z",
+   "excerpt": "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is self-hosting so the zr binary can compile itself from Ruby source to the same bytes. I’m sure there are plenty of bugs left to fix.…"
+  },
+  {
+   "id": "fa5f6478473b",
+   "title": "Recreation of the EIM-1 wedding alignment incident",
+   "url": "https://heartofthelake.art/",
+   "source": "hacker-news",
+   "published": "2026-12-25T20:44:57.000Z",
+   "excerpt": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 33 # Comments: 30"
+  },
+  {
+   "id": "e06f5204c3ed",
+   "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+   "url": "https://github.com/daedlock/hyperbox",
+   "source": "hacker-news",
+   "published": "2026-12-25T20:26:59.000Z",
+   "excerpt": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 96 # Comments: 40"
+  },
+  {
+   "id": "b10eee39ed43",
+   "title": "Ask HN: What fiction books have you been reading in 2026?",
+   "url": "https://news.ycombinator.com/item?id=51053147",
+   "source": "hacker-news",
+   "published": "2026-12-25T19:53:20.000Z",
+   "excerpt": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year? As for myself, I've finally read A Tale of Two Cities, by Charles Dickens.…"
+  },
+  {
+   "id": "0cb987198469",
+   "title": "Why does England have green belts?",
+   "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
+   "source": "hacker-news",
+   "published": "2026-12-25T18:49:05.000Z",
+   "excerpt": "Article URL: https://worksinprogress.co/issue/why-does-england-have-green-belts/ Comments URL: https://news.ycombinator.com/item?id=51052555 Points: 34 # Comments: 31"
+  },
+  {
+   "id": "679d2d2898ab",
+   "title": "World's largest telescope dome perform its first half-turn",
+   "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+   "source": "hacker-news",
+   "published": "2026-12-25T17:57:49.000Z",
+   "excerpt": "Article URL: https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912 Comments URL: https://news.ycombinator.com/item?id=51051998 Points: 63 # Comments: 13"
+  },
+  {
+   "id": "4ba6e077ad3e",
+   "title": "Leonard Bernstein – What is a Melody? [video]",
+   "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+   "source": "hacker-news",
+   "published": "2026-12-25T17:44:51.000Z",
+   "excerpt": "Article URL: https://www.youtube.com/watch?v=rytQgMhjh5I Comments URL: https://news.ycombinator.com/item?id=51051835 Points: 34 # Comments: 6"
+  },
+  {
+   "id": "4751aa61a991",
+   "title": "Hugging FaceがQwen4向けLoRAアダプターを公開、3段階の推論レベルに1つで対応",
+   "url": "https://codezine.jp/article/detail/30793",
+   "source": "codezine",
+   "published": "2026-12-26T00:00:00.000Z",
+   "excerpt": ""
+  }
+ ]
+}

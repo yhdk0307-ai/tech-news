@@ -1,10 +1,6 @@
 {
- "latest": "2026-12-25.json",
+ "latest": "2026-12-26.json",
  "recent": [
-  {
-   "file": "2026-12-23.json",
-   "count": 1032
-  },
   {
    "file": "2026-12-24.json",
    "count": 934
@@ -12,6 +8,10 @@
   {
    "file": "2026-12-25.json",
    "count": 806
+  },
+  {
+   "file": "2026-12-26.json",
+   "count": 24
   }
  ]
 }
