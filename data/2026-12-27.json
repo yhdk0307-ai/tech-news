@@ -1,14 +1,10 @@
 {
  "date": "2026-12-27",
- "fetched_at": "2026-12-27T00:17:39.719Z",
+ "fetched_at": "2026-12-27T10:38:02.589Z",
  "errors": [
   {
    "source": "offshore-energy",
    "error": "HTTP 429"
-  },
-  {
-   "source": "pv-magazine",
-   "error": "HTTP 503"
   }
  ],
  "items": [
@@ -242,6 +238,278 @@
    "url": "https://codezine.jp/article/detail/30795",
    "source": "codezine",
    "published": "2026-12-27T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "f0820a2a6aab",
+   "title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba",
+   "url": "https://gcaptain.com/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba/",
+   "source": "gcaptain",
+   "published": "2026-12-27T01:25:47.000Z",
+   "excerpt": "By Manuela Tobias Dec 26, 2026 (Bloomberg) –The Dominican Republic said it seized a shipment of diesel fuel heading to Cuba Saturday as the US ramps up pressure on Havana. Read..."
+  },
+  {
+   "id": "d796101a6526",
+   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "url": "https://www.nippon.com/en/articles/-/58275",
+   "source": "hacker-news",
+   "published": "2026-12-27T09:16:39.000Z",
+   "excerpt": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 49 # Comments: 14"
+  },
+  {
+   "id": "43da2e86e18c",
+   "title": "Ask HN: Writing a Book",
+   "url": "https://news.ycombinator.com/item?id=51071910",
+   "source": "hacker-news",
+   "published": "2026-12-27T09:00:01.000Z",
+   "excerpt": "I'm writing a sci-fi/fantasy book series, I'm 117 pages in. Where would one post it to get feedback? Comments URL: https://news.ycombinator.com/item?id=51071910 Points: 10 # Comments: 9"
+  },
+  {
+   "id": "60c25ed879a4",
+   "title": "Dav1d 1.6.0 Concorde",
+   "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+   "source": "hacker-news",
+   "published": "2026-12-27T06:48:48.000Z",
+   "excerpt": "Article URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/ Comments URL: https://news.ycombinator.com/item?id=51071146 Points: 118 # Comments: 20"
+  },
+  {
+   "id": "e21cded9fb87",
+   "title": "Stryker – What is mutation testing?",
+   "url": "https://stryker-mutator.io/docs/",
+   "source": "hacker-news",
+   "published": "2026-12-27T06:47:44.000Z",
+   "excerpt": "Article URL: https://stryker-mutator.io/docs/ Comments URL: https://news.ycombinator.com/item?id=51071138 Points: 48 # Comments: 21"
+  },
+  {
+   "id": "acd902f271f8",
+   "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+   "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+   "source": "hacker-news",
+   "published": "2026-12-27T04:46:00.000Z",
+   "excerpt": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 50 # Comments: 20"
+  },
+  {
+   "id": "48fbd8e1370b",
+   "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+   "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+   "source": "hacker-news",
+   "published": "2026-12-27T04:36:46.000Z",
+   "excerpt": "Article URL: https://tianxingwu.github.io/pages/WorldFlow/ Comments URL: https://news.ycombinator.com/item?id=51070392 Points: 70 # Comments: 5"
+  },
+  {
+   "id": "319ab42324ca",
+   "title": "OSAI Defense",
+   "url": "https://osaidefense.org/",
+   "source": "hacker-news",
+   "published": "2026-12-27T04:16:32.000Z",
+   "excerpt": "Article URL: https://osaidefense.org/ Comments URL: https://news.ycombinator.com/item?id=51070257 Points: 137 # Comments: 26"
+  },
+  {
+   "id": "b703fd06f8d3",
+   "title": "Dither is a programming language for creative coding",
+   "url": "https://dither-lang.netlify.app/",
+   "source": "hacker-news",
+   "published": "2026-12-27T03:57:34.000Z",
+   "excerpt": "Article URL: https://dither-lang.netlify.app/ Comments URL: https://news.ycombinator.com/item?id=51070142 Points: 94 # Comments: 17"
+  },
+  {
+   "id": "6e499354eb9d",
+   "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+   "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+   "source": "hacker-news",
+   "published": "2026-12-27T03:47:52.000Z",
+   "excerpt": "Article URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and Comments URL: https://news.ycombinator.com/item?id=51070087 Points: 102 # Comments: 119"
+  },
+  {
+   "id": "8c13ed7382b1",
+   "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+   "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+   "source": "hacker-news",
+   "published": "2026-12-27T02:28:47.000Z",
+   "excerpt": "Article URL: https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer Comments URL: https://news.ycombinator.com/item?id=51069516 Points: 63 # Comments: 15"
+  },
+  {
+   "id": "dc29c70000d5",
+   "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+   "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+   "source": "hacker-news",
+   "published": "2026-12-26T20:01:22.000Z",
+   "excerpt": "Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ Comments URL: https://news.ycombinator.com/item?id=51065904 Points: 317 # Comments: 23"
+  },
+  {
+   "id": "f6b7e9835cfb",
+   "title": "How BART (Balanced Routing Tables) works",
+   "url": "https://gaissmai.github.io/bart/",
+   "source": "hacker-news",
+   "published": "2026-12-26T16:00:24.000Z",
+   "excerpt": "Article URL: https://gaissmai.github.io/bart/ Comments URL: https://news.ycombinator.com/item?id=51062572 Points: 51 # Comments: 26"
+  },
+  {
+   "id": "ee7a2964a7b0",
+   "title": "投資界隈の「逆神」を数理モデルで考えてみた",
+   "url": "https://zenn.dev/ageonsen/articles/d1a97a62989d29",
+   "source": "zenn",
+   "published": "2026-12-27T02:55:35.000Z",
+   "excerpt": "この記事を書いたきっかけは、UKIさんの以下の投稿です。 YouTubeだけでなく、Xでもいわゆる「逆神」と呼ばれる投資系インフルエンサーが散見されます。あまりにも見事に逆を行く投資家もいるので、何かしら個人の投資スキル以外の要因も影響しているのではないかと考えました。 特に気になったのが、彼らのフォロワー数です。逆神として認識されているにもかかわらず、多くのフォロワーを抱えているというのは、なかなか面白い現象だと思います。 そこで、フォロワー数とフォロワーが認識する投資家の予測能力には、何らかの相互作用があるのではないかと考え、進化ゲーム理論を用いて簡単な数理モデルを立て、その性質を調..."
+  },
+  {
+   "id": "264999807a52",
+   "title": "AIで作業量の差がつかなくなった今、エンジニアに何を期待するか - 開発部のグレード定義を作り直した話 -",
+   "url": "https://zenn.dev/hacobell_dev/articles/3f6717aeae29e3",
+   "source": "zenn",
+   "published": "2026-12-25T00:01:27.000Z",
+   "excerpt": "この記事はHacobell Developers Advent Calendar 2026の25日目、最終日の記事です。 ハコベルでシステム開発部長/VPoEを務めている丸山です。 今年のカレンダーには、AIで仕事のやり方が変わった話が並びました。通して読むと、共通する流れが見えます。AIが書く量と速さは大きく伸びた一方で、人が読んで判断し、決めるところが新しいボトルネックになり、各チームはそこを作り直しています。 では、AIが作る時代に、エンジニアには何を期待し、何を目指すのでしょうか。最終日のこの記事では、この問いに対するハコベルの開発組織としての考えを書きます。我々はこの秋にグレー..."
+  },
+  {
+   "id": "a024717cddf6",
+   "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
+   "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-27T01:25:29.000Z",
+   "excerpt": "週末の2日間、Claude Code やコーディングエージェントと並走して、数年前なら3ヶ月はかかったはずのアプリを作り上げた。UIは整っているし、テストも通る。巷で揶揄されるような使い捨ての生成物（AIスロップ）ではない。 公開ボタンを押す。Xに #個人開発 を付けてデモ..."
+  },
+  {
+   "id": "ad9e203f725f",
+   "title": "クソなアーキテクチャ「クソーンアーキテクチャ」を作ってみた",
+   "url": "https://qiita.com/0ts_st/items/b363e7402b06f697fdfc?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-24T13:18:43.000Z",
+   "excerpt": "こんにちは、わかとです。 ソフトウェアの設計について調べていると、クリーンアーキテクチャや関心の分離、依存性逆転の原則など、さまざまな考え方に出会います。 変更しやすくするために責務を分ける。 具体的な技術の詳細に振り回されないように依存関係を整理する。 どれも大切そうです..."
+  },
+  {
+   "id": "7a4c407b003d",
+   "title": "「ありがとう」と「対話」でつくる心理的安全性 ― 受け止めると受け入れるは違う、現場リーダーの実践",
+   "url": "https://qiita.com/teppei19980914/items/77de60fa4e731ca9edf7?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-27T05:34:38.000Z",
+   "excerpt": "この記事は約11分で読めます。 「ありがとう」を言えば心理的安全性が高まる、という話ではありません。感謝すべきことと指摘すべきことを切り分けること、そして「受け止める」と「受け入れる」を混同しないこと。この2点を外すと、感謝も対話も形だけのものになってしまいます。 本記..."
+  },
+  {
+   "id": "78d862fafd77",
+   "title": "2026年に買ってよかった技術書4選【ネットワークエンジニア編】",
+   "url": "https://qiita.com/Kimihusa_Abe/items/aeb18bad2b0bfb7ecfb3?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-26T14:12:17.000Z",
+   "excerpt": "はじめに ネットワークエンジニア経験3年(4年目)でオンプレのエンタープライズネットワークを中心に仕事をしています。 2026年に購入・読了した技術書の中から、特に「買ってよかった」と思えた4冊を紹介します。 前提 筆者の業務領域：DCネットワークの設計・構築、仮想..."
+  },
+  {
+   "id": "a17ca211e2e0",
+   "title": "すきやねん Azure !! を宣伝し隊 -2026 年振り返り-",
+   "url": "https://qiita.com/aktsmm/items/a7bf92660a0f17bb7874?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-24T22:09:01.000Z",
+   "excerpt": "この記事は Microsoft Azure Tech Advent Calendar 2026🎄 の 25 日目の記事 です。 2026 年版「すきやねん Azure !!」活動報告 こんにちは、駆け出しアーキテクトのやまぱん！です！ 補足コメントや質問、いいね、拡散、..."
+  },
+  {
+   "id": "037ea09d741a",
+   "title": "react-iconsを使うメモ",
+   "url": "https://qiita.com/J-T_ky2g/items/3407b39a34ca669aa269?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-26T08:37:06.000Z",
+   "excerpt": "メモ インストール npm install react-icons --save コードに書く 欲しいアイコン を見て、import とコンポーネントを記述する 参考"
+  },
+  {
+   "id": "81a2862d9aa9",
+   "title": "「人が書きました」っていいよね",
+   "url": "https://qiita.com/jnchito/items/edf1fb6f687d9326f448?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-27T00:18:53.000Z",
+   "excerpt": "はじめに 昨日、『Ruby 4.1で発生する「プロを目指す人のためのRuby入門 改訂2版」との差異について』という記事を書きました。 「さくっと書いてさくっと公開しよう。目標は1時間ぐらいかな」と思って書き始めたのですが、結局3〜4時間かけてしまいました。 まあ、..."
+  },
+  {
+   "id": "2c51546dd65a",
+   "title": "プログラミング言語の過去と未来を考える",
+   "url": "https://qiita.com/mylifewithviolin/items/f52b97a851399c2de3bd?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-26T11:16:59.000Z",
+   "excerpt": "はじめに Qiitaアドベントカレンダー２０２６のお題に「人が書きましたカレンダー」というのがあって、2026年12月26日の時点でまだ空きがあったり枠だけ登録してまだ記事がない枠もあったので、書いてみることにしました。 プログラミング言語の過去と未来を考える どんな..."
+  },
+  {
+   "id": "35eac1e7887c",
+   "title": "Museで公式チラシ1,544件を毎日収集する設計——照合率63.7%と、失敗を「不明」で残す期間判定",
+   "url": "https://qiita.com/kizashilab/items/7a9b753548d2daacd321?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-26T10:03:54.000Z",
+   "excerpt": "価格データ1,544件、店舗マスター369店。これを毎日自動で集めて地図に出す仕組みを回しています。売上はまだ0円です。なぜ続けるのか、という話の前に、まず分母を全部出します。 実測（2026-12-26朝時点） 価格DB：1,544件（12/25昼に+78件、本日朝は..."
+  },
+  {
+   "id": "18eefcce2ad6",
+   "title": "mspdebug直ってた",
+   "url": "https://qiita.com/yamori813/items/1828bd95a60b565e1169?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-26T02:19:35.000Z",
+   "excerpt": "FreeBSDでビルドしたバイナリでprogでエラーが出ていたので、issueを上げておいたのがクローズされていたので、githubのコードを拾って確認してみたところちゃんと直っていました。make WITHOUT_READLINE=yesでビルドできます。BSD make..."
+  },
+  {
+   "id": "fed7f84d3a99",
+   "title": "Ruby 4.1で発生する「プロを目指す人のためのRuby入門 改訂2版」との差異について",
+   "url": "https://qiita.com/jnchito/items/360dd0a1e5158eacbf4c?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-26T12:34:32.000Z",
+   "excerpt": "はじめに 2026年12月25日に、Rubyの新しいバージョンであるRuby 4.1がリリースされました。 一方、2021年12月2日に出版した書籍「プロを目指す人のためのRuby入門 改訂2版」（通称・チェリー本。以下、本書）は執筆当時最新だったRuby 3.0を..."
+  },
+  {
+   "id": "0d71b21c58b1",
+   "title": "AI駆動でFreeBSD用ツールを作ってみた話",
+   "url": "https://qiita.com/yshdsnd/items/2af1af6b0430dceff300?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-26T15:34:12.000Z",
+   "excerpt": "1. はじめに ― せっかく Antigravity CLI が動くならコードを書かせたい 先日、FreeBSD の Linuxulator 上で Google の Antigravity CLI（agy）を動かした話を書きました。 https://qiita.com/y..."
+  },
+  {
+   "id": "4a67466dec24",
+   "title": "𝓗𝓪𝓹𝓹𝔂 𝓜𝓮𝓻𝓻𝔂 𝓒𝓱𝓻𝓲𝓼𝓽𝓶𝓪𝓼... 𝟚𝟘𝟚𝟞",
+   "url": "https://qiita.com/ver1000000/items/2002f762786e61932a15?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-26T18:01:47.000Z",
+   "excerpt": "本記事はAngular Advent Calendar 2026の24日目の記事です❗ 23日目は @Seyyyy さんで、25日目は @lacolaco さんです❗ ハッピーメリークリスマス！ ……でした！ 人生初インフルで高熱を出して寝ておりました。 大遅刻です。 すみ..."
+  },
+  {
+   "id": "74ed262834f8",
+   "title": "「Error: Argument of type 'unknown' is not assignable to parameter of type 'string | Uint8Array '.」の解決方法",
+   "url": "https://qiita.com/keikeigo/items/51aacc434bd92ead7060?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-27T01:12:43.000Z",
+   "excerpt": "はじめに TypeScriptでRSSフィードを取得し、fast-xml-parserでパースしようとした際に型エラーが発生しました。 問題 元のコード import { XMLParser } from \"fast-xml-parser\"; const parser..."
+  },
+  {
+   "id": "b80627bf0b9e",
+   "title": "【React Hook Form】エラーメッセージが出ずにブラウザ標準のバリデーションが表示されてしまった",
+   "url": "https://qiita.com/hiroshi_buildup/items/38e42ac8b272b0fe82fb?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-26T08:32:31.000Z",
+   "excerpt": "はじめに React Hook Form と Chakra UI v3 でログインフォームを作ったところ、未入力で送信しても、設定したエラーメッセージが表示されませんでした。 代わりに表示されたのは、ブラウザ標準のバリデーションでした。 環境 React 19 Rea..."
+  },
+  {
+   "id": "0ba49365d749",
+   "title": "Max-age と Expiresの違い",
+   "url": "https://qiita.com/keikeigo/items/ca172eaa769384766192?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-26T08:30:36.000Z",
+   "excerpt": "はじめに Cookieを使っているときに、Max-ageとExpiresという属性があることを知りました。 どちらもCookieの有効期限を決めるためのものらしいですが、「どっちかでいいじゃん！」と思い、違いを調べてみることにしました。 Max-ageとExpiresの..."
+  },
+  {
+   "id": "682ee80919c9",
+   "title": "AI エージェントで GCP の週次セキュリティ点検を自動化する ― Agent Runtime と「スキル」で作る点検",
+   "url": "https://qiita.com/yosuke47/items/2781eacc9b0735106d5b?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-25T15:34:42.000Z",
+   "excerpt": "はじめに 「毎週の GCP セキュリティ点検、ログを見てレポートを書くだけで半日が終わってしまう……」そんな悩みはありませんか？ この記事では、Google の AI エージェント開発キット ADK（Agent Development Kit）2.0 と Agent Ru..."
+  },
+  {
+   "id": "af08707d0aa6",
+   "title": "Anthropic、AIのAI開発を監督するため14日間の待機期間を設ける試験運用を実施",
+   "url": "https://codezine.jp/article/detail/30804",
+   "source": "codezine",
+   "published": "2026-12-27T08:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "65a6d74a3b45",
+   "title": "Amazon S3 Vectors、サーバーアクセスログをサポート",
+   "url": "https://codezine.jp/article/detail/30782",
+   "source": "codezine",
+   "published": "2026-12-27T04:00:00.000Z",
    "excerpt": ""
   }
  ]
