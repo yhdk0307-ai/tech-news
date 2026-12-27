@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "fetched_at": "2026-12-27T16:47:14.044Z",
+ "fetched_at": "2026-12-27T19:59:16.433Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -631,6 +631,102 @@
    "source": "zenn",
    "published": "2026-12-26T08:42:17.000Z",
    "excerpt": "Boris氏の現在の開発スタイルが話題 ターミナルでCLIでClaude Codeに指示出すのやめたよ 普段ターミナルでclaudeをCLIで叩いている人ほど「んっ！？」となる 1/ 自分の仕事の95%はProjectsで完結していて、残りの5%はSlackでのメンションにあたるTagだ。 ローカルCLIで複数タブを開く運用も、複数worktreeを並べるやり方もやめたらしい。 起きているのは「単なるCLIからGUIへの乗り換え」ではなく エンジニアが扱う抽象レベルが、個々のエージェントを手元で制御する段階から、クラウド上でプロジェクト全体のエージェント群をマネジメントする段階へ1段上が..."
+  },
+  {
+   "id": "f1fb0d58131f",
+   "title": "Saudi-Led Coalition Targets Four More Ships Accused of Supplying Houthis",
+   "url": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/",
+   "source": "gcaptain",
+   "published": "2026-12-27T18:21:24.000Z",
+   "excerpt": "The Saudi-led military coalition in Yemen has targeted four vessels accused of smuggling supplies to the Iran-backed Houthis through the Red Sea port of Ras Isa. Coalition spokesperson Major General..."
+  },
+  {
+   "id": "c70b2dee02e6",
+   "title": "Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents",
+   "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/",
+   "source": "gcaptain",
+   "published": "2026-12-27T18:17:16.000Z",
+   "excerpt": "Attacks on commercial shipping continued unabated over the Christmas holiday, leaving two seafarers dead and three injured aboard a tanker off Oman as fresh strikes across the Persian Gulf and..."
+  },
+  {
+   "id": "f83e284fc1a4",
+   "title": "Russia Struggles To Restore Heating And Water In Key Arctic Port",
+   "url": "https://gcaptain.com/russia-struggles-to-restore-heating-and-water-in-key-arctic-port/",
+   "source": "gcaptain",
+   "published": "2026-12-27T16:20:20.000Z",
+   "excerpt": "By Bloomberg News Dec 27, 2026 (Bloomberg) –Russia is struggling to fully restore heating and water supplies to the Arctic port city of Dudinka nearly a week after a major power..."
+  },
+  {
+   "id": "16641bc12c85",
+   "title": "The anime girl blocking bots from websites",
+   "url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
+   "source": "hacker-news",
+   "published": "2026-12-27T19:34:00.000Z",
+   "excerpt": "Article URL: https://www.keyspace.blog/p/the-anime-girl-protecting-websites Comments URL: https://news.ycombinator.com/item?id=51077295 Points: 15 # Comments: 4"
+  },
+  {
+   "id": "1aaf3cbed4e5",
+   "title": "AI debt insurance cost surges to record level",
+   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "source": "hacker-news",
+   "published": "2026-12-27T19:28:49.000Z",
+   "excerpt": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 7 # Comments: 0"
+  },
+  {
+   "id": "e2a0e8235432",
+   "title": "Things AI won't do in 2027",
+   "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+   "source": "hacker-news",
+   "published": "2026-12-27T19:18:59.000Z",
+   "excerpt": "Article URL: https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027 Comments URL: https://news.ycombinator.com/item?id=51077159 Points: 26 # Comments: 12"
+  },
+  {
+   "id": "c17a49148f65",
+   "title": "New stool test detects 90% of colorectal cancer cases",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+   "source": "hacker-news",
+   "published": "2026-12-27T18:46:34.000Z",
+   "excerpt": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 52 # Comments: 12"
+  },
+  {
+   "id": "c55cad8edbbf",
+   "title": "Windows 3.1 source code leaked",
+   "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+   "source": "hacker-news",
+   "published": "2026-12-27T16:58:30.000Z",
+   "excerpt": "Article URL: https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/ Comments URL: https://news.ycombinator.com/item?id=51075782 Points: 52 # Comments: 7"
+  },
+  {
+   "id": "fe36ca785f5b",
+   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "url": "http://chunkofcoal.com/posts/gpu-json/",
+   "source": "hacker-news",
+   "published": "2026-12-27T16:51:00.000Z",
+   "excerpt": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 229 # Comments: 50"
+  },
+  {
+   "id": "b2456b093bb2",
+   "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+   "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+   "source": "hacker-news",
+   "published": "2026-12-27T16:16:26.000Z",
+   "excerpt": "Article URL: https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers Comments URL: https://news.ycombinator.com/item?id=51075346 Points: 25 # Comments: 3"
+  },
+  {
+   "id": "df8609354b33",
+   "title": "Pulling Up the Ladder, Locking Down the Future",
+   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+   "source": "hacker-news",
+   "published": "2026-12-27T15:02:38.000Z",
+   "excerpt": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 349 # Comments: 153"
+  },
+  {
+   "id": "eb0e15b1f066",
+   "title": "He was one of the world’s most wanted men, so he bought a west African country",
+   "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+   "source": "hacker-news",
+   "published": "2026-12-27T10:48:46.000Z",
+   "excerpt": "https://www.economist.com/interactive/1843/2026/09/18/cocain... Comments URL: https://news.ycombinator.com/item?id=51072509 Points: 218 # Comments: 101"
   }
  ]
 }
