@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "fetched_at": "2026-12-27T10:38:02.589Z",
+ "fetched_at": "2026-12-27T16:47:14.044Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -511,6 +511,126 @@
    "source": "codezine",
    "published": "2026-12-27T04:00:00.000Z",
    "excerpt": ""
+  },
+  {
+   "id": "618dd4f1eb2f",
+   "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+   "url": "https://spectrum.ieee.org/analog-ai-chips",
+   "source": "ieee-spectrum",
+   "published": "2026-12-26T15:00:02.000Z",
+   "excerpt": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI is not a new idea.…"
+  },
+  {
+   "id": "9715a9f88bb0",
+   "title": "Model_Citizens: 40th Chaos Communication Congress",
+   "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+   "source": "hacker-news",
+   "published": "2026-12-27T15:05:27.000Z",
+   "excerpt": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 38 # Comments: 1"
+  },
+  {
+   "id": "7ae5d5093d75",
+   "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "source": "hacker-news",
+   "published": "2026-12-27T15:01:07.000Z",
+   "excerpt": "Article URL: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ Comments URL: https://news.ycombinator.com/item?id=51074534 Points: 82 # Comments: 90"
+  },
+  {
+   "id": "334baf0cbffb",
+   "title": "Rust's LLM policy doesn't work",
+   "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+   "source": "hacker-news",
+   "published": "2026-12-27T14:29:52.000Z",
+   "excerpt": "Article URL: https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/ Comments URL: https://news.ycombinator.com/item?id=51074176 Points: 23 # Comments: 30"
+  },
+  {
+   "id": "3c93c85dd4f9",
+   "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+   "url": "https://tinyapps.org/",
+   "source": "hacker-news",
+   "published": "2026-12-27T13:45:12.000Z",
+   "excerpt": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 104 # Comments: 15"
+  },
+  {
+   "id": "2439b5d51133",
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "source": "hacker-news",
+   "published": "2026-12-27T13:29:24.000Z",
+   "excerpt": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 109 # Comments: 52"
+  },
+  {
+   "id": "9d0eca2e244b",
+   "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+   "url": "https://news.ycombinator.com/item?id=51073273",
+   "source": "hacker-news",
+   "published": "2026-12-27T12:48:39.000Z",
+   "excerpt": "Intro: Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations fall into place, or something you've taken for granted becomes profoundly interesting.…"
+  },
+  {
+   "id": "9544241178be",
+   "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+   "url": "https://eprint.iacr.org/2026/3595",
+   "source": "hacker-news",
+   "published": "2026-12-27T11:10:56.000Z",
+   "excerpt": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 320 # Comments: 111"
+  },
+  {
+   "id": "f11ea89fe07f",
+   "title": "He was one of the World's most wanted men. So he bought a west African country",
+   "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+   "source": "hacker-news",
+   "published": "2026-12-27T10:48:46.000Z",
+   "excerpt": "Article URL: https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone Comments URL: https://news.ycombinator.com/item?id=51072509 Points: 140 # Comments: 57"
+  },
+  {
+   "id": "dce70eec8a1d",
+   "title": "Asahi Linux Progress Linux 7.4",
+   "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+   "source": "hacker-news",
+   "published": "2026-12-27T10:13:54.000Z",
+   "excerpt": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 262 # Comments: 117"
+  },
+  {
+   "id": "1ac3745ea724",
+   "title": "Full Birch and Swinnerton-Dyer Conjecture",
+   "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+   "source": "hacker-news",
+   "published": "2026-12-27T10:10:21.000Z",
+   "excerpt": "Article URL: https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026 Comments URL: https://news.ycombinator.com/item?id=51072320 Points: 57 # Comments: 15"
+  },
+  {
+   "id": "3b6f95af6a35",
+   "title": "Neural nets, fluids and splats on a 1988 console [video]",
+   "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
+   "source": "hacker-news",
+   "published": "2026-12-26T16:54:35.000Z",
+   "excerpt": "Article URL: https://twitter.com/gandamu_ml/status/2136341459129565560 Comments URL: https://news.ycombinator.com/item?id=51063422 Points: 17 # Comments: 3"
+  },
+  {
+   "id": "6cfea7d9168c",
+   "title": "ping はもう setuid されていないし、raw socket も使ってない",
+   "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
+   "source": "zenn",
+   "published": "2026-12-27T07:43:48.000Z",
+   "excerpt": "ping と言えば setuid されたプログラムの代表格である。ICMP を送るには raw socket が必要で、raw socket を使うには特権が必要で、だから ping には setuid が付いている。そう思っていた。 いや、さすがに今は setuid じゃなくて Capability の CAP_NET_RAW を付けてるんだよね？ぐらいまでは知識をアップデートできていたのだが、ある時 AlmaLinux の ping にはどちらも付いていないことに気付いてしまった。 え、じゃあなんで動いてんの？ と言うわけで、実際に手を動かして確認してみた。 なお、確認には WSL2..."
+  },
+  {
+   "id": "71b99d9137e1",
+   "title": "RTX4090で日本語LLMはフルスクラッチできるのか",
+   "url": "https://zenn.dev/kiakiraki/articles/4f2592ebe1c6bc",
+   "source": "zenn",
+   "published": "2026-12-27T07:41:58.000Z",
+   "excerpt": "あらゆる計算資源が高騰している今日この頃、皆様いかがお過ごしでしょうか。私はLLMブーム前に買ったRTX4090で糊口を凌いでいます。 VRAM 24GBでLLMを「動かす」ならそれなりの性能のモデルも動きますが、「作る」となるとどうなのか? 更に、フルスクラッチなら? 試してみましょう。 今回は少しでも性能の良いモデルを作るのではなく、一般人でもギリ手が届くくらいのリソースでもそれっぽいLLMが作れるのか? を確認することを目的としています。そのため、以下のレギュレーションを設定しました。 使える計算資源は Ryzen 9 5950X / 64GB RAM / RTX4090 / 50..."
+  },
+  {
+   "id": "9322d12293ca",
+   "title": "さよならローカルCLI、Claude Projectsへようこそ",
+   "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
+   "source": "zenn",
+   "published": "2026-12-26T08:42:17.000Z",
+   "excerpt": "Boris氏の現在の開発スタイルが話題 ターミナルでCLIでClaude Codeに指示出すのやめたよ 普段ターミナルでclaudeをCLIで叩いている人ほど「んっ！？」となる 1/ 自分の仕事の95%はProjectsで完結していて、残りの5%はSlackでのメンションにあたるTagだ。 ローカルCLIで複数タブを開く運用も、複数worktreeを並べるやり方もやめたらしい。 起きているのは「単なるCLIからGUIへの乗り換え」ではなく エンジニアが扱う抽象レベルが、個々のエージェントを手元で制御する段階から、クラウド上でプロジェクト全体のエージェント群をマネジメントする段階へ1段上が..."
   }
  ]
 }
