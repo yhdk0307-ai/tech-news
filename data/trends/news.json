@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T11:15:20.174Z",
+ "updated_at": "2026-12-27T11:25:21.594Z",
  "note": "counts per day: fields[id] = [arXiv listings, news articles]",
  "days": {
   "2026-12-12": {
@@ -718,21 +718,51 @@
   },
   "2026-12-26": {
    "paper": 12,
-   "news": 47,
+   "news": 76,
    "fields": {
     "gen_ai": [
      6,
-     2
+     3
     ],
     "ai": [
      1,
-     9
+     14
     ],
     "additive": [
      0,
      1
     ],
     "hydrogen": [
+     0,
+     1
+    ],
+    "drone": [
+     0,
+     1
+    ],
+    "graphene": [
+     0,
+     1
+    ]
+   }
+  },
+  "2026-12-27": {
+   "paper": 0,
+   "news": 63,
+   "fields": {
+    "ai": [
+     0,
+     15
+    ],
+    "gen_ai": [
+     0,
+     2
+    ],
+    "drone": [
+     0,
+     2
+    ],
+    "additive": [
      0,
      1
     ]
@@ -743,43 +773,61 @@
  "headlines": {
   "ai": [
    {
-    "date": "2026-12-26",
-    "title": "AnthropicがClaudeの「憲法」を改訂、AIエージェントとの協働指針を追加",
-    "url": "https://codezine.jp/article/detail/30803",
+    "date": "2026-12-27",
+    "title": "Anthropic、AIのAI開発を監督するため14日間の待機期間を設ける試験運用を実施",
+    "url": "https://codezine.jp/article/detail/30804",
     "source": "codezine"
    },
    {
-    "date": "2026-12-26",
-    "title": "AIに「可」の成績をつけられた自社HPを「優」にした話",
-    "url": "https://qiita.com/yume0112/items/1e7d5f04ae5a13228a71?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "date": "2026-12-27",
+    "title": "AI エージェントで GCP の週次セキュリティ点検を自動化する ― Agent Runtime と「スキル」で作る点検",
+    "url": "https://qiita.com/yosuke47/items/2781eacc9b0735106d5b?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
     "source": "qiita-popular"
    },
    {
-    "date": "2026-12-26",
-    "title": "Power BI の今年、2027年に向けてちょっと未来のお話",
-    "url": "https://qiita.com/yugoes1021/items/640dcdc2c69a03ba2022?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "date": "2026-12-27",
+    "title": "AI駆動でFreeBSD用ツールを作ってみた話",
+    "url": "https://qiita.com/yshdsnd/items/2af1af6b0430dceff300?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
     "source": "qiita-popular"
    },
    {
-    "date": "2026-12-26",
-    "title": "AWS Greenlight for Agentsの公式サンプルを動かして、作られたポリシーを読んでみた",
-    "url": "https://qiita.com/ohina/items/e491fd22dd3509cb9504?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "date": "2026-12-27",
+    "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
+    "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
     "source": "qiita-popular"
    },
    {
-    "date": "2026-12-26",
-    "title": "Copilot Cowork や Claude Desktop の Computer Use で 技術検証を自動化",
-    "url": "https://qiita.com/katohiro_fi/items/e13fffc573fbaa22c485?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
-    "source": "qiita-popular"
+    "date": "2026-12-27",
+    "title": "AIで作業量の差がつかなくなった今、エンジニアに何を期待するか - 開発部のグレード定義を作り直した話 -",
+    "url": "https://zenn.dev/hacobell_dev/articles/3f6717aeae29e3",
+    "source": "zenn"
    },
    {
-    "date": "2026-12-26",
-    "title": "新人ClaudeCodeにサンタを呼んだ話 ～新人AI制御ハーネスの振り返り～",
-    "url": "https://qiita.com/WdknWdkn/items/6a662c824d907dc8120a?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
-    "source": "qiita-popular"
+    "date": "2026-12-27",
+    "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+    "source": "hacker-news"
    }
   ],
   "gen_ai": [
+   {
+    "date": "2026-12-27",
+    "title": "300億ベクトルを4つのAI機能に活かす ― FilevineのリーガルAI検索基盤とZilliz Cloud",
+    "url": "https://qiita.com/sphereSky/items/69bc328a7cc32fcedce2?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
+   },
+   {
+    "date": "2026-12-27",
+    "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+    "url": "https://spectrum.ieee.org/california-deepfake-law",
+    "source": "ieee-spectrum"
+   },
+   {
+    "date": "2026-12-26",
+    "title": "Ask HN: What is with the whole stop reading code posts?",
+    "url": "https://news.ycombinator.com/item?id=51063238",
+    "source": "hacker-news"
+   },
    {
     "date": "2026-12-26",
     "title": "Evil Attractor States in LLMs",
@@ -797,24 +845,6 @@
     "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
     "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
     "source": "hacker-news"
-   },
-   {
-    "date": "2026-12-25",
-    "title": "生成AI時代の設計・開発の判断材料に、549名調査の「BtoB UI/UX白書 2026」が公開",
-    "url": "https://codezine.jp/article/detail/30837",
-    "source": "codezine"
-   },
-   {
-    "date": "2026-12-25",
-    "title": "GeminiはExcelやPowerPointをそのまま読めるのか？PDFに変換した場合と比べてみた",
-    "url": "https://qiita.com/y-miyake/items/c147793e293dfc984f54?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
-    "source": "qiita-popular"
-   },
-   {
-    "date": "2026-12-24",
-    "title": "社内でローカルLLMを構築して使ってみた話",
-    "url": "https://zenn.dev/genda_jp/articles/fbf3d38427d8cc",
-    "source": "zenn"
    }
   ],
   "deep_learning": [
@@ -965,6 +995,24 @@
   ],
   "drone": [
    {
+    "date": "2026-12-27",
+    "title": "Building the Next Generation of Drone Professionals Starts in High School",
+    "url": "https://dronelife.com/2026/12/26/drone-workforce-development-high-school/",
+    "source": "dronelife"
+   },
+   {
+    "date": "2026-12-27",
+    "title": "From Prisons to Power Plants: South Carolina Looks to Expand Drone Restrictions, Even Before Earlier Law Takes Effect",
+    "url": "https://dronelife.com/2026/12/26/south-carolina-drone-restrictions-2027/",
+    "source": "dronelife"
+   },
+   {
+    "date": "2026-12-26",
+    "title": "KrateoSky Launches With a New Model for Building an American Drone Giant",
+    "url": "https://dronelife.com/2026/12/26/american-drone-manufacturing-krateosky/",
+    "source": "dronelife"
+   },
+   {
     "date": "2026-12-24",
     "title": "Christmas Comes Early for the Drone Industry: Part 108 Clears White House Review",
     "url": "https://dronelife.com/2026/12/24/faa-part-108-bvlos-white-house-review/",
@@ -980,24 +1028,6 @@
     "date": "2026-12-23",
     "title": "Czech Researchers Successfully Test Autonomous Tilt-Wing Drone Technology",
     "url": "https://dronelife.com/2026/12/23/czech-autonomous-tilt-wing-drone-technology/",
-    "source": "dronelife"
-   },
-   {
-    "date": "2026-12-23",
-    "title": "FCC Bans Sales and Imports of XAG Agricultural Drones, Rebranded DJI Products",
-    "url": "https://dronelife.com/2026/12/23/fcc-agricultural-drone-ban-xag/",
-    "source": "dronelife"
-   },
-   {
-    "date": "2026-12-23",
-    "title": "U.S. Department of Transportation Launches $9 Million Drone Infrastructure Inspection Grant Program",
-    "url": "https://dronelife.com/2026/12/23/drone-infrastructure-inspection-grants/",
-    "source": "dronelife"
-   },
-   {
-    "date": "2026-12-23",
-    "title": "Idaho City Halts New Drone Delivery Facilities as Local Concerns Mount",
-    "url": "https://dronelife.com/2026/12/23/nampa-drone-delivery-moratorium/",
     "source": "dronelife"
    }
   ],
@@ -1041,6 +1071,12 @@
   ],
   "additive": [
    {
+    "date": "2026-12-27",
+    "title": "Ask HN: Is your 3D printer worth the time and money for you?",
+    "url": "https://news.ycombinator.com/item?id=51067585",
+    "source": "hacker-news"
+   },
+   {
     "date": "2026-12-26",
     "title": "【エニプラボ】MakerChip作成プロジェクト",
     "url": "https://qiita.com/kbysnbt/items/0244d86d1c0d8708fa23?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
@@ -1069,12 +1105,6 @@
     "title": "Jacobs Institute receives FDA clearance for 3D printed anatomical models",
     "url": "https://3dprintingindustry.com/news/jacobs-institute-receives-fda-clearance-for-3d-printed-anatomical-models-290683/",
     "source": "3dprinting-industry"
-   },
-   {
-    "date": "2026-12-24",
-    "title": "3D-printed lithium-ion battery anodes made from waste solar cells, household plastics",
-    "url": "https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics/",
-    "source": "pv-magazine"
    }
   ],
   "digital_twin": [
@@ -1183,6 +1213,12 @@
   ],
   "ccs": [],
   "graphene": [
+   {
+    "date": "2026-12-26",
+    "title": "A Year of GrapheneOS",
+    "url": "https://mossward.li/articles/a-year-of-grapheneos/",
+    "source": "hacker-news"
+   },
    {
     "date": "2026-12-13",
     "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
