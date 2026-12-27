@@ -1,0 +1,248 @@
+{
+ "date": "2026-12-27",
+ "fetched_at": "2026-12-27T00:17:39.719Z",
+ "errors": [
+  {
+   "source": "offshore-energy",
+   "error": "HTTP 429"
+  },
+  {
+   "source": "pv-magazine",
+   "error": "HTTP 503"
+  }
+ ],
+ "items": [
+  {
+   "id": "f4a2e0caa996",
+   "title": "Russian LNG Rushes To Make It To EU Before Looming Import Ban",
+   "url": "https://gcaptain.com/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban/",
+   "source": "gcaptain",
+   "published": "2026-12-26T22:27:35.000Z",
+   "excerpt": "By Elena Mazneva Dec 26, 2026 (Bloomberg) –Tankers carrying Russian liquefied natural gas are rushing to make it to the European Union by New Year’s Eve, as the region’s ban on..."
+  },
+  {
+   "id": "8805d6c689db",
+   "title": "Iran Designates Australian Navy As ‘Terrorist Organization’",
+   "url": "https://gcaptain.com/iran-designates-australian-navy-as-terrorist-organization/",
+   "source": "gcaptain",
+   "published": "2026-12-26T22:00:49.000Z",
+   "excerpt": "Dec 25 (Reuters) – Iran has designated the Australian navy as a “terrorist organization” in response to Australia’s listing of the Islamic Revolutionary Guard Corps (IRGC) as a state sponsor of terrorism, the Iranian..."
+  },
+  {
+   "id": "190b1ef8d698",
+   "title": "US Warship Spotted Off Cuba As Fears Of Military Strike Mount",
+   "url": "https://gcaptain.com/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/",
+   "source": "gcaptain",
+   "published": "2026-12-26T21:44:30.000Z",
+   "excerpt": "By Alejandro Gael Montiel and Leila Miller BUENOS AIRES, Dec 25 (Reuters) – The US navy warship Hershel “Woody” Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a..."
+  },
+  {
+   "id": "1f38fae9d1a0",
+   "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+   "url": "https://spectrum.ieee.org/california-deepfake-law",
+   "source": "ieee-spectrum",
+   "published": "2026-12-19T14:00:01.000Z",
+   "excerpt": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion , cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case.…"
+  },
+  {
+   "id": "1f565d57ae9a",
+   "title": "From Prisons to Power Plants: South Carolina Looks to Expand Drone Restrictions, Even Before Earlier Law Takes Effect",
+   "url": "https://dronelife.com/2026/12/26/south-carolina-drone-restrictions-2027/",
+   "source": "dronelife",
+   "published": "2026-12-26T21:47:52.000Z",
+   "excerpt": "Proposed legislation targets critical infrastructure, emergency response sites and major public events, raising questions about the balance between state and federal authority. South Carolina lawmakers are already looking to expand the state’s drone regulations before a new law takes effect on January 1, 2027. Representative Cody Mitchell prefiled House Bill 3685 on December 17.…"
+  },
+  {
+   "id": "e1719e5d7476",
+   "title": "Building the Next Generation of Drone Professionals Starts in High School",
+   "url": "https://dronelife.com/2026/12/26/drone-workforce-development-high-school/",
+   "source": "dronelife",
+   "published": "2026-12-26T21:36:14.000Z",
+   "excerpt": "A Louisiana public charter school’s new drone program places fourth out of 43 teams in its first competition, giving students practical skills for future careers.…"
+  },
+  {
+   "id": "2c477f0008d6",
+   "title": "Japan-China EV Venture EMT Targets Spring 2027 Launch of First Electric Minicar",
+   "url": "https://fuelcellsworks.com/2026/12/23/battery/japan-china-ev-venture-emt-targets-spring-2027-launch-of-first-electric-minicar",
+   "source": "fuelcellsworks",
+   "published": "2026-12-24T16:32:09.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "4bc9c7aa43fc",
+   "title": "The Art of the Holzhausen",
+   "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+   "source": "hacker-news",
+   "published": "2026-12-26T23:19:56.000Z",
+   "excerpt": "Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html Comments URL: https://news.ycombinator.com/item?id=51068052 Points: 11 # Comments: 0"
+  },
+  {
+   "id": "84836321ba9b",
+   "title": "Can AI Do Your Taxes? Not Quite Yet",
+   "url": "https://blog.colelabs.dev/posts/irs-solving-part1/",
+   "source": "hacker-news",
+   "published": "2026-12-26T22:49:13.000Z",
+   "excerpt": "Article URL: https://blog.colelabs.dev/posts/irs-solving-part1/ Comments URL: https://news.ycombinator.com/item?id=51067754 Points: 10 # Comments: 10"
+  },
+  {
+   "id": "307c47905bbb",
+   "title": "Ask HN: Is your 3D printer worth the time and money for you?",
+   "url": "https://news.ycombinator.com/item?id=51067585",
+   "source": "hacker-news",
+   "published": "2026-12-26T22:31:45.000Z",
+   "excerpt": "How are you using your 3D printer? Do you design random stuff and print them or download open source designs and use them? Can I use any AI tools to design the prints? I am thinking to get one for my 6 year old for next year. so what do you think? are 3D printers still a novelty gadgets ? Comments URL: https://news.ycombinator.com/item?id=51067585 Points: 20 # Comments: 36"
+  },
+  {
+   "id": "707265e7cd69",
+   "title": "State of Obsidian 2026",
+   "url": "https://obsidian.md/2026/",
+   "source": "hacker-news",
+   "published": "2026-12-26T21:54:54.000Z",
+   "excerpt": "Article URL: https://obsidian.md/2026/ Comments URL: https://news.ycombinator.com/item?id=51067212 Points: 36 # Comments: 15"
+  },
+  {
+   "id": "3f04c0ff0e68",
+   "title": "Reflections on Gandhi (1949)",
+   "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
+   "source": "hacker-news",
+   "published": "2026-12-26T21:38:21.000Z",
+   "excerpt": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/ Comments URL: https://news.ycombinator.com/item?id=51067022 Points: 24 # Comments: 7"
+  },
+  {
+   "id": "5147fdfd787c",
+   "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+   "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+   "source": "hacker-news",
+   "published": "2026-12-26T21:18:28.000Z",
+   "excerpt": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 98 # Comments: 19"
+  },
+  {
+   "id": "307096081859",
+   "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
+   "url": "https://github.com/RavenscarAI/WholeChip",
+   "source": "hacker-news",
+   "published": "2026-12-26T21:03:07.000Z",
+   "excerpt": "Article URL: https://github.com/RavenscarAI/WholeChip Comments URL: https://news.ycombinator.com/item?id=51066633 Points: 15 # Comments: 2"
+  },
+  {
+   "id": "a4eac8afee67",
+   "title": "UK Pirate Radio – Archive of British pirate radio stations",
+   "url": "https://ukpirateradio.co.uk/",
+   "source": "hacker-news",
+   "published": "2026-12-26T20:44:20.000Z",
+   "excerpt": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 111 # Comments: 31"
+  },
+  {
+   "id": "a6001367cfe0",
+   "title": "C/C++: Faster Than Light Compiler",
+   "url": "https://rysana.com/ftlc",
+   "source": "hacker-news",
+   "published": "2026-12-26T20:23:20.000Z",
+   "excerpt": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 82 # Comments: 57"
+  },
+  {
+   "id": "cb191b6bc156",
+   "title": "London's facial recognition cameras blur the lines between security and privacy",
+   "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+   "source": "hacker-news",
+   "published": "2026-12-26T11:10:31.000Z",
+   "excerpt": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 116 # Comments: 140"
+  },
+  {
+   "id": "1ba01387ab59",
+   "title": "ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました",
+   "url": "https://zenn.dev/bun913/articles/8445f7db219f2f",
+   "source": "zenn",
+   "published": "2026-12-26T08:05:24.000Z",
+   "excerpt": "こんにちは。特撮熱が爆上がり中のbun913と申します。 私は以前 SDET（Software Development Engineer in Test）として仕事をしていて、今は QA エンジニアとして活動しています。その前は AWS エンジニアやソリューションアーキテクトなど、いろんなことをしてきました。 私は以前より、ISTQB という国際的なテスト資格の取得をしておりまして、以前はこのような試験を受けていました。 この記事にも書いていますが、自分の衝動に従って、なんか面白そうなので ISTQB の試験を15〜20種類ほど取ってみようと考えています（この試験で9種類目になります）。..."
+  },
+  {
+   "id": "bbf265084d24",
+   "title": "KLayoutの不満点をなくしてみた",
+   "url": "https://qiita.com/Penguin-Buritin/items/6cd4a4203050ac6507d6?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-25T15:44:18.000Z",
+   "excerpt": "※この記事は オープンソース半導体 Advent Calendar 2026 の記事です。めちゃくちゃ遅刻しました、すみません... ソースコードは PenguinEino/klayout-penguin で公開しています（入れ方は記事末尾の「追記」にあります）。 Kla..."
+  },
+  {
+   "id": "9410bec363e1",
+   "title": "【書評】『読んでつなげる GitHub Copilot』は GH-300 対策にも組織導入にもおすすめの一冊",
+   "url": "https://qiita.com/Takashi_Masumori/items/cb3ec6577b4b533857c5?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-25T23:47:19.000Z",
+   "excerpt": "はじめに 『読んでつなげる GitHub Copilot GH-300 GitHub Copilot 対応』を著者の一人であるやまぱんさんご献本いただきました。 まず、ご献本いただき本当にありがとうございました。 読ませていただいた感想を、書評としてまとめたいと思います。..."
+  },
+  {
+   "id": "6984ff35795f",
+   "title": "Copilotクレジットの消費をPower Automateで毎日記録してPower BIで見える化する",
+   "url": "https://qiita.com/DaddyDaddy/items/427812264b8d718a9c93?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-26T04:12:01.000Z",
+   "excerpt": "はじめに 前回の記事で、Work IQ APIを使ってCopilotクレジットを実際に消費できるところまで確認しました。 消費したのは8クレジット、コストは $0.08 でした。管理センターの「Copilot → コスト管理」画面でも確認できます。 ただ、管理画面で..."
+  },
+  {
+   "id": "2976c85657c4",
+   "title": "300億ベクトルを4つのAI機能に活かす ― FilevineのリーガルAI検索基盤とZilliz Cloud",
+   "url": "https://qiita.com/sphereSky/items/69bc328a7cc32fcedce2?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-26T15:51:00.000Z",
+   "excerpt": "生成AIを使って契約書の内容を要約したり、文書に対する質問に回答したりする仕組みは、今では比較的容易に作れるようになりました。しかし、数億件の文書を対象に、機密性を維持しながら、必要な情報を素早く取り出すとなると、話は変わります。 今回は、米国のリーガルテック企業 File..."
+  },
+  {
+   "id": "82d7e36f2a13",
+   "title": "AIエージェントの検索は1回では終わらない ― Context EngineeringとMilvusによる検索基盤設計",
+   "url": "https://qiita.com/sphereSky/items/f98311394320b06f8d59?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-26T10:25:39.000Z",
+   "excerpt": "最初はうまく動いていたAIエージェントが、ツールや会話履歴が増えるにつれて、期待どおりに動かなくなる。そんな経験はないでしょうか。 例えば、社内システムの障害調査をAIエージェントに任せます。 決済システムでエラーコード PAY-1042 が出ています。原因を調べてくださ..."
+  },
+  {
+   "id": "bca831fc86ae",
+   "title": "はじめてね AtomVM(10) 無印 ESP32 と有線 LAN で Elixir から Zenoh を使う",
+   "url": "https://qiita.com/kikuyuta/items/827f350a2aae05feaac2?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-25T14:50:38.000Z",
+   "excerpt": "概要 この記事は Elixir Advent Calendar 2026 の18日目です。 昨日の17日目の記事は GeekMasahiro さんの ノイマン帝国と反乱軍 ― Elixir-HLSという新たな希望 でした。 AtomVM を使うと、ESP32 のようなマイ..."
+  },
+  {
+   "id": "34b6be200549",
+   "title": "ハニーポット作ってどう攻撃されるか見てみた",
+   "url": "https://qiita.com/krystasis/items/a901cef1963933f92143?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-24T15:00:38.000Z",
+   "excerpt": "みなさんは、自分が公開しているサイトにどれくらい攻撃が来ているか、数えた事はありますか? 自分は個人開発でいくつかサービスを公開しているのですが、実際に何がどれくらい来ているのかは知りませんでした。 最近セキュリティの勉強をしていて、「自分のサービスには何が来ているんだろう..."
+  },
+  {
+   "id": "fd6c84266e72",
+   "title": "【Delphi】FMX の自作コントロール制作入門",
+   "url": "https://qiita.com/pik/items/88c595bdd32c5acefeba?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-24T16:59:24.000Z",
+   "excerpt": "はじめに Delphi では自作のコントロールを作成し使用できることはご存知だと思います。 VCL の場合、サンプルや解説が多いのですが、FireMonkey ではサンプルも解説もほとんどありません。 そこで、この記事では「ドラッグして配分を変えられる円グラフ コントロー..."
+  },
+  {
+   "id": "61af42f542fa",
+   "title": "EOLのPHPと逆に最新のPHPなどオフィシャルリポジトリが提供していない FreeBSD用の野良pkg を提供する https://pkg.pag.jp",
+   "url": "https://qiita.com/asakawaya/items/16bccd0a77e78d7f50fb?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-25T11:25:08.000Z",
+   "excerpt": "PHP の脆弱性対応が続いて、ports にはすぐ反映されるのに、pkg は数日遅れることがありました。最初の日は、自分で pkg を作って、各サーバーに scp して反映していましたが、面倒です。それなら自前でリポジトリを作って、各サーバーから pull するほうが楽で、..."
+  },
+  {
+   "id": "036135629c65",
+   "title": "AI に丸投げして配布マップ作らせてみた ～Minecraft 製作における AI との向き合い方～",
+   "url": "https://qiita.com/EllaCoat/items/5c9d2eb59b81b6e38930?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-25T14:10:46.000Z",
+   "excerpt": "この記事は Minecraft Command Advent Calendar 2026 の 25 日目の記事です。 0. はじめに どうも、この記事が投稿される頃にはクリスマスもほぼ終わりを迎えていることでしょう。ウサギです。 皆さんは、開発作業や創作活動に AI を使..."
+  },
+  {
+   "id": "0f0d961cf395",
+   "title": "Liquid AI、ノートPCやスマホでの生成を最大4.5倍高速化する「LFM3-DFlash2」を公開",
+   "url": "https://codezine.jp/article/detail/30795",
+   "source": "codezine",
+   "published": "2026-12-27T00:00:00.000Z",
+   "excerpt": ""
+  }
+ ]
+}
