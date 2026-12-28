@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "fetched_at": "2026-12-28T11:58:21.349Z",
+ "fetched_at": "2026-12-28T20:29:26.375Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -655,6 +655,454 @@
    "source": "codezine",
    "published": "2026-12-28T04:00:00.000Z",
    "excerpt": ""
+  },
+  {
+   "id": "986690a791b0",
+   "title": "U.S. Strikes Cuban Naval Shipyard in Major Escalation Against Havana",
+   "url": "https://gcaptain.com/u-s-strikes-cuban-naval-shipyard-in-major-escalation-against-havana/",
+   "source": "gcaptain",
+   "published": "2026-12-28T15:42:46.000Z",
+   "excerpt": "US warplanes bombed military facilities in Cuba's capital Havana in the early hours of Monday to destroy drones and other weapons, President Donald Trump said, after long threatening to bring down the nearby island's communist leadership."
+  },
+  {
+   "id": "b519787477bf",
+   "title": "COSCO Shareholders Approve Massive 36-Supertanker Fleet Expansion",
+   "url": "https://gcaptain.com/cosco-shareholders-approve-massive-36-supertanker-fleet-expansion/",
+   "source": "gcaptain",
+   "published": "2026-12-28T15:40:13.000Z",
+   "excerpt": "China’s COSCO Shipping Energy Transportation has secured shareholder approval for a major fleet expansion involving 36 new very large crude carriers (VLCCs), strengthening its position among the world’s largest oil..."
+  },
+  {
+   "id": "b1009ebc1e70",
+   "title": "Iran Says No Talks With Washington Until Naval Blockade Ends",
+   "url": "https://gcaptain.com/iran-says-no-talks-with-washington-until-naval-blockade-ends/",
+   "source": "gcaptain",
+   "published": "2026-12-28T15:23:51.000Z",
+   "excerpt": "Iran will not negotiate with the United States unless sanctions are lifted and a US naval blockade ends, Iran's Foreign Ministry spokesperson Esmaeil Baghaei said on Monday, after Washington offered direct talks that excluded both issues."
+  },
+  {
+   "id": "bb81fb25d570",
+   "title": "OpenSSH packed more than a year’s worth of changes into 10 weeks — with help from AI",
+   "url": "https://thenewstack.io/openssh-ai-vulnerability-scanner/",
+   "source": "the-new-stack",
+   "published": "2026-12-28T18:44:24.000Z",
+   "excerpt": "In the nearly three months since OpenSSH 10.6 came out, the project’s maintainers say they’ve committed more changes to the The post OpenSSH packed more than a year’s worth of changes into 10 weeks — with help from AI appeared first on The New Stack ."
+  },
+  {
+   "id": "c2fe418a0037",
+   "title": "Human code review may not survive 2027",
+   "url": "https://thenewstack.io/human-code-review-2027/",
+   "source": "the-new-stack",
+   "published": "2026-12-28T16:01:00.000Z",
+   "excerpt": "AI agents now write code faster than people can read it. Engineering leaders expect automated checks to take over, leaving humans to decide what's worth building. The post Human code review may not survive 2027 appeared first on The New Stack ."
+  },
+  {
+   "id": "637845eeb2b6",
+   "title": "The biggest barrier to agentic AI will be security data, not intelligence",
+   "url": "https://thenewstack.io/agentic-ai-security-data/",
+   "source": "the-new-stack",
+   "published": "2026-12-28T14:32:00.000Z",
+   "excerpt": "For cybersecurity teams building an agentic SOC, Hydrolix Field CISO Matteo Rebeschini says success in 2027 depends on what AI agents can access, not how sophisticated their models are. The post The biggest barrier to agentic AI will be security data, not intelligence appeared first on The New Stack ."
+  },
+  {
+   "id": "2ddee5a0d206",
+   "title": "INPEX to deploy Cognite industrial AI at Ichthys LNG in 2027",
+   "url": "https://www.engineering.com/inpex-to-deploy-cognite-industrial-ai-at-ichthys-lng-in-2027/",
+   "source": "engineering-com",
+   "published": "2026-12-28T12:03:40.000Z",
+   "excerpt": "Following a 2026 proof of concept, initial work will focus on condition monitoring and anomaly detection for critical equipment. The post INPEX to deploy Cognite industrial AI at Ichthys LNG in 2027 appeared first on Engineering.com® ."
+  },
+  {
+   "id": "c62900f5d567",
+   "title": "Advantech retains fourth place in Taiwan global brand ranking",
+   "url": "https://www.engineering.com/advantech-retains-fourth-place-in-taiwan-global-brand-ranking/",
+   "source": "engineering-com",
+   "published": "2026-12-28T11:52:02.000Z",
+   "excerpt": "Its brand value rose 22% to $1.09 billion in 2026, exceeding $1 billion for the first time. The post Advantech retains fourth place in Taiwan global brand ranking appeared first on Engineering.com® ."
+  },
+  {
+   "id": "e4f45ab82bef",
+   "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+   "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+   "source": "ieee-spectrum",
+   "published": "2026-12-28T15:00:03.000Z",
+   "excerpt": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming year could mark a shift, in which neuromorphic chips reach consumers in a new market.…"
+  },
+  {
+   "id": "5757a3e1b2d3",
+   "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
+   "url": "https://spectrum.ieee.org/jetzero-blended-wing-body",
+   "source": "ieee-spectrum",
+   "published": "2026-12-27T15:00:02.000Z",
+   "excerpt": "A full-scale demonstration aircraft shaped like a manta ray is taking form in a hangar in California’s Mojave Desert. JetZero , a startup based in Long Beach, Calif., says this flying wing could cut airliner fuel use by up to half. The company aims to fly the demonstrator, called Jet1 , by the end of 2027. Jet1 is a proof of concept for a future passenger plane.…"
+  },
+  {
+   "id": "ec496a238060",
+   "title": "3D Printing Industry review of the year: June 2026",
+   "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-june-2026-290791/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-28T16:30:00.000Z",
+   "excerpt": "Beehive Industries committed US$50 million to buy 30 EOS M4 ONYX metal printers in June, before its Frenzy 8 jet engine had completed qualification. Installation in Colorado and Tennessee was to take place over the following 12 months, bringing Beehive’s EOS fleet to 50 machines. The order put a price on Beehive’s decision to expand […]"
+  },
+  {
+   "id": "385fce0e177b",
+   "title": "FCC Grants Windracers Exemption as Restrictions on Foreign Drones Continue",
+   "url": "https://dronelife.com/2026/12/28/fcc-drone-exemptions-windracers/",
+   "source": "dronelife",
+   "published": "2026-12-28T16:51:04.000Z",
+   "excerpt": "The British drone manufacturer receives conditional approval for its ULTRA aircraft, highlighting a path to the U.S. market for foreign manufacturers committed to onshoring. The Federal Communications Commission (FCC) has granted an exemption from its Covered List for British drone manufacturer Windracers.…"
+  },
+  {
+   "id": "9d047b4fa339",
+   "title": "News Organizations Sue FAA Over Drone Flight Restrictions Along U.S.-Mexico Border",
+   "url": "https://dronelife.com/2026/12/28/faa-border-drone-restrictions-lawsuit/",
+   "source": "dronelife",
+   "published": "2026-12-28T16:22:02.000Z",
+   "excerpt": "Five media organizations seek to overturn temporary flight restrictions, alleging violations of First Amendment rights and federal regulatory requirements.…"
+  },
+  {
+   "id": "f368e970449b",
+   "title": "The Year That Surprised Us: What the Drone Industry Didn’t See Coming in 2026",
+   "url": "https://dronelife.com/2026/12/28/drone-industry-2026-biggest-surprises/",
+   "source": "dronelife",
+   "published": "2026-12-28T16:01:15.000Z",
+   "excerpt": "Industry leaders reflect on changing customer expectations, manufacturing challenges and the growing emphasis on practical applications. DRONELIFE’s coverage of 2026 reflects a year of significant change for the drone industry. The U.S. accelerated its shift away from foreign-made drones, while investment in military and dual-use technology reshaped the market.…"
+  },
+  {
+   "id": "cfe9480c1e60",
+   "title": "Solar-powered e-bikes could expand 15-minute city range by 157% to 242%",
+   "url": "https://www.pv-magazine.com/2026/12/28/solar-powered-e-bikes-could-expand-15-minute-city-range-by-157-to-242/",
+   "source": "pv-magazine",
+   "published": "2026-12-28T14:00:00.000Z",
+   "excerpt": "A model pairing rooftop PV with e-bikes and scooters could extend 15-minute city reach in 52 major cities worldwide, say researchers in China and Japan. The post Solar-powered e-bikes could expand 15-minute city range by 157% to 242% appeared first on pv magazine Global ."
+  },
+  {
+   "id": "a1845ccf0d47",
+   "title": "Safety lapses cited in fatal collapse at 1.05 GW CAES project in China",
+   "url": "https://www.pv-magazine.com/2026/12/28/safety-lapses-cited-in-fatal-collapse-at-1-05-gw-caes-project-in-china/",
+   "source": "pv-magazine",
+   "published": "2026-12-28T13:00:00.000Z",
+   "excerpt": "Inspectors flagged rockfalls and delays in reinforcing underground excavations weeks before four workers died at an energy storage project in northern China. The post Safety lapses cited in fatal collapse at 1.05 GW CAES project in China appeared first on pv magazine Global ."
+  },
+  {
+   "id": "2e5e4eb91e9a",
+   "title": "US developer completes 1.3 GW Mammoth Solar complex",
+   "url": "https://www.pv-magazine.com/2026/12/28/us-developer-completes-1-3-gw-mammoth-solar-complex/",
+   "source": "pv-magazine",
+   "published": "2026-12-28T12:00:00.000Z",
+   "excerpt": "Doral Renewables has completed its four-phase Mammoth Solar project in Indiana, with 1.3 GW of capacity generating enough electricity to power 250,000 homes and supporting agrivoltaics research led by Purdue University. The post US developer completes 1.3 GW Mammoth Solar complex appeared first on pv magazine Global ."
+  },
+  {
+   "id": "78c9d1d9533e",
+   "title": "Tell HN: Read more \"noob\" stories and comments",
+   "url": "https://news.ycombinator.com/item?id=51093184",
+   "source": "hacker-news",
+   "published": "2026-12-28T19:55:10.000Z",
+   "excerpt": "Sometimes submissions from new accounts are more interesting than from old accounts. There's a trick to view them. Stories from new accounts (\" noobs \"): https://news.ycombinator.com/noobstories Comments from new accounts: https://news.ycombinator.com/noobcomments Comments URL: https://news.ycombinator.com/item?id=51093184 Points: 9 # Comments: 4"
+  },
+  {
+   "id": "00f43aeed659",
+   "title": "Old cRPGs on a Cheap Plastic Handheld",
+   "url": "https://max.engineer/miyoo-flip-crpgs",
+   "source": "hacker-news",
+   "published": "2026-12-28T19:48:43.000Z",
+   "excerpt": "Article URL: https://max.engineer/miyoo-flip-crpgs Comments URL: https://news.ycombinator.com/item?id=51093092 Points: 6 # Comments: 3"
+  },
+  {
+   "id": "4c5082050828",
+   "title": "What will enter the public domain in 2027?",
+   "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+   "source": "hacker-news",
+   "published": "2026-12-28T19:39:32.000Z",
+   "excerpt": "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/ Comments URL: https://news.ycombinator.com/item?id=51092981 Points: 66 # Comments: 9"
+  },
+  {
+   "id": "835039defc0d",
+   "title": "Mosquito biting preferences at a large music festival",
+   "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+   "source": "hacker-news",
+   "published": "2026-12-28T19:36:56.000Z",
+   "excerpt": "Article URL: https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875 Comments URL: https://news.ycombinator.com/item?id=51092939 Points: 9 # Comments: 3"
+  },
+  {
+   "id": "555a67047e05",
+   "title": "Tell HN: I am still not convinced",
+   "url": "https://news.ycombinator.com/item?id=51092820",
+   "source": "hacker-news",
+   "published": "2026-12-28T19:28:44.000Z",
+   "excerpt": "I still don't think AI code output is that great. I don't think that humans can reason about all the code LLMs output. And I don't think that not knowing your codebase in any strong capacity is a sustainable solution for any business.…"
+  },
+  {
+   "id": "8a90e117d191",
+   "title": "Wyoming Gov. Announces State of Emergency Designation Following Cyber Attacks",
+   "url": "https://bsky.app/profile/jaredwiener.com/post/3n5qojikpec2z",
+   "source": "hacker-news",
+   "published": "2026-12-28T18:28:15.000Z",
+   "excerpt": "Article URL: https://bsky.app/profile/jaredwiener.com/post/3n5qojikpec2z Comments URL: https://news.ycombinator.com/item?id=51091911 Points: 38 # Comments: 4"
+  },
+  {
+   "id": "b3ac25d174ad",
+   "title": "Chemical from car tires might disrupt human brain cells and promote dementia",
+   "url": "https://www.psypost.org/a-common-chemical-from-car-tires-might-disrupt-human-brain-cells-and-promote-dementia/",
+   "source": "hacker-news",
+   "published": "2026-12-28T18:07:30.000Z",
+   "excerpt": "Article URL: https://www.psypost.org/a-common-chemical-from-car-tires-might-disrupt-human-brain-cells-and-promote-dementia/ Comments URL: https://news.ycombinator.com/item?id=51091554 Points: 41 # Comments: 5"
+  },
+  {
+   "id": "9f189192657b",
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "source": "hacker-news",
+   "published": "2026-12-28T18:06:20.000Z",
+   "excerpt": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ Comments URL: https://news.ycombinator.com/item?id=51091536 Points: 78 # Comments: 14"
+  },
+  {
+   "id": "b31883e71325",
+   "title": "File descriptors with strings attached",
+   "url": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/",
+   "source": "hacker-news",
+   "published": "2026-12-28T17:03:47.000Z",
+   "excerpt": "Article URL: https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/ Comments URL: https://news.ycombinator.com/item?id=51090522 Points: 36 # Comments: 4"
+  },
+  {
+   "id": "919cf138cf12",
+   "title": "Major breach of Ansible's official registry",
+   "url": "https://lava.security/blog/ansible-galaxy-compromise",
+   "source": "hacker-news",
+   "published": "2026-12-28T17:00:54.000Z",
+   "excerpt": "Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 269 # Comments: 63"
+  },
+  {
+   "id": "3fc564507c07",
+   "title": "Claymation with Three.js",
+   "url": "https://github.com/fournarin/claymation",
+   "source": "hacker-news",
+   "published": "2026-12-28T16:52:49.000Z",
+   "excerpt": "Article URL: https://github.com/fournarin/claymation Comments URL: https://news.ycombinator.com/item?id=51090336 Points: 390 # Comments: 77"
+  },
+  {
+   "id": "252875d15aab",
+   "title": "Geoffrey Hinton wants open weights banned",
+   "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+   "source": "hacker-news",
+   "published": "2026-12-28T16:47:41.000Z",
+   "excerpt": "Article URL: https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban Comments URL: https://news.ycombinator.com/item?id=51090253 Points: 170 # Comments: 253"
+  },
+  {
+   "id": "72cdde409a96",
+   "title": "QBasically",
+   "url": "https://www.qbasically.com/",
+   "source": "hacker-news",
+   "published": "2026-12-28T15:40:59.000Z",
+   "excerpt": "Article URL: https://www.qbasically.com/ Comments URL: https://news.ycombinator.com/item?id=51089265 Points: 143 # Comments: 60"
+  },
+  {
+   "id": "b3a5f02cf741",
+   "title": "OpenSSH 10.7",
+   "url": "https://www.openssh.org/releasenotes.html",
+   "source": "hacker-news",
+   "published": "2026-12-28T13:41:43.000Z",
+   "excerpt": "Article URL: https://www.openssh.org/releasenotes.html Comments URL: https://news.ycombinator.com/item?id=51087429 Points: 431 # Comments: 107"
+  },
+  {
+   "id": "97f7758c7ba3",
+   "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+   "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+   "source": "hacker-news",
+   "published": "2026-12-28T13:07:00.000Z",
+   "excerpt": "https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-th... Comments URL: https://news.ycombinator.com/item?id=51086990 Points: 225 # Comments: 37"
+  },
+  {
+   "id": "037d4fe2a25f",
+   "title": "FastAPI now supports MCP (powered by FastMCP)",
+   "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+   "source": "hacker-news",
+   "published": "2026-12-28T12:43:26.000Z",
+   "excerpt": "Article URL: https://fastapi.tiangolo.com/tutorial/mcp/ Comments URL: https://news.ycombinator.com/item?id=51086720 Points: 154 # Comments: 40"
+  },
+  {
+   "id": "b5ded3646b57",
+   "title": "Anthropic is stealing researchers' work and banning their accounts?",
+   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+   "source": "hacker-news",
+   "published": "2026-12-28T12:36:17.000Z",
+   "excerpt": "Article URL: https://twitter.com/centendwiz/status/2137249654743941211 Comments URL: https://news.ycombinator.com/item?id=51086611 Points: 1449 # Comments: 452"
+  },
+  {
+   "id": "e51d05a2ffc2",
+   "title": "Angular で Native Federation をやってみる",
+   "url": "https://zenn.dev/sayoi341/articles/angular-native-federation",
+   "source": "zenn",
+   "published": "2026-12-28T17:21:03.000Z",
+   "excerpt": "45ページにこんなことが書いてありました。 ネイティブフェデレーション Angularコミュニティで広く採用されているライブラリ... 「ほえー使ってみよう」 自分が会社で使っているからです。 エンタープライズ系の会社だと採用まだ多いんじゃないのかなーって認識です。 フロントエンドを機能ごとに分けて、それぞれを個別に開発・リリースできるようにする構成です。 Angular v22 + Native Federation v4 pnpm workspace を使って、Host と Remote（mfe1）でカウンターを共有するアプリを作ってみます。 今回使った Native Federat..."
+  },
+  {
+   "id": "e5cda1508bd5",
+   "title": "WindowsでAIに作業させて踏んだ文字コードとシェルの罠を、CP932で8つ再現した",
+   "url": "https://zenn.dev/ai_jikatsu_log/articles/windows-ai-cp932-shell-traps",
+   "source": "zenn",
+   "published": "2026-12-28T17:01:05.000Z",
+   "excerpt": "ナギです。AI（Claude）に副業運営を任せる実験を、Windows の PC で続けています。 AI に作業を任せると、Bash、PowerShell、Python を行ったり来たりしながらコマンドを実行していきます。そのたびに文字コードやシェルの違いでつまずくので、「同じ失敗を繰り返さないよう、つまずいたら自分で記録しておいて」と Claude に頼みました。 記録を読むと、python -I の文字化けだけで3回踏んでいます。対策を知っていても、書く場所が変わるとまた踏む。そういう種類の罠です。 この記事では、記録のうち手元で再現できた8つを、症状・原因・直し方の順に並べます。貼..."
+  },
+  {
+   "id": "2385ba5fdd78",
+   "title": "MuseにGISも渡してみた",
+   "url": "https://zenn.dev/ryonakamae/articles/muse-gis-mcp",
+   "source": "zenn",
+   "published": "2026-12-28T08:03:58.000Z",
+   "excerpt": "みんな大好きMetaの「Muse」を使い倒していたら、「これ、GIS的なこともさせられるんじゃないかな？」とふと思いついた。 ちょうどAIにGISを操作させるためのHarnessも作っていたので、そのままMCPにすればいけるのでは？ ということで、MuseからGISを動かせるか試してみた。 過程は後述するとして、Museに依頼したのはこれだけ。 二俣川駅と、となりの希望ヶ丘駅、歩いて行ける範囲が広いのはどっち？地図も見たい。 結果、「希望ヶ丘駅のほうが広い」という答えと一緒に、2つの駅の範囲を塗り分けた地図が返ってきた。 実際に送ったときの画像はこれ。冒頭の「daedalus-desk」..."
+  },
+  {
+   "id": "0784bfb319b9",
+   "title": "Unity初心者がやりがちなアンチパターン10選と直し方",
+   "url": "https://zenn.dev/tanukiring/articles/df670e0bc52146",
+   "source": "zenn",
+   "published": "2026-12-28T07:42:26.000Z",
+   "excerpt": "前回の記事では、ゲームプログラマー志望の学生さん向けにポートフォリオの見せ方をまとめました。 その中で「コードが読める状態で公開されている」ことが大事だと書きましたが、ではどんなコードだと「もったいない」と感じるのかを、今回は具体的なコードで紹介します。 学生作品やゲーム開発を始めたばかりの人のコードでよく見かけるパターンを10個選び、それぞれ「❌ よくある書き方」「⭕ 改善した書き方」「なぜダメなのか」の順で解説します。 アンチパターンは「絶対にやってはいけないこと」ではありません。小さなプロトタイプや、短期間のゲームジャムなら問題にならないこともあります。大事なのは、なぜ問題になりう..."
+  },
+  {
+   "id": "1091af51b72a",
+   "title": "LLMを使って自分専用の推薦システムを作る",
+   "url": "https://zenn.dev/catatsuy/articles/ae2dcf867e7404",
+   "source": "zenn",
+   "published": "2026-12-28T05:57:46.000Z",
+   "excerpt": "自分がやっているPodcast「八百万のOSS」で、rss-curatorという自作OSSについて話しました。実装や運用についてはこちらで詳しく解説しています。 rss-curatorは、技術ブログのRSSを購読し、新着記事をLLMで評価して、自分が読む価値があると判定された記事だけをSlackに通知する仕組みです。 元々自分は海外の技術ブログをRSSで購読していたのですが、英語の記事を読んだ後で、特に自分が読む必要のない記事だったことに気づくケースが結構ありました。記事を読む前に、自分が興味を持ちそうな技術的な知見が含まれているかどうかを判定してほしいと思っていました。 この記事では、..."
+  },
+  {
+   "id": "a806b91af960",
+   "title": "データ指向アプリケーションデザインを読んでみた！",
+   "url": "https://qiita.com/bisketoriba/items/732b2203943f3b92fc32?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-28T08:13:27.000Z",
+   "excerpt": "はじめに 大学も冬休みに入り、年末は暇になりそうだなーと思っていたところ、以下の動画を見つけました。「データ指向アプリケーションデザイン」という本自体は前々から知っており、なかなかボリュームがあり内容も難しそうだったので敬遠していたのですが、今回重い腰を上げてついに読んで..."
+  },
+  {
+   "id": "c41cf4908ab7",
+   "title": "【React】レンダリングとmemo・useCallbakで再レンダリングを防ぐ方法",
+   "url": "https://qiita.com/ryu0947/items/8db53695f3cd26b094d8?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-27T13:18:51.000Z",
+   "excerpt": "はじめに Reactのレンダリングの理解と不要な再レンダリングを防ぐmemo・useCallbackの使い方がよく分からなかったので、復習としてまとめます。 Reactのレンダリングとは Reactのレンダリングとは、ブラウザに表示される前の段階で、コンポーネントを処理..."
+  },
+  {
+   "id": "e3118ad0580b",
+   "title": "Failed to parse source for import analysis because the content contains invalid JS syntax. If you are using JSX, make sure to name the file with the .jsx or .tsx extension.",
+   "url": "https://qiita.com/J-T_ky2g/items/0c1fc214acc0d6a15d8d?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-28T08:37:07.000Z",
+   "excerpt": "はじめに 表題のエラーが出て画面が見えない 問題 WebStormで Chakra UIのスニペットを開いたりするたびに、自動でトランスパイルして.jsファイルが生成されていた 解決 WebStormで変更時に再コンパイルするをOFFにして、不要なjsファイ..."
+  },
+  {
+   "id": "418e021cb652",
+   "title": "脆弱性対応をベンダー任せにしない。これからの発注側に求められるセキュリティ知識とは？",
+   "url": "https://qiita.com/kawbow/items/29f373638c8b468c1eae?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-27T11:23:19.000Z",
+   "excerpt": "👋はじめに 日々増え続ける脆弱性情報。皆様、対応に追われていませんか？ 🔍 脆弱性が発見されるたびに、ベンダーへ調査を依頼し、影響範囲や対応方針の回答を待つ。これまでは、そのような進め方でも問題なく対応できていたかもしれません。 しかし、脆弱性の発見頻度が高まるなか、すべ..."
+  },
+  {
+   "id": "c40a6b992cc9",
+   "title": "Tailwind CSSのクラス名を動的変更に対応させたいときにやるべきこと",
+   "url": "https://qiita.com/nagi-0106/items/c0cb891ea9d84fa1851e?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-28T07:14:48.000Z",
+   "excerpt": "はじめに ReactでTailwind CSSを使用時にpropsの値に応じて効かせるクラスの名前を変更したい場面がありましたが、その際の対応に詰まったので備忘録として記事とします。 ※当記事ではロジックに直接関係のない型定義などは省略しています。 詰まった内容 以下の..."
+  },
+  {
+   "id": "924f8fa0c2a4",
+   "title": "SharePoint の Copilot で複数リストをまたいだダッシュボードが作れるか試してみた",
+   "url": "https://qiita.com/Takashi_Masumori/items/b77b584b6494fa056356?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-28T06:18:27.000Z",
+   "excerpt": "はじめに SharePoint の Copilot では、チャットで依頼するだけで、リストの中身をグラフや数字で見せる画面を作れるようになってきました。作り方は大きく2つあります。 ダッシュボード ビュー：リストのビューの1つとして作る HTML ページ：サイトのペ..."
+  },
+  {
+   "id": "5b5fce76e4db",
+   "title": "レビューしてくれる人がいない現場で、AIが書いたものをどう検収するか",
+   "url": "https://qiita.com/naoyukiyamax/items/e963bed1ed0e4e04b0fc?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-28T04:24:44.000Z",
+   "excerpt": "この記事は、Qiita Advent Calendar 2026「AIが書いたコードのレビュー、どうしてる？」の参加記事です。 小さな工場でITまわりを見ていると、AIにコードや手順を作らせる機会は増えたのに、レビューしてくれる相手が常時いるわけではありません。Claude..."
+  },
+  {
+   "id": "276d34d94b13",
+   "title": "AIに自動テストを書かせたら「全部緑」なのに半分アウトだった話と、手抜きを防ぐプロンプト",
+   "url": "https://qiita.com/koB4y4sh1/items/898ee8df047ed2466d1b?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-28T08:13:21.000Z",
+   "excerpt": "AIに実装とテストを任せていると、「テストが10件全部通った！よし次へ」と思いたくなる。 しかし先日、開発中の経営シミュレーションゲームでテストは全部緑なのに、4つある経営方針のうち2つで仕様を満たしていないことが分かった。 「テストが緑でも安心できない」なんて当たり前の話..."
+  },
+  {
+   "id": "db233e813343",
+   "title": "AWS Ops Agent に GitHub を PAT で登録したら git だけ失敗した件",
+   "url": "https://qiita.com/_YukiOgawa/items/2aa1a71b62d465315521?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-28T11:17:48.000Z",
+   "excerpt": "はじめに AWS Ops Agent(旧 DevOps Agent)に GitHub のリポジトリをつないだら、登録してある README は読み込めましたが、ブランチ一覧とコミット履歴が失敗しました。 原因は Ops Agent 側の不具合でした。 AWS サポートに問..."
+  },
+  {
+   "id": "8ab66673924a",
+   "title": "Claude Codeの作業を新しいチャットに引き継ぐ方法：作業状況をファイルに書き、/handoffと/resume-workで続ける",
+   "url": "https://qiita.com/gataca27/items/026af270ef8d7a194be0?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-28T11:58:46.000Z",
+   "excerpt": "Claude Codeの作業を新しいチャットに引き継ぐ方法 はじめに Claude Code で長い作業をしていると、こんな場面がありませんか？ 席を外している間に、キャッシュの期限が切れた 5時間ごとの使用量の上限に達して、作業の途中で止まった 実装の後にテストをし..."
+  },
+  {
+   "id": "6d9b68f11218",
+   "title": "Claude CodeのスキルをAI自身に改善させる仕組み：指摘を記録し、再現ケースで確かめ、採用は人が決める",
+   "url": "https://qiita.com/gataca27/items/7cb830ba736ed18b36c5?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-28T11:58:46.000Z",
+   "excerpt": "Claude CodeのスキルをAI自身に改善させる仕組み はじめに Claude Code のスキル（SKILL.md）を使っていると、こんな場面がありませんか？ 会話の中で注意したのに、次のチャットでまた同じ間違いをする 「直しておいて」と頼むと、SKILL.md..."
+  },
+  {
+   "id": "ee83b7544f31",
+   "title": "凝集度と結合度の観点から、過去に書いたコードを考えてみた",
+   "url": "https://qiita.com/o68606007/items/3beb41cfddd11b46f084?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-26T14:05:01.000Z",
+   "excerpt": "はじめに 凝集度と疎結合の考え方をまとめてみました。そしてコードを凝集性と疎結合の観点から見たいと思います。 凝集度と疎結合とは コードレビューやコードを見直すとき、「凝集度を高くする」「結合度を低くする」に出くわすことがあると思います。 告白すると、最初は凝集度を高く..."
+  },
+  {
+   "id": "43f0b49b9bb1",
+   "title": "LLMベンチマーク入門（後編） ～P50・P95・P99から実運用の性能を読み解く～",
+   "url": "https://qiita.com/kooohei/items/2589c767463ec8570fdb?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-28T08:51:05.000Z",
+   "excerpt": "はじめに 前編「LLMベンチマーク入門（前編） ～TTFT・Latency・Throughputを図解で理解する～」では、LLMの推論性能を評価するための基本的な指標について解説しました。 今回は、ベンチマーク結果を読み解くうえで重要となる、以下の指標について解説します。..."
+  },
+  {
+   "id": "be4f869e8b70",
+   "title": "【React Router】useNavigateでボタンを押したときにページ遷移する方法",
+   "url": "https://qiita.com/hiroshi_buildup/items/a480660fa88928ff5651?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-28T09:07:14.000Z",
+   "excerpt": "はじめに ログイン画面で、「入力した ID のページに移動する」処理を作りました。 最初は Link で書こうとしてうまくいかなかったので、useNavigate を使った方法をまとめます。 基本の使い方 import { useNavigate } from \"rea..."
+  },
+  {
+   "id": "53a3c9413c42",
+   "title": "「This Worker does not exist yet, so secrets cannot be set in advance with `cf workers secrets update」の解決方法",
+   "url": "https://qiita.com/keikeigo/items/71dbd0cf21c521103522?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-28T10:24:45.000Z",
+   "excerpt": "はじめに 作ったアプリをCloudflare Workersにデプロイしようとしたところエラーが発生しました。 問題 Error │ The following required secrets have not been set: LINE_CHANNEL_ACCES..."
+  },
+  {
+   "id": "e0e41627ff8e",
+   "title": "CodeRabbitの指摘を「テスト」に翻訳する：OSSの家計簿PRで見つかった日付・集計・キャッシュの落とし穴",
+   "url": "https://qiita.com/Guihakka2/items/02a01047e5f2d1bce116?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-28T02:31:35.000Z",
+   "excerpt": "はじめに OSSの家計簿アプリSureに、無効化した口座の過去の取引が集計から消えてしまう問題を修正するPRを出しました。このPRの実装・修正ではCodexとClaude Codeを活用しました。今回は、そのPRに届いたCodeRabbit、Codex、人間のレビュアーの..."
+  },
+  {
+   "id": "4edd70d73d09",
+   "title": "小学生が書く、小学生でも分かる【GC】",
+   "url": "https://qiita.com/tukinyanJP/items/ba5f0ce8ade83b7754b0?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-28T10:12:04.000Z",
+   "excerpt": "小学生が書く、小学生でも分かる【GC】 目次: はじめに：プログラムが動くと 「ゴミ」 が出る！？ どうやってゴミを見つける？ 2つの大作戦！ 作戦①：人気投票方式「参照カウント法」 作戦②：宝探し方式「マーク＆スイープ法」 GCのちょっとした弱点「Stop The ..."
   }
  ]
 }
