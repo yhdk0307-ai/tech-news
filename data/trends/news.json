@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T11:25:21.594Z",
+ "updated_at": "2026-12-28T13:40:23.494Z",
  "note": "counts per day: fields[id] = [arXiv listings, news articles]",
  "days": {
   "2026-12-12": {
@@ -748,21 +748,47 @@
   },
   "2026-12-27": {
    "paper": 0,
-   "news": 63,
+   "news": 90,
    "fields": {
     "ai": [
      0,
-     15
+     19
     ],
     "gen_ai": [
      0,
-     2
+     5
     ],
     "drone": [
      0,
      2
     ],
     "additive": [
+     0,
+     1
+    ]
+   }
+  },
+  "2026-12-28": {
+   "paper": 0,
+   "news": 81,
+   "fields": {
+    "ai": [
+     0,
+     14
+    ],
+    "gen_ai": [
+     0,
+     5
+    ],
+    "drone": [
+     0,
+     1
+    ],
+    "additive": [
+     0,
+     1
+    ],
+    "xr": [
      0,
      1
     ]
@@ -773,78 +799,78 @@
  "headlines": {
   "ai": [
    {
-    "date": "2026-12-27",
-    "title": "Anthropic、AIのAI開発を監督するため14日間の待機期間を設ける試験運用を実施",
-    "url": "https://codezine.jp/article/detail/30804",
-    "source": "codezine"
-   },
-   {
-    "date": "2026-12-27",
-    "title": "AI エージェントで GCP の週次セキュリティ点検を自動化する ― Agent Runtime と「スキル」で作る点検",
-    "url": "https://qiita.com/yosuke47/items/2781eacc9b0735106d5b?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "date": "2026-12-28",
+    "title": "GitSpawn入門、悪意ある.gitがAIエージェントに勝手にコマンドを実行させる",
+    "url": "https://qiita.com/kai_kou/items/8b77521ec9472d44c79d?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
     "source": "qiita-popular"
    },
    {
-    "date": "2026-12-27",
-    "title": "AI駆動でFreeBSD用ツールを作ってみた話",
-    "url": "https://qiita.com/yshdsnd/items/2af1af6b0430dceff300?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "date": "2026-12-28",
+    "title": "AI Builders Dayレポート「そこに愛（AI）はあるんか？信じられる愛（AI)はあるんかぁ？」",
+    "url": "https://qiita.com/mitsuki-swimmer/items/435095f1fae8a0c3376b?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
     "source": "qiita-popular"
    },
    {
-    "date": "2026-12-27",
-    "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
-    "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "date": "2026-12-28",
+    "title": "Tailscale + SSHでクラウド上のAIエージェントにローカルPCを操作してもらい、Museのアバターがデスクトップを動き回った！",
+    "url": "https://qiita.com/volcane/items/6b2e935494cb0dce39aa?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
     "source": "qiita-popular"
    },
    {
-    "date": "2026-12-27",
-    "title": "AIで作業量の差がつかなくなった今、エンジニアに何を期待するか - 開発部のグレード定義を作り直した話 -",
-    "url": "https://zenn.dev/hacobell_dev/articles/3f6717aeae29e3",
-    "source": "zenn"
+    "date": "2026-12-28",
+    "title": "「これAI？」疑うことから始まる動画体験。生成AIが変えたコンテンツUX",
+    "url": "https://qiita.com/Ami-Endo/items/a4907f1909a0b091fe61?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
    },
    {
-    "date": "2026-12-27",
-    "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-    "source": "hacker-news"
+    "date": "2026-12-28",
+    "title": "Rovoエージェントでローカル資産をナレッジ化する：データの性質に応じた連携手法",
+    "url": "https://qiita.com/yawano1/items/524986af9907d0c185d8?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
+   },
+   {
+    "date": "2026-12-28",
+    "title": "実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した",
+    "url": "https://qiita.com/poruruba/items/8c5c90881d557707a49f?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
    }
   ],
   "gen_ai": [
    {
-    "date": "2026-12-27",
-    "title": "300億ベクトルを4つのAI機能に活かす ― FilevineのリーガルAI検索基盤とZilliz Cloud",
-    "url": "https://qiita.com/sphereSky/items/69bc328a7cc32fcedce2?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "date": "2026-12-28",
+    "title": "外部クレート依存ゼロの Rust で LLM を自作し、Apple M4 と Intel Mac (Debian Linux) で LAN 分散推論した全記録",
+    "url": "https://qiita.com/tasukup/items/d22fccb4a196e051c3a5?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
+   },
+   {
+    "date": "2026-12-28",
+    "title": "「これAI？」疑うことから始まる動画体験。生成AIが変えたコンテンツUX",
+    "url": "https://qiita.com/Ami-Endo/items/a4907f1909a0b091fe61?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
+   },
+   {
+    "date": "2026-12-28",
+    "title": "Rovoエージェントでローカル資産をナレッジ化する：データの性質に応じた連携手法",
+    "url": "https://qiita.com/yawano1/items/524986af9907d0c185d8?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
+   },
+   {
+    "date": "2026-12-28",
+    "title": "13年前の規格で遊ぼう ～C++でGPGPU！～",
+    "url": "https://zenn.dev/wx257osn2/articles/make_cxx_amp_great_again",
+    "source": "zenn"
+   },
+   {
+    "date": "2026-12-28",
+    "title": "【AIエージェント開発/運用入門 第2章】素の boto3 で Bedrock Converse API を一通り触ってわかった「フレームワークが欲しくなる理由」",
+    "url": "https://qiita.com/NOVITA1116/items/8e2990276236520fad90?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
     "source": "qiita-popular"
    },
    {
     "date": "2026-12-27",
-    "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
-    "url": "https://spectrum.ieee.org/california-deepfake-law",
-    "source": "ieee-spectrum"
-   },
-   {
-    "date": "2026-12-26",
-    "title": "Ask HN: What is with the whole stop reading code posts?",
-    "url": "https://news.ycombinator.com/item?id=51063238",
-    "source": "hacker-news"
-   },
-   {
-    "date": "2026-12-26",
-    "title": "Evil Attractor States in LLMs",
-    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-    "source": "hacker-news"
-   },
-   {
-    "date": "2026-12-26",
-    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-    "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-    "source": "hacker-news"
-   },
-   {
-    "date": "2026-12-25",
-    "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-    "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-    "source": "hacker-news"
+    "title": "RTX4090で日本語LLMはフルスクラッチできるのか",
+    "url": "https://zenn.dev/kiakiraki/articles/4f2592ebe1c6bc",
+    "source": "zenn"
    }
   ],
   "deep_learning": [
@@ -922,7 +948,14 @@
     "source": "ieee-spectrum"
    }
   ],
-  "xr": [],
+  "xr": [
+   {
+    "date": "2026-12-28",
+    "title": "ElixirChipの鼓動⑥ 「実は何にも進んでいませんでした」 ～君は高速分散データ処理とエッジコンピューティングの未来を見る",
+    "url": "https://qiita.com/piacerex/items/15551567085d64de44dc?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
+   }
+  ],
   "comm_5g": [
    {
     "date": "2026-12-23",
@@ -995,6 +1028,12 @@
   ],
   "drone": [
    {
+    "date": "2026-12-28",
+    "title": "US Launches ‘Precision Strike’ On Cuba in Dramatic Escalation",
+    "url": "https://gcaptain.com/us-launches-precision-strike-on-cuba-in-dramatic-escalation/",
+    "source": "gcaptain"
+   },
+   {
     "date": "2026-12-27",
     "title": "Building the Next Generation of Drone Professionals Starts in High School",
     "url": "https://dronelife.com/2026/12/26/drone-workforce-development-high-school/",
@@ -1023,12 +1062,6 @@
     "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
     "url": "https://yle.fi/a/74-20263893",
     "source": "hacker-news"
-   },
-   {
-    "date": "2026-12-23",
-    "title": "Czech Researchers Successfully Test Autonomous Tilt-Wing Drone Technology",
-    "url": "https://dronelife.com/2026/12/23/czech-autonomous-tilt-wing-drone-technology/",
-    "source": "dronelife"
    }
   ],
   "autonomous_driving": [
@@ -1071,6 +1104,12 @@
   ],
   "additive": [
    {
+    "date": "2026-12-28",
+    "title": "3D Printing Industry review of the year: May 2026",
+    "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-may-2026-290585/",
+    "source": "3dprinting-industry"
+   },
+   {
     "date": "2026-12-27",
     "title": "Ask HN: Is your 3D printer worth the time and money for you?",
     "url": "https://news.ycombinator.com/item?id=51067585",
@@ -1098,12 +1137,6 @@
     "date": "2026-12-24",
     "title": "DARPA awards $6.4M to develop plant-derived 3D printing resins",
     "url": "https://3dprintingindustry.com/news/darpa-awards-6-4m-to-develop-plant-derived-3d-printing-resins-290705/",
-    "source": "3dprinting-industry"
-   },
-   {
-    "date": "2026-12-24",
-    "title": "Jacobs Institute receives FDA clearance for 3D printed anatomical models",
-    "url": "https://3dprintingindustry.com/news/jacobs-institute-receives-fda-clearance-for-3d-printed-anatomical-models-290683/",
     "source": "3dprinting-industry"
    }
   ],
