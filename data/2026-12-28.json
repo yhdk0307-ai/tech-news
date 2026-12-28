@@ -1,0 +1,196 @@
+{
+ "date": "2026-12-28",
+ "fetched_at": "2026-12-28T00:28:04.922Z",
+ "errors": [
+  {
+   "source": "offshore-energy",
+   "error": "HTTP 429"
+  }
+ ],
+ "items": [
+  {
+   "id": "7a7b19ccf60a",
+   "title": "Everything Wrong With Anubis('s default configuration)",
+   "url": "https://hackerdude.tech/vault/Anubis/",
+   "source": "hacker-news",
+   "published": "2026-12-27T21:31:43.000Z",
+   "excerpt": "Article URL: https://hackerdude.tech/vault/Anubis/ Comments URL: https://news.ycombinator.com/item?id=51078422 Points: 45 # Comments: 15"
+  },
+  {
+   "id": "5eb6cb427dd4",
+   "title": "US AI Compute to More Than Quintuple by 2028",
+   "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+   "source": "hacker-news",
+   "published": "2026-12-27T21:24:28.000Z",
+   "excerpt": "Article URL: https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028 Comments URL: https://news.ycombinator.com/item?id=51078365 Points: 58 # Comments: 53"
+  },
+  {
+   "id": "127b325cbd8e",
+   "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+   "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+   "source": "hacker-news",
+   "published": "2026-12-27T19:02:55.000Z",
+   "excerpt": "Article URL: https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/ Comments URL: https://news.ycombinator.com/item?id=51076992 Points: 44 # Comments: 6"
+  },
+  {
+   "id": "6913facd43c9",
+   "title": "米粒より軽い追跡タグで見え始めた、昆虫の知られざる旅路",
+   "url": "https://www.technologyreview.jp/s/396787/tiny-trackers-are-unlocking-the-lives-of-insects/",
+   "source": "mit-tech-review-jp",
+   "published": "2026-12-27T21:22:22.000Z",
+   "excerpt": "1匹のマルハナバチが、4日間でミシシッピ川を30回渡っていた。米国の研究者らが米粒より軽い追跡タグで捉えた昆虫の移動の詳細は、生息地の破壊と気候変動で激減する花粉媒介者の保全に役立つ知見になる可能性がある。"
+  },
+  {
+   "id": "e2b82bca8021",
+   "title": "狂乱の1年に何が起きたか、10のグラフで振り返るAIの2026年",
+   "url": "https://www.technologyreview.jp/s/396304/these-10-charts-show-what-changed-in-ai-in-2026/",
+   "source": "mit-tech-review-jp",
+   "published": "2026-12-20T21:48:00.000Z",
+   "excerpt": "AIが大規模なサイバー攻撃に使われ、数学の最難問を解き、自らの改良にまで関わり始めた2026年。その一方で、AIブームは一握りの国と企業への権力集中を加速させ、データセンターへの反発や規制の動きも強まった。激動の1年を10枚のグラフで振り返る。"
+  },
+  {
+   "id": "2c1657965c7f",
+   "title": "パスキーだから安全だとは思うなよ",
+   "url": "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
+   "source": "zenn",
+   "published": "2026-12-27T09:00:08.000Z",
+   "excerpt": "この記事は、2026/12/27時点で調査した情報に基づき作成しています。実は半年ほど前にも一度調べたのですが、その時と状況が変わっている部分もありました。 この記事を読むのが数カ月後、数年後であれば、内容を鵜呑みにせずに自分で調べることをお勧めします。 パスキーだから安全と言える世界線になっているかもしれません。頼むからなっていてくれ。 パスキーもだいぶ浸透してきたので、パスキーでの認証を経験したことがある方は多いと思いますが、どういったものか明確には分かっていない人もまだ多いと思います。 そこで、私がゼロから実装したパスキーの登録と認証ができるサイトを置いておくので、まずは試してみて..."
+  },
+  {
+   "id": "28fd74167f48",
+   "title": "配送ステータスの二重送信と順序逆転をPostgreSQLで防ぐ冪等な更新API設計",
+   "url": "https://qiita.com/takumi_engineer/items/90cc2c20db45c24cacc2?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-25T00:00:14.000Z",
+   "excerpt": "配送ドライバーのスマホから送られるステータス更新は、電波が悪いと再送されたり、古い更新が後から届いたりします。この記事では、event_id と発生時刻を使って、二重送信と順序逆転で現在値が壊れないAPIを PostgreSQL と Express で作ります。 背景 私..."
+  },
+  {
+   "id": "67458430506d",
+   "title": "装飾画像のaltは空（alt=\"\"）なんじゃなかったの？",
+   "url": "https://qiita.com/ymrl/items/3e5eb0da55a3dfa0cc89?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-27T08:25:45.000Z",
+   "excerpt": "デジタル庁デザインシステムβ版の代替テキストのページがアップデートされ、その内容が注目されています。 Twiter（X）では「ほとんど全ての場合に代替テキストを書くような内容になっている」という考察から、「装飾画像のaltは空（alt=\"\"）にするべきではなかったのか」とい..."
+  },
+  {
+   "id": "77aa7df6f3dc",
+   "title": "列名バラバラのExcelをpandasで統合し、重複集計と再処理を防ぐ実装",
+   "url": "https://qiita.com/takumi_engineer/items/d694dc46dd5c38ec6961?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-26T00:00:17.000Z",
+   "excerpt": "複数のExcelを集計する自動化で一番壊れやすいのは、集計ロジックではなく「取り込み」です。列名の揺れ、金額の表記、同じファイルの二重投入で数字がずれます。この記事では、pandasとSQLiteでその3点を止める最小構成を、動くコードで示します。 背景 私は過去に、小売..."
+  },
+  {
+   "id": "17b1d10839b9",
+   "title": "RHCSAの勉強を始める前に調べたら、不安がどんどん増えた話",
+   "url": "https://qiita.com/raptony/items/cbfbfc02b933fb7fc912?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-25T05:23:40.000Z",
+   "excerpt": "はじめに Red Hatの認定資格、RHCSA（EX200）が少し前から気になっていました。 とはいえ、まだ全然勉強を始めていませんし、当然、受験もしていません。 なのでこの記事は合格体験記ではなく、「始める前にいろいろ調べて、いろいろ不安になって、それでもこう進めようと..."
+  },
+  {
+   "id": "b8ca716ae67c",
+   "title": "社内FAQの更新基盤に「microCMS × Dify」という組み合わせがハマりそう",
+   "url": "https://qiita.com/raptony/items/d93f508c1f208178ba84?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-26T02:48:45.000Z",
+   "excerpt": "外部からDifyのRAGを更新する基盤として「microCMS」を試してみた Difyなどで社内FAQや規定のチャットボットを作るとき、構築そのものよりも悩ましいのが 「公開した後の更新運用」 です。 最初はPDFやMarkdownをアップロードする形でも動きますが、ある..."
+  },
+  {
+   "id": "0113313f8584",
+   "title": "新卒2年目・独学のCISA合格体験記（2026年12月）",
+   "url": "https://qiita.com/Bibirina_hiyoko/items/1cd9ad6e4d0ffc6aa703?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-27T04:16:45.000Z",
+   "excerpt": "はじめに 2026年12月上旬にCISA（公認情報システム監査人）の試験を受け、551点で合格しました。 トレーニングや講習は受けず、ISACAの公式問題集とUdemyの模擬試験で勉強しました。 CISAとは CISAは、ISACAが認定する情報システム監査の国際資格で..."
+  },
+  {
+   "id": "c8f4f7fcc4e3",
+   "title": "私の2026年振り返りと2027年の目標 ～JAWS-UGの活動・re:Invent～",
+   "url": "https://qiita.com/amarelo_n24/items/a9b025a281c3a01fc322?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-27T00:43:04.000Z",
+   "excerpt": "はじめに Advent Calendarの期限に間に合わず恐縮ですが、「AWSのあれこれ Advent Calendar 2026」25日目の記事を書いていきます。 今年も2026年の終わりが近づいてきました。今日は、私のAWSに関する2026年の振り返りを使用と思います..."
+  },
+  {
+   "id": "6a39cb89464d",
+   "title": "Udemyを185講座買って9割以上積んでる僕が、Geminiに相談して2027年こそはと仕組みで現状を変えようとした話",
+   "url": "https://qiita.com/raptony/items/167dc2307020e2cdb1cf?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-26T04:38:26.000Z",
+   "excerpt": "185講座買って、未消化率【94.6％】のまま年末を迎えました 最初に白状します。 Udemyで185講座を買っていますが、未消化率は【94.6％（175講座 / 185講座）】でした。 「オンライン講座は半分以上が開かれない」「完走率は1割程度」みたいな話をよく見かけま..."
+  },
+  {
+   "id": "462d217c323c",
+   "title": "AvaloniaとRustでWindows用爆速画像ビューアーを作った",
+   "url": "https://qiita.com/radian-jp/items/36f32b6bfac9ea88745b?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-27T13:41:52.000Z",
+   "excerpt": "Windows 用の画像・動画ビューアー「IMV」を作って公開しています。フォルダツリーとサムネイル一覧から選び、見開きで読めるビューアーです。 まずは、サムネイル表示の速さをエクスプローラーと比べた動画をご覧ください。 約11MBのJPEG画像70枚を初めて開いたとき、..."
+  },
+  {
+   "id": "509df5d1322e",
+   "title": "エッジ向け日本語TTSが続々登場！M5Stack CoreP4Xでベンチマークしてみた",
+   "url": "https://qiita.com/nnn112358/items/71e3ecd63e416d475bf3?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-27T12:07:37.000Z",
+   "excerpt": "最適な TTS を探す 時は2026年末、マイコンの中だけで動く日本語 TTS が続々と公開されています。sanoTTS-jp と Chibi-TTS は前に記事を書きましたが、その他にも相次いでnonkiTTS、Koyori-TTS-Nano、mame-tts、kome..."
+  },
+  {
+   "id": "641a4f517677",
+   "title": "【AIエージェント開発/運用入門 第2章】素の boto3 で Bedrock Converse API を一通り触ってわかった「フレームワークが欲しくなる理由」",
+   "url": "https://qiita.com/NOVITA1116/items/8e2990276236520fad90?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-26T13:06:21.000Z",
+   "excerpt": "はじめに 書籍 『AIエージェント開発 / 運用入門 [生成AI深掘りガイド]』（御田 稔・大坪 悠・塚田 真規 著、SBクリエイティブ、2025年10月）のハンズオンを進めています。 書籍ページ：https://www.sbcr.jp/product/48156366..."
+  },
+  {
+   "id": "8bfa136fe0c6",
+   "title": "BSD予想を FreeBSD で野次馬的に検証する(lean 検証を動かす)",
+   "url": "https://qiita.com/s_mitu/items/68984b21010853e49dd4?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-26T13:57:05.000Z",
+   "excerpt": "数学の未解決問題がいちご狩り状態 ここ数ヶ月のAIの発展の加速で、数学界は大変なことになっているようです。今まで人類が手の届かなかったリーマン予想などの未解決問題が、いちご狩りイベントのごとくAIに摘まれまくっている様相です。 そんな中 12/19 OpenAIが「B..."
+  },
+  {
+   "id": "1061b2525330",
+   "title": "初めてのMuse｜実際に作った8つの活用例とおすすめプロンプト",
+   "url": "https://qiita.com/metappi/items/42e9efbf2ce95d61d430?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-25T10:28:49.000Z",
+   "excerpt": "はじめに AIエージェント「Muse」を使い始めて約10日が経ちました。 短い指示だけで、日常に役立つツールや趣味に使えるスペースを作れるのが面白く、 気づけばいろいろな機能を試す毎日。 今回、せっかくなのでMuseの機能紹介だけでなく、 Museと会話しながらこの記事の..."
+  },
+  {
+   "id": "255e3a87ce10",
+   "title": "2027年1月に開催される注目のITエンジニア向けカンファレンス5選",
+   "url": "https://codezine.jp/article/detail/30767",
+   "source": "codezine",
+   "published": "2026-12-28T00:00:00.000Z",
+   "excerpt": "2027年1月、エンジニアコミュニティが主催する大規模なカンファレンスが多数開催されます。ITエンジニアの皆さんにとって、最新技術や開発トレンドを学び、エンジニアコミュニティの絆を深める絶好の機会です。今回は、その中でも特に注目すべき5つのイベントをご紹介します（※なお、掲載情報は2026年12月22日現在のものです。開催内容が変更となる可能性もありますので、参加される際は最新情報のご確認をお願いします）。"
+  },
+  {
+   "id": "0112b0c357ac",
+   "title": "NVIDIA、Isaac SimでMicroduckのネイティブAPIをサポート",
+   "url": "https://codezine.jp/article/detail/30796",
+   "source": "codezine",
+   "published": "2026-12-28T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "03c8e2ee3d04",
+   "title": "Androidアプリ開発標準のJetpack Composeを学ぶ。状態管理（State）と再コンポーズ",
+   "url": "https://codezine.jp/article/detail/30732",
+   "source": "codezine",
+   "published": "2026-12-27T23:00:00.000Z",
+   "excerpt": "Androidアプリ開発において、Googleは2026年にComposeファーストを提唱し、ComposeがAndroidの画面作成の名実ともに第一選択となりました。本連載は、そのComposeの基礎を取り上げています。初回である前回は、画面に文字列を表示する方法を紹介しながら、Composeによる画面作成の基礎を紹介しました。今回は、ボタンタップで入力内容を表示させるアプリを通して、Composeのキモとなる状態管理と再コンポーズを紹介します。"
+  },
+  {
+   "id": "a66eed0a95aa",
+   "title": "ITエンジニア注目トレンドを総まとめ！週間ニュースランキングTOP10【12/18～12/24】",
+   "url": "https://codezine.jp/article/detail/30840",
+   "source": "codezine",
+   "published": "2026-12-27T22:00:00.000Z",
+   "excerpt": "毎日更新される、CodeZine、DeveloperZine、ProductZineの最新ニュースから、注目を集めたトピックスを紹介する本ランキング。今回は2026年12月18日～12月24日までの人気ランキングを発表します。"
+  }
+ ]
+}
