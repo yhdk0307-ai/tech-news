@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "fetched_at": "2026-12-28T00:28:04.922Z",
+ "fetched_at": "2026-12-28T11:58:21.349Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -191,6 +191,470 @@
    "source": "codezine",
    "published": "2026-12-27T22:00:00.000Z",
    "excerpt": "毎日更新される、CodeZine、DeveloperZine、ProductZineの最新ニュースから、注目を集めたトピックスを紹介する本ランキング。今回は2026年12月18日～12月24日までの人気ランキングを発表します。"
+  },
+  {
+   "id": "7a0729121311",
+   "title": "Russian LNG Tankers Race to Beat EU Ban as Yamal Fleet Faces Insurance Disruption",
+   "url": "https://gcaptain.com/russian-lng-tankers-race-to-beat-eu-ban-as-yamal-fleet-faces-insurance-disruption/",
+   "source": "gcaptain",
+   "published": "2026-12-28T09:37:21.000Z",
+   "excerpt": "Russian LNG carriers are racing to deliver the final cargoes from the Arctic Yamal LNG project to European terminals before a European Union import ban takes effect January 1. Uncertainty over insurance coverage is already disrupting the project's specialized ice-class shipping fleet."
+  },
+  {
+   "id": "bb126b277a27",
+   "title": "US Launches ‘Precision Strike’ On Cuba in Dramatic Escalation",
+   "url": "https://gcaptain.com/us-launches-precision-strike-on-cuba-in-dramatic-escalation/",
+   "source": "gcaptain",
+   "published": "2026-12-28T09:23:38.000Z",
+   "excerpt": "The US launched airstrikes on a Cuban naval shipyard that officials said was producing attack drones, a major escalation in the Trump administration’s push to weaken — and potentially topple — the country’s Communist regime."
+  },
+  {
+   "id": "41b0afb1e510",
+   "title": "Australia Sees Nuclear Sub Spending Surging Over $46 Billion",
+   "url": "https://gcaptain.com/australia-sees-nuclear-sub-spending-surging-over-46-billion/",
+   "source": "gcaptain",
+   "published": "2026-12-28T03:55:06.000Z",
+   "excerpt": "By James Mayger Dec 27, 2026 (Bloomberg) –Australia expects its cost for developing a nuclear-powered sub fleet to increase dramatically, with Canberra now planning to spend at least A$71 billion ($46..."
+  },
+  {
+   "id": "acff034bb9ee",
+   "title": "This invisible light could make indoor air safer",
+   "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+   "source": "mit-tech-review",
+   "published": "2026-12-28T10:00:00.000Z",
+   "excerpt": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called…"
+  },
+  {
+   "id": "159ea79d8866",
+   "title": "What’s next in space for 2027",
+   "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+   "source": "mit-tech-review",
+   "published": "2026-12-28T10:00:00.000Z",
+   "excerpt": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only…"
+  },
+  {
+   "id": "0ed792b95c40",
+   "title": "ENCY Tuner 3.3 adds touchscreen controls and GPU simulation",
+   "url": "https://www.engineering.com/ency-tuner-3-3-adds-touchscreen-controls-and-gpu-simulation/",
+   "source": "engineering-com",
+   "published": "2026-12-28T07:26:46.000Z",
+   "excerpt": "The update adds regular expression searches in NC code and lets users skip selected operations without deleting their code. The post ENCY Tuner 3.3 adds touchscreen controls and GPU simulation appeared first on Engineering.com® ."
+  },
+  {
+   "id": "222a5c000290",
+   "title": "3D Printing Industry review of the year: May 2026",
+   "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-may-2026-290585/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-25T11:30:00.000Z",
+   "excerpt": "Rocket Lab completed its 1,000th Rutherford rocket engine at Long Beach, California, 3DPI reported in May. Each Electron launch vehicle uses ten of them, nine on the first stage and a vacuum version on the second. That design gives the production line a repeat order of unusual size for orbital propulsion. Rutherford first reached orbit […]"
+  },
+  {
+   "id": "0205f30c6a4a",
+   "title": "Solar curtailment in Spain jumps 130% as grid congestion shifts south",
+   "url": "https://www.pv-magazine.com/2026/12/28/solar-curtailment-in-spain-jumps-130-as-grid-congestion-shifts-south/",
+   "source": "pv-magazine",
+   "published": "2026-12-28T11:15:00.000Z",
+   "excerpt": "Solar curtailment due to technical grid constraints reached 3.47 TWh in Spain from January to August 2026, up 130% year over year, with Badajoz remaining the main constraint hotspot and Seville emerging as the second-largest. The post Solar curtailment in Spain jumps 130% as grid congestion shifts south appeared first on pv magazine Global ."
+  },
+  {
+   "id": "ef6d9f95d0df",
+   "title": "What happens when agrivoltaics doesn’t work as planned?",
+   "url": "https://www.pv-magazine.com/2026/12/28/what-happens-when-agrivoltaics-doesnt-work-as-planned/",
+   "source": "pv-magazine",
+   "published": "2026-12-28T10:00:00.000Z",
+   "excerpt": "A 76 MW agrivoltaic plant in northeastern Germany is generating electricity as planned, but technical limitations affecting its solar trackers and delays in introducing poultry farming have complicated agricultural operations. The project highlights the challenges of combining utility-scale solar generation with commercial farming.…"
+  },
+  {
+   "id": "19418cdc2868",
+   "title": "Italian researchers develop algorithm to identify optimal members for solar energy communities",
+   "url": "https://www.pv-magazine.com/2026/12/28/italian-researchers-develop-algorithm-to-identify-optimal-members-for-solar-energy-communities/",
+   "source": "pv-magazine",
+   "published": "2026-12-28T09:00:00.000Z",
+   "excerpt": "Researchers at the University of Padua in Italy have developed an optimization algorithm to identify the ideal number and type of consumers for photovoltaic-powered renewable energy communities. In a 1 MW solar simulation, the model selected just five commercial and industrial consumers, achieving a 94% annual energy-sharing rate.…"
+  },
+  {
+   "id": "82fe47cdbd3e",
+   "title": "Why less Christmas snow doesn’t always mean morelight for solar panels",
+   "url": "https://www.pv-magazine.com/2026/12/28/why-less-christmas-snow-doesnt-always-mean-morelight-for-solar-panels/",
+   "source": "pv-magazine",
+   "published": "2026-12-28T08:53:39.000Z",
+   "excerpt": "In a new weekly update for pv magazine , Solcast, a DNV company, reports that Christmas snow cover is declining unevenly across the Northern Hemisphere, with notable reductions in parts of the US, Europe and Asia. For solar operators, reduced snowfall does not necessarily improve PV generation, as persistent cloud cover, lower ground reflectivity and shifting weather patterns affect irradiance.…"
+  },
+  {
+   "id": "68c7afba4eae",
+   "title": "South Korea deploys 11 MW of solar along highways",
+   "url": "https://www.pv-magazine.com/2026/12/28/south-korea-deploys-11-mw-of-solar-along-highways/",
+   "source": "pv-magazine",
+   "published": "2026-12-28T08:35:57.000Z",
+   "excerpt": "Korea Southern Power has commissioned 19 solar plants on unused land along highways in three South Korean provinces. The installations feature domestically manufactured solar modules and inverters, with local residents participating in the projects through bond investments. The post South Korea deploys 11 MW of solar along highways appeared first on pv magazine Global ."
+  },
+  {
+   "id": "58ccf609a5af",
+   "title": "Stacking incentives could cut industrial flywheel payback to three years",
+   "url": "https://www.pv-magazine.com/2026/12/28/stacking-incentives-could-cut-industrial-flywheel-payback-to-three-years/",
+   "source": "pv-magazine",
+   "published": "2026-12-28T08:00:00.000Z",
+   "excerpt": "US researchers have found that combining demand response, peak shaving and time-of-use arbitrage could significantly improve the economics of flywheel energy storage in industrial facilities. Their modeling showed positive net present values across all 15 facilities analyzed in scenarios without on-site solar generation.…"
+  },
+  {
+   "id": "2faaad55c3d3",
+   "title": "Sumitomo offers zero-upfront PV-storage PPA for Japanese homes",
+   "url": "https://www.pv-magazine.com/2026/12/28/sumitomo-offers-zero-upfront-pv-storage-ppa-for-japanese-homes-2/",
+   "source": "pv-magazine",
+   "published": "2026-12-28T07:24:48.000Z",
+   "excerpt": "Sumitomo says its new SC Smart Energy unit will offer Japanese homebuilders a zero-upfront solar, battery, and home energy management bundle as a battery requirement for higher-tier new detached homes takes effect in April 2027. The post Sumitomo offers zero-upfront PV-storage PPA for Japanese homes appeared first on pv magazine Global ."
+  },
+  {
+   "id": "a986fe405bfc",
+   "title": "Chinese city approves 720 MW offshore solar project with 800 MWh of storage",
+   "url": "https://www.pv-magazine.com/2026/12/28/chinas-tianjin-approves-720-mw-offshore-solar-project-with-800-mwh-of-storage/",
+   "source": "pv-magazine",
+   "published": "2026-12-28T07:19:55.000Z",
+   "excerpt": "The project will supply renewable electricity directly to a chemical complex, covering more than one-third of its annual power demand. Construction is scheduled to begin in 2027, with annual electricity supply expected to reach nearly 1.2 TWh. The post Chinese city approves 720 MW offshore solar project with 800 MWh of storage appeared first on pv magazine Global ."
+  },
+  {
+   "id": "6481bef92208",
+   "title": "Inter-American Development Bank funds Honduras solar-storage program",
+   "url": "https://www.pv-magazine.com/2026/12/28/inter-american-development-bank-funds-honduras-solar-storage-program/",
+   "source": "pv-magazine",
+   "published": "2026-12-28T07:15:00.000Z",
+   "excerpt": "A multilateral regional development bank has approved $81.8 million in financing for solar-powered microgrids, battery storage and electricity distribution infrastructure in northeastern Honduras, targeting improved access for about 8,700 households and 167 schools and health centers.…"
+  },
+  {
+   "id": "beda8f408ca3",
+   "title": "India awards 1.2 GW of assured peak renewable power at $0.07/kWh",
+   "url": "https://www.pv-magazine.com/2026/12/28/secis-1-2-gw-assured-peak-renewable-power-tender-discovers-tariffs-of-inr-6-12-6-15-kwh/",
+   "source": "pv-magazine",
+   "published": "2026-12-28T07:09:25.000Z",
+   "excerpt": "The Solar Energy Corp. of India (SECI) has awarded 1.2 GW of assured peak renewable power backed by four hours of energy storage at tariffs starting from $0.07/kWh. Seven developers secured capacity under the tender, with tariffs slightly higher than those recorded in the previous procurement round.…"
+  },
+  {
+   "id": "92a15eaca05a",
+   "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+   "source": "hacker-news",
+   "published": "2026-12-28T11:09:37.000Z",
+   "excerpt": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220203223.htm Comments URL: https://news.ycombinator.com/item?id=51085572 Points: 20 # Comments: 1"
+  },
+  {
+   "id": "8c631c8e7bd1",
+   "title": "I Give Up on Games",
+   "url": "https://ivysly.com/blog/i-give-up-on-games",
+   "source": "hacker-news",
+   "published": "2026-12-28T10:49:57.000Z",
+   "excerpt": "Article URL: https://ivysly.com/blog/i-give-up-on-games Comments URL: https://news.ycombinator.com/item?id=51085372 Points: 109 # Comments: 57"
+  },
+  {
+   "id": "17bc3a8c6943",
+   "title": "Exploring CPU Caches",
+   "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+   "source": "hacker-news",
+   "published": "2026-12-28T10:30:31.000Z",
+   "excerpt": "Article URL: https://david.alvarezrosa.com/posts/exploring-cpu-caches/ Comments URL: https://news.ycombinator.com/item?id=51085152 Points: 11 # Comments: 0"
+  },
+  {
+   "id": "03ed791e0948",
+   "title": "NetHack 5.0.1",
+   "url": "https://www.nethack.org/common/index.html",
+   "source": "hacker-news",
+   "published": "2026-12-28T09:21:31.000Z",
+   "excerpt": "Article URL: https://www.nethack.org/common/index.html Comments URL: https://news.ycombinator.com/item?id=51084462 Points: 27 # Comments: 0"
+  },
+  {
+   "id": "38e9485086d1",
+   "title": "The Fault Lines Under the AI Boom",
+   "url": "https://www.innerkore.com/blog/ai-boom-fault-lines/",
+   "source": "hacker-news",
+   "published": "2026-12-28T09:15:47.000Z",
+   "excerpt": "Article URL: https://www.innerkore.com/blog/ai-boom-fault-lines/ Comments URL: https://news.ycombinator.com/item?id=51084404 Points: 8 # Comments: 1"
+  },
+  {
+   "id": "00b3e1b238e3",
+   "title": "U.S. Has Launched Military Strike on Cuba",
+   "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+   "source": "hacker-news",
+   "published": "2026-12-28T09:09:05.000Z",
+   "excerpt": "Article URL: https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military Comments URL: https://news.ycombinator.com/item?id=51084326 Points: 350 # Comments: 270"
+  },
+  {
+   "id": "74db29f6c012",
+   "title": "Joining Thinking Machines",
+   "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+   "source": "hacker-news",
+   "published": "2026-12-28T08:42:48.000Z",
+   "excerpt": "Article URL: https://www.andyrdt.com/posts/joining-thinking-machines Comments URL: https://news.ycombinator.com/item?id=51084032 Points: 58 # Comments: 14"
+  },
+  {
+   "id": "837b0292fda1",
+   "title": "Playing Chess with Astra and Fable",
+   "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+   "source": "hacker-news",
+   "published": "2026-12-28T08:31:20.000Z",
+   "excerpt": "Article URL: https://alexandershov.github.io/playing-chess-with-astra-and-fable/ Comments URL: https://news.ycombinator.com/item?id=51083908 Points: 79 # Comments: 30"
+  },
+  {
+   "id": "d026d5f2b16f",
+   "title": "I'm Exhausted",
+   "url": "https://news.ycombinator.com/item?id=51083345",
+   "source": "hacker-news",
+   "published": "2026-12-28T07:38:47.000Z",
+   "excerpt": "I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to change. The way we do our work is quite literally changing fast. The scary part is that this change is happening blindly. There are no rules, no order, nothing. Nobody knows who is doing what.…"
+  },
+  {
+   "id": "21c4d14e6093",
+   "title": "FM Radio Cartridge for Game Boy",
+   "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+   "source": "hacker-news",
+   "published": "2026-12-28T04:39:26.000Z",
+   "excerpt": "Article URL: https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html Comments URL: https://news.ycombinator.com/item?id=51081936 Points: 105 # Comments: 9"
+  },
+  {
+   "id": "fbba19c6832d",
+   "title": "University of Arizona Systems Down After Cybersecurity Incident",
+   "url": "https://it.arizona.edu/incident",
+   "source": "hacker-news",
+   "published": "2026-12-28T03:45:35.000Z",
+   "excerpt": "Article URL: https://it.arizona.edu/incident Comments URL: https://news.ycombinator.com/item?id=51081476 Points: 113 # Comments: 9"
+  },
+  {
+   "id": "5a36439b6361",
+   "title": "Writing Leads to Thinking",
+   "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+   "source": "hacker-news",
+   "published": "2026-12-28T02:59:06.000Z",
+   "excerpt": "Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/ Comments URL: https://news.ycombinator.com/item?id=51081074 Points: 470 # Comments: 111"
+  },
+  {
+   "id": "4166ad12a9be",
+   "title": "My Little Software Factory",
+   "url": "https://obryant.dev/p/little-software-factory/",
+   "source": "hacker-news",
+   "published": "2026-12-28T02:42:00.000Z",
+   "excerpt": "Article URL: https://obryant.dev/p/little-software-factory/ Comments URL: https://news.ycombinator.com/item?id=51080911 Points: 100 # Comments: 42"
+  },
+  {
+   "id": "5837efec41d7",
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "source": "hacker-news",
+   "published": "2026-12-28T02:32:15.000Z",
+   "excerpt": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 1627 # Comments: 455"
+  },
+  {
+   "id": "0c31ac91734c",
+   "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+   "url": "https://arxiv.org/abs/2612.32252",
+   "source": "hacker-news",
+   "published": "2026-12-28T01:49:16.000Z",
+   "excerpt": "Article URL: https://arxiv.org/abs/2612.32252 Comments URL: https://news.ycombinator.com/item?id=51080492 Points: 123 # Comments: 55"
+  },
+  {
+   "id": "aa21764f8b92",
+   "title": "Ask HN: What are you building in your Christmas holidays?",
+   "url": "https://news.ycombinator.com/item?id=51080177",
+   "source": "hacker-news",
+   "published": "2026-12-28T01:14:56.000Z",
+   "excerpt": "I've started working on my Commander Keen FPS puzzle quake like platformer remake, and it's tons of fun to work on! Still early stage, lots of bugs included, but that's what we're building things like this for, right? Video: https://www.youtube.com/watch?v=cS_yhG3PGwI PS: Also, belated Merry Christmas everyone! Comments URL: https://news.ycombinator.com/item?id=51080177 Points: 143 # Comments: 364"
+  },
+  {
+   "id": "612274d9094c",
+   "title": "M4 Max on Linux: up to 2.8× the battery life",
+   "url": "https://axxzywastaken.github.io/aurora-feed/",
+   "source": "hacker-news",
+   "published": "2026-12-28T00:56:44.000Z",
+   "excerpt": "Article URL: https://axxzywastaken.github.io/aurora-feed/ Comments URL: https://news.ycombinator.com/item?id=51080048 Points: 560 # Comments: 286"
+  },
+  {
+   "id": "77eac869cb5d",
+   "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+   "url": "https://status.ansible.community/",
+   "source": "hacker-news",
+   "published": "2026-12-28T00:46:43.000Z",
+   "excerpt": "Article URL: https://status.ansible.community Comments URL: https://news.ycombinator.com/item?id=51079983 Points: 166 # Comments: 66"
+  },
+  {
+   "id": "f8caf3e6b2d9",
+   "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+   "url": "https://echo.ls/smb1-ace/",
+   "source": "hacker-news",
+   "published": "2026-12-28T00:21:13.000Z",
+   "excerpt": "Article URL: https://echo.ls/smb1-ace/ Comments URL: https://news.ycombinator.com/item?id=51079811 Points: 91 # Comments: 28"
+  },
+  {
+   "id": "bf6f5d0bfc6e",
+   "title": "AI in 2050: Three obsessions and a utopia",
+   "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+   "source": "hacker-news",
+   "published": "2026-12-28T00:19:36.000Z",
+   "excerpt": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 145 # Comments: 84"
+  },
+  {
+   "id": "5dc64ef09526",
+   "title": "SNSの隅に小さな広場を作った話",
+   "url": "https://zenn.dev/betoneto/articles/1b889f15b82c84",
+   "source": "zenn",
+   "published": "2026-12-28T07:01:26.000Z",
+   "excerpt": "はじめまして。Nostrクライアント nokakoi を作っている、betonetoです。 nokakoiは、タイムラインが指の下でずれないことや、コンパクトで軽快に読めることを大事にして作ってきたWebクライアントです。そこに最近、「うろうろ」という小さな広場を追加しました。投稿するとキャラクター（うろびと）が吹き出しを出し、リアクションすると相手に近寄り、ジャンプしたり、踊ったり、雪の日には雪玉を投げたりします。アイテムを拾って着替えたり、コインを集めたり、βテスト広場では相撲で対戦したりもできます。 きっかけは、SNSの「いる感じ」をもっと感覚的にできないか、というところでした。タ..."
+  },
+  {
+   "id": "a38c16c83337",
+   "title": "検索レコメンドの事業貢献をどうやって実感してもらうか",
+   "url": "https://zenn.dev/dmmdata/articles/854ae68ba526d9",
+   "source": "zenn",
+   "published": "2026-12-28T00:00:06.000Z",
+   "excerpt": "この記事は DMM Data Blog Advent Calendar 2026 の25日目の記事です。 DMM で検索レコメンドチームの EM をしている西潟です。 コンテンツ配信サービスを成功に導く検索レコメンドの作り方 導入編 で，検索レコメンドのチューニングから，その成果を社内で主張するためのスキームに至るまで課題が山積みだという話をしました。今回はこのうち，社内でどうやって成果を主張しているかについて，もう少し具体的に書いてみようと思います。 DMM では複数の事業部を横断して検索レコメンドの改善を行っています。これらの事業部に対して半期ごとに成果報告をしているのですが，私が説..."
+  },
+  {
+   "id": "90136da16859",
+   "title": "13年前の規格で遊ぼう ～C++でGPGPU！～",
+   "url": "https://zenn.dev/wx257osn2/articles/make_cxx_amp_great_again",
+   "source": "zenn",
+   "published": "2026-12-27T11:47:57.000Z",
+   "excerpt": "この記事はC++ Advent Calendar 2026の20日目の記事です(大遅刻)． 19日目はkizulさんがitanium cxx abiについて書く予定らしい． ここ 1週間 2週間で急激に冷え込んできましたが皆様如何お過ごしでしょうか． 私は骨董品GPUをぶん回して暖を取っています． さて，皆様もご家庭に1つくらいはGPUがあると思いますが，みなさんGPUには何を計算させているでしょうか． 現代のGPUはその上でLLMが動くそうです．とても汎用的ですね．しかも暖も取れます．流石General Processing Units． 本稿では，13年前の規格を用いてC++でGra..."
+  },
+  {
+   "id": "9167a595851c",
+   "title": "実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した",
+   "url": "https://qiita.com/poruruba/items/8c5c90881d557707a49f?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-27T17:04:48.000Z",
+   "excerpt": "ことの発端 自分の家の周りを、3Dで再現して、徘徊してみたかった 今年の冬休みの題材を探していた そんなとき、 @7mpy さんが素晴らしいオープンワールドのひな型を公開してくださっていた（これが一番大きい） （最近はAIコーディングがすごすぎて、自分の投稿の存在意義..."
+  },
+  {
+   "id": "afc2b117361b",
+   "title": "Rovoエージェントでローカル資産をナレッジ化する：データの性質に応じた連携手法",
+   "url": "https://qiita.com/yawano1/items/524986af9907d0c185d8?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-25T10:36:27.000Z",
+   "excerpt": "背景 BIPROGYでは現在、生成AI活用による業務効率化に全社的に取り組んでいます。 その一環として、Atlassian社の『Rovo』を活用したツール作成に取り組んでいます。 私自身は現在、BIPROGY社内のデザイン組織に所属し、UI/UX・サービスデザインなどを主..."
+  },
+  {
+   "id": "d32947215055",
+   "title": "イベント会場で個人開発アプリログをスマホから見たいとき ～ Cloud Firestore × Firebaseでつくるスマホ向けログビューア",
+   "url": "https://qiita.com/ckw-1227/items/9befcd50af492e0d0518?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-27T16:08:47.000Z",
+   "excerpt": "突然ですが わたくし、実はオタク趣味を持っておりまして（職場でも超オープンにしてます）、好きなゲームを題材に二次創作の同人誌なんかを作っちゃったりして、同人誌即売会なるものにちょくちょく参加しています。 更に本を作るだけでは飽き足らず、同じキャラクターや関係性が好きな仲間..."
+  },
+  {
+   "id": "28072d464f81",
+   "title": "人間中心専門家の私が、プロダクトオーナーになってユーザーを見失った話 ― 立場が変わることで失われる俯瞰性",
+   "url": "https://qiita.com/AyakoKawasaki/items/fbc235816208641fbf85?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-28T03:23:46.000Z",
+   "excerpt": "はじめに 私は人間中心設計（HCD）専門家として、長年UI/UXデザインに携わってきました。 これまでのBIPROGYにおけるUI/UXの活動については、以下の記事でも紹介しています。 また、BIPROGYのUXデザイナーが執筆した記事を以下のストックリストにまとめ..."
+  },
+  {
+   "id": "1971da2d2927",
+   "title": "「これAI？」疑うことから始まる動画体験。生成AIが変えたコンテンツUX",
+   "url": "https://qiita.com/Ami-Endo/items/a4907f1909a0b091fe61?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-25T08:13:19.000Z",
+   "excerpt": "今回のテーマ 生成AIの進化によって、映像を見る私たちの体験はどう変わったのだろうか。日常のちょっとした違和感から、コンテンツUXについて考えてみた。 2026年10月からBIPROGYのUX推進室に入社した遠藤です。 私は約20年選手のデザイナーです。主にUI/..."
+  },
+  {
+   "id": "cbdbdb61b169",
+   "title": "ElixirChipの鼓動⑥ 「実は何にも進んでいませんでした」 ～君は高速分散データ処理とエッジコンピューティングの未来を見る",
+   "url": "https://qiita.com/piacerex/items/15551567085d64de44dc?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-25T09:23:45.000Z",
+   "excerpt": "この記事は、Elixir Advent Calendar 2026 その1 の24日目です 昨日は @t-yamanashi さんで 「XRift x AtomVM x Elixirで作るVRラジコン」 でした Merry Xmas！ piacere です、ご覧いただいて..."
+  },
+  {
+   "id": "b7ad2f78a6c3",
+   "title": "はじめてね AtomVM(11) M5Stack の重い計算を Giocci で Mac に飛ばす",
+   "url": "https://qiita.com/kikuyuta/items/78c3219e75e16bc51088?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-27T15:19:22.000Z",
+   "excerpt": "はじめに この記事は Elixir Advent Calendar 2026 の25日目、最終日です。空いていたので投稿させてもらいます。こんな大事なトリの日に恐れ多いことです。 昨日の24日目の記事は @piacerex さんの ElixirChipの鼓動⑥ 「実は何に..."
+  },
+  {
+   "id": "099eb784f937",
+   "title": "Google ドライブの Markdown ネイティブ対応で、Obsidian の議事録をそのまま Google ドキュメントで共同編集してみた！【Google Cloud で業務効率化】",
+   "url": "https://qiita.com/harunatotsuka/items/7bae9b0b4a48e05deb33?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-25T09:55:16.000Z",
+   "excerpt": "はじめに Obsidian で書いたメモや議事録を、共同編集したいなと思ったことはありませんか？ 私は開発のメモや、気になる技術系のURLを Obsidian の Markdown で書いています。 自分用に書いたつもりでも、「あの会議の議事録を見せて」「この手順、ここが..."
+  },
+  {
+   "id": "d9da76ebd32c",
+   "title": "SDLで2Dゲームを作るために必要なSDLのことを説明するぜ！",
+   "url": "https://qiita.com/kinako-omiso/items/ff088cfd5fa26132c2a4?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-26T16:12:46.000Z",
+   "excerpt": "この記事は「C3 Advent Calendar 2026」シリーズ1の20日目の記事です。 はじめに はじめまして、きなこのお味噌汁です。C3ではHACKとGAME分野で活動しています。 2027年度の部長になりました。頑張ります。 さて、この記事ではSDL、その中でも..."
+  },
+  {
+   "id": "b91d56bd26b8",
+   "title": "Claude Codeのバグ修正、「同じ原因の不具合も直して」と足すだけで結果が変わった【288回検証】",
+   "url": "https://qiita.com/itlicense/items/f51a39bc73c9944a57e4?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-27T22:38:11.000Z",
+   "excerpt": "結論 同じ原因の不具合が2か所にあるプログラムを用意し、片方だけを伝えて、Claude Codeに直してもらいました。もう片方がどうなったかを、頼み方ごとに数えた結果です。 症状に続けて書いた文 もう片方も直した 直さずに返答で知らせた 何も触れなかった 直..."
+  },
+  {
+   "id": "89a6f40daf1b",
+   "title": "2026年セキュリティ総括：ゼロデイより怖かった「平時の棚卸し不足」6選と、年末を支えた現場への労い",
+   "url": "https://qiita.com/kakunin_san/items/c71e1745bba7a0e6c52c?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-27T20:08:10.000Z",
+   "excerpt": "12月、世間は納会だ仕事納めだと言っていますが、脆弱性対応に仕事納めはありません。 緊急パッチの確認、年末年始体制の調整、保守切れ機器の延命、委託先への確認連絡、障害が起きれば深夜の切り分け。今年もそういう仕事を回してきたエンジニアの皆さん、本当にお疲れさまでした。 セキュ..."
+  },
+  {
+   "id": "f0e160291bbb",
+   "title": "Tailscale + SSHでクラウド上のAIエージェントにローカルPCを操作してもらい、Museのアバターがデスクトップを動き回った！",
+   "url": "https://qiita.com/volcane/items/6b2e935494cb0dce39aa?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-27T09:56:59.000Z",
+   "excerpt": "TL;DR クラウドVM上で動くAIエージェント「Muse（ウンス）」を Tailscale で自分のtailnetに参加させ、ローカルWindows PCへ SSH で入れるようにした セキュリティは「専用の非管理者アカウント」「公開鍵認証のみ」「送信元IP制限」「..."
+  },
+  {
+   "id": "baa63f76470f",
+   "title": "外部クレート依存ゼロの Rust で LLM を自作し、Apple M4 と Intel Mac (Debian Linux) で LAN 分散推論した全記録",
+   "url": "https://qiita.com/tasukup/items/d22fccb4a196e051c3a5?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-27T08:54:49.000Z",
+   "excerpt": "公開リポジトリ（開発ログ Devlog #000〜#008 付き）：https://github.com/tasukup/logos-llm はじめに — なぜ「外部クレート依存ゼロ」で LLM を自作したのか 「LLM を自作しよう」と思い立ったとき、手元にあった計..."
+  },
+  {
+   "id": "20a900afb635",
+   "title": "冬は筋トレ！キーボードを禁止して、マウスとClaudeだけでブログを書いてみた",
+   "url": "https://qiita.com/moritalous/items/da9998b23f34308bd4c3?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-27T08:53:22.000Z",
+   "excerpt": "この記事は、キーボードを（ほぼ）使わずにマウスとClaudeだけで書きました。 みんな大好きみのるん、僕も大好きなみのるんが、音声入力でClaudeに話しかけているって、よく言ってますよね。 最近はさらに、Claude Desktopの音声入力だけで1週間過ご..."
+  },
+  {
+   "id": "1f9f6de6becc",
+   "title": "AI Builders Dayレポート「そこに愛（AI）はあるんか？信じられる愛（AI)はあるんかぁ？」",
+   "url": "https://qiita.com/mitsuki-swimmer/items/435095f1fae8a0c3376b?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-27T08:37:00.000Z",
+   "excerpt": "1.はじめに 12/19に参加したJAWS-UGの「AI Builders Day」のレポートをまとめます。re:inventでもAIエージェントの話題は尽きず、業務においてもAIエージェントを使う機会が増えています。その中でAIとどうやって仕事をしていけばいいのか？人間..."
+  },
+  {
+   "id": "0a7bb898f6fa",
+   "title": "GitSpawn入門、悪意ある.gitがAIエージェントに勝手にコマンドを実行させる",
+   "url": "https://qiita.com/kai_kou/items/8b77521ec9472d44c79d?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-27T07:09:27.000Z",
+   "excerpt": "はじめに AI コーディングエージェントに渡したリポジトリの .git/config へ、エージェントが背後で git status を叩いた瞬間に動くコマンドが仕込まれていたら、という攻撃手法が「GitSpawn」として開示されました。本記事は、この仕組みを理解したう..."
+  },
+  {
+   "id": "97b5ab063b2f",
+   "title": "Microsoft、「WinApp CLI」v0.9を公開 ReactorアプリのDevToolsに対応",
+   "url": "https://codezine.jp/article/detail/30805",
+   "source": "codezine",
+   "published": "2026-12-28T08:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "168682b26996",
+   "title": "AWS、コストと使用状況データをより早く配信する新オプションを提供開始",
+   "url": "https://codezine.jp/article/detail/30783",
+   "source": "codezine",
+   "published": "2026-12-28T04:00:00.000Z",
+   "excerpt": ""
   }
  ]
 }
