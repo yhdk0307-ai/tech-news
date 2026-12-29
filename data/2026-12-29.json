@@ -1,0 +1,596 @@
+{
+ "date": "2026-12-29",
+ "fetched_at": "2026-12-29T00:22:11.865Z",
+ "errors": [
+  {
+   "source": "offshore-energy",
+   "error": "HTTP 429"
+  }
+ ],
+ "items": [
+  {
+   "id": "0afd0ad8b50b",
+   "title": "Trump Administration Cites U.S. LNG Export Security in Justifying Cuba Strikes",
+   "url": "https://gcaptain.com/trump-administration-cites-u-s-lng-export-security-in-justifying-cuba-strikes/",
+   "source": "gcaptain",
+   "published": "2026-12-28T20:09:24.000Z",
+   "excerpt": "The Trump administration is citing the security of American energy exports as part of its justification for Monday’s military strikes on Cuba, highlighting the island’s strategic position alongside shipping lanes..."
+  },
+  {
+   "id": "950960376221",
+   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+   "source": "techcrunch-robotics",
+   "published": "2026-12-09T21:17:22.000Z",
+   "excerpt": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world."
+  },
+  {
+   "id": "8040a17154ac",
+   "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+   "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+   "source": "techcrunch-robotics",
+   "published": "2026-12-09T12:00:00.000Z",
+   "excerpt": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]"
+  },
+  {
+   "id": "086ac6cd27a8",
+   "title": "There’s a lot of open-source robotics data all of a sudden",
+   "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+   "source": "techcrunch-robotics",
+   "published": "2026-12-01T20:50:04.000Z",
+   "excerpt": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots."
+  },
+  {
+   "id": "a524a0030a61",
+   "title": "How Toyota is betting on a future beyond cars",
+   "url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/",
+   "source": "techcrunch-robotics",
+   "published": "2026-11-18T21:36:40.000Z",
+   "excerpt": "Toyota is looking beyond the automotive industry as it places bigger bets on robotics, physical AI, energy, aerospace, and other emerging technologies. Through its venture arm, Woven Capital, the automaker is investing in startups that could help shape what the company looks like decades from now. But as startup valuations climb and competition for promising […]"
+  },
+  {
+   "id": "996c920e2c06",
+   "title": "India’s Humyn Labs raises $47M to feed US robotics companies the data they need",
+   "url": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
+   "source": "techcrunch-robotics",
+   "published": "2026-11-18T11:30:00.000Z",
+   "excerpt": "Founded in February, Humyn Labs competes with startups such as Mecka AI and XDOF, with about 90% of its revenue coming from the U.S."
+  },
+  {
+   "id": "04d3ec1b70b8",
+   "title": "Genesis AI raises $500M to deploy glove-wearing robots",
+   "url": "https://techcrunch.com/2026/11/17/genesis-ai-raises-500-million-to-deploy-electric-glove-wearing-robots/",
+   "source": "techcrunch-robotics",
+   "published": "2026-11-17T14:00:00.000Z",
+   "excerpt": "Genesis AI's novel approach to training dexterous robots earned it $500 million in Series A funding."
+  },
+  {
+   "id": "c5e9e08f6438",
+   "title": "Ring, known for its doorbell cameras, launches a home security drone and an enterprise security robot",
+   "url": "https://techcrunch.com/2026/11/10/ring-known-for-its-doorbell-cameras-launches-a-home-security-drone-and-an-enterprise-security-robot/",
+   "source": "techcrunch-robotics",
+   "published": "2026-11-10T13:30:00.000Z",
+   "excerpt": "Amazon-owned Ring is pushing into robotics with the launch of a home security drone and a rolling robot designed to patrol and protect businesses."
+  },
+  {
+   "id": "f3bfec28682f",
+   "title": "Physicl raises $10M to make the digital world real enough for robots",
+   "url": "https://techcrunch.com/2026/11/06/physicl-raises-10m-to-make-the-digital-world-real-enough-for-robots/",
+   "source": "techcrunch-robotics",
+   "published": "2026-11-06T13:00:00.000Z",
+   "excerpt": "Physicl is trying to solve the sim-to-real gap with a pipeline originally built to market goods online."
+  },
+  {
+   "id": "20c66b35275d",
+   "title": "Serve Robotics launches new business to become the AWS for robots",
+   "url": "https://techcrunch.com/2026/11/05/serve-robotics-launches-new-business-to-become-the-aws-for-robots/",
+   "source": "techcrunch-robotics",
+   "published": "2026-11-05T21:15:00.000Z",
+   "excerpt": "Serve Robotics announced alonsgside its third-quarter earnings that it will launch a new business line called Physical AI Services to offer customers its connectivity and data tools."
+  },
+  {
+   "id": "956cb223c580",
+   "title": "Agility is the first pure humanoid robot company on the stock market. Are you buying?",
+   "url": "https://techcrunch.com/2026/11/05/agility-is-the-first-pure-humanoid-robot-company-on-the-stock-market-are-you-buying/",
+   "source": "techcrunch-robotics",
+   "published": "2026-11-05T12:00:00.000Z",
+   "excerpt": "Agility arrives on the Nasdaq today as the first publicly traded pure-play humanoid robotics company."
+  },
+  {
+   "id": "9629b9d628e6",
+   "title": "TechCrunch Founder Summit 2026: Doors open at 9 a.m. ET in Boston",
+   "url": "https://techcrunch.com/2026/11/04/techcrunch-founder-summit-2026-todays-the-day/",
+   "source": "techcrunch-robotics",
+   "published": "2026-11-04T13:00:00.000Z",
+   "excerpt": "Today is the day to join TechCrunch Founder Summit 2026 in Boston's SoWa Power Station. Register now to join this founder-focused conference today."
+  },
+  {
+   "id": "f7151c69ed83",
+   "title": "2 days till TechCrunch Founder Summit: Boston founders don’t need a Silicon Valley address to build something big",
+   "url": "https://techcrunch.com/2026/11/02/2-days-till-techcrunch-founder-summit-boston-founders-dont-need-a-silicon-valley-address-to-build-something-big/",
+   "source": "techcrunch-robotics",
+   "published": "2026-11-02T14:00:00.000Z",
+   "excerpt": "TechCrunch Founder Summit happens on November 4 in Boston for a founder-focused agenda and impactful connections. Save up to $100 or get discounts with group passes."
+  },
+  {
+   "id": "1e1bc39a63b3",
+   "title": "TechCrunch Mobility: A new, bigger AV boom is here",
+   "url": "https://techcrunch.com/2026/11/01/techcrunch-mobility-a-new-bigger-av-boom-is-here/",
+   "source": "techcrunch-robotics",
+   "published": "2026-11-01T17:04:00.000Z",
+   "excerpt": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and now, more than ever, the role AI is playing in it."
+  },
+  {
+   "id": "40aed769d1c2",
+   "title": "Skip the small talk: Make game-changing connections at TechCrunch Founder Summit with Braindate",
+   "url": "https://techcrunch.com/2026/10/30/skip-the-small-talk-make-game-changing-connections-at-techcrunch-founder-summit-with-braindate/",
+   "source": "techcrunch-robotics",
+   "published": "2026-10-30T14:00:00.000Z",
+   "excerpt": "At TechCrunch Founder Summit 2026, happening November 4 at SoWa Power Station in Boston, networking powered by Braindate is designed to make those conversations easier to find, whether they are in 1:1 or small-group on-site meetings. Register before the event starts to save up to $100 on your pass, plus get a second for free."
+  },
+  {
+   "id": "430a4b9b34f9",
+   "title": "Former OpenAI science lead launches Warp Science to automate wet labs with robots",
+   "url": "https://techcrunch.com/2026/10/22/former-openai-science-lead-launches-warp-science-to-automate-wet-labs-with-robots/",
+   "source": "techcrunch-robotics",
+   "published": "2026-10-22T18:38:47.000Z",
+   "excerpt": "Wearing cameras and sensor gloves, the startup’s human chemists will train robots to perform various lab tasks."
+  },
+  {
+   "id": "6ec4c467ad3b",
+   "title": "Tesla starts Optimus robot production in California as profit falls 43%",
+   "url": "https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/",
+   "source": "techcrunch-robotics",
+   "published": "2026-10-21T20:33:09.000Z",
+   "excerpt": "Tesla's revenue was flat and its expenses skyrocketed as it pressed the accelerator on its Optimus robots, AI, and autonomous driving."
+  },
+  {
+   "id": "6422ce081b34",
+   "title": "Ex-Nvidia-turned-VC Amulya Vishwanath: ‘Physical AI is in its LEGO era’",
+   "url": "https://techcrunch.com/2026/10/20/ex-nvidia-turned-vc-amulya-vishwanath-physical-ai-is-in-its-lego-era/",
+   "source": "techcrunch-robotics",
+   "published": "2026-10-20T16:20:06.000Z",
+   "excerpt": "It’s the moment everyone is waiting for — the ChatGPT moment for robotics, Amulya Vishwanath explained to TechCrunch’s Equity."
+  },
+  {
+   "id": "208dc20e81cf",
+   "title": "Eka is worth $1.45B thanks to a physical AI model that has experts raving",
+   "url": "https://techcrunch.com/2026/10/20/eka-is-worth-1-45-billion-thanks-to-a-physical-ai-model-that-has-experts-raving/",
+   "source": "techcrunch-robotics",
+   "published": "2026-10-20T13:00:00.000Z",
+   "excerpt": "Eka Robotics may be the first robotic arm that is actually good at picking up a wide range of objects, and it is so smooth and human-like, it is wowing the industry."
+  },
+  {
+   "id": "549f467ac05a",
+   "title": "Claude Code’s creator asked AI to prevent 90% of past bugs. It got to 40% overnight.",
+   "url": "https://thenewstack.io/claude-generated-ci-checks/",
+   "source": "the-new-stack",
+   "published": "2026-12-28T22:18:29.000Z",
+   "excerpt": "Claude Code creator Boris Cherny prompted Claude to review a project’s entire bug history and to write CI checks that The post Claude Code’s creator asked AI to prevent 90% of past bugs. It got to 40% overnight. appeared first on The New Stack ."
+  },
+  {
+   "id": "98d401f5425c",
+   "title": "OpenAI’s GPT-6.2 Cyber can now patch software without access to source code",
+   "url": "https://thenewstack.io/gpt62-cyber-binary-scanning/",
+   "source": "the-new-stack",
+   "published": "2026-12-21T20:30:00.000Z",
+   "excerpt": "“Scan what you ship” is OpenAI’s advice to software companies following the release of GPT-6.2 Cyber on Monday. The company’s The post OpenAI’s GPT-6.2 Cyber can now patch software without access to source code appeared first on The New Stack ."
+  },
+  {
+   "id": "3042aeb36eb0",
+   "title": "Deploying durable Kubernetes in the AI era",
+   "url": "https://thenewstack.io/kubernetes-cluster-maintenance-nutanix/",
+   "source": "the-new-stack",
+   "published": "2026-12-21T20:22:23.000Z",
+   "excerpt": "You’ve installed Kubernetes. Now comes everything else. On The New Stack’s podcast, we sat down with Nutanix’s Paul Zerdilas Herrera The post Deploying durable Kubernetes in the AI era appeared first on The New Stack ."
+  },
+  {
+   "id": "308156e1fbd9",
+   "title": "Malicious Qwen4 model on Hugging Face targets coding agents",
+   "url": "https://thenewstack.io/qwen4-hugging-face-malware/",
+   "source": "the-new-stack",
+   "published": "2026-12-21T20:00:00.000Z",
+   "excerpt": "JFrog reseachers found hidden prompt injection attacks in a repackaged Qwen4 model on Hugging Face. What you need to know. The post Malicious Qwen4 model on Hugging Face targets coding agents appeared first on The New Stack ."
+  },
+  {
+   "id": "592333d3b02a",
+   "title": "Anthropic’s new Claude Opus 5.6 beats Fable 5.2, with Sonnet 5.6 close behind",
+   "url": "https://thenewstack.io/anthropic-opus-sonnet-5-6/",
+   "source": "the-new-stack",
+   "published": "2026-12-21T19:30:00.000Z",
+   "excerpt": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on Monday, the latest versions of its mainstream models. The company describes The post Anthropic’s new Claude Opus 5.6 beats Fable 5.2, with Sonnet 5.6 close behind appeared first on The New Stack ."
+  },
+  {
+   "id": "d9a032d3e2d4",
+   "title": "Anthropic’s Claude can now design 3D objects and simulate how they work",
+   "url": "https://thenewstack.io/claude-3d-builds-cad/",
+   "source": "the-new-stack",
+   "published": "2026-12-21T19:30:00.000Z",
+   "excerpt": "Anthropic on Monday introduced Claude 3D Builds, a new type of artifact that lets users work with CAD models directly The post Anthropic’s Claude can now design 3D objects and simulate how they work appeared first on The New Stack ."
+  },
+  {
+   "id": "dc43c21127a5",
+   "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
+   "url": "https://spectrum.ieee.org/career",
+   "source": "ieee-spectrum",
+   "published": "2026-12-21T19:00:02.000Z",
+   "excerpt": "For engineering graduates and experienced professionals alike, finding the right career opportunity often depends on access to employers, professional networks, and information about international job listings. Geographical boundaries and time zones can limit connections between talented individuals and organizations looking to recruit them.…"
+  },
+  {
+   "id": "45510f929302",
+   "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
+   "url": "https://spectrum.ieee.org/chinese-memory-industry",
+   "source": "ieee-spectrum",
+   "published": "2026-12-21T15:00:02.000Z",
+   "excerpt": "In September, Chinese electronics maker Xiaomi began selling a version of its premium 18 Fold smartphone , which uses an advanced memory from Chinese memory maker CXMT. It’s the first consumer electronics device anywhere with such a memory, called LPDDR6 DRAM, and a milestone in the Chinese memory industry’s decades-long journey.…"
+  },
+  {
+   "id": "96dc5e10ac3d",
+   "title": "Companies Race to Make Their Cochlear Implants Invisible",
+   "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+   "source": "ieee-spectrum",
+   "published": "2026-12-21T14:00:01.000Z",
+   "excerpt": "When Derek Barlow was first told he needed cochlear implants 15 years ago, his reaction was emphatic. “Nope, I’m not going to wear that thing on my head,” Barlow remembers thinking. “I’m too prideful.” Cochlear implants have transformed the lives of hundreds of thousands of people with hearing loss.…"
+  },
+  {
+   "id": "4a8864155105",
+   "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
+   "url": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/",
+   "source": "semiengineering",
+   "published": "2026-12-28T22:41:38.000Z",
+   "excerpt": "A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published by researchers at Purdue University, S2 Labs, et al. Abstract Excerpt: “We present ALDTwin, a hybrid physics-based and data-driven digital twin with an LLM agent-coordinated workflow for weakly labeled...…"
+  },
+  {
+   "id": "1e459f36133d",
+   "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
+   "url": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/",
+   "source": "semiengineering",
+   "published": "2026-12-28T22:32:18.000Z",
+   "excerpt": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis.…"
+  },
+  {
+   "id": "d26b8a181b0b",
+   "title": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)",
+   "url": "https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research/",
+   "source": "semiengineering",
+   "published": "2026-12-28T22:22:59.000Z",
+   "excerpt": "A new technical paper titled “Cu–Cu Grain Intermixing Quantification for Hybrid Bonding Applications” was published by researchers at Lam Research. Abstract: “Cu–Cu hybrid bonding at reduced thermal budgets depends critically on reliable grain intermixing across the bonding interface.…"
+  },
+  {
+   "id": "876af01975b4",
+   "title": "Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)",
+   "url": "https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla/",
+   "source": "semiengineering",
+   "published": "2026-12-28T22:16:42.000Z",
+   "excerpt": "A new technical paper titled “CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework” was published by researchers at University of California, Los Angeles (UCLA). Abstract Excerpt: “Cache-based side channels continue to pose a major security risk in contemporary computer systems.…"
+  },
+  {
+   "id": "e152d0bdf7af",
+   "title": "Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta)",
+   "url": "https://semiengineering.com/balancing-compute-and-memory-demands-for-efficient-llm-decoding-duke-meta/",
+   "source": "semiengineering",
+   "published": "2026-12-28T22:08:54.000Z",
+   "excerpt": "A new technical paper titled “Duet: Harmonizing Compute and Memory Demands for LLM Decoding” was published by researchers at Duke University and Meta. Abstract Excerpt: “The autoregressive decoding phase dominates the cost of serving large language models, and production systems execute it under continuous batching and prefill-decoding disaggregation. In this setting, the operators of a...…"
+  },
+  {
+   "id": "35ca2ea8303e",
+   "title": "Improving Coverage Closure In Functional Verification Using Reinforcement Learning (USC)",
+   "url": "https://semiengineering.com/improving-coverage-closure-in-functional-verification-using-reinforcement-learning-usc/",
+   "source": "semiengineering",
+   "published": "2026-12-28T21:56:34.000Z",
+   "excerpt": "A new technical paper titled “StimForge: Branched Simulator-in-the-Loop Reinforcement Learning for Coverage Closure” was published by researchers at University of Southern California (USC). Abstract Excerpt: “Coverage closure, i.e., writing and refining stimulus until the coverage of a design under test reaches its target, remains one of the most labor-intensive steps of hardware verification.…"
+  },
+  {
+   "id": "715341ca9e3e",
+   "title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
+   "url": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu/",
+   "source": "semiengineering",
+   "published": "2026-12-28T21:46:35.000Z",
+   "excerpt": "A new technical paper titled “VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality” was published by researchers at Seoul National University.…"
+  },
+  {
+   "id": "d1c4340ad771",
+   "title": "China Hydrogen and Fuel Cell News | Weekly Roundup, 20–26 December 2026",
+   "url": "https://fuelcellsworks.com/2026/12/27/clean-energy/fuel-cell-and-hydrogen-news-highlights-from-china-dec-20-dec-26-2026",
+   "source": "fuelcellsworks",
+   "published": "2026-12-28T16:40:52.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "7eb026760523",
+   "title": "Finding the 'Right Note' To Store More Hydrogen",
+   "url": "https://fuelcellsworks.com/2026/12/28/h2/finding-the-right-note-to-store-more-hydrogen",
+   "source": "fuelcellsworks",
+   "published": "2026-12-28T16:24:27.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "deded01ac0ce",
+   "title": "Northern, SEFE, GASCADE and Copenhagen Energy Islands Form the Bornholm Hydrogen Alliance to Explore a Hydrogen Value Chain From Bornholm to Germany",
+   "url": "https://fuelcellsworks.com/2026/12/26/h2/northern-sefe-gascade-and-copenhagen-energy-islands-form-the-bornholm-hydrogen-alliance-to-explore-a-hydrogen-value-chain-from-bornholm-to-germany",
+   "source": "fuelcellsworks",
+   "published": "2026-12-28T16:07:08.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "794312ee441f",
+   "title": "China Energy Establishes $52M Hydrogen Subsidiary in Inner Mongolia",
+   "url": "https://fuelcellsworks.com/2026/12/28/h2/china-energy-establishes-52m-hydrogen-subsidiary-in-inner-mongolia",
+   "source": "fuelcellsworks",
+   "published": "2026-12-28T15:55:59.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "b90d5348eced",
+   "title": "Japan’s AIST Develops Hydrogen Storage Alloy Resistant to CO₂ Contamination",
+   "url": "https://fuelcellsworks.com/2026/12/28/h2/japan-s-aist-develops-hydrogen-storage-alloy-resistant-to-co-contamination",
+   "source": "fuelcellsworks",
+   "published": "2026-12-28T15:39:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "dc25767d8ef0",
+   "title": "Clean Hydrogen Partnership Awards Celebrate Innovation, Outreach and Leadership",
+   "url": "https://fuelcellsworks.com/2026/12/26/h2/clean-hydrogen-partnership-awards-celebrate-innovation-outreach-and-leadership",
+   "source": "fuelcellsworks",
+   "published": "2026-12-28T15:22:28.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "110bdaa784d1",
+   "title": "Greece’s DESFA Targets 2028 Opening of €321M Hydrogen-Ready Gas Pipeline",
+   "url": "https://fuelcellsworks.com/2026/12/26/h2/greece-s-desfa-targets-2028-opening-of-321m-hydrogen-ready-gas-pipeline",
+   "source": "fuelcellsworks",
+   "published": "2026-12-28T14:49:27.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "2d9aca5d6e36",
+   "title": "Aurelia to Trial Onboard Hydrogen Production From Ammonia and Methanol",
+   "url": "https://fuelcellsworks.com/2026/12/28/fuel-cells/aurelia-to-trial-onboard-hydrogen-production-from-ammonia-and-methanol",
+   "source": "fuelcellsworks",
+   "published": "2026-12-28T14:09:30.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "f74412c9f717",
+   "title": "EU Moves Closer to PFAS Ban as Exemptions for Electrolysers and Fuel Cells Remain Unresolved",
+   "url": "https://fuelcellsworks.com/2026/12/26/electrolyzer/eu-moves-closer-to-pfas-ban-as-exemptions-for-electrolysers-and-fuel-cells-remain-unresolved",
+   "source": "fuelcellsworks",
+   "published": "2026-12-28T14:04:47.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "5275f66dbfec",
+   "title": "India’s Hydrogen Transport Trials Expand to 70 Buses and Trucks Across 21 Routes",
+   "url": "https://fuelcellsworks.com/2026/12/26/fuel-cells/india-s-hydrogen-transport-trials-expand-to-70-buses-and-trucks-across-21-routes",
+   "source": "fuelcellsworks",
+   "published": "2026-12-28T13:42:37.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "2ab5e98af942",
+   "title": "Enapter AG Repays All Financial Liabilities to Patrimonium and Positions Itself for Further Growth",
+   "url": "https://fuelcellsworks.com/2026/12/21/electrolyzer/enapter-ag-repays-all-financial-liabilities-to-patrimonium-and-positions-itself-for-further-growth",
+   "source": "fuelcellsworks",
+   "published": "2026-12-21T13:40:51.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "489c6dce6d2e",
+   "title": "EV Range Anxiety Falls by 61% After Drivers Switch to Electric Cars, US Survey Finds",
+   "url": "https://fuelcellsworks.com/2026/12/26/electric/ev-range-anxiety-falls-by-61-percent-after-drivers-switch-to-electric-cars-us-survey-finds",
+   "source": "fuelcellsworks",
+   "published": "2026-12-28T15:22:56.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "121c262f48a5",
+   "title": "Malaysia’s JAG Plans $8.9M Land Purchase to Expand Into EV Battery and Solar Panel Recycling",
+   "url": "https://fuelcellsworks.com/2026/12/28/battery/malaysia-s-jag-plans-8-9m-land-purchase-to-expand-into-ev-battery-and-solar-panel-recycling",
+   "source": "fuelcellsworks",
+   "published": "2026-12-28T15:43:20.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "3262de9d627a",
+   "title": "CLdN and HD Hyundai Launch Joint Development Project for Battery-Hybrid RoRo Vessels",
+   "url": "https://fuelcellsworks.com/2026/12/28/battery/cldn-and-hd-hyundai-launch-joint-development-project-for-battery-hybrid-roro-vessels",
+   "source": "fuelcellsworks",
+   "published": "2026-12-28T15:57:36.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "a1a890e0b687",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "source": "hf-blog",
+   "published": "2026-12-21T18:12:39.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "d7185ea5b9e1",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "source": "hf-blog",
+   "published": "2026-12-21T17:08:49.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "cdf327fc9e8c",
+   "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
+   "url": "https://www.petervijeh.com/projects/cuba-strike",
+   "source": "hacker-news",
+   "published": "2026-12-28T22:35:04.000Z",
+   "excerpt": "Article URL: https://www.petervijeh.com/projects/cuba-strike Comments URL: https://news.ycombinator.com/item?id=51095595 Points: 85 # Comments: 26"
+  },
+  {
+   "id": "ceb3969782cf",
+   "title": "The CIA's Covert Playbook in Cuba: An \"Amtrunk\" Precedent",
+   "url": "https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent",
+   "source": "hacker-news",
+   "published": "2026-12-28T22:25:55.000Z",
+   "excerpt": "Article URL: https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent Comments URL: https://news.ycombinator.com/item?id=51095482 Points: 32 # Comments: 26"
+  },
+  {
+   "id": "3222956589fe",
+   "title": "The recovery of the Morris Worm's original source code, after 38 years",
+   "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+   "source": "hacker-news",
+   "published": "2026-12-28T22:13:22.000Z",
+   "excerpt": "Article URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm Comments URL: https://news.ycombinator.com/item?id=51095312 Points: 48 # Comments: 8"
+  },
+  {
+   "id": "8ab70bb03a0d",
+   "title": "Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video]",
+   "url": "https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer",
+   "source": "hacker-news",
+   "published": "2026-12-28T22:04:21.000Z",
+   "excerpt": "Article URL: https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer Comments URL: https://news.ycombinator.com/item?id=51095170 Points: 14 # Comments: 0"
+  },
+  {
+   "id": "2a48b3e683c2",
+   "title": "Show HN: Stem Fission, a new music source separation model",
+   "url": "https://github.com/facebookresearch/stem-fission",
+   "source": "hacker-news",
+   "published": "2026-12-28T21:28:47.000Z",
+   "excerpt": "Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals/drums/bass/other instruments inside of it. Some of you might remember Demucs, a previous separation model published by Meta (although that was made by a different team).…"
+  },
+  {
+   "id": "92c771ae9b48",
+   "title": "Fraude – Anthropic Wall of Shame",
+   "url": "https://edison-land.github.io/fraude/?lang=en",
+   "source": "hacker-news",
+   "published": "2026-12-28T20:39:57.000Z",
+   "excerpt": "Article URL: https://edison-land.github.io/fraude/?lang=en Comments URL: https://news.ycombinator.com/item?id=51093899 Points: 300 # Comments: 58"
+  },
+  {
+   "id": "1ade9793ca89",
+   "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+   "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+   "source": "hacker-news",
+   "published": "2026-12-28T20:39:24.000Z",
+   "excerpt": "Article URL: https://lamaterial.com/p/x2-six-flags-investigation Comments URL: https://news.ycombinator.com/item?id=51093891 Points: 92 # Comments: 28"
+  },
+  {
+   "id": "6d30b833ec75",
+   "title": "Check if Claude's trojan ran on your device",
+   "url": "https://github.com/LayoutXML/Umber-Finch-check",
+   "source": "hacker-news",
+   "published": "2026-12-28T20:36:56.000Z",
+   "excerpt": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 555 # Comments: 173"
+  },
+  {
+   "id": "f0143b45719d",
+   "title": "Beyond the Git bottleneck: scaling Git on any server",
+   "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+   "source": "hacker-news",
+   "published": "2026-12-28T20:36:38.000Z",
+   "excerpt": "Article URL: https://www.source.dev/journal/beyond-the-git-bottleneck Comments URL: https://news.ycombinator.com/item?id=51093845 Points: 41 # Comments: 9"
+  },
+  {
+   "id": "4534ed39f70b",
+   "title": "Time to DeClaude",
+   "url": "https://de-claude.net/",
+   "source": "hacker-news",
+   "published": "2026-12-28T20:36:07.000Z",
+   "excerpt": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 970 # Comments: 207"
+  },
+  {
+   "id": "6a21c6f1d84f",
+   "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
+   "url": "https://yacht-simulator.up.railway.app/",
+   "source": "hacker-news",
+   "published": "2026-12-28T20:35:37.000Z",
+   "excerpt": "Article URL: https://yacht-simulator.up.railway.app Comments URL: https://news.ycombinator.com/item?id=51093827 Points: 54 # Comments: 11"
+  },
+  {
+   "id": "b558230ee69f",
+   "title": "Linux man-pages are no longer maintained due to lack of funding",
+   "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+   "source": "hacker-news",
+   "published": "2026-12-28T20:16:25.000Z",
+   "excerpt": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 526 # Comments: 247"
+  },
+  {
+   "id": "c47fdff204bd",
+   "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+   "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+   "source": "hacker-news",
+   "published": "2026-12-28T20:15:36.000Z",
+   "excerpt": "Article URL: https://github.com/Aligned-Institute/owasp-llm-procurement-checklist Comments URL: https://news.ycombinator.com/item?id=51093486 Points: 20 # Comments: 1"
+  },
+  {
+   "id": "e2333778a880",
+   "title": "The Mind of a DeepSeek Engineer",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "source": "hacker-news",
+   "published": "2026-12-28T19:51:59.000Z",
+   "excerpt": "Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer Comments URL: https://news.ycombinator.com/item?id=51093131 Points: 230 # Comments: 115"
+  },
+  {
+   "id": "c10c4bc6ac94",
+   "title": "MITTRが選ぶ、2026年に「やらかした」テクノロジー6選",
+   "url": "https://www.technologyreview.jp/s/396517/the-six-worst-technologies-of-2026/",
+   "source": "mit-tech-review-jp",
+   "published": "2026-12-21T21:58:50.000Z",
+   "excerpt": "MITテクノロジーレビュー年末恒例の「最悪なテクノロジーの失敗」2026年版をお届けする。今年は、騒音をまき散らす配送ドローン、移民当局の電気ショック手袋、「脳のないクローン」など、6つをピックアップした。"
+  },
+  {
+   "id": "18229f2e39ee",
+   "title": "科学者はAIの手足になるのか、アンソロピックの1億ドル計画に波紋",
+   "url": "https://www.technologyreview.jp/s/396491/why-biologists-sense-an-ai-reckoning-ahead/",
+   "source": "mit-tech-review-jp",
+   "published": "2026-12-21T21:49:22.000Z",
+   "excerpt": "アンソロピックは、Claudeがゲノムデータから導き出した250件以上の科学的予想を公開し、その検証に最大1億ドルを投じる計画を打ち出した。生物学者の間で議論を呼んでいるのは、予想の良し悪しよりも、AI企業が科学の進め方を左右しかねないという点だ。"
+  },
+  {
+   "id": "efad8d49b6cf",
+   "title": "妻のアイスを勝手に食べてしまう問題を、CとRustのメモリ管理で説明する",
+   "url": "https://zenn.dev/kndtolilly/articles/mtwtom-ice-ownership-c-rust",
+   "source": "zenn",
+   "published": "2026-12-28T23:00:05.000Z",
+   "excerpt": "私は約10年間、主にC言語で開発をしてきた。現在は、Rustを勉強している。 Rustを学ぶうちに、身近な問題を思い出した。私が妻のアイスを勝手に食べてしまう問題である。 本記事では、この出来事にある2つの問題をたどりながら、CとRustのメモリ管理とエラー報告の違いを説明する。 本記事のソースコードは、単体でコンパイルして動作を確認できるように、一部を簡略化している。実際の開発で使うコードとは異なる。 ことの発端と時系列は、以下のとおりである。 アイスとメモリの対応は、次の「前提」で説明する。 この出来事には、問題が2つある。食べてよいかを確認しなかったことと、食べたことを黙っていたこ..."
+  },
+  {
+   "id": "7940cf9a5c58",
+   "title": "守りは基本動作から：IPAのAIセキュリティ短信が紹介する3つの対策で、自チームのアプリを見直した",
+   "url": "https://zenn.dev/tikedash/articles/3b46fbb542f949",
+   "source": "zenn",
+   "published": "2026-12-28T23:00:05.000Z",
+   "excerpt": "IPAのAIセキュリティ短信2026年12月号によると、AIツールを使った攻撃で悪用されているのは、以前からある弱点です。対策として挙がっているのも、外部露出の削減や認証情報の保護といった基本の徹底です。 この記事では、短信にある3つの対策をもとに、自チームのアプリの構成を見直しました。すると、すでにできていることと、次に手を入れるところがはっきりしました。見えてきたのは、複数のアプリで共用している認証情報です。共用をどう扱うかを、改めて考えるきっかけになりました。 IPAのAIセキュリティ短信2026年12月号は、2026年11月に報じられた事例を、IPAが一次情報源を特定したうえでA..."
+  },
+  {
+   "id": "18778930c2b8",
+   "title": "WebView アプリの音楽が、画面を消すと 2 曲目から止まる。Android と iOS で原因は別だった",
+   "url": "https://zenn.dev/herosoundiy/articles/96fcd2c266f74b",
+   "source": "zenn",
+   "published": "2026-12-28T22:09:52.000Z",
+   "excerpt": "画面とロジックを HTML/CSS/JS で 1 回だけ書いて、Android は Kotlin の WebView、iOS は Swift の WKWebView で包む。そういう構成で、音楽が流れるアプリを作っています。 このアプリに「画面を消しても音楽が続く」を入れようとしたら、同じ のコードが、Android と iOS でまったく違う理由で止まりました。 Android：1 曲目の終わりで止まり、次の曲が始まらない。原因は、音を鳴らす権利（オーディオフォーカス）を背面のアプリに取らせない OS の制限。通知を出して動き続ける仕組み（フォアグラウンドサービス）を保..."
+  },
+  {
+   "id": "eae3fe67919a",
+   "title": "重い腰を上げてAIを勉強する - LocalLLMを立ち上げてSKILL.mdを作らせる",
+   "url": "https://zenn.dev/fujishu/articles/331aae2596d568",
+   "source": "zenn",
+   "published": "2026-12-28T11:45:19.000Z",
+   "excerpt": "AIと言っても普通のチャット以外してきませんでした。 学習やタスク消化のほとんどを自分の手でやりくりしていたので、どうにもAIをうまく使える気がしませんでした。 さすがにチャットしかできないレベルでは今後の成長が危ういと思い、重い腰を上げてAIを勉強したいと思い始めました。 今まで食わず嫌いしていたので、とりあえずやってみます。 SKILLを作ってみて使えるようになるのを第1ゴールとしました。 学習段階で使用制限のあるAIを使うのは怖かったので、なるべくローカルLLMで練習できるようにしたいと思いました。 軽いタスクやSKILLを、LocalLLMに任せながら学習しようという計画です。 ..."
+  },
+  {
+   "id": "873984b7acdd",
+   "title": "AI駆動開発を行うためのタスク管理方針",
+   "url": "https://zenn.dev/matsunaopen/articles/ai-agent-task-management",
+   "source": "zenn",
+   "published": "2026-12-27T15:00:00.000Z",
+   "excerpt": "AIコーディングエージェントのセッションを複数立ち上げれば、別々のタスクを並行して進められます。個人で進めている3Dモデルの開発でも、Claude Codeのセッションを複数開き、あるいは別のAIエージェントを立ち上げて、次の作業を同時に任せています。 モデルの制作 モデルをカメラの映像として投影する仕組みの追加 モデルのプレビュー機能の実装 ところがセッションが増えると、どのタスクが今動いていて、どれとどれが同じファイルを触るのかを人の頭で追い切れなくなります。要件だけを書いたissueを渡しても、AIはほかのセッションが何を変えているのかを知りません。 AIに並行してタスクを任せるに..."
+  },
+  {
+   "id": "b3f9f190360f",
+   "title": "Alibaba Cloudが「AgentTeams v1.3.0」公開、エージェントの個別停止やネイティブアプリに対応",
+   "url": "https://codezine.jp/article/detail/30797",
+   "source": "codezine",
+   "published": "2026-12-29T00:00:00.000Z",
+   "excerpt": ""
+  }
+ ]
+}
