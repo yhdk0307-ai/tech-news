@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "fetched_at": "2026-12-29T00:22:11.865Z",
+ "fetched_at": "2026-12-29T03:24:36.272Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -591,6 +591,86 @@
    "source": "codezine",
    "published": "2026-12-29T00:00:00.000Z",
    "excerpt": ""
+  },
+  {
+   "id": "8db3b98d9138",
+   "title": "U.S. Destroys Another Iranian Mine-Laying Drone Days After Trump Administration Dismisses Hormuz Mine Threat",
+   "url": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/",
+   "source": "gcaptain",
+   "published": "2026-12-28T23:51:59.000Z",
+   "excerpt": "U.S. forces destroyed another suspected Iranian mine-laying drone in the Strait of Hormuz on Monday, just four days after Treasury Secretary Scott Bessent dismissed Iranian claims of naval mine strikes..."
+  },
+  {
+   "id": "3e948119634c",
+   "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+   "url": "https://facebookresearch.github.io/DeFormer/",
+   "source": "hacker-news",
+   "published": "2026-12-29T02:34:20.000Z",
+   "excerpt": "Article URL: https://facebookresearch.github.io/DeFormer/ Comments URL: https://news.ycombinator.com/item?id=51098063 Points: 3 # Comments: 0"
+  },
+  {
+   "id": "0c5dfeb12296",
+   "title": "Linux man-pages are no longer maintained due to lack of funding",
+   "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
+   "source": "hacker-news",
+   "published": "2026-12-29T02:05:49.000Z",
+   "excerpt": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/ Comments URL: https://news.ycombinator.com/item?id=51097830 Points: 5 # Comments: 0"
+  },
+  {
+   "id": "3118ce61d624",
+   "title": "OpenRouter for Uncensored Models",
+   "url": "https://openuncensored.com/",
+   "source": "hacker-news",
+   "published": "2026-12-29T01:30:04.000Z",
+   "excerpt": "Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id=51097527 Points: 16 # Comments: 2"
+  },
+  {
+   "id": "02098b1a61cb",
+   "title": "Removing a fraud prevention test from Claude",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "source": "hacker-news",
+   "published": "2026-12-29T01:18:53.000Z",
+   "excerpt": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 104 # Comments: 83"
+  },
+  {
+   "id": "3d2199d80106",
+   "title": "Humane",
+   "url": "https://www.yanirnulman.com/humane",
+   "source": "hacker-news",
+   "published": "2026-12-29T01:13:50.000Z",
+   "excerpt": "Article URL: https://www.yanirnulman.com/humane Comments URL: https://news.ycombinator.com/item?id=51097400 Points: 37 # Comments: 6"
+  },
+  {
+   "id": "a37c4b687c6d",
+   "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
+   "url": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
+   "source": "hacker-news",
+   "published": "2026-12-29T01:12:08.000Z",
+   "excerpt": "Article URL: https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg Comments URL: https://news.ycombinator.com/item?id=51097384 Points: 37 # Comments: 20"
+  },
+  {
+   "id": "35799d0e9f4d",
+   "title": "Springer Nature websites offline for days after cyberattack",
+   "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+   "source": "hacker-news",
+   "published": "2026-12-29T01:05:50.000Z",
+   "excerpt": "Article URL: https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack Comments URL: https://news.ycombinator.com/item?id=51097345 Points: 44 # Comments: 23"
+  },
+  {
+   "id": "7a2c01255566",
+   "title": "Inference Cooperative",
+   "url": "https://inference.coop/",
+   "source": "hacker-news",
+   "published": "2026-12-29T00:18:46.000Z",
+   "excerpt": "Article URL: https://inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51096845 Points: 41 # Comments: 6"
+  },
+  {
+   "id": "791df0773f58",
+   "title": "Progress in the slow removal of high memory",
+   "url": "https://lwn.net/Articles/1111617/",
+   "source": "hacker-news",
+   "published": "2026-12-28T23:09:32.000Z",
+   "excerpt": "Article URL: https://lwn.net/Articles/1111617/ Comments URL: https://news.ycombinator.com/item?id=51096046 Points: 32 # Comments: 1"
   }
  ]
 }
