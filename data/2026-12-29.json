@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "fetched_at": "2026-12-29T11:18:19.638Z",
+ "fetched_at": "2026-12-29T17:34:30.776Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -13607,6 +13607,326 @@
    "source": "codezine",
    "published": "2026-12-29T04:00:00.000Z",
    "excerpt": ""
+  },
+  {
+   "id": "65983f1d56f8",
+   "title": "FMC Launches Investigation Into $317 Million-a-Year Southern California Port Fee Program",
+   "url": "https://gcaptain.com/fmc-launches-investigation-into-317-million-a-year-southern-california-port-fee-program/",
+   "source": "gcaptain",
+   "published": "2026-12-29T16:19:50.000Z",
+   "excerpt": "The Federal Maritime Commission (FMC) has launched an investigation into the fees and truck congestion mitigation policies established by container terminal operators at the ports of Los Angeles and Long..."
+  },
+  {
+   "id": "5d32fff2540a",
+   "title": "Qatar’s LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens",
+   "url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/",
+   "source": "gcaptain",
+   "published": "2026-12-29T16:08:35.000Z",
+   "excerpt": "Qatar’s liquefied natural gas shipping fleet is coming under increasingly frequent attack as Iran’s campaign against commercial shipping intensifies in the final days of 2026, with another Nakilat LNG carrier..."
+  },
+  {
+   "id": "8cf716d00a51",
+   "title": "Should you still roll your own AI SRE?",
+   "url": "https://thenewstack.io/diy-ai-sre-limits/",
+   "source": "the-new-stack",
+   "published": "2026-12-29T17:28:17.000Z",
+   "excerpt": "Over the summer, Palo Alto Networks’ Cortex XCOR joined The New Stack podcast to argue that companies should try building The post Should you still roll your own AI SRE? appeared first on The New Stack ."
+  },
+  {
+   "id": "e0c9be6c4d94",
+   "title": "OpenCode 2.7 changes what AI agents can do even when shell access is blocked",
+   "url": "https://thenewstack.io/opencode-code-mode-api/",
+   "source": "the-new-stack",
+   "published": "2026-12-29T17:26:10.000Z",
+   "excerpt": "With Tuesday’s release of OpenCode 2.7.0, blocking shell access no longer prevents AI coding agents from making calls to OpenCode’s The post OpenCode 2.7 changes what AI agents can do even when shell access is blocked appeared first on The New Stack ."
+  },
+  {
+   "id": "18d9a8ac89f1",
+   "title": "Claude Opus 5.6 vs. Fable 5.2: Anthropic says Opus is the better coder now, so we tested it",
+   "url": "https://thenewstack.io/claude-opus-vs-fable/",
+   "source": "the-new-stack",
+   "published": "2026-12-29T16:30:00.000Z",
+   "excerpt": "Last month, I tested Anthropic’s Claude Fable 5.2 against Claude Opus 5.5. They got nearly the same scores, even though The post Claude Opus 5.6 vs. Fable 5.2: Anthropic says Opus is the better coder now, so we tested it appeared first on The New Stack ."
+  },
+  {
+   "id": "e8c5e9953cbe",
+   "title": "Meet Blood, the new programming language from the company behind OpenCode",
+   "url": "https://thenewstack.io/opencode-blood-web-framework/",
+   "source": "the-new-stack",
+   "published": "2026-12-29T16:00:00.000Z",
+   "excerpt": "Blood, Anomaly’s new programming language, now has an experimental web framework that compiles to WebAssembly. The post Meet Blood, the new programming language from the company behind OpenCode appeared first on The New Stack ."
+  },
+  {
+   "id": "04dc71e9e4a4",
+   "title": "What comes after the IDE?",
+   "url": "https://thenewstack.io/future-ide-coding-agents/",
+   "source": "the-new-stack",
+   "published": "2026-12-29T15:30:00.000Z",
+   "excerpt": "Two years ago, AI coding tools were still mostly relegated to autocomplete and a chat pane in an IDE like The post What comes after the IDE? appeared first on The New Stack ."
+  },
+  {
+   "id": "26f99ad1daf8",
+   "title": "One more AI engineering platform to close out 2026",
+   "url": "https://www.engineering.com/one-more-ai-engineering-platform-to-close-out-2026/",
+   "source": "engineering-com",
+   "published": "2026-12-29T16:07:37.000Z",
+   "excerpt": "Cosmon aims to take the product lifecycle by storm with Argus, its end-to-end engineering intelligence platform. The post One more AI engineering platform to close out 2026 appeared first on Engineering.com® ."
+  },
+  {
+   "id": "22d883547dd5",
+   "title": "Who Gets the Moon’s Radio Spectrum?",
+   "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+   "source": "ieee-spectrum",
+   "published": "2026-12-29T15:00:03.000Z",
+   "excerpt": "In October and November of 2027, representatives from an expected 160 or so countries will meet in Shanghai to parcel out radio frequencies for different applications— on Earth , and now on the moon, too. They’ll gather at the International Telecommunication Union ’s World Radiocommunication Conference 2027 (WRC-27), the latest in a line of radio gatherings tracing back more than a century.…"
+  },
+  {
+   "id": "6b45ee06b628",
+   "title": "3D Printing Industry review of the year: July 2026",
+   "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-july-2026-290793/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-29T11:30:00.000Z",
+   "excerpt": "Almost two years after BigRep reached the Frankfurt Stock Exchange, three of its existing investors were preparing to take its printer business private. Our July analysis of BigRep’s proposed restructuring examined a plan approved by its management and supervisory boards on 29 June. De Krassny, Koehler Invest and HAGE Holding would buy BigRep GmbH, the […]"
+  },
+  {
+   "id": "a1dc2bd85e84",
+   "title": "The Changing Rules of Drone Warfare: Why Where Drones Are Made Matters",
+   "url": "https://dronelife.com/2026/12/29/distributed-drone-manufacturing-firestorm-labs/",
+   "source": "dronelife",
+   "published": "2026-12-29T17:13:17.000Z",
+   "excerpt": "In an exclusive DRONELIFE interview, Firestorm Labs CEO Dan Magy explains how 3D printing, distributed manufacturing and the push for domestic defense production are reshaping the global military drone market.…"
+  },
+  {
+   "id": "80e0141d0628",
+   "title": "Hong Kong Tests Heavy-Lift Drone and Two-Ton Cargo eVTOL",
+   "url": "https://dronelife.com/2026/12/29/hong-kong-tests-heavy-lift-drone-and-two-ton-cargo-evtol/",
+   "source": "dronelife",
+   "published": "2026-12-29T16:01:23.000Z",
+   "excerpt": "The Mui Wo demonstration featured an over-water sludge delivery and a flight by AutoFlight’s V2000CG CarryAll cargo aircraft. Hong Kong officials showcased a heavy-lift drone and a two-metric-ton cargo eVTOL on December 29 in Mui Wo, on Lantau Island.…"
+  },
+  {
+   "id": "463dacd62371",
+   "title": "Ondas Secures $15 Million Follow-On Order for IRONWAVE Robotic System",
+   "url": "https://dronelife.com/2026/12/29/ondas-secures-15-million-follow-on-order-for-ironwave-robotic-system/",
+   "source": "dronelife",
+   "published": "2026-12-29T15:56:17.000Z",
+   "excerpt": "The order covers multiple integrated ground and aerial systems, with deliveries scheduled to begin in the first quarter of 2027. Ondas Inc. (Nasdaq: ONDS) has secured a $15 million follow-on order for multiple IRONWAVE systems, the company announced on December 29.…"
+  },
+  {
+   "id": "54a2ebf3f650",
+   "title": "The Developments That Changed the Drone Industry in 2026",
+   "url": "https://dronelife.com/2026/12/29/2026-drone-industry-developments/",
+   "source": "dronelife",
+   "published": "2026-12-29T15:51:43.000Z",
+   "excerpt": "From government policy and defense investment to operational efficiency and workforce development, six industry experts identify the forces reshaping the drone market. DRONELIFE asked the industry experts we know to reflect on a year of significant change. In the first of our three-part year-end series, we explored what surprised industry leaders most in 2026.…"
+  },
+  {
+   "id": "671a34752117",
+   "title": "1414 Degrees advances silicon anode material toward battery cell production",
+   "url": "https://www.pv-magazine.com/2026/12/29/1414-degrees-advances-silicon-anode-material-toward-battery-cell-production/",
+   "source": "pv-magazine",
+   "published": "2026-12-29T14:45:00.000Z",
+   "excerpt": "Australian energy storage company 1414 Degrees is working with the Rochester Institute of Technology to produce prototype lithium-ion cells using its silicon nanoparticle anode material, with testing planned for space and drone applications. The post 1414 Degrees advances silicon anode material toward battery cell production appeared first on pv magazine Global ."
+  },
+  {
+   "id": "b62f406501d1",
+   "title": "US residential solar market faces another year of consolidation",
+   "url": "https://www.pv-magazine.com/2026/12/29/us-residential-solar-market-faces-another-year-of-consolidation/",
+   "source": "pv-magazine",
+   "published": "2026-12-29T14:00:00.000Z",
+   "excerpt": "Industry experts expect battery-led sales, service revenue, virtual power plants and artificial intelligence to reshape the US residential solar market in 2027, while weak demand, installer failures and financing constraints continue to weigh on the sector. The post US residential solar market faces another year of consolidation appeared first on pv magazine Global ."
+  },
+  {
+   "id": "3b895c3eced8",
+   "title": "Hitachi, Kyoto University build AI platform for lead-free perovskites",
+   "url": "https://www.pv-magazine.com/2026/12/29/hitachi-kyoto-university-build-ai-platform-for-lead-free-perovskites/",
+   "source": "pv-magazine",
+   "published": "2026-12-29T13:00:00.000Z",
+   "excerpt": "Hitachi and Kyoto University are developing an AI platform to bring lead-free perovskite solar cells and solar hydrogen photocatalysts from lab to factory more quickly. The post Hitachi, Kyoto University build AI platform for lead-free perovskites appeared first on pv magazine Global ."
+  },
+  {
+   "id": "e7b32d8c1aed",
+   "title": "Qualitas Energy acquires 1.34 GWh solar-plus-storage project in Chile",
+   "url": "https://www.pv-magazine.com/2026/12/29/qualitas-energy-acquires-1-34-gwh-solar-plus-storage-project-in-chile/",
+   "source": "pv-magazine",
+   "published": "2026-12-29T12:00:00.000Z",
+   "excerpt": "Qualitas Energy has acquired FRV's 168 MW solar and 336 MW/1,344 MWh battery energy storage project in northern Chile. The Tarapacá hybrid plant is under construction and scheduled to start operating in 2027. The post Qualitas Energy acquires 1.34 GWh solar-plus-storage project in Chile appeared first on pv magazine Global ."
+  },
+  {
+   "id": "c55f29681116",
+   "title": "I put a 2048 game in front of fake admin routes; bots play it",
+   "url": "https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap",
+   "source": "hacker-news",
+   "published": "2026-12-29T17:03:22.000Z",
+   "excerpt": "Article URL: https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap Comments URL: https://news.ycombinator.com/item?id=51106526 Points: 5 # Comments: 0"
+  },
+  {
+   "id": "9d770bc14e48",
+   "title": "Europe's Electricity, Live",
+   "url": "https://380kv.eu/",
+   "source": "hacker-news",
+   "published": "2026-12-29T16:56:17.000Z",
+   "excerpt": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 28 # Comments: 2"
+  },
+  {
+   "id": "a2a1b4eb5669",
+   "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+   "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+   "source": "hacker-news",
+   "published": "2026-12-29T16:35:56.000Z",
+   "excerpt": "Article URL: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/ Comments URL: https://news.ycombinator.com/item?id=51106096 Points: 4 # Comments: 0"
+  },
+  {
+   "id": "c1761349393f",
+   "title": "Building language models from scratch [video]",
+   "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+   "source": "hacker-news",
+   "published": "2026-12-29T16:30:26.000Z",
+   "excerpt": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 36 # Comments: 3"
+  },
+  {
+   "id": "8ddeab62c904",
+   "title": "F/OSS Comics #18: The Birth of 386BSD",
+   "url": "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/",
+   "source": "hacker-news",
+   "published": "2026-12-29T16:15:51.000Z",
+   "excerpt": "Article URL: https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/ Comments URL: https://news.ycombinator.com/item?id=51105800 Points: 7 # Comments: 0"
+  },
+  {
+   "id": "ba1488b8e819",
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "url": "https://github.com/simeronAI/marlin",
+   "source": "hacker-news",
+   "published": "2026-12-29T15:45:09.000Z",
+   "excerpt": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 143 # Comments: 43"
+  },
+  {
+   "id": "616dace46c4c",
+   "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+   "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+   "source": "hacker-news",
+   "published": "2026-12-29T15:20:13.000Z",
+   "excerpt": "Article URL: https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html Comments URL: https://news.ycombinator.com/item?id=51104927 Points: 127 # Comments: 99"
+  },
+  {
+   "id": "48e01467d680",
+   "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+   "source": "hacker-news",
+   "published": "2026-12-29T15:18:47.000Z",
+   "excerpt": "Article URL: https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/ Comments URL: https://news.ycombinator.com/item?id=51104907 Points: 86 # Comments: 10"
+  },
+  {
+   "id": "f343a8a2fbad",
+   "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+   "url": "https://kantiai.com/",
+   "source": "hacker-news",
+   "published": "2026-12-29T14:34:56.000Z",
+   "excerpt": "Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still in training and constantly improving.…"
+  },
+  {
+   "id": "20a45cdbe61a",
+   "title": "1700 rave tapes uploaded to the Internet Archive",
+   "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+   "source": "hacker-news",
+   "published": "2026-12-29T14:34:50.000Z",
+   "excerpt": "Article URL: https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html Comments URL: https://news.ycombinator.com/item?id=51104263 Points: 76 # Comments: 20"
+  },
+  {
+   "id": "267d9a2dafc2",
+   "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+   "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+   "source": "hacker-news",
+   "published": "2026-12-29T14:26:54.000Z",
+   "excerpt": "Article URL: https://twitter.com/dennisivy11/status/2137618379943084101 Comments URL: https://news.ycombinator.com/item?id=51104148 Points: 418 # Comments: 185"
+  },
+  {
+   "id": "4079601c7c4d",
+   "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "source": "hacker-news",
+   "published": "2026-12-29T14:16:35.000Z",
+   "excerpt": "Article URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 776 # Comments: 439"
+  },
+  {
+   "id": "3c3a2a6cb5dc",
+   "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+   "url": "https://github.com/constantterm/gln",
+   "source": "hacker-news",
+   "published": "2026-12-29T11:58:22.000Z",
+   "excerpt": "Article URL: https://github.com/constantterm/gln Comments URL: https://news.ycombinator.com/item?id=51102377 Points: 166 # Comments: 114"
+  },
+  {
+   "id": "cd103dbeb6bf",
+   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+   "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+   "source": "hacker-news",
+   "published": "2026-12-29T11:37:46.000Z",
+   "excerpt": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 508 # Comments: 271"
+  },
+  {
+   "id": "711573dcb633",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "source": "hacker-news",
+   "published": "2026-12-29T11:12:53.000Z",
+   "excerpt": "Article URL: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner Comments URL: https://news.ycombinator.com/item?id=51101985 Points: 425 # Comments: 163"
+  },
+  {
+   "id": "ae13f8f54bb8",
+   "title": "Times the US military tried to shoot down the planet Venus",
+   "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+   "source": "hacker-news",
+   "published": "2026-12-29T10:54:19.000Z",
+   "excerpt": "Article URL: https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html Comments URL: https://news.ycombinator.com/item?id=51101836 Points: 229 # Comments: 49"
+  },
+  {
+   "id": "1c66d29e6151",
+   "title": "生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと",
+   "url": "https://zenn.dev/izm/articles/c3be71d879f65e",
+   "source": "zenn",
+   "published": "2026-12-29T12:06:37.000Z",
+   "excerpt": "やあやあ、まさか5年もタイムスリップしちゃうとは驚きますね。 でもまあ、人生何が起きるかわからないので、このメモを見ながらキャッチアップしておくといいです。 これは長くなるので詳細を省くと、自分の代わりに指示を出せばコードを書いてくれる部下が3人ついた感じが今の世の中ってことです。いや、別に僕が出世して部下が増えたわけじゃないんだけどね… それは今のPMやリードエンジニアと何が違うのかっていうと大体変わらないんだけど、大事なのはその部下は3人あわせて月10万円で雇える上に、領域によっては自分より賢いって感じです。すごいね…人件費のデフレですね。 そうなると、どうコードを書くかっていうこと..."
+  },
+  {
+   "id": "e3b41678d81f",
+   "title": "Datadog の Rust 向け SDK は OpenTelemetry をどう使っているのか、実装を追ってみた",
+   "url": "https://zenn.dev/kentishi/articles/66c22357266144",
+   "source": "zenn",
+   "published": "2026-12-29T11:16:02.000Z",
+   "excerpt": "こんにちは、いしけんです。 この記事の内容は個人の見解であり、現在および過去の所属企業の見解を代表するものではありません。 以前、Rust で Web API を開発していたときのことです。監視ツールは後から選びたかったので、各サービスを OpenTelemetry（以下、OTel）で計装し、送信先を OTel Collector で切り替えていました。 当時、Datadog も候補に入っていたので Rust 向けの SDK を探してみたのですが、dd-trace-rs の lib.rs に設定とエラーの型があるくらいでした。 それが、久しぶりにリポジトリを覗いてみたら、Datadog ..."
+  },
+  {
+   "id": "c3d85a8272e8",
+   "title": "オープンウェイトモデルはClaudeの代わりになるか：QwenとMuseを動かし、50問で比べた",
+   "url": "https://zenn.dev/mediiiiium/articles/open-weights-vs-claude-50-questions",
+   "source": "zenn",
+   "published": "2026-12-29T07:03:41.000Z",
+   "excerpt": "オープンウェイトモデルを気軽に手元で試してみて、ふだん使っている米国のフロンティアモデルなみに使えるのかを確かめました。 ベンチマークテストはいろいろありますが、スコアだけでなく実感を持ちたかったので、自分でも小さくテストしてみました。 1枚か2枚のGPUで動く大きさのモデルをいくつか動かし、Claude Opus 5.6と同じ50問を解かせて比べました。主に試したのは、2026年12月に出たAlibabaのQwen4-35B-A3Bと、MetaのMuse Glimmer 1.5（30B）です。 結論：Claudeの代替にはならず。ローカルで動かす要件があれば、メモリ32GBのMacとM..."
+  },
+  {
+   "id": "2070792e8556",
+   "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
+   "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
+   "source": "zenn",
+   "published": "2026-12-29T05:06:29.000Z",
+   "excerpt": "2026年は本当にAIの進化がすごかった。 正直、すごく疲れた。AI前提の開発はしんどい。 AIの大量のアウトプットを捌かないといけない。AI前提の短い納期を守らないといけない。 このままでは生き残っていけない…！と思ったので、色々と工夫してみた。その結果、だいぶ楽になったので、一通り紹介してみる。 いきなり身も蓋もない話なんだけど、ClaudeのMaxプランに加入した。要は、課金額を増やした。月額110ドルだ。 これまではProプランに加入していた。Codexの同じ価格帯のプランにも加入し、2つを併用していた。 が、まずはCodexのプランをやめた。秋頃に出たOpus5.5が賢すぎて、..."
+  },
+  {
+   "id": "45b80120beec",
+   "title": "Haskellで競プロを1年ちょっとやっての雑感",
+   "url": "https://zenn.dev/ltksk/articles/3dcf2e103a7ffa",
+   "source": "zenn",
+   "published": "2026-12-29T00:20:14.000Z",
+   "excerpt": "Haskellで競プロに取り組んで1年ちょい、緑色になるまでやったので雑感をまとめておこうと思う。書いておかないと忘れてしまうので。 これやって緑になりました！という話ではなくHaskell実際どう？という話を書きたいと思う。 精進のログは以下。 自分はWebアプリ開発が主な仕事で、普段はTypeScriptを使っている。 型システムについて勉強していると関数型言語ではより高度な型が使えて云々という言説をよく見かける。 Haskellはそのモチベーションで学習しようと思って始めた言語で、以下の本をとりあえず通して読んでみた。 しかし本を一冊読んだぐらいでは全然身につかず、かといってHas..."
+  },
+  {
+   "id": "8dc51ee97cc0",
+   "title": "FFT のアルゴリズムを数学的に改善した話",
+   "url": "https://zenn.dev/genf740/articles/ef51af57052140",
+   "source": "zenn",
+   "published": "2026-12-28T16:48:04.000Z",
+   "excerpt": "2のべき乗の点数を持つ複素FFT（高速フーリエ変換）の演算回数を、Linzer & Feig (1993) の から に改善しました。 計算オーダーを改善したわけでもなく、先頭の係数を 8/3 から 7/3 に改善しただけですが、調べたかぎり、もしかしたら1993年以来33年ぶりの更新かもしれません。 FMAを1演算と数える計算機モデルなので、通常のFLOP数は改善していませんが、実際にFFTWにパッチを当てたところ、AArch64、x86-64の両方で高速化を確認できました。 1,024点の倍精度複素FFT（順変換、シングルスレッド）における実行時間の短縮率は以下のとおりです。 リポジ..."
   }
  ]
 }
