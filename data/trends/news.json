@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T13:40:23.494Z",
+ "updated_at": "2026-12-29T13:01:55.020Z",
  "note": "counts per day: fields[id] = [arXiv listings, news articles]",
  "days": {
   "2026-12-12": {
@@ -770,27 +770,93 @@
   },
   "2026-12-28": {
    "paper": 0,
-   "news": 81,
+   "news": 137,
    "fields": {
     "ai": [
      0,
-     14
+     26
     ],
     "gen_ai": [
      0,
-     5
+     8
     ],
     "drone": [
      0,
-     1
+     5
     ],
     "additive": [
      0,
-     1
+     2
     ],
     "xr": [
      0,
      1
+    ]
+   }
+  },
+  "2026-12-29": {
+   "paper": 1573,
+   "news": 127,
+   "fields": {
+    "ai": [
+     148,
+     25
+    ],
+    "gen_ai": [
+     347,
+     9
+    ],
+    "robotics": [
+     186,
+     16
+    ],
+    "drone": [
+     14,
+     3
+    ],
+    "autonomous_driving": [
+     14,
+     1
+    ],
+    "digital_twin": [
+     7,
+     1
+    ],
+    "hydrogen": [
+     2,
+     10
+    ],
+    "xr": [
+     10,
+     0
+    ],
+    "deep_learning": [
+     21,
+     0
+    ],
+    "li_battery": [
+     1,
+     0
+    ],
+    "iot": [
+     1,
+     0
+    ],
+    "comm_5g": [
+     7,
+     0
+    ],
+    "blockchain": [
+     1,
+     0
+    ],
+    "quantum": [
+     5,
+     0
+    ],
+    "additive": [
+     0,
+     4
     ]
    },
    "partial": true
@@ -799,78 +865,78 @@
  "headlines": {
   "ai": [
    {
-    "date": "2026-12-28",
-    "title": "GitSpawn入門、悪意ある.gitがAIエージェントに勝手にコマンドを実行させる",
-    "url": "https://qiita.com/kai_kou/items/8b77521ec9472d44c79d?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "date": "2026-12-29",
+    "title": "【バックオフィス×AI】ClaudeとGASで業務を自動化して考えた、AIとの向き合い方",
+    "url": "https://qiita.com/ax-monti/items/b90cd50f0ecfa32198de?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
     "source": "qiita-popular"
    },
    {
-    "date": "2026-12-28",
-    "title": "AI Builders Dayレポート「そこに愛（AI）はあるんか？信じられる愛（AI)はあるんかぁ？」",
-    "url": "https://qiita.com/mitsuki-swimmer/items/435095f1fae8a0c3376b?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
-    "source": "qiita-popular"
+    "date": "2026-12-29",
+    "title": "今度こそクラウド環境に移行しよう",
+    "url": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
+    "source": "zenn"
    },
    {
-    "date": "2026-12-28",
-    "title": "Tailscale + SSHでクラウド上のAIエージェントにローカルPCを操作してもらい、Museのアバターがデスクトップを動き回った！",
-    "url": "https://qiita.com/volcane/items/6b2e935494cb0dce39aa?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
-    "source": "qiita-popular"
+    "date": "2026-12-29",
+    "title": "RTX 3060 12GB の Muse Glimmer 1.5 30B：公式GGUFで約21分半の返事が, 2bit＋下書き役で約79秒に",
+    "url": "https://zenn.dev/bpf/articles/85034f5e11c30e",
+    "source": "zenn"
    },
    {
-    "date": "2026-12-28",
-    "title": "「これAI？」疑うことから始まる動画体験。生成AIが変えたコンテンツUX",
-    "url": "https://qiita.com/Ami-Endo/items/a4907f1909a0b091fe61?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
-    "source": "qiita-popular"
+    "date": "2026-12-29",
+    "title": "UK jobs being 'devoured' by AI",
+    "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+    "source": "hacker-news"
    },
    {
-    "date": "2026-12-28",
-    "title": "Rovoエージェントでローカル資産をナレッジ化する：データの性質に応じた連携手法",
-    "url": "https://qiita.com/yawano1/items/524986af9907d0c185d8?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
-    "source": "qiita-popular"
+    "date": "2026-12-29",
+    "title": "Semiconductor Engineering’s Top Tech Videos",
+    "url": "https://semiengineering.com/top-chip-industry-tech-videos-in-2026/",
+    "source": "semiengineering"
    },
    {
-    "date": "2026-12-28",
-    "title": "実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した",
-    "url": "https://qiita.com/poruruba/items/8c5c90881d557707a49f?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
-    "source": "qiita-popular"
+    "date": "2026-12-29",
+    "title": "IEEE and UNDP partner to help communities navigate responsible AI",
+    "url": "https://www.engineering.com/ieee-and-undp-partner-to-help-communities-navigate-responsible-ai/",
+    "source": "engineering-com"
    }
   ],
   "gen_ai": [
    {
-    "date": "2026-12-28",
-    "title": "外部クレート依存ゼロの Rust で LLM を自作し、Apple M4 と Intel Mac (Debian Linux) で LAN 分散推論した全記録",
-    "url": "https://qiita.com/tasukup/items/d22fccb4a196e051c3a5?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "date": "2026-12-29",
+    "title": "【バックオフィス×AI】ClaudeとGASで業務を自動化して考えた、AIとの向き合い方",
+    "url": "https://qiita.com/ax-monti/items/b90cd50f0ecfa32198de?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
     "source": "qiita-popular"
    },
    {
-    "date": "2026-12-28",
-    "title": "「これAI？」疑うことから始まる動画体験。生成AIが変えたコンテンツUX",
-    "url": "https://qiita.com/Ami-Endo/items/a4907f1909a0b091fe61?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
-    "source": "qiita-popular"
-   },
-   {
-    "date": "2026-12-28",
-    "title": "Rovoエージェントでローカル資産をナレッジ化する：データの性質に応じた連携手法",
-    "url": "https://qiita.com/yawano1/items/524986af9907d0c185d8?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
-    "source": "qiita-popular"
-   },
-   {
-    "date": "2026-12-28",
-    "title": "13年前の規格で遊ぼう ～C++でGPGPU！～",
-    "url": "https://zenn.dev/wx257osn2/articles/make_cxx_amp_great_again",
+    "date": "2026-12-29",
+    "title": "重い腰を上げてAIを勉強する - LocalLLMを立ち上げてSKILL.mdを作らせる",
+    "url": "https://zenn.dev/fujishu/articles/331aae2596d568",
     "source": "zenn"
    },
    {
-    "date": "2026-12-28",
-    "title": "【AIエージェント開発/運用入門 第2章】素の boto3 で Bedrock Converse API を一通り触ってわかった「フレームワークが欲しくなる理由」",
-    "url": "https://qiita.com/NOVITA1116/items/8e2990276236520fad90?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
-    "source": "qiita-popular"
+    "date": "2026-12-29",
+    "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+    "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+    "source": "hacker-news"
    },
    {
-    "date": "2026-12-27",
-    "title": "RTX4090で日本語LLMはフルスクラッチできるのか",
-    "url": "https://zenn.dev/kiakiraki/articles/4f2592ebe1c6bc",
-    "source": "zenn"
+    "date": "2026-12-29",
+    "title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
+    "url": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu/",
+    "source": "semiengineering"
+   },
+   {
+    "date": "2026-12-29",
+    "title": "Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta)",
+    "url": "https://semiengineering.com/balancing-compute-and-memory-demands-for-efficient-llm-decoding-duke-meta/",
+    "source": "semiengineering"
+   },
+   {
+    "date": "2026-12-29",
+    "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
+    "url": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/",
+    "source": "semiengineering"
    }
   ],
   "deep_learning": [
@@ -990,81 +1056,87 @@
   ],
   "robotics": [
    {
-    "date": "2026-12-24",
-    "title": "Humanoid Robots Take a Step Back From Legs",
-    "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
-    "source": "ieee-spectrum"
+    "date": "2026-12-29",
+    "title": "EU Defense Project Cuts Part Repair Time by 64% With Robotic Metal 3D Printing",
+    "url": "https://3dprintingindustry.com/news/eu-defense-project-cuts-part-repair-time-by-64-with-robotic-metal-3d-printing-290814/",
+    "source": "3dprinting-industry"
    },
    {
-    "date": "2026-12-24",
-    "title": "2027 Is the Year Robotics Leaves the Pilot Phase. Is Your Supply Chain Ready?",
-    "url": "https://www.engineering.com/2027-is-the-year-robotics-leaves-the-pilot-phase-is-your-supply-chain-ready/",
-    "source": "engineering-com"
+    "date": "2026-12-29",
+    "title": "How will we know when we’ve found life beyond Earth?",
+    "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+    "source": "mit-tech-review"
    },
    {
-    "date": "2026-12-24",
-    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-    "source": "hf-blog"
-   },
-   {
-    "date": "2026-12-24",
-    "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
-    "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
-    "source": "ieee-spectrum"
-   },
-   {
-    "date": "2026-12-24",
-    "title": "Will a cuter robot get physical AI into homes faster?",
-    "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+    "date": "2026-12-29",
+    "title": "Eka is worth $1.45B thanks to a physical AI model that has experts raving",
+    "url": "https://techcrunch.com/2026/10/20/eka-is-worth-1-45-billion-thanks-to-a-physical-ai-model-that-has-experts-raving/",
     "source": "techcrunch-robotics"
    },
    {
-    "date": "2026-12-23",
-    "title": "ABB Robotics and Meltio Expand U.S. Partnership to Cut Metal Part Production From Three Days to Three Hours",
-    "url": "https://3dprintingindustry.com/news/abb-robotics-and-meltio-expand-u-s-partnership-to-cut-metal-part-production-from-three-days-to-three-hours-290595/",
-    "source": "3dprinting-industry"
+    "date": "2026-12-29",
+    "title": "Ex-Nvidia-turned-VC Amulya Vishwanath: ‘Physical AI is in its LEGO era’",
+    "url": "https://techcrunch.com/2026/10/20/ex-nvidia-turned-vc-amulya-vishwanath-physical-ai-is-in-its-lego-era/",
+    "source": "techcrunch-robotics"
+   },
+   {
+    "date": "2026-12-29",
+    "title": "Tesla starts Optimus robot production in California as profit falls 43%",
+    "url": "https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/",
+    "source": "techcrunch-robotics"
+   },
+   {
+    "date": "2026-12-29",
+    "title": "Former OpenAI science lead launches Warp Science to automate wet labs with robots",
+    "url": "https://techcrunch.com/2026/10/22/former-openai-science-lead-launches-warp-science-to-automate-wet-labs-with-robots/",
+    "source": "techcrunch-robotics"
    }
   ],
   "drone": [
    {
-    "date": "2026-12-28",
-    "title": "US Launches ‘Precision Strike’ On Cuba in Dramatic Escalation",
-    "url": "https://gcaptain.com/us-launches-precision-strike-on-cuba-in-dramatic-escalation/",
+    "date": "2026-12-29",
+    "title": "U.S. Destroys Another Iranian Mine-Laying Drone Days After Trump Administration Dismisses Hormuz Mine Threat",
+    "url": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/",
     "source": "gcaptain"
    },
    {
-    "date": "2026-12-27",
-    "title": "Building the Next Generation of Drone Professionals Starts in High School",
-    "url": "https://dronelife.com/2026/12/26/drone-workforce-development-high-school/",
+    "date": "2026-12-29",
+    "title": "MITTRが選ぶ、2026年に「やらかした」テクノロジー6選",
+    "url": "https://www.technologyreview.jp/s/396517/the-six-worst-technologies-of-2026/",
+    "source": "mit-tech-review-jp"
+   },
+   {
+    "date": "2026-12-29",
+    "title": "Ring, known for its doorbell cameras, launches a home security drone and an enterprise security robot",
+    "url": "https://techcrunch.com/2026/11/10/ring-known-for-its-doorbell-cameras-launches-a-home-security-drone-and-an-enterprise-security-robot/",
+    "source": "techcrunch-robotics"
+   },
+   {
+    "date": "2026-12-28",
+    "title": "The Year That Surprised Us: What the Drone Industry Didn’t See Coming in 2026",
+    "url": "https://dronelife.com/2026/12/28/drone-industry-2026-biggest-surprises/",
     "source": "dronelife"
    },
    {
-    "date": "2026-12-27",
-    "title": "From Prisons to Power Plants: South Carolina Looks to Expand Drone Restrictions, Even Before Earlier Law Takes Effect",
-    "url": "https://dronelife.com/2026/12/26/south-carolina-drone-restrictions-2027/",
+    "date": "2026-12-28",
+    "title": "News Organizations Sue FAA Over Drone Flight Restrictions Along U.S.-Mexico Border",
+    "url": "https://dronelife.com/2026/12/28/faa-border-drone-restrictions-lawsuit/",
     "source": "dronelife"
    },
    {
-    "date": "2026-12-26",
-    "title": "KrateoSky Launches With a New Model for Building an American Drone Giant",
-    "url": "https://dronelife.com/2026/12/26/american-drone-manufacturing-krateosky/",
+    "date": "2026-12-28",
+    "title": "FCC Grants Windracers Exemption as Restrictions on Foreign Drones Continue",
+    "url": "https://dronelife.com/2026/12/28/fcc-drone-exemptions-windracers/",
     "source": "dronelife"
-   },
-   {
-    "date": "2026-12-24",
-    "title": "Christmas Comes Early for the Drone Industry: Part 108 Clears White House Review",
-    "url": "https://dronelife.com/2026/12/24/faa-part-108-bvlos-white-house-review/",
-    "source": "dronelife"
-   },
-   {
-    "date": "2026-12-23",
-    "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-    "url": "https://yle.fi/a/74-20263893",
-    "source": "hacker-news"
    }
   ],
   "autonomous_driving": [
+   {
+    "date": "2026-12-29",
+    "title": "Tesla starts Optimus robot production in California as profit falls 43%",
+    "url": "https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/",
+    "source": "techcrunch-robotics"
+   },
    {
     "date": "2026-12-25",
     "title": "Agentic時代の基盤再設計と、Trust in Depthの全貌—AWS re:Invent 2026 現地レポート",
@@ -1094,53 +1166,53 @@
     "title": "Laplace Intelligence red-teams robots and self-driving cars before they hit the real world",
     "url": "https://techcrunch.com/2026/10/19/laplace-intelligence-red-teams-robots-and-self-driving-cars-before-they-hit-the-real-world/",
     "source": "techcrunch-robotics"
-   },
-   {
-    "date": "2026-12-12",
-    "title": "Tesla starts Optimus robot production in California as profit falls 43%",
-    "url": "https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/",
-    "source": "techcrunch-robotics"
    }
   ],
   "additive": [
+   {
+    "date": "2026-12-29",
+    "title": "3D Printed Jaw Implants Often Outperform Standard Devices in Lab Tests, but Patient Benefit Remains Unproven",
+    "url": "https://3dprintingindustry.com/news/3d-printed-jaw-implants-often-outperform-standard-devices-in-lab-tests-but-patient-benefit-remains-unproven-290824/",
+    "source": "3dprinting-industry"
+   },
+   {
+    "date": "2026-12-29",
+    "title": "US Air Force Tests 3D Printed Bunker to Protect Troops While They Sleep",
+    "url": "https://3dprintingindustry.com/news/us-air-force-tests-3d-printed-bunker-to-protect-troops-while-they-sleep-290819/",
+    "source": "3dprinting-industry"
+   },
+   {
+    "date": "2026-12-29",
+    "title": "EU Defense Project Cuts Part Repair Time by 64% With Robotic Metal 3D Printing",
+    "url": "https://3dprintingindustry.com/news/eu-defense-project-cuts-part-repair-time-by-64-with-robotic-metal-3d-printing-290814/",
+    "source": "3dprinting-industry"
+   },
+   {
+    "date": "2026-12-29",
+    "title": "ASTRO America Wins Army Subcontract to Qualify Large-Scale 3D Printed Parts for Helicopter Sustainment",
+    "url": "https://3dprintingindustry.com/news/astro-america-wins-army-subcontract-to-qualify-large-scale-3d-printed-parts-for-helicopter-sustainment-290812/",
+    "source": "3dprinting-industry"
+   },
+   {
+    "date": "2026-12-28",
+    "title": "3D Printing Industry review of the year: June 2026",
+    "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-june-2026-290791/",
+    "source": "3dprinting-industry"
+   },
    {
     "date": "2026-12-28",
     "title": "3D Printing Industry review of the year: May 2026",
     "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-may-2026-290585/",
     "source": "3dprinting-industry"
-   },
-   {
-    "date": "2026-12-27",
-    "title": "Ask HN: Is your 3D printer worth the time and money for you?",
-    "url": "https://news.ycombinator.com/item?id=51067585",
-    "source": "hacker-news"
-   },
-   {
-    "date": "2026-12-26",
-    "title": "【エニプラボ】MakerChip作成プロジェクト",
-    "url": "https://qiita.com/kbysnbt/items/0244d86d1c0d8708fa23?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
-    "source": "qiita-popular"
-   },
-   {
-    "date": "2026-12-24",
-    "title": "3D Printing Industry review of the year: April 2026",
-    "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-april-2026-290579/",
-    "source": "3dprinting-industry"
-   },
-   {
-    "date": "2026-12-24",
-    "title": "Babcock’s £8 billion submarine maintenance deal: where additive manufacturing fits",
-    "url": "https://3dprintingindustry.com/news/babcocks-8-billion-submarine-maintenance-deal-where-additive-manufacturing-fits-290173/",
-    "source": "3dprinting-industry"
-   },
-   {
-    "date": "2026-12-24",
-    "title": "DARPA awards $6.4M to develop plant-derived 3D printing resins",
-    "url": "https://3dprintingindustry.com/news/darpa-awards-6-4m-to-develop-plant-derived-3d-printing-resins-290705/",
-    "source": "3dprinting-industry"
    }
   ],
   "digital_twin": [
+   {
+    "date": "2026-12-29",
+    "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
+    "url": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/",
+    "source": "semiengineering"
+   },
    {
     "date": "2026-12-23",
     "title": "Siemens, Georgia Tech launch digital engineering credential",
@@ -1170,39 +1242,39 @@
   ],
   "hydrogen": [
    {
-    "date": "2026-12-26",
-    "title": "Gemini Helium の「出力トークン40%以上削減」を読み解く",
-    "url": "https://qiita.com/m-ieiri/items/8052a05b1f295d99d4b9?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
-    "source": "qiita-popular"
-   },
-   {
-    "date": "2026-12-25",
-    "title": "Daewoo E&C Targets Hydrogen Fuel Cell Power Expansion in South Korea Under Boryeong Agreement",
-    "url": "https://fuelcellsworks.com/2026/12/24/electrolyzer/daewoo-e-and-c-targets-hydrogen-fuel-cell-power-expansion-in-south-korea-under-boryeong-agreement",
+    "date": "2026-12-29",
+    "title": "India’s Hydrogen Transport Trials Expand to 70 Buses and Trucks Across 21 Routes",
+    "url": "https://fuelcellsworks.com/2026/12/26/fuel-cells/india-s-hydrogen-transport-trials-expand-to-70-buses-and-trucks-across-21-routes",
     "source": "fuelcellsworks"
    },
    {
-    "date": "2026-12-25",
-    "title": "New Research Examines How Hydrogen Markets Can Scale Beyond Technology",
-    "url": "https://fuelcellsworks.com/2026/12/10/h2/new-research-examines-how-hydrogen-markets-can-scale-beyond-technology",
+    "date": "2026-12-29",
+    "title": "EU Moves Closer to PFAS Ban as Exemptions for Electrolysers and Fuel Cells Remain Unresolved",
+    "url": "https://fuelcellsworks.com/2026/12/26/electrolyzer/eu-moves-closer-to-pfas-ban-as-exemptions-for-electrolysers-and-fuel-cells-remain-unresolved",
     "source": "fuelcellsworks"
    },
    {
-    "date": "2026-12-25",
-    "title": "Duos Technologies Signs Five-Year, $127 Million Agreement with Axe Compute for 10 MW Columbus Expansion with On-Site Fuel Cell Power",
-    "url": "https://fuelcellsworks.com/2026/12/24/clean-energy/duos-technologies-signs-five-year-127-million-agreement-with-axe-compute-for-10-mw-columbus-expansion-with-on-site-fuel-cell-power",
+    "date": "2026-12-29",
+    "title": "Aurelia to Trial Onboard Hydrogen Production From Ammonia and Methanol",
+    "url": "https://fuelcellsworks.com/2026/12/28/fuel-cells/aurelia-to-trial-onboard-hydrogen-production-from-ammonia-and-methanol",
     "source": "fuelcellsworks"
    },
    {
-    "date": "2026-12-25",
-    "title": "FDE Moves 49.6%-Hydrogen Discovery in Lorraine Into Make-or-Break Production Tests",
-    "url": "https://fuelcellsworks.com/2026/12/22/green-hydrogen/fde-moves-49-6-percent-hydrogen-discovery-in-lorraine-into-make-or-break-production-tests",
+    "date": "2026-12-29",
+    "title": "Greece’s DESFA Targets 2028 Opening of €321M Hydrogen-Ready Gas Pipeline",
+    "url": "https://fuelcellsworks.com/2026/12/26/h2/greece-s-desfa-targets-2028-opening-of-321m-hydrogen-ready-gas-pipeline",
     "source": "fuelcellsworks"
    },
    {
-    "date": "2026-12-25",
-    "title": "EnergyPathways Says UK Hydrogen-to-Power Plan Gives MESH a Third Route to Subsidy",
-    "url": "https://fuelcellsworks.com/2026/12/21/h2/energypathways-says-uk-hydrogen-to-power-plan-gives-mesh-a-third-route-to-subsidy",
+    "date": "2026-12-29",
+    "title": "Clean Hydrogen Partnership Awards Celebrate Innovation, Outreach and Leadership",
+    "url": "https://fuelcellsworks.com/2026/12/26/h2/clean-hydrogen-partnership-awards-celebrate-innovation-outreach-and-leadership",
+    "source": "fuelcellsworks"
+   },
+   {
+    "date": "2026-12-29",
+    "title": "Japan’s AIST Develops Hydrogen Storage Alloy Resistant to CO₂ Contamination",
+    "url": "https://fuelcellsworks.com/2026/12/28/h2/japan-s-aist-develops-hydrogen-storage-alloy-resistant-to-co-contamination",
     "source": "fuelcellsworks"
    }
   ],
