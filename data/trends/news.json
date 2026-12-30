@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T13:01:55.020Z",
+ "updated_at": "2026-12-30T12:14:28.634Z",
  "note": "counts per day: fields[id] = [arXiv listings, news articles]",
  "days": {
   "2026-12-12": {
@@ -796,23 +796,23 @@
   },
   "2026-12-29": {
    "paper": 1573,
-   "news": 127,
+   "news": 198,
    "fields": {
     "ai": [
      148,
-     25
+     43
     ],
     "gen_ai": [
      347,
-     9
+     12
     ],
     "robotics": [
      186,
-     16
+     19
     ],
     "drone": [
      14,
-     3
+     8
     ],
     "autonomous_driving": [
      14,
@@ -824,7 +824,7 @@
     ],
     "hydrogen": [
      2,
-     10
+     12
     ],
     "xr": [
      10,
@@ -836,7 +836,7 @@
     ],
     "li_battery": [
      1,
-     0
+     1
     ],
     "iot": [
      1,
@@ -856,7 +856,77 @@
     ],
     "additive": [
      0,
-     4
+     6
+    ],
+    "perovskite": [
+     0,
+     1
+    ]
+   }
+  },
+  "2026-12-30": {
+   "paper": 713,
+   "news": 192,
+   "fields": {
+    "robotics": [
+     75,
+     2
+    ],
+    "ai": [
+     64,
+     28
+    ],
+    "gen_ai": [
+     160,
+     9
+    ],
+    "autonomous_driving": [
+     7,
+     0
+    ],
+    "deep_learning": [
+     8,
+     1
+    ],
+    "additive": [
+     1,
+     8
+    ],
+    "quantum": [
+     1,
+     1
+    ],
+    "hydrogen": [
+     1,
+     15
+    ],
+    "digital_twin": [
+     2,
+     0
+    ],
+    "drone": [
+     7,
+     0
+    ],
+    "iot": [
+     3,
+     0
+    ],
+    "comm_5g": [
+     2,
+     0
+    ],
+    "graphene": [
+     1,
+     0
+    ],
+    "li_battery": [
+     1,
+     0
+    ],
+    "xr": [
+     4,
+     0
     ]
    },
    "partial": true
@@ -865,81 +935,87 @@
  "headlines": {
   "ai": [
    {
-    "date": "2026-12-29",
-    "title": "【バックオフィス×AI】ClaudeとGASで業務を自動化して考えた、AIとの向き合い方",
-    "url": "https://qiita.com/ax-monti/items/b90cd50f0ecfa32198de?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "date": "2026-12-30",
+    "title": "Claude Code を社員に配るときの managed settings 実践 — webFetchAllowRulesSkipAsk と allowManagedExcludedCommandsOnly で「取得許可」と「サンドボックス除外」を管理者が握る",
+    "url": "https://qiita.com/joinclass/items/07c6d82b259fc03cf935?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
     "source": "qiita-popular"
    },
    {
-    "date": "2026-12-29",
-    "title": "今度こそクラウド環境に移行しよう",
-    "url": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
-    "source": "zenn"
+    "date": "2026-12-30",
+    "title": "デジタル庁のAI駆動開発実践ガイドブックを読んでみた：現場SEの本音",
+    "url": "https://qiita.com/kkwork/items/b8e6b1df0d4696f10f49?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
    },
    {
-    "date": "2026-12-29",
-    "title": "RTX 3060 12GB の Muse Glimmer 1.5 30B：公式GGUFで約21分半の返事が, 2bit＋下書き役で約79秒に",
-    "url": "https://zenn.dev/bpf/articles/85034f5e11c30e",
-    "source": "zenn"
+    "date": "2026-12-30",
+    "title": "PRの93%をClaudeが書いている会社の、人とAIの分担の決まり",
+    "url": "https://qiita.com/Northern_learner/items/80036b0c346e8c652c0a?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
    },
    {
-    "date": "2026-12-29",
-    "title": "UK jobs being 'devoured' by AI",
-    "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
-    "source": "hacker-news"
+    "date": "2026-12-30",
+    "title": "人からもらったAIスキル・プロンプトを、使う前に機械チェックする仕組みを作った",
+    "url": "https://qiita.com/pizza_cheesecake/items/a1221735bed0fae260e0?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
    },
    {
-    "date": "2026-12-29",
-    "title": "Semiconductor Engineering’s Top Tech Videos",
-    "url": "https://semiengineering.com/top-chip-industry-tech-videos-in-2026/",
-    "source": "semiengineering"
+    "date": "2026-12-30",
+    "title": "正月はMuse Gadgetsで遊ぼう！インストールがすごく簡単になってるよ！",
+    "url": "https://qiita.com/moritalous/items/a7f55bef430f38bafc63?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
    },
    {
-    "date": "2026-12-29",
-    "title": "IEEE and UNDP partner to help communities navigate responsible AI",
-    "url": "https://www.engineering.com/ieee-and-undp-partner-to-help-communities-navigate-responsible-ai/",
-    "source": "engineering-com"
+    "date": "2026-12-30",
+    "title": "Europe’s solar sector faces tougher cyber rules and faster AI attacks",
+    "url": "https://www.pv-magazine.com/2026/12/30/europes-solar-sector-faces-tougher-cyber-rules-and-faster-ai-attacks/",
+    "source": "pv-magazine"
    }
   ],
   "gen_ai": [
    {
-    "date": "2026-12-29",
-    "title": "【バックオフィス×AI】ClaudeとGASで業務を自動化して考えた、AIとの向き合い方",
-    "url": "https://qiita.com/ax-monti/items/b90cd50f0ecfa32198de?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "date": "2026-12-30",
+    "title": "Local LLMに夢を見たい――クラウドLLMとの現実的な使い分け",
+    "url": "https://qiita.com/kkwork/items/4d4398076e65a12e05e4?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
     "source": "qiita-popular"
    },
    {
-    "date": "2026-12-29",
-    "title": "重い腰を上げてAIを勉強する - LocalLLMを立ち上げてSKILL.mdを作らせる",
-    "url": "https://zenn.dev/fujishu/articles/331aae2596d568",
+    "date": "2026-12-30",
+    "title": "LLMの確率論に決定論で挑む：コード品質の守り方",
+    "url": "https://qiita.com/kkwork/items/f9267a4a62a8fb8f98c1?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
+   },
+   {
+    "date": "2026-12-30",
+    "title": "国産の学術特化モデルsci-llm-jp-4-8b-thinkingをDatabricksで動かし、科学の問題を解かせた",
+    "url": "https://zenn.dev/hiouchiy/articles/5f70c2f32b4614",
     "source": "zenn"
    },
    {
-    "date": "2026-12-29",
-    "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
-    "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+    "date": "2026-12-30",
+    "title": "ChatGPT Is Not Your Friend",
+    "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
     "source": "hacker-news"
    },
    {
-    "date": "2026-12-29",
-    "title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
-    "url": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu/",
-    "source": "semiengineering"
+    "date": "2026-12-30",
+    "title": "Granite 4.2 LLMs: How They're Built",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-4-2",
+    "source": "hf-blog"
    },
    {
-    "date": "2026-12-29",
-    "title": "Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta)",
-    "url": "https://semiengineering.com/balancing-compute-and-memory-demands-for-efficient-llm-decoding-duke-meta/",
-    "source": "semiengineering"
-   },
-   {
-    "date": "2026-12-29",
-    "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
-    "url": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/",
-    "source": "semiengineering"
+    "date": "2026-12-30",
+    "title": "BenchMIRT: What are LLM benchmarks actually measuring?",
+    "url": "https://huggingface.co/blog/allenai/benchmirt",
+    "source": "hf-blog"
    }
   ],
   "deep_learning": [
+   {
+    "date": "2026-12-30",
+    "title": "Andrew Ng: Unbiggen AI",
+    "url": "https://spectrum.ieee.org/andrew-ng-data-centric-ai",
+    "source": "ieee-spectrum"
+   },
    {
     "date": "2026-12-22",
     "title": "Andrew Ng: Unbiggen AI",
@@ -989,6 +1065,12 @@
   ],
   "blockchain": [],
   "quantum": [
+   {
+    "date": "2026-12-30",
+    "title": "Atomically Thin Materials Significantly Shrink Qubits",
+    "url": "https://spectrum.ieee.org/2d-hbn-qubit",
+    "source": "ieee-spectrum"
+   },
    {
     "date": "2026-12-22",
     "title": "The missing layer between quantum computers and real business value",
@@ -1056,78 +1138,78 @@
   ],
   "robotics": [
    {
+    "date": "2026-12-30",
+    "title": "フィジカルAI、企業はどう備える AI白書が1月12日に会員セミナー",
+    "url": "https://www.technologyreview.jp/s/397005/ai-white-paper-seminar-vol-1/",
+    "source": "mit-tech-review-jp"
+   },
+   {
+    "date": "2026-12-30",
+    "title": "The Ups and Downs of Robot Sounds",
+    "url": "https://spectrum.ieee.org/robot-sounds",
+    "source": "ieee-spectrum"
+   },
+   {
+    "date": "2026-12-29",
+    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "source": "techcrunch-robotics"
+   },
+   {
+    "date": "2026-12-29",
+    "title": "I put a 2048 game in front of fake admin routes; bots play it",
+    "url": "https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap",
+    "source": "hacker-news"
+   },
+   {
+    "date": "2026-12-29",
+    "title": "Ondas Secures $15 Million Follow-On Order for IRONWAVE Robotic System",
+    "url": "https://dronelife.com/2026/12/29/ondas-secures-15-million-follow-on-order-for-ironwave-robotic-system/",
+    "source": "dronelife"
+   },
+   {
     "date": "2026-12-29",
     "title": "EU Defense Project Cuts Part Repair Time by 64% With Robotic Metal 3D Printing",
     "url": "https://3dprintingindustry.com/news/eu-defense-project-cuts-part-repair-time-by-64-with-robotic-metal-3d-printing-290814/",
     "source": "3dprinting-industry"
-   },
-   {
-    "date": "2026-12-29",
-    "title": "How will we know when we’ve found life beyond Earth?",
-    "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
-    "source": "mit-tech-review"
-   },
-   {
-    "date": "2026-12-29",
-    "title": "Eka is worth $1.45B thanks to a physical AI model that has experts raving",
-    "url": "https://techcrunch.com/2026/10/20/eka-is-worth-1-45-billion-thanks-to-a-physical-ai-model-that-has-experts-raving/",
-    "source": "techcrunch-robotics"
-   },
-   {
-    "date": "2026-12-29",
-    "title": "Ex-Nvidia-turned-VC Amulya Vishwanath: ‘Physical AI is in its LEGO era’",
-    "url": "https://techcrunch.com/2026/10/20/ex-nvidia-turned-vc-amulya-vishwanath-physical-ai-is-in-its-lego-era/",
-    "source": "techcrunch-robotics"
-   },
-   {
-    "date": "2026-12-29",
-    "title": "Tesla starts Optimus robot production in California as profit falls 43%",
-    "url": "https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/",
-    "source": "techcrunch-robotics"
-   },
-   {
-    "date": "2026-12-29",
-    "title": "Former OpenAI science lead launches Warp Science to automate wet labs with robots",
-    "url": "https://techcrunch.com/2026/10/22/former-openai-science-lead-launches-warp-science-to-automate-wet-labs-with-robots/",
-    "source": "techcrunch-robotics"
    }
   ],
   "drone": [
    {
     "date": "2026-12-29",
-    "title": "U.S. Destroys Another Iranian Mine-Laying Drone Days After Trump Administration Dismisses Hormuz Mine Threat",
-    "url": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/",
+    "title": "Drone Attack Kills Indian Seafarer in Strait of Hormuz",
+    "url": "https://gcaptain.com/drone-attack-kills-indian-seafarer-in-strait-of-hormuz/",
     "source": "gcaptain"
    },
    {
     "date": "2026-12-29",
-    "title": "MITTRが選ぶ、2026年に「やらかした」テクノロジー6選",
-    "url": "https://www.technologyreview.jp/s/396517/the-six-worst-technologies-of-2026/",
-    "source": "mit-tech-review-jp"
+    "title": "1414 Degrees advances silicon anode material toward battery cell production",
+    "url": "https://www.pv-magazine.com/2026/12/29/1414-degrees-advances-silicon-anode-material-toward-battery-cell-production/",
+    "source": "pv-magazine"
    },
    {
     "date": "2026-12-29",
-    "title": "Ring, known for its doorbell cameras, launches a home security drone and an enterprise security robot",
-    "url": "https://techcrunch.com/2026/11/10/ring-known-for-its-doorbell-cameras-launches-a-home-security-drone-and-an-enterprise-security-robot/",
-    "source": "techcrunch-robotics"
-   },
-   {
-    "date": "2026-12-28",
-    "title": "The Year That Surprised Us: What the Drone Industry Didn’t See Coming in 2026",
-    "url": "https://dronelife.com/2026/12/28/drone-industry-2026-biggest-surprises/",
+    "title": "The Developments That Changed the Drone Industry in 2026",
+    "url": "https://dronelife.com/2026/12/29/2026-drone-industry-developments/",
     "source": "dronelife"
    },
    {
-    "date": "2026-12-28",
-    "title": "News Organizations Sue FAA Over Drone Flight Restrictions Along U.S.-Mexico Border",
-    "url": "https://dronelife.com/2026/12/28/faa-border-drone-restrictions-lawsuit/",
+    "date": "2026-12-29",
+    "title": "Hong Kong Tests Heavy-Lift Drone and Two-Ton Cargo eVTOL",
+    "url": "https://dronelife.com/2026/12/29/hong-kong-tests-heavy-lift-drone-and-two-ton-cargo-evtol/",
     "source": "dronelife"
    },
    {
-    "date": "2026-12-28",
-    "title": "FCC Grants Windracers Exemption as Restrictions on Foreign Drones Continue",
-    "url": "https://dronelife.com/2026/12/28/fcc-drone-exemptions-windracers/",
+    "date": "2026-12-29",
+    "title": "The Changing Rules of Drone Warfare: Why Where Drones Are Made Matters",
+    "url": "https://dronelife.com/2026/12/29/distributed-drone-manufacturing-firestorm-labs/",
     "source": "dronelife"
+   },
+   {
+    "date": "2026-12-29",
+    "title": "U.S. Destroys Another Iranian Mine-Laying Drone Days After Trump Administration Dismisses Hormuz Mine Threat",
+    "url": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/",
+    "source": "gcaptain"
    }
   ],
   "autonomous_driving": [
@@ -1170,39 +1252,39 @@
   ],
   "additive": [
    {
-    "date": "2026-12-29",
-    "title": "3D Printed Jaw Implants Often Outperform Standard Devices in Lab Tests, but Patient Benefit Remains Unproven",
-    "url": "https://3dprintingindustry.com/news/3d-printed-jaw-implants-often-outperform-standard-devices-in-lab-tests-but-patient-benefit-remains-unproven-290824/",
+    "date": "2026-12-30",
+    "title": "EPFL researchers use self-healing polymers to reconfigure 3D printed structures",
+    "url": "https://3dprintingindustry.com/news/epfl-researchers-use-self-healing-polymers-to-reconfigure-3d-printed-structures-290884/",
     "source": "3dprinting-industry"
    },
    {
-    "date": "2026-12-29",
-    "title": "US Air Force Tests 3D Printed Bunker to Protect Troops While They Sleep",
-    "url": "https://3dprintingindustry.com/news/us-air-force-tests-3d-printed-bunker-to-protect-troops-while-they-sleep-290819/",
+    "date": "2026-12-30",
+    "title": "LEAP 3D prints Serrano rocket engine thrust chamber with Nikon SLM Solutions",
+    "url": "https://3dprintingindustry.com/news/leap-3d-prints-serrano-rocket-engine-thrust-chamber-with-nikon-slm-solutions-290881/",
     "source": "3dprinting-industry"
    },
    {
-    "date": "2026-12-29",
-    "title": "EU Defense Project Cuts Part Repair Time by 64% With Robotic Metal 3D Printing",
-    "url": "https://3dprintingindustry.com/news/eu-defense-project-cuts-part-repair-time-by-64-with-robotic-metal-3d-printing-290814/",
+    "date": "2026-12-30",
+    "title": "Mitsubishi Materials and Nippon Sanso to validate binder jetting through sintering workflow",
+    "url": "https://3dprintingindustry.com/news/mitsubishi-materials-and-nippon-sanso-to-validate-binder-jetting-through-sintering-workflow-290878/",
     "source": "3dprinting-industry"
    },
    {
-    "date": "2026-12-29",
-    "title": "ASTRO America Wins Army Subcontract to Qualify Large-Scale 3D Printed Parts for Helicopter Sustainment",
-    "url": "https://3dprintingindustry.com/news/astro-america-wins-army-subcontract-to-qualify-large-scale-3d-printed-parts-for-helicopter-sustainment-290812/",
+    "date": "2026-12-30",
+    "title": "WashU to study metal 3D printing physics aboard ISS",
+    "url": "https://3dprintingindustry.com/news/washu-to-study-metal-3d-printing-physics-aboard-iss-290875/",
     "source": "3dprinting-industry"
    },
    {
-    "date": "2026-12-28",
-    "title": "3D Printing Industry review of the year: June 2026",
-    "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-june-2026-290791/",
+    "date": "2026-12-30",
+    "title": "Penn State model predicts metal 3D printed part failure",
+    "url": "https://3dprintingindustry.com/news/penn-state-model-predicts-metal-3d-printed-part-failure-290871/",
     "source": "3dprinting-industry"
    },
    {
-    "date": "2026-12-28",
-    "title": "3D Printing Industry review of the year: May 2026",
-    "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-may-2026-290585/",
+    "date": "2026-12-30",
+    "title": "ThinkMetal secures $723,000 to advance metal 3D printing",
+    "url": "https://3dprintingindustry.com/news/thinkmetal-secures-723000-to-advance-metal-3d-printing-290865/",
     "source": "3dprinting-industry"
    }
   ],
@@ -1234,6 +1316,12 @@
   ],
   "li_battery": [
    {
+    "date": "2026-12-29",
+    "title": "1414 Degrees advances silicon anode material toward battery cell production",
+    "url": "https://www.pv-magazine.com/2026/12/29/1414-degrees-advances-silicon-anode-material-toward-battery-cell-production/",
+    "source": "pv-magazine"
+   },
+   {
     "date": "2026-12-24",
     "title": "3D-printed lithium-ion battery anodes made from waste solar cells, household plastics",
     "url": "https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics/",
@@ -1242,43 +1330,49 @@
   ],
   "hydrogen": [
    {
-    "date": "2026-12-29",
-    "title": "India’s Hydrogen Transport Trials Expand to 70 Buses and Trucks Across 21 Routes",
-    "url": "https://fuelcellsworks.com/2026/12/26/fuel-cells/india-s-hydrogen-transport-trials-expand-to-70-buses-and-trucks-across-21-routes",
+    "date": "2026-12-30",
+    "title": "Korea Petroleum Management Agency Trains Hydrogen Tube Trailer Operators in Wanju",
+    "url": "https://fuelcellsworks.com/2026/09/15/education/korea-petroleum-management-agency-trains-hydrogen-tube-trailer-operators-in-wanju",
     "source": "fuelcellsworks"
    },
    {
-    "date": "2026-12-29",
-    "title": "EU Moves Closer to PFAS Ban as Exemptions for Electrolysers and Fuel Cells Remain Unresolved",
-    "url": "https://fuelcellsworks.com/2026/12/26/electrolyzer/eu-moves-closer-to-pfas-ban-as-exemptions-for-electrolysers-and-fuel-cells-remain-unresolved",
+    "date": "2026-12-30",
+    "title": "University of Malaga Launches First Hydrogen Technologies Microcredential",
+    "url": "https://fuelcellsworks.com/2026/10/06/education/university-of-malaga-launches-first-hydrogen-technologies-microcredential",
     "source": "fuelcellsworks"
    },
    {
-    "date": "2026-12-29",
-    "title": "Aurelia to Trial Onboard Hydrogen Production From Ammonia and Methanol",
-    "url": "https://fuelcellsworks.com/2026/12/28/fuel-cells/aurelia-to-trial-onboard-hydrogen-production-from-ammonia-and-methanol",
+    "date": "2026-12-30",
+    "title": "Cefmof Introduces Hydrogen Technologies to Schoolchildren Through a New Hands-On Learning Environment",
+    "url": "https://fuelcellsworks.com/2026/11/11/clean-technology/cefmof-introduces-hydrogen-technologies-to-schoolchildren-through-a-new-hands-on-learning-environment",
     "source": "fuelcellsworks"
    },
    {
-    "date": "2026-12-29",
-    "title": "Greece’s DESFA Targets 2028 Opening of €321M Hydrogen-Ready Gas Pipeline",
-    "url": "https://fuelcellsworks.com/2026/12/26/h2/greece-s-desfa-targets-2028-opening-of-321m-hydrogen-ready-gas-pipeline",
+    "date": "2026-12-30",
+    "title": "Swiss Hydrogen Truck Prototype Gets Second Life as Training Vehicle for Future Technicians",
+    "url": "https://fuelcellsworks.com/2026/12/01/education/swiss-hydrogen-truck-prototype-gets-second-life-as-training-vehicle-for-future-technicians",
     "source": "fuelcellsworks"
    },
    {
-    "date": "2026-12-29",
-    "title": "Clean Hydrogen Partnership Awards Celebrate Innovation, Outreach and Leadership",
-    "url": "https://fuelcellsworks.com/2026/12/26/h2/clean-hydrogen-partnership-awards-celebrate-innovation-outreach-and-leadership",
+    "date": "2026-12-30",
+    "title": "Indian Startup Develops Hydrogen Cooker that Runs on 100Ml of Water and 1kWh for up to 6 Hours",
+    "url": "https://fuelcellsworks.com/2026/04/20/energy-innovation/indian-startup-develops-hydrogen-cooker-that-runs-on-100ml-of-water-and-1kwh-for-up-to-6-hours",
     "source": "fuelcellsworks"
    },
    {
-    "date": "2026-12-29",
-    "title": "Japan’s AIST Develops Hydrogen Storage Alloy Resistant to CO₂ Contamination",
-    "url": "https://fuelcellsworks.com/2026/12/28/h2/japan-s-aist-develops-hydrogen-storage-alloy-resistant-to-co-contamination",
+    "date": "2026-12-30",
+    "title": "Ekinetix Shortlisted for Award Recognising Hydrogen Projects at Schiphol",
+    "url": "https://fuelcellsworks.com/2026/05/01/clean-energy/ekinetix-shortlisted-for-award-recognising-hydrogen-projects-at-schiphol",
     "source": "fuelcellsworks"
    }
   ],
   "perovskite": [
+   {
+    "date": "2026-12-29",
+    "title": "Hitachi, Kyoto University build AI platform for lead-free perovskites",
+    "url": "https://www.pv-magazine.com/2026/12/29/hitachi-kyoto-university-build-ai-platform-for-lead-free-perovskites/",
+    "source": "pv-magazine"
+   },
    {
     "date": "2026-12-23",
     "title": "Chip Industry Technical Paper Roundup: Dec. 23",
@@ -1307,12 +1401,6 @@
     "date": "2026-12-16",
     "title": "First international round-robin test validates wafer-scale perovskite-silicon tandem efficiency measurements",
     "url": "https://www.pv-magazine.com/2026/12/16/first-international-round-robin-test-validates-wafer-scale-perovskite-silicon-tandem-efficiency-measurements/",
-    "source": "pv-magazine"
-   },
-   {
-    "date": "2026-12-16",
-    "title": "Roll-to-roll printed tin oxide layers enable 19.52%-efficient perovskite solar cells",
-    "url": "https://www.pv-magazine.com/2026/12/16/roll-to-roll-printed-tin-oxide-layers-enable-19-52-efficient-perovskite-solar-cells/",
     "source": "pv-magazine"
    }
   ],
