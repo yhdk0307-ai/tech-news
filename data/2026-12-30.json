@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "fetched_at": "2026-12-30T17:19:54.033Z",
+ "fetched_at": "2026-12-30T21:28:31.489Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -7511,6 +7511,326 @@
    "source": "zenn",
    "published": "2026-12-30T07:29:13.000Z",
    "excerpt": "今回の実験で、バグを仕込んだテストが誤って成功したケースはゼロだった。ただ、AIに何を任せるかで、テストが止まる理由は変わった。 AIに合否判定を任せた追加実験では、バグあり6件と正常6件をすべて正しく判定した。何を確認するかと、その期待値はAIに明示した。 記録した操作を再生するリプレイでは、バグを仕込んだ12件すべてでテストが失敗した。うち6件は、画面が記録と違ったため、期待値と照合する前に止まった。 拒否カードを使った正常なテストでは、仕様どおりに表示された「失敗」画面を見て、AIが操作に失敗したと判断した。 この結果から、金額や注文数などの重要な判定はコードに残し、AIを使う箇所..."
+  },
+  {
+   "id": "3ad850efd1e0",
+   "title": "10 Things We’re Watching in Maritime Heading Into 2027",
+   "url": "https://gcaptain.com/10-things-were-watching-in-maritime-heading-into-2027/",
+   "source": "gcaptain",
+   "published": "2026-12-30T20:16:30.000Z",
+   "excerpt": "If 2026 was the year geopolitics reshaped global shipping, 2027 could be the year the industry confronts the longer-term consequences. From the ongoing war with Iran and emerging tensions in..."
+  },
+  {
+   "id": "638060a02e2f",
+   "title": "China Deploys World’s First Methanol Dual-Fuel Car Carrier Equipped With Wind Sails",
+   "url": "https://gcaptain.com/china-deploys-worlds-first-methanol-dual-fuel-car-carrier-equipped-with-wind-sails/",
+   "source": "gcaptain",
+   "published": "2026-12-30T19:52:36.000Z",
+   "excerpt": "China Merchants Energy Shipping (CMES) has deployed what it describes as the world’s first car carrier combining methanol dual-fuel propulsion with wind-assisted technology, marking another milestone in China’s rapidly expanding..."
+  },
+  {
+   "id": "ea69ade601e5",
+   "title": "Cadeler Lands Major Offshore Wind Contract as Scotland’s Inch Cape Delivers First Power",
+   "url": "https://gcaptain.com/cadeler-lands-major-offshore-wind-contract-as-scotlands-inch-cape-delivers-first-power/",
+   "source": "gcaptain",
+   "published": "2026-12-30T19:46:38.000Z",
+   "excerpt": "Offshore wind installation giant Cadeler has secured a major foundation transport and installation contract in Europe worth an estimated €200 million to €300 million, further expanding its business beyond its..."
+  },
+  {
+   "id": "5133eb284c08",
+   "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks",
+   "url": "https://gcaptain.com/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks/",
+   "source": "gcaptain",
+   "published": "2026-12-30T17:47:13.000Z",
+   "excerpt": "Covert cargo transfers for Middle Eastern oil are finding homes further across the region, as the crucial operation to keep barrels moving expands despite some of the heaviest Iranian attacks on tankers this month."
+  },
+  {
+   "id": "0672fee891a9",
+   "title": "U.S. Navy Assesses Threat to Merchant Shipping Near Cuba as ‘Low’",
+   "url": "https://gcaptain.com/u-s-navy-assesses-threat-to-merchant-shipping-near-cuba-as-low/",
+   "source": "gcaptain",
+   "published": "2026-12-30T17:24:00.000Z",
+   "excerpt": "The U.S. Navy is assessing the threat to commercial shipping near Cuba as “low” following Monday’s U.S. military strikes in Havana, even as the Trump administration continues to invoke maritime..."
+  },
+  {
+   "id": "b986423d2627",
+   "title": "ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm.",
+   "url": "https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/",
+   "source": "the-new-stack",
+   "published": "2026-12-30T20:16:11.000Z",
+   "excerpt": "Nearly six months after ByteDance merged a security fix on GitHub, the latest versions of two MCP servers bundled with The post ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm. appeared first on The New Stack ."
+  },
+  {
+   "id": "1da40fad4080",
+   "title": "A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram changed the license.",
+   "url": "https://thenewstack.io/telegram-tinyasr-apache-license/",
+   "source": "the-new-stack",
+   "published": "2026-12-30T17:18:12.000Z",
+   "excerpt": "In early December, Kamoliddin Ashurov, a developer building an AI desktop assistant called Momiq, offered Telegram’s speech recognition library maintainer The post A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram changed the license. appeared first on The New Stack ."
+  },
+  {
+   "id": "1d9594aaa21e",
+   "title": "11 Engineering Milestones to Expect in 2027",
+   "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+   "source": "ieee-spectrum",
+   "published": "2026-12-30T15:00:03.000Z",
+   "excerpt": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion reactor from a commercial company to reach this milestone.…"
+  },
+  {
+   "id": "d8ec7830a87a",
+   "title": "SkyfireAI’s Annual Drone Industry Predictions: What’s Ahead for 2027?",
+   "url": "https://dronelife.com/2026/12/30/2027-drone-industry-predictions-skyfireai/",
+   "source": "dronelife",
+   "published": "2026-12-30T20:00:43.000Z",
+   "excerpt": "For the fourth year running, DRONELIFE is pleased to present SkyfireAI‘s Matt Sloane and his annual predictions for the drone industry. Looking back at his forecasts for 2024, 2025, and 2026, Matt has had a remarkably good track record.…"
+  },
+  {
+   "id": "407bbf099aa6",
+   "title": "SES Signs Letter of Intent for the Supply of up to 250,000 NDAA-Compliant Drone Battery Cells with a Leading U.S. Pack Manufacturer",
+   "url": "https://fuelcellsworks.com/2026/12/29/battery/ses-signs-letter-of-intent-for-the-supply-of-up-to-250-000-ndaa-compliant-drone-battery-cells-with-a-leading-u-s-pack-manufacturer",
+   "source": "fuelcellsworks",
+   "published": "2026-12-29T14:50:34.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "96a2bd716e6b",
+   "title": "Toyota Eyes Solid-State Batteries for Sports Cars and Trucks Ahead of 2027–28 Launch",
+   "url": "https://fuelcellsworks.com/2026/12/29/news/toyota-eyes-solid-state-batteries-for-sports-cars-and-trucks-ahead-of-2027-28-launch",
+   "source": "fuelcellsworks",
+   "published": "2026-12-29T14:00:14.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "8732c0572849",
+   "title": "Nobody asked for this AI future",
+   "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+   "source": "hacker-news",
+   "published": "2026-12-30T20:14:05.000Z",
+   "excerpt": "Article URL: https://www.natesilver.net/p/nobody-asked-for-this-ai-future Comments URL: https://news.ycombinator.com/item?id=51123733 Points: 54 # Comments: 15"
+  },
+  {
+   "id": "0b0c51291f08",
+   "title": "RSS is the best social media network/platform/protocol, here's why",
+   "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+   "source": "hacker-news",
+   "published": "2026-12-30T20:12:23.000Z",
+   "excerpt": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 124 # Comments: 38"
+  },
+  {
+   "id": "c141d6cfdb6e",
+   "title": "Terminal Graphics Kit",
+   "url": "https://www.tgk.dev/",
+   "source": "hacker-news",
+   "published": "2026-12-30T19:51:05.000Z",
+   "excerpt": "Article URL: https://www.tgk.dev/ Comments URL: https://news.ycombinator.com/item?id=51123381 Points: 17 # Comments: 9"
+  },
+  {
+   "id": "7579feb52268",
+   "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+   "url": "https://massr.net/maths/two-synthetic-rh/",
+   "source": "hacker-news",
+   "published": "2026-12-30T19:38:51.000Z",
+   "excerpt": "Article URL: https://massr.net/maths/two-synthetic-rh/ Comments URL: https://news.ycombinator.com/item?id=51123175 Points: 29 # Comments: 14"
+  },
+  {
+   "id": "a2c79f09049c",
+   "title": "Past Imperfect: The art of telling the full story",
+   "url": "https://yalereview.org/article/yiyun-li-past-imperfect",
+   "source": "hacker-news",
+   "published": "2026-12-30T19:22:42.000Z",
+   "excerpt": "Article URL: https://yalereview.org/article/yiyun-li-past-imperfect Comments URL: https://news.ycombinator.com/item?id=51122943 Points: 19 # Comments: 4"
+  },
+  {
+   "id": "9845a7a80348",
+   "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+   "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+   "source": "hacker-news",
+   "published": "2026-12-30T19:16:35.000Z",
+   "excerpt": "Article URL: https://strict.ai/blog/peer-to-peer-mac-screen-sharing Comments URL: https://news.ycombinator.com/item?id=51122864 Points: 30 # Comments: 10"
+  },
+  {
+   "id": "f3d75005970b",
+   "title": "My Dinner with Rasputin (1924)",
+   "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
+   "source": "hacker-news",
+   "published": "2026-12-30T19:16:23.000Z",
+   "excerpt": "Article URL: https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/ Comments URL: https://news.ycombinator.com/item?id=51122861 Points: 27 # Comments: 3"
+  },
+  {
+   "id": "e1754d2ca619",
+   "title": "Ask HN: Which Linux distros are your favs?",
+   "url": "https://news.ycombinator.com/item?id=51122670",
+   "source": "hacker-news",
+   "published": "2026-12-30T19:03:14.000Z",
+   "excerpt": "Personally, I've only used cachyos and linux mint, but both of them have been very useful to me. I'm planning to try Arch too, what ones would you guys recommend? Comments URL: https://news.ycombinator.com/item?id=51122670 Points: 23 # Comments: 35"
+  },
+  {
+   "id": "e8489d1ec8db",
+   "title": "SpaceX covertly used Anthropic AI to train Grok",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "source": "hacker-news",
+   "published": "2026-12-30T18:09:34.000Z",
+   "excerpt": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 320 # Comments: 212"
+  },
+  {
+   "id": "0c281c74326e",
+   "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+   "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+   "source": "hacker-news",
+   "published": "2026-12-30T17:52:33.000Z",
+   "excerpt": "Article URL: https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline Comments URL: https://news.ycombinator.com/item?id=51121758 Points: 218 # Comments: 153"
+  },
+  {
+   "id": "ac0cc42c3238",
+   "title": "Withings' reverses banning GrapheneOS after pressure",
+   "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+   "source": "hacker-news",
+   "published": "2026-12-30T17:30:17.000Z",
+   "excerpt": "Article URL: https://support.withings.com/hc/en-us/community/posts/54581480694033 Comments URL: https://news.ycombinator.com/item?id=51121469 Points: 157 # Comments: 48"
+  },
+  {
+   "id": "fbb3bad57950",
+   "title": "Down the USB-C rabbit hole",
+   "url": "https://chuck.is/usb-c/",
+   "source": "hacker-news",
+   "published": "2026-12-30T17:21:28.000Z",
+   "excerpt": "Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 223 # Comments: 125"
+  },
+  {
+   "id": "6396aec831b3",
+   "title": "Shrooms.md – recreational drugs for your agent",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "source": "hacker-news",
+   "published": "2026-12-30T16:34:35.000Z",
+   "excerpt": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 251 # Comments: 79"
+  },
+  {
+   "id": "2119e1ed8df8",
+   "title": "宇宙時代70年の節目、2027年の宇宙開発は「初」づくし",
+   "url": "https://www.technologyreview.jp/s/396944/whats-next-in-space-for-2027/",
+   "source": "mit-tech-review-jp",
+   "published": "2026-12-30T21:13:37.000Z",
+   "excerpt": "スプートニク1号の打ち上げから70年。2027年には、初の商業宇宙ステーションや、太陽光を地上に送る巨大な鏡が軌道に上がる予定だ。月・火星探査についても、「概念実証」の年になりそうだ。"
+  },
+  {
+   "id": "bdf5e3a3abd3",
+   "title": "コスト削減のために Terraform destroy で検証環境を削除する：AI と組むときの落とし穴と分担",
+   "url": "https://zenn.dev/harieshokunin/articles/terraform-destroy-staging-teardown",
+   "source": "zenn",
+   "published": "2026-12-30T18:14:03.000Z",
+   "excerpt": "使われなくなった stg 環境（ECS / Aurora / CloudFront / Lambda@Edge / Auth0 / S3 など）を terraform destroy で削除しました。コマンドを打つのは人、Claude はコマンドを出して出力を読む役、と分けて進めました -refresh=false の plan では削除対象が 94 件と出ましたが、出力の途中にリージョン未設定のエラーが埋もれていて、本当は 201 件でした。Plan: の行だけでなく Error の有無も必ず見ます 「別管理」と思っていた stack が同じ DNS ゾーンや Auth0 を使っていま..."
+  },
+  {
+   "id": "48963917fe06",
+   "title": "とあるプロジェクトのバックエンド開発振り返り①DB編（PostgreSQL）",
+   "url": "https://zenn.dev/ncdc/articles/6906bb70e7e41e",
+   "source": "zenn",
+   "published": "2026-12-30T08:27:30.000Z",
+   "excerpt": "これは数ヶ月、数年先に自分で見返すための備忘録だ。 2026年に経験したとある開発プロジェクトを技術的な観点で振り返ってみる。 よくあるバックエンドのAPIの開発だ。 今回はDB周りに焦点を当てて、振り返りや気づき、学びを書き溜めておくことにする。 PJ固有すぎる内容は書けないので、そこはご了承ください。 チームで開発するにあたって、設計や実装の基準を揃えるために、各種ガイドラインを作ることとなった。 その中で私が作ったものの1つが、PostgreSQLを前提にしたDB設計ガイドラインだ。 基本設計書を機能ごとに各メンバーが分担して作っていた。 DBのカラム型で、文字列をtextにする人..."
+  },
+  {
+   "id": "5e695f2a2770",
+   "title": "CYCOMPE 2026 で優勝した話",
+   "url": "https://zenn.dev/risu729/articles/92737987abb92c",
+   "source": "zenn",
+   "published": "2026-12-30T05:45:50.000Z",
+   "excerpt": "優勝！66人中1位、600,800点でした！ありがとうございます！賞品楽しみに待ってます！！！ 賞品はM5 StackChanみたいなのがもらえるらしいです、家を転々としているのであんまり使い道思いついてませんが届いたら使ってみます。museに渡すのがいいんだろうけど、なんかいい使い道知ってる人いたら教えてください！ あと投稿が遅くなってすいません。久しぶりに書いたら思ったより難しかったです、Geminiで直してあるのでslopぽいかも… 全体の結果としては、2位との差 45,000点のうち 42,000点が先着ボーナスの差でした。通常16問は全問満点(先着1位9回)、突発の決済インシデ..."
+  },
+  {
+   "id": "fafa8e164d5a",
+   "title": "私の AGENTS.md を紹介します",
+   "url": "https://qiita.com/magicant/items/bff8b34fe1d9093b020e?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-30T07:04:37.000Z",
+   "excerpt": "レポジトリ内に製品ごとの AGENTS.md があれば個人ごとの AGENTS.md はなくてもやってゆけると私も思ってたのですが、私の好みにあった働きをしてくれた方が仕事が捗るので、結局作ることにしました。この記事では、そんな私の個人用 AGENTS.md の中身を紹介し..."
+  },
+  {
+   "id": "a4d1279e3532",
+   "title": "「AIくささ」の指摘まとめ 2026年版",
+   "url": "https://qiita.com/piijey/items/5e60a15028b305d2f285?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-30T03:26:12.000Z",
+   "excerpt": "「slop」がMerriam-Websterの今年の単語1に選ばれてから、1年が経った。 ブログやSNS、仕事の文書を読んでいると、どことなくAIくさいと感じることがある。内容は面白くても、文章の端々に違和感があったり、途中からだんだん意味が分からなくなってきたり、謎に押し..."
+  },
+  {
+   "id": "e68315315c86",
+   "title": "【個人開発】JISOU課題4_ReactとSupabaseでデジタル名刺アプリを作って学んだこと",
+   "url": "https://qiita.com/suneo46/items/037fe691dd522d54c14a?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-30T03:32:26.000Z",
+   "excerpt": "はじめに 課題4では、ReactとTypeScriptを使ったデジタル名刺アプリを作りました。 プロフィールを登録すると、IDを含むURLで名刺を表示できます。 この記事では、動的ルーティング、中間テーブル、ページごとのテスト、GitHub Actionsでの自動デプロイ..."
+  },
+  {
+   "id": "dcfa68746198",
+   "title": "AWS Cloud Map の使い道を知識ゼロから確認していく",
+   "url": "https://qiita.com/masno_soy/items/53f102121f415be5c83a?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-30T08:49:23.000Z",
+   "excerpt": "個人開発で初めてバイブコーディングを行った際に、今まで使ったことがないサービスが使われていたことに、あとから構成図を見て気付きました。今回は、そのサービス「AWS Cloud Map」について書いていきたいと思います。 普段あまりECSを利用する機会が無く、AWS Clou..."
+  },
+  {
+   "id": "8daad9922366",
+   "title": "「Qiitaに100本記事を書いたら人生変わる」と言われたので、実際に100本書いてみた",
+   "url": "https://qiita.com/keikeigo/items/44b0b6df66ac2529dc01?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-30T15:25:28.000Z",
+   "excerpt": "はじめに 2月から12月までの 11ヶ月間で、Qiitaに記事を 100本 書きました。 この記事では、なぜ100本書こうと思ったのか、どうやって書き続けたのか、そして書き続けて実際に何が変わったのかを振り返ります。 これから技術記事を書き始めたい方や、アウトプットの継続..."
+  },
+  {
+   "id": "9aa262cc2f95",
+   "title": "本選考に落ち、アプリすら作れなかった大学生が、Qiitaを100本書いて初めての業務委託に挑戦した1年",
+   "url": "https://qiita.com/keikeigo/items/2388f0c169ff16cb84da?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-30T15:45:40.000Z",
+   "excerpt": "はじめに この記事は、Qiitaの年末年始キャンペーン「2026→2027振り返りと初アウトプット」の参加記事です。 2026年は、悔しさからスタートして、「自信がない状態でも、とりあえず飛び込んでみる」 を繰り返した1年でした。 終わってみれば Qiita記事を100本..."
+  },
+  {
+   "id": "1d3b4773ca71",
+   "title": "既存システムに仕様駆動開発を適用するなら、Markdown化から始めるな――LLMに渡すべきは文書ではなく影響関係",
+   "url": "https://qiita.com/kkwork/items/4a8f26c3de2f4a93eff4?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-29T07:28:43.000Z",
+   "excerpt": "既存システムに仕様駆動開発を適用するなら、Markdown化から始めるな――LLMに渡すべきは文書ではなく影響関係 はじめに：仕様駆動開発に反対したいわけではない 仕様駆動開発（Specification-Driven Development、以下 SDD）の考え方は妥..."
+  },
+  {
+   "id": "8c8b80fc64e4",
+   "title": "FXを何も知らなかった会社員が、1年でボットを作ってプロップに挑むまで",
+   "url": "https://qiita.com/nanafree96/items/8cabdc25abf2f795d045?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-29T11:49:41.000Z",
+   "excerpt": "この記事は botter／AI投資 Advent Calendar 2026 の記事です。空いてた日に、遅れて参加しました。 FXのことを何も知らなかった会社員が、2026年にやったことを全部書く。 仮想通貨のボットを作って、FXのボットを作って、プロップファームっていう仕..."
+  },
+  {
+   "id": "67ef78a3adbf",
+   "title": "C言語のフォーマット指定子なるものを学んでみる",
+   "url": "https://qiita.com/har1101/items/d6de21b9cf9497f835cc?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-30T07:27:45.000Z",
+   "excerpt": "こんにちは、ふくちです。 C言語の基礎を今学んでいるんですが、そこで下記みたいなコードがサンプルでありました。 main.c #include int main() { // %dでなんか数字を埋め込めるらしい printf(\"%d\\..."
+  },
+  {
+   "id": "695ae3ef02e5",
+   "title": "同じPromiseが返るのに処理は100回走る？ Map.getOrInsertと非同期キャッシュの落とし穴",
+   "url": "https://qiita.com/yu9228/items/39ac998964eafd48fdce?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-30T00:38:45.000Z",
+   "excerpt": "同じ商品を表示するカードが100枚ある。商品IDでまとめて、価格APIを呼ぶのは1回にしたい。次のコードをレビューするとき、どこをテストしますか。 const prices = new Map(); const read = id => prices.getOrInsert..."
+  },
+  {
+   "id": "ab888c01fe3c",
+   "title": "2026年の振り返り。AIへの指示3,344件の4件に1件は、何度も出てくる型だった",
+   "url": "https://qiita.com/kai_kou/items/d419df026c4136c330a6?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-30T00:09:15.000Z",
+   "excerpt": "サイト「3,344の光」の画面です。1 粒が指示 1 件で、何度も出てくる型に当たった 870 件が「26%」の形に集まります。青緑が Claude Code、琥珀色が ChatGPT・Codex です。 はじめに 2026 年を振り返るとき、AI に何を作ってもらった..."
+  },
+  {
+   "id": "f531814e9ffb",
+   "title": "2026年のセキュリティを振り返り、2027年に先に決める4つの作業",
+   "url": "https://qiita.com/mhamadajp/items/35109acec424af448317?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-29T21:08:35.000Z",
+   "excerpt": "年末の会議で、脅威の順位表を開くことがあります。1位がまたランサム攻撃だと分かると、来年も同じ対策でよい、という話になりやすいです。順位は、前年に社会への影響が大きかった事象の並びです。自社が2027年に先に手を付ける作業は、その並びだけでは決まりません。 2026年に公開..."
   }
  ]
 }
