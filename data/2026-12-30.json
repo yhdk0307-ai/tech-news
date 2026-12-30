@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "fetched_at": "2026-12-30T10:56:39.544Z",
+ "fetched_at": "2026-12-30T17:19:54.033Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -7247,6 +7247,270 @@
    "source": "codezine",
    "published": "2026-12-30T04:00:00.000Z",
    "excerpt": ""
+  },
+  {
+   "id": "1e63e447e00c",
+   "title": "Vehicle Carrier Ablaze After Attack Off UAE Coast",
+   "url": "https://gcaptain.com/vehicle-carrier-ablaze-after-attack-off-uae-coast/",
+   "source": "gcaptain",
+   "published": "2026-12-30T15:41:39.000Z",
+   "excerpt": "A vehicle carrier has reportedly been struck by an unidentified projectile in the Gulf of Oman, sparking an onboard fire in the latest attack on commercial shipping amid the ongoing..."
+  },
+  {
+   "id": "73fabd934c2d",
+   "title": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow’s Arctic Gas Exports",
+   "url": "https://gcaptain.com/russian-lng-tankers-pile-up-off-norway-as-sanctions-threaten-moscows-arctic-gas-exports/",
+   "source": "gcaptain",
+   "published": "2026-12-30T10:06:55.000Z",
+   "excerpt": "Russia's largest Arctic LNG project is showing early signs of disruption as a growing number of its specialized icebreaking tankers gather off Norway, just days before sweeping European Union and British restrictions take effect."
+  },
+  {
+   "id": "4fd6503f0956",
+   "title": "Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria",
+   "url": "https://gcaptain.com/iraq-tests-hormuz-bypass-with-second-oil-cargo-through-syria/",
+   "source": "gcaptain",
+   "published": "2026-12-30T09:59:04.000Z",
+   "excerpt": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region."
+  },
+  {
+   "id": "20debac1e7b2",
+   "title": "The ‘No Claude’ license hit 25,000 GitHub stars in 10 days, but no longer names Anthropic",
+   "url": "https://thenewstack.io/no-claude-license-mitnc/",
+   "source": "the-new-stack",
+   "published": "2026-12-30T16:42:24.000Z",
+   "excerpt": "A new “No Claude” software license lets anyone use your code except Anthropic. A newer version could bar other AI labs, too. The post The ‘No Claude’ license hit 25,000 GitHub stars in 10 days, but no longer names Anthropic appeared first on The New Stack ."
+  },
+  {
+   "id": "5ea040865dc3",
+   "title": "In 2027, more AI will run on your laptop",
+   "url": "https://thenewstack.io/ai-models-predictions-2027/",
+   "source": "the-new-stack",
+   "published": "2026-12-30T16:00:00.000Z",
+   "excerpt": "While proprietary AI models continue to push the frontier forward, the more interesting story of 2026 was that open-weight models The post In 2027, more AI will run on your laptop appeared first on The New Stack ."
+  },
+  {
+   "id": "fb3939877eca",
+   "title": "Why the most successful software factories in 2027 will be dim",
+   "url": "https://thenewstack.io/dim-software-factories-2027/",
+   "source": "the-new-stack",
+   "published": "2026-12-30T15:30:00.000Z",
+   "excerpt": "Much of the conversation around AI-assisted software development this year centered on how much work coding agents could take on. The post Why the most successful software factories in 2027 will be dim appeared first on The New Stack ."
+  },
+  {
+   "id": "57d9b6bbeed7",
+   "title": "Google says Gemini 4 code was stolen. It hasn’t said whether the weights were, too.",
+   "url": "https://thenewstack.io/google-gemini-code-theft/",
+   "source": "the-new-stack",
+   "published": "2026-12-30T13:30:00.000Z",
+   "excerpt": "Twas the night before Christmas. No, really it was! When somewhere at Google, security went wildly wrong. There may not The post Google says Gemini 4 code was stolen. It hasn’t said whether the weights were, too. appeared first on The New Stack ."
+  },
+  {
+   "id": "0b12f0f16bec",
+   "title": "Top Tech 2027",
+   "url": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
+   "source": "ieee-spectrum",
+   "published": "2026-12-30T13:51:35.000Z",
+   "excerpt": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless. Much of the activity this year will revolve around either keeping the AI boom going—like power-grid-aware data centers and faster and cheaper AI models—or countering flagrant AI abuse, such as California’s rules to thwart deepfakes.…"
+  },
+  {
+   "id": "9970e3dd8422",
+   "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+   "url": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+   "source": "ieee-spectrum",
+   "published": "2026-12-29T23:09:36.000Z",
+   "excerpt": "This article is brought to you by Spotfire . Root-cause analysis (RCA) of a yield excursion costs more the longer the investigation runs. Fabs usually detect an excursion quickly and contain the suspect lots or tools, but containment is not diagnosis. While the cause remains unconfirmed, containment stays broad, more wafers are at risk, suspect equipment stays idle, and recovery is delayed.…"
+  },
+  {
+   "id": "c9cb40df1d80",
+   "title": "AIRION Reworks U-2 Pilot Relief System in Two Weeks with 3D Printing",
+   "url": "https://3dprintingindustry.com/news/airion-reworks-u-2-pilot-relief-system-in-two-weeks-with-3d-printing-290772/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-30T16:27:06.000Z",
+   "excerpt": "AIRION has used 3D printing to adapt an in-flight bladder relief system for U-2 pilots, returning a revised version to Beale Air Force Base, California, about two weeks after an initial two-day evaluation. Female pilots at the base are now assessing the equipment. The Advanced Inflight Relief Urination System (AIRUS) is being tailored to the […]"
+  },
+  {
+   "id": "066cba1d1daa",
+   "title": "3D Printed Fog Harvesters Collect Seven Times More Water Than Flat Design",
+   "url": "https://3dprintingindustry.com/news/3d-printed-fog-harvesters-collect-seven-times-more-water-than-flat-design-290800/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-30T16:21:29.000Z",
+   "excerpt": "Researchers at Jeonbuk National University in South Korea have developed a 3D printing method that gives one object both water-repelling and water-attracting regions without a physical mask. Spherical and cylindrical fog harvesters made this way collected roughly seven times more water than a comparable flat design, with the sphere reaching 3,158 mg/cm² in simulated fog. […]"
+  },
+  {
+   "id": "e728dd51f6db",
+   "title": "ICON Completes Four 3D Printed Homes From Its $99,000 Housing Competition",
+   "url": "https://3dprintingindustry.com/news/icon-completes-four-3d-printed-homes-from-its-99000-housing-competition-290797/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-30T16:05:23.000Z",
+   "excerpt": "Construction technology company ICON has built and furnished four 3D printed homes at Community First! Village in Austin, Texas, turning two winning entries from its Initiative 99 architecture competition into finished housing. Contestants had to design homes that could be built for $99,000 or less. The company announced the milestone on X on December 21, […]"
+  },
+  {
+   "id": "7ee86e4313a6",
+   "title": "Firestorm Labs 3D Prints and Flies Two Unfamiliar Drones at Edwards Air Force Base",
+   "url": "https://3dprintingindustry.com/news/firestorm-labs-3d-prints-and-flies-two-unfamiliar-drones-at-edwards-air-force-base-290804/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-30T15:56:54.000Z",
+   "excerpt": "Drone manufacturer Firestorm Labs has 3D printed, assembled and flown two aircraft it had never built before, using design files supplied without notice by the U.S. Air Force. The company produced the fixed-wing drone and quadcopter with xCell, its deployable manufacturing system, during a one-week event at Edwards Air Force Base in California. Both aircraft […]"
+  },
+  {
+   "id": "ec12f8d507de",
+   "title": "3D Printing Industry review of the year: September 2026",
+   "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-september-2026-290908/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-30T15:28:11.000Z",
+   "excerpt": "In September 2026, Japanese electronics group TDK agreed to buy metal 3D printing company Fabric8Labs for up to $400 million in cash. TDK’s venture arm had backed the San Diego company at the seed stage. The attraction for TDK was a way of making copper components that could help cool increasingly powerful computers in data […]"
+  },
+  {
+   "id": "b68f57a4021d",
+   "title": "3D Printing Industry review of the year: August 2026",
+   "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-august-2026-290795/",
+   "source": "3dprinting-industry",
+   "published": "2026-12-30T11:30:00.000Z",
+   "excerpt": "On 19 August 2026, 3D Printing Industry reported that Hadrian had raised $1.37 billion in Series D equity at a valuation of $7.87 billion. Earlier in the month, Hadrian Automation had appeared alongside 24 other teams selected for a $10.5 million programme to qualify suppliers of metal 3D printed parts. Investors were prepared to finance […]"
+  },
+  {
+   "id": "943489d32855",
+   "title": "Cuba’s Drone Program: What We Know About the Threat Cited by the US",
+   "url": "https://dronelife.com/2026/12/30/cuba-drone-program-us-security-threat/",
+   "source": "dronelife",
+   "published": "2026-12-30T15:33:48.000Z",
+   "excerpt": "US military strikes on Cuba highlight the growing role of drone technology in national security and the challenges of assessing unmanned systems capabilities. The US military strikes on Cuba on December 28 have placed drone technology at the center of a major international security debate.…"
+  },
+  {
+   "id": "8a140f919dfc",
+   "title": "Drone Industry Predictions for 2027: What Industry Leaders Are Watching",
+   "url": "https://dronelife.com/2026/12/30/drone-industry-predictions-2027/",
+   "source": "dronelife",
+   "published": "2026-12-30T15:02:08.000Z",
+   "excerpt": "From intelligent aircraft and autonomous fleets to industry consolidation, eleven industry experts share their expectations for the year ahead. Will 2027 be the year the drone industry delivers on its promise? In the first two installments of DRONELIFE’s year-end series, industry leaders reflected on the surprises and developments that shaped 2026.…"
+  },
+  {
+   "id": "3099e4369363",
+   "title": "Advanced Air Mobility’s Biggest Challenge May Be on the Ground",
+   "url": "https://dronelife.com/2026/12/30/advanced-air-mobility-infrastructure-challenges/",
+   "source": "dronelife",
+   "published": "2026-12-30T14:43:45.000Z",
+   "excerpt": "Five critical infrastructure requirements that could determine the future of advanced air mobility In this two-part contributed series, former federal transportation executives H. Giovanni Carnaroli and Aloha Ley examine one of the most significant challenges facing advanced air mobility (AAM): the infrastructure required to support commercial operations at scale.…"
+  },
+  {
+   "id": "79c406666a22",
+   "title": "Zelestra and Axpo sign three Spanish hybrid deals with 1 GWh of storage",
+   "url": "https://www.pv-magazine.com/2026/12/30/zelestra-and-axpo-sign-three-spanish-hybrid-deals-with-1-gwh-of-storage/",
+   "source": "pv-magazine",
+   "published": "2026-12-30T16:50:00.000Z",
+   "excerpt": "Developer Zelestra will supply Swiss energy company Axpo with solar power and energy for peak demand from three hybrid projects in Spain. The post Zelestra and Axpo sign three Spanish hybrid deals with 1 GWh of storage appeared first on pv magazine Global ."
+  },
+  {
+   "id": "4a77584ff1d1",
+   "title": "Energy Shifts 2026: Perovskite-silicon tandems hit 35.5% efficiency",
+   "url": "https://www.pv-magazine.com/2026/12/30/energy-shifts-2026-perovskite-silicon-tandems-hit-35-5-efficiency/",
+   "source": "pv-magazine",
+   "published": "2026-12-30T13:00:00.000Z",
+   "excerpt": "Cell makers pushed perovskite-silicon tandems past 35% efficiency this year, while the gap between record cells and commercial modules stayed wide. The post Energy Shifts 2026: Perovskite-silicon tandems hit 35.5% efficiency appeared first on pv magazine Global ."
+  },
+  {
+   "id": "01261e55b86b",
+   "title": "Solar carports could boost EV charging profitability through energy communities",
+   "url": "https://www.pv-magazine.com/2026/12/30/solar-carports-could-boost-ev-charging-profitability-through-energy-communities/",
+   "source": "pv-magazine",
+   "published": "2026-12-30T12:45:00.000Z",
+   "excerpt": "Researchers in Italy have assessed the economic and environmental performance of solar-powered electric vehicle charging hubs operating within a renewable energy community.…"
+  },
+  {
+   "id": "dca456bb6c3a",
+   "title": "Solar Yearbook 2026: Off-grid demand drives growth in Sub-Saharan Africa’s PV markets",
+   "url": "https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-sub-saharan-africas-pv-market-surges-with-off-grid-demand-driving-hidden-boom/",
+   "source": "pv-magazine",
+   "published": "2026-12-30T12:00:00.000Z",
+   "excerpt": "Sub-Saharan Africa's solar market accelerated in 2026, driven by Zambia's rapid utility-scale expansion, South Africa's private power market and growing off-grid installations across Nigeria, Angola and other emerging markets.…"
+  },
+  {
+   "id": "c3244475cd6d",
+   "title": "Energy Shifts 2026: Silver’s 60% slump defies solar’s copper pivot",
+   "url": "https://www.pv-magazine.com/2026/12/30/energy-shifts-2026-silvers-60-slump-defies-solars-copper-pivot/",
+   "source": "pv-magazine",
+   "published": "2026-12-30T11:15:00.000Z",
+   "excerpt": "Record metal prices pushed cell makers to rewrite their metallization plans this year, and the price collapse that followed has not reversed them. The post Energy Shifts 2026: Silver’s 60% slump defies solar’s copper pivot appeared first on pv magazine Global ."
+  },
+  {
+   "id": "fcd59ecbe61c",
+   "title": "India’s commissioned grid-scale battery storage reaches 21 GWh",
+   "url": "https://www.pv-magazine.com/2026/12/30/indias-commissioned-grid-scale-battery-storage-reaches-21-gwh/",
+   "source": "pv-magazine",
+   "published": "2026-12-30T11:01:00.000Z",
+   "excerpt": "India commissioned 20.2 GWh of battery energy storage system (BESS) capacity in 2026, including 17.7 GWh from merchant-led projects, taking cumulative commissioned capacity to 21 GWh, according to the India Energy Storage Alliance (IESA). The post India’s commissioned grid-scale battery storage reaches 21 GWh appeared first on pv magazine Global ."
+  },
+  {
+   "id": "b0b7249c7416",
+   "title": "Ladybird is now available for Windows",
+   "url": "https://ladybird.org/posts/windows-alpha/",
+   "source": "hacker-news",
+   "published": "2026-12-30T16:50:14.000Z",
+   "excerpt": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 98 # Comments: 15"
+  },
+  {
+   "id": "067a916093b3",
+   "title": "How LLMs work, an intuitive and visual guide",
+   "url": "https://www.jonathanlhuang.com/llms/",
+   "source": "hacker-news",
+   "published": "2026-12-30T16:38:29.000Z",
+   "excerpt": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 18 # Comments: 1"
+  },
+  {
+   "id": "fad0c81ee410",
+   "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+   "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+   "source": "hacker-news",
+   "published": "2026-12-30T15:42:51.000Z",
+   "excerpt": "Article URL: https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/ Comments URL: https://news.ycombinator.com/item?id=51120164 Points: 29 # Comments: 14"
+  },
+  {
+   "id": "efe4aa8efe9e",
+   "title": "Anthropic is building a program to get right wing medias on board",
+   "url": "https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/",
+   "source": "hacker-news",
+   "published": "2026-12-30T15:05:26.000Z",
+   "excerpt": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/ Comments URL: https://news.ycombinator.com/item?id=51119693 Points: 34 # Comments: 10"
+  },
+  {
+   "id": "db2451eab8d4",
+   "title": "Debunking the cats vs. snakes response time myth",
+   "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+   "source": "hacker-news",
+   "published": "2026-12-30T14:28:52.000Z",
+   "excerpt": "Article URL: https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/ Comments URL: https://news.ycombinator.com/item?id=51119282 Points: 57 # Comments: 38"
+  },
+  {
+   "id": "99a49bbf7b20",
+   "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+   "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+   "source": "hacker-news",
+   "published": "2026-12-30T14:15:09.000Z",
+   "excerpt": "Article URL: https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/ Comments URL: https://news.ycombinator.com/item?id=51119124 Points: 163 # Comments: 90"
+  },
+  {
+   "id": "cb2b84efff2d",
+   "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+   "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+   "source": "hacker-news",
+   "published": "2026-12-30T13:37:33.000Z",
+   "excerpt": "Article URL: https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color Comments URL: https://news.ycombinator.com/item?id=51118740 Points: 96 # Comments: 27"
+  },
+  {
+   "id": "9145315bc29e",
+   "title": "LaTeX 論文のたった数文字の改行 (Runt Line) を許さない",
+   "url": "https://zenn.dev/shunk031/articles/latex-runt-line",
+   "source": "zenn",
+   "published": "2026-12-30T07:33:42.000Z",
+   "excerpt": "こんにちは @shunk031 です。LaTeX で論文を書いていると、段落の最終行に 2〜3 文字だけ残ってしまうことがあります。ページ数に制限のある論文だと、たった数文字のために 1 行分の紙面を使ってしまうのはもったいないですよね。 組版では、短い単語やその一部だけが段落の最終行に残った行を runt (runt line) と呼びます。行のはみ出しを知らせる Overfull \\hbox とは異なり、通常のコンパイルでは警告されません。PDF を目視で探すのも地味に面倒なので、Python で runt line の候補を検出し、赤枠を付けてみました。 LuaLaTeX であれば..."
+  },
+  {
+   "id": "0553364f3c86",
+   "title": "AIにE2Eを任せると不具合を見逃すのか？ 20体分の依頼でPlaywrightとe2eを比べた",
+   "url": "https://zenn.dev/egu777/articles/e2e-analyzer-ai-replay",
+   "source": "zenn",
+   "published": "2026-12-30T07:29:13.000Z",
+   "excerpt": "今回の実験で、バグを仕込んだテストが誤って成功したケースはゼロだった。ただ、AIに何を任せるかで、テストが止まる理由は変わった。 AIに合否判定を任せた追加実験では、バグあり6件と正常6件をすべて正しく判定した。何を確認するかと、その期待値はAIに明示した。 記録した操作を再生するリプレイでは、バグを仕込んだ12件すべてでテストが失敗した。うち6件は、画面が記録と違ったため、期待値と照合する前に止まった。 拒否カードを使った正常なテストでは、仕様どおりに表示された「失敗」画面を見て、AIが操作に失敗したと判断した。 この結果から、金額や注文数などの重要な判定はコードに残し、AIを使う箇所..."
   }
  ]
 }
