@@ -1,0 +1,340 @@
+{
+ "date": "2026-12-31",
+ "fetched_at": "2026-12-31T01:22:28.227Z",
+ "errors": [
+  {
+   "source": "offshore-energy",
+   "error": "HTTP 429"
+  }
+ ],
+ "items": [
+  {
+   "id": "6aff365f0d57",
+   "title": "SkillFlow: Flow-Driven Recursive Skill Evolution for Agentic Orchestration",
+   "url": "https://arxiv.org/abs/2605.14089",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-30T05:00:00.000Z",
+   "excerpt": "In recent years, a variety of powerful LLM-based agentic systems have been applied to automate complex tasks through task orchestration.…"
+  },
+  {
+   "id": "ebb175c3b8c5",
+   "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
+   "url": "https://arxiv.org/abs/2612.35713",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-30T05:00:00.000Z",
+   "excerpt": "Structured clinical harnesses are a promising way to improve large language model reliability in medicine, as standalone completions frequently omit safety boundaries, accept flawed premises, or lack verifiable citations.…"
+  },
+  {
+   "id": "a8d5229fda5d",
+   "title": "Causal Invariance and Counterfactual Learning Driven Cooperative Game for Multi-Label Classification",
+   "url": "https://arxiv.org/abs/2512.00812",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-30T05:00:00.000Z",
+   "excerpt": "Multi-label classification (MLC) faces persistent challenges from label imbalance and spurious label correlations, which are most harmful for rare labels. We propose the Causal Cooperative Game (CCG) framework, which models MLC as a cooperative game between label players that share a text encoder and a learned causal graph over the labels.…"
+  },
+  {
+   "id": "31b1aaf8e958",
+   "title": "Fused Multi-Latent Reasoning: Unified Multimodal Reasoning in Latent Space",
+   "url": "https://arxiv.org/abs/2612.07173",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-30T05:00:00.000Z",
+   "excerpt": "Vision-language reasoning often unfolds through intermediate steps that mix textual reasoning, visual evidence, and cross-modal grounding.…"
+  },
+  {
+   "id": "e6a25d224b96",
+   "title": "244,000 stars, just 28 commits: GitHub’s 10 hottest projects of 2026 are all about AI agents",
+   "url": "https://thenewstack.io/github-stars-ai-agents/",
+   "source": "the-new-stack",
+   "published": "2026-12-31T00:16:29.000Z",
+   "excerpt": "2026 was a momentous year for open source software, with the rise of AI agents fundamentally changing how software is The post 244,000 stars, just 28 commits: GitHub’s 10 hottest projects of 2026 are all about AI agents appeared first on The New Stack ."
+  },
+  {
+   "id": "27ab0e5b88de",
+   "title": "Anthropic’s AI safeguards blocked just 15% of 861 simulated attacks in an independent security test",
+   "url": "https://thenewstack.io/metr-anthropic-agent-monitoring/",
+   "source": "the-new-stack",
+   "published": "2026-12-23T18:11:58.000Z",
+   "excerpt": "“We are no longer confident that internally deployed agents aren’t capable of exploiting these vulnerabilities undetected,” researchers at METR wrote The post Anthropic’s AI safeguards blocked just 15% of 861 simulated attacks in an independent security test appeared first on The New Stack ."
+  },
+  {
+   "id": "1118a48abfb9",
+   "title": "Claude Opus 5.6 vs. Opus 5.5: Anthropic said it’s substantially better, so we tested it",
+   "url": "https://thenewstack.io/claude-opus-5-6-tested/",
+   "source": "the-new-stack",
+   "published": "2026-12-23T17:00:00.000Z",
+   "excerpt": "Anthropic launched Claude Opus 5.6 on Monday, December 21st, calling it a substantial improvement over Claude Opus 5.5. With what The post Claude Opus 5.6 vs. Opus 5.5: Anthropic said it’s substantially better, so we tested it appeared first on The New Stack ."
+  },
+  {
+   "id": "5d713b821a4a",
+   "title": "Agentic AI resilience requires more than automating SRE firefighting",
+   "url": "https://thenewstack.io/agentic-ai-sre-resilience/",
+   "source": "the-new-stack",
+   "published": "2026-12-23T15:00:00.000Z",
+   "excerpt": "Using artificial intelligence for site reliability engineering — AI SRE — is an obvious and increasingly popular use of the The post Agentic AI resilience requires more than automating SRE firefighting appeared first on The New Stack ."
+  },
+  {
+   "id": "77f2236660bf",
+   "title": "The problem with crop-based jet fuel",
+   "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+   "source": "mit-tech-review",
+   "published": "2026-12-23T17:00:00.000Z",
+   "excerpt": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…"
+  },
+  {
+   "id": "944267a54d6d",
+   "title": "Human-Grounded User Dynamics for Evaluating and Training Tool-Calling Agents",
+   "url": "https://arxiv.org/abs/2612.36176",
+   "source": "arxiv-cs-cl",
+   "published": "2026-12-30T05:00:00.000Z",
+   "excerpt": "Tool-calling benchmarks evaluate agents with LLM simulators that homogenize user behavior into uniformly cooperative dialogues and judge mainly by final outcomes. In practice, real users raise concerns, withhold approval, revise constraints, and request verification during dialogue. Agents degrade sharply under these shifts, so homogenized simulators mask real failures.…"
+  },
+  {
+   "id": "713ddaecef5e",
+   "title": "Guarding the Planet from Solar Storms",
+   "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+   "source": "ieee-spectrum",
+   "published": "2026-12-23T14:00:01.000Z",
+   "excerpt": "European engineers are readying a CubeSat jam-packed with innovative technologies for its mission to help protect Earth’s pipelines and power grids from the impacts of severe solar storms. The mission will also pave the way for cheaper, more agile deep-space exploration using CubeSats.…"
+  },
+  {
+   "id": "b98f270bbebe",
+   "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
+   "url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+   "source": "ieee-spectrum",
+   "published": "2026-12-23T12:17:45.000Z",
+   "excerpt": "This article is brought to you by The Lee Company . Cooling accounts for up to 40 percent of a data center’s overall energy consumption — and that share is rising as modern CPUs and GPUs push processor thermal loads to new heights. As AI workloads continue to scale, energy demand is rising fast enough to stress existing infrastructures.…"
+  },
+  {
+   "id": "dfd613cacfe8",
+   "title": "ADEPT FV in the AI Era: Who Checks the Proof Statement?",
+   "url": "https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement/",
+   "source": "semiengineering",
+   "published": "2026-12-23T16:04:32.000Z",
+   "excerpt": "AI can now write properties, models and proof scripts. A holistic formal flow has to say where the engineer’s judgement still decides. The post ADEPT FV in the AI Era: Who Checks the Proof Statement? appeared first on Semiconductor Engineering ."
+  },
+  {
+   "id": "01cdbfcc0adf",
+   "title": "China’s Baoding Takes Delivery of 120 Hydrogen Fuel Cell Sanitation Vehicles",
+   "url": "https://fuelcellsworks.com/2026/12/30/fuel-cells/china-s-baoding-takes-delivery-of-120-hydrogen-fuel-cell-sanitation-vehicles",
+   "source": "fuelcellsworks",
+   "published": "2026-12-30T18:02:43.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "602b27bc7210",
+   "title": "Omterra to Sell Hydrogen and Steam Turbine Businesses as a Single Unit",
+   "url": "https://fuelcellsworks.com/2026/12/30/electrolyzer/omterra-to-sell-hydrogen-and-steam-turbine-businesses-as-a-single-unit",
+   "source": "fuelcellsworks",
+   "published": "2026-12-30T17:41:41.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "d186eb9be6ee",
+   "title": "Germany Funds Its Offshore Hydrogen Pilot at €37.8 Million — and Quietly Shrinks It by Two-Thirds",
+   "url": "https://fuelcellsworks.com/2026/12/30/electrolyzer/germany-funds-its-offshore-hydrogen-pilot-at-37-8-million-and-quietly-shrinks-it-by-two-thirds",
+   "source": "fuelcellsworks",
+   "published": "2026-12-30T17:28:49.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "e95c5e2499ee",
+   "title": "FAW Jiefang Rolls Out Its First Heavy-Duty Truck with Solid-State Hydrogen Storage",
+   "url": "https://fuelcellsworks.com/2026/12/30/fuel-cells/faw-jiefang-rolls-out-its-first-heavy-duty-truck-with-solid-state-hydrogen-storage",
+   "source": "fuelcellsworks",
+   "published": "2026-12-30T16:55:15.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "88dba97be10a",
+   "title": "Italy’s 104-Mirror Solar Dish Uses Hydrogen-Filled Engine to Generate Electricity and Heat",
+   "url": "https://fuelcellsworks.com/2026/12/26/h2/italy-s-104-mirror-solar-dish-uses-hydrogen-filled-engine-to-generate-electricity-and-heat",
+   "source": "fuelcellsworks",
+   "published": "2026-12-30T16:40:11.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "047570a654b2",
+   "title": "PetroChina Scales up Green Hydrogen Trial Using Wastewater From China’s Sulige Gas Field",
+   "url": "https://fuelcellsworks.com/2026/12/30/h2/petrochina-scales-up-green-hydrogen-trial-using-wastewater-from-china-s-sulige-gas-field",
+   "source": "fuelcellsworks",
+   "published": "2026-12-30T16:04:04.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "9d2ffda3ce44",
+   "title": "Spanish Consortium Develops Hydrogen-Powered Drone for Electricity Infrastructure Inspections",
+   "url": "https://fuelcellsworks.com/2026/12/30/fuel-cells/spanish-consortium-develops-hydrogen-powered-drone-for-electricity-infrastructure-inspections",
+   "source": "fuelcellsworks",
+   "published": "2026-12-30T15:40:36.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "ba922920f25d",
+   "title": "India’s Northern Railway Plans to Extend Hydrogen Train Service to Delhi",
+   "url": "https://fuelcellsworks.com/2026/12/30/electrolyzer/india-s-northern-railway-plans-to-extend-hydrogen-train-service-to-delhi",
+   "source": "fuelcellsworks",
+   "published": "2026-12-30T15:22:23.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "d101630f52fb",
+   "title": "Korea's Chonnam National University Opens a Hydrogen Institute",
+   "url": "https://fuelcellsworks.com/2026/12/29/h2/chonnam-national-university-opens-a-hydrogen-institute",
+   "source": "fuelcellsworks",
+   "published": "2026-12-30T15:21:06.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "b099e3757032",
+   "title": "Gas Pipeline for Oracle’s 2.45GW Bloom Energy Fuel Cell Project Delayed by Another Three Months",
+   "url": "https://fuelcellsworks.com/2026/12/28/clean-energy/gas-pipeline-for-oracle-s-2-45gw-bloom-energy-fuel-cell-project-delayed-by-another-three-months",
+   "source": "fuelcellsworks",
+   "published": "2026-12-30T15:11:50.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "88d3ef564137",
+   "title": "Taiwan’s First Homegrown Hydrogen Bus Passes European Tests",
+   "url": "https://fuelcellsworks.com/2026/12/29/fuel-cells/taiwan-s-first-homegrown-hydrogen-bus-passes-european-tests",
+   "source": "fuelcellsworks",
+   "published": "2026-12-30T14:45:22.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "dc127a4f7611",
+   "title": "China Huaneng Triples Fleet of Driverless Electric Mining Trucks to 300 in Inner Mongolia",
+   "url": "https://fuelcellsworks.com/2026/12/29/battery/china-huaneng-triples-fleet-of-driverless-electric-mining-trucks-to-300-in-inner-mongolia",
+   "source": "fuelcellsworks",
+   "published": "2026-12-30T15:29:22.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "ecab40b4040b",
+   "title": "The Most Important Question of the Post-AI Era",
+   "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+   "source": "hacker-news",
+   "published": "2026-12-30T23:16:43.000Z",
+   "excerpt": "Article URL: https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote Comments URL: https://news.ycombinator.com/item?id=51126021 Points: 29 # Comments: 16"
+  },
+  {
+   "id": "2518023afbab",
+   "title": "How to install Anubis on SteamOS",
+   "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+   "source": "hacker-news",
+   "published": "2026-12-30T23:00:52.000Z",
+   "excerpt": "Article URL: https://xeiaso.net/blog/2026/anubis-steam-deck/ Comments URL: https://news.ycombinator.com/item?id=51125868 Points: 49 # Comments: 19"
+  },
+  {
+   "id": "b3d738b4e099",
+   "title": "NIST – Cryptographic Algorithm Transitions",
+   "url": "https://csrc.nist.gov/projects/crypto-transitions",
+   "source": "hacker-news",
+   "published": "2026-12-30T22:47:32.000Z",
+   "excerpt": "Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 240 # Comments: 97"
+  },
+  {
+   "id": "bdf720e9f5a3",
+   "title": "Running Windows NT on a PlayStation 2",
+   "url": "https://rgsilva.com/blog/ps2-nt/",
+   "source": "hacker-news",
+   "published": "2026-12-30T22:37:27.000Z",
+   "excerpt": "Article URL: https://rgsilva.com/blog/ps2-nt/ Comments URL: https://news.ycombinator.com/item?id=51125610 Points: 32 # Comments: 14"
+  },
+  {
+   "id": "ca3d1452191e",
+   "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+   "source": "hacker-news",
+   "published": "2026-12-30T22:10:02.000Z",
+   "excerpt": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=51125217 Points: 134 # Comments: 49"
+  },
+  {
+   "id": "babbf24b7bcf",
+   "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+   "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+   "source": "hacker-news",
+   "published": "2026-12-30T22:09:49.000Z",
+   "excerpt": "Article URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html Comments URL: https://news.ycombinator.com/item?id=51125212 Points: 93 # Comments: 24"
+  },
+  {
+   "id": "7cf1e042a0e8",
+   "title": "Cryptography's Main-Character-Syndrome Problem",
+   "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+   "source": "hacker-news",
+   "published": "2026-12-30T21:55:29.000Z",
+   "excerpt": "Article URL: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html Comments URL: https://news.ycombinator.com/item?id=51125003 Points: 127 # Comments: 61"
+  },
+  {
+   "id": "dfba3efbb9b9",
+   "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+   "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+   "source": "hacker-news",
+   "published": "2026-12-30T18:58:40.000Z",
+   "excerpt": "Article URL: https://twitter.com/Scott_Helme/status/2138230239595503641 Comments URL: https://news.ycombinator.com/item?id=51122603 Points: 28 # Comments: 6"
+  },
+  {
+   "id": "ef85d7745547",
+   "title": "Safety recall: Oru woodstove temperature monitors",
+   "url": "https://www.getoru.com/recall",
+   "source": "hacker-news",
+   "published": "2026-12-30T18:06:46.000Z",
+   "excerpt": "Article URL: https://www.getoru.com/recall#refund Comments URL: https://news.ycombinator.com/item?id=51121923 Points: 39 # Comments: 16"
+  },
+  {
+   "id": "250f6ed88829",
+   "title": "Vegetables are now half as nutritious than 60 years ago",
+   "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+   "source": "hacker-news",
+   "published": "2026-12-30T16:38:42.000Z",
+   "excerpt": "Article URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html Comments URL: https://news.ycombinator.com/item?id=51120890 Points: 94 # Comments: 25"
+  },
+  {
+   "id": "08623cd07357",
+   "title": "Concord: End-to-end encrypted communities on Nostr",
+   "url": "https://concordprotocol.org/",
+   "source": "hacker-news",
+   "published": "2026-12-30T15:14:09.000Z",
+   "excerpt": "Article URL: https://concordprotocol.org/ Comments URL: https://news.ycombinator.com/item?id=51119817 Points: 39 # Comments: 0"
+  },
+  {
+   "id": "231201155974",
+   "title": "編集・運営メンバーが選ぶ、この10年の個人的ベスト記事34本",
+   "url": "https://www.technologyreview.jp/s/397046/our-34-favorite-stories-from-10-years/",
+   "source": "mit-tech-review-jp",
+   "published": "2026-12-30T21:54:20.000Z",
+   "excerpt": "MITテクノロジーレビュー［日本版］は2026年10月、創刊10周年を迎えた。これまでに公開した記事は約1万本。その中から編集・運営に携わる6人のメンバーが、いまも記憶に残る記事を個人的な視点で選んだ。年末年始の読書のお供に、気になる1本を見つけてほしい。"
+  },
+  {
+   "id": "3964c0694e45",
+   "title": "見えない光が室内の空気を安全に？ 期待集まるファーUVCの実力",
+   "url": "https://www.technologyreview.jp/s/397014/this-invisible-light-could-make-indoor-air-safer/",
+   "source": "mit-tech-review-jp",
+   "published": "2026-12-30T21:39:49.000Z",
+   "excerpt": "従来の殺菌用紫外線より皮膚や目を傷つけにくい「ファーUVC」のランプは、人が過ごす部屋の空気から病原体を取り除ける可能性があり、すでに製品化されている。ただ、実際の建物での効果をめぐって科学者の見方は分かれており、オゾンの発生などの懸念も残る。"
+  },
+  {
+   "id": "208533fee8c5",
+   "title": "AIが発見する時代、科学者が向き合う5つの根源的な問い",
+   "url": "https://www.technologyreview.jp/s/396574/ai-in-science-5-existential-questions-answered/",
+   "source": "mit-tech-review-jp",
+   "published": "2026-12-22T21:59:49.000Z",
+   "excerpt": "AIが次々と科学的発見を記録する中、研究者たちは発見における自らの役割を問い直している。人間に残る役割とは何か、若手科学者は不要になるのか、そして科学の目的は何なのか。AIが科学にもたらした5つの根源的な問いに答える。"
+  },
+  {
+   "id": "44fe886d8344",
+   "title": "GitHub、シークレットスキャンでConfluent CloudのAPIシークレット検出に対応",
+   "url": "https://codezine.jp/article/detail/30808",
+   "source": "codezine",
+   "published": "2026-12-31T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "ef404f5b8843",
+   "title": "【2026年 年間ランキング】エンジニアが最も注目したニュースは？ ──CodeZine人気ニュースTOP20",
+   "url": "https://codezine.jp/article/detail/30811",
+   "source": "codezine",
+   "published": "2026-12-31T00:00:00.000Z",
+   "excerpt": "2026年1月1日～2026年12月24日の間に掲載したニュースを、CodeZine編集部が独自に点数付けし、ランキング化しました。本記事ではその中からトップ20を発表します。2026年は、どのようなトピックに注目が集まったのでしょうか？"
+  }
+ ]
+}
