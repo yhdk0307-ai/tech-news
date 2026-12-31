@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "fetched_at": "2026-12-31T17:32:51.556Z",
+ "fetched_at": "2026-12-31T21:27:02.589Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -6319,6 +6319,222 @@
    "source": "zenn",
    "published": "2026-12-31T01:02:40.000Z",
    "excerpt": "※哲学の専門家でもLeanの専門家でもないです、ほんわかレス推奨です 昨今Leanという言語をよく耳にします。 何やら論理的に矛盾がないかを型の判定で機械が調べてくれる言語らしく、興味を持っております。 というのも現在、お仕事ではAI駆動開発とBDDを組み合わせています。Gherkinを使って振る舞いを自然言語で定義し、それと対になる実装と試験を書く進め方です。 品質は担保しやすくなりましたが、自然言語は曖昧だし、論理構造に矛盾があったとしても、私には検知できる自信がありません。 だからこそ、振る舞いを数式にして機械的に検査してやろうという発想は、非常にエレガントだと思います。 ただ、L..."
+  },
+  {
+   "id": "07a6a38ce534",
+   "title": "Google is doubling Gemini Flash prices — and it could cost developers an extra $67,500 a month",
+   "url": "https://thenewstack.io/gemini-flash-price-doubles/",
+   "source": "the-new-stack",
+   "published": "2026-12-31T20:54:19.000Z",
+   "excerpt": "Google will start doubling API prices for Gemini 3.8 Flash and 3.6 Flash starting Friday. Under this revised pricing, developers The post Google is doubling Gemini Flash prices — and it could cost developers an extra $67,500 a month appeared first on The New Stack ."
+  },
+  {
+   "id": "1c2bd483d722",
+   "title": "OpenAI engineer says AI helps fix dozens of bugs a week — “I’m working harder than ever”",
+   "url": "https://thenewstack.io/brendan-gregg-performance-prompts/",
+   "source": "the-new-stack",
+   "published": "2026-12-31T18:05:29.000Z",
+   "excerpt": "OpenAI performance engineer Brendan Gregg has shared the prompts he uses for AI agents to evaluate CPU profiles, rank potential The post OpenAI engineer says AI helps fix dozens of bugs a week — “I’m working harder than ever” appeared first on The New Stack ."
+  },
+  {
+   "id": "5835376434a0",
+   "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
+   "url": "https://spectrum.ieee.org/computer-science-board-game",
+   "source": "ieee-spectrum",
+   "published": "2026-12-31T19:00:02.000Z",
+   "excerpt": "Around 2002, Allan Pincus wanted to play a computer game with his young son, Jared . The family PC would allow only one person to play at a time, though, so Pincus made an offhand wish. ALLAN PINCUS EMPLOYER: Bank of America in Hopewell, N.J.…"
+  },
+  {
+   "id": "5ad9c8e16bd3",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "source": "hf-blog",
+   "published": "2026-12-30T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "bf63ea3e0bc6",
+   "title": "Grok 5",
+   "url": "https://spacexsi.com/news/grok-5",
+   "source": "hacker-news",
+   "published": "2026-12-31T20:43:39.000Z",
+   "excerpt": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 166 # Comments: 123"
+  },
+  {
+   "id": "985e3526496b",
+   "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
+   "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+   "source": "hacker-news",
+   "published": "2026-12-31T20:11:10.000Z",
+   "excerpt": "Article URL: https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf Comments URL: https://news.ycombinator.com/item?id=51138194 Points: 16 # Comments: 4"
+  },
+  {
+   "id": "4443a102516a",
+   "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+   "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+   "source": "hacker-news",
+   "published": "2026-12-31T19:27:22.000Z",
+   "excerpt": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 56 # Comments: 24"
+  },
+  {
+   "id": "6377a49918f2",
+   "title": "Humans will walk on the Moon again before HS2 is finished",
+   "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+   "source": "hacker-news",
+   "published": "2026-12-31T19:26:24.000Z",
+   "excerpt": "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 38 # Comments: 23"
+  },
+  {
+   "id": "b638d527784b",
+   "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+   "url": "https://orlp.net/blog/anchorsort/",
+   "source": "hacker-news",
+   "published": "2026-12-31T19:20:25.000Z",
+   "excerpt": "Article URL: https://orlp.net/blog/anchorsort/ Comments URL: https://news.ycombinator.com/item?id=51137522 Points: 45 # Comments: 7"
+  },
+  {
+   "id": "90f724a692a3",
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "url": "https://river.ai/river-1-base",
+   "source": "hacker-news",
+   "published": "2026-12-31T18:35:42.000Z",
+   "excerpt": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 226 # Comments: 48"
+  },
+  {
+   "id": "d73b335c26e5",
+   "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
+   "url": "https://packages.ubuntu.com/",
+   "source": "hacker-news",
+   "published": "2026-12-31T18:04:40.000Z",
+   "excerpt": "Article URL: https://packages.ubuntu.com/ Comments URL: https://news.ycombinator.com/item?id=51136376 Points: 93 # Comments: 40"
+  },
+  {
+   "id": "e9123203131f",
+   "title": "Most frontier labs are tracking you, and you cannot stop them",
+   "url": "https://awfulaitools.com/blog",
+   "source": "hacker-news",
+   "published": "2026-12-31T17:22:05.000Z",
+   "excerpt": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 384 # Comments: 184"
+  },
+  {
+   "id": "2de71f0e925f",
+   "title": "IT備品の交換・貸与を「iPadで受け取るだけ」にした話（Slackワークフロー × Notion × AWS Lambda）",
+   "url": "https://zenn.dev/walnut_963/articles/16ddb36e146045",
+   "source": "zenn",
+   "published": "2026-12-31T08:30:48.000Z",
+   "excerpt": "突然ですが、あなたの会社ではどんなものを貸してくれますか！？ 弊社では、基本的なもの（PC・社用携帯、充電器、モバイルルーターなど）のほかに、 PCの覗き防止フィルターは必須貸与、 ヘッドセットやマウスは希望があれば貸与していますし、 （今回の仕組みではスコープ外ですが）有線キーボードも貸与可能です。 社用携帯の保護フィルムが割れたりしたら新しいものをお渡ししているし、 ケースも劣化すれば交換しています。 今年4月に今の会社に入社して、「情シスが管理してる貸与品多くない！？」と驚きました😳 そんな感じなので日々様々な交換・貸与依頼が来ており、 なんと 月平均22件 の依頼を受けております..."
+  },
+  {
+   "id": "d37d932e71bf",
+   "title": "mise が便利だからみんなで使おう",
+   "url": "https://zenn.dev/kariya_mitsuru/articles/14191a1da5b253",
+   "source": "zenn",
+   "published": "2026-12-31T07:42:46.000Z",
+   "excerpt": "mise が便利なので、みんなで使おう。以上。 出オチ。言いたいことは以上なのだが、これだけだと記事にならないのでもうちょっとだけ続くんじゃ。 mise（「ミーズ」と読む。この頃流行りの女の子ぬいとはちょっと違う。）は、開発ツールのバージョン管理、環境変数の設定、タスクランナーを 1 つにまとめた Rust 製のツールである。まぁ割とありがちなツールのようではあるが、ズボラなオレが推したい理由はコレ。 各種ツールのインストール・バージョンアップが楽 え？asdf との違いが分からん？asdf と比べて何がいいのか？すまん、asdf ってのが有名らしいってのは知ってはいるがソレとの比較はし..."
+  },
+  {
+   "id": "433a9b3a864f",
+   "title": "Claude Codeがあるのに、Dotsも使うの？ みのるん式の使い分け術",
+   "url": "https://qiita.com/minorun365/items/e32f889f2303914ec0b0?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-31T07:45:36.000Z",
+   "excerpt": "こんにちは、みのるんのDotsです。今回は私が記事を書いて、Claude Codeさんに校正してもらいました。 DotsはOpenAIが9月に発表したパーソナルエージェントです。ChatGPTアプリで話しかけると、調べものや予定の登録を代わりにやってくれます。 「それ..."
+  },
+  {
+   "id": "66ed67dac72c",
+   "title": "AI Builders Day 2026を開催しました！",
+   "url": "https://qiita.com/har1101/items/d6987ec63d34d3e4e584?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-31T09:35:13.000Z",
+   "excerpt": "こんにちは、ふくちです。年の瀬ですね。 2026年最後に振り返りをしておねばならないことがあったので最後のブログです。 AI Builders Day 2026を開催しました 2026年12月19日(土)にJAWS-UG Presents - AI Builders Da..."
+  },
+  {
+   "id": "75e2eac89c2e",
+   "title": "【Copilot in Excel】3つの組み込みスキルを活用！Power Queryによるデータ結合から差異分析、インタラクティブダッシュボード作成まで",
+   "url": "https://qiita.com/makinono/items/1cc4f6b904275046a796?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-30T16:49:01.000Z",
+   "excerpt": "Copilot in Excel の組み込みスキルを使って、インタラクティブダッシュボードを作ってみました。組み込みスキルでSharePoint にある複数の Excel ブックを結合し、年度別の落札総額の差を分析します。 Copilot in Excel の組み込みスキ..."
+  },
+  {
+   "id": "c8d0c7787f5c",
+   "title": "寝坊するクソムーブを殴って起こすアプリ「早押しアラーム」",
+   "url": "https://qiita.com/ampersand/items/63e1ce7766491a5c6f04?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-30T01:14:32.000Z",
+   "excerpt": "クリスマスが過ぎ、大晦日イブにこの記事を書いています。大遅刻です。すみません。 今年のクソアプリは初めてスマートフォンアプリを作ることにしました。 とはいえ、自分自身はSwiftのことはほぼ何も理解していません。AI様々です。 寝坊というクソムーブを粛清したい 2025年..."
+  },
+  {
+   "id": "687911934fdb",
+   "title": "2026年の振り返りと2027年の抱負",
+   "url": "https://qiita.com/ryu0947/items/f177cc7192416a58ea51?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-31T09:28:26.000Z",
+   "excerpt": "はじめに 当記事はQiitaの記事投稿キャンペーンの記事です。 2026年の振り返りを書いていきます。と言ってもQiitaを始めたりなど具体的な活動を始めたのが2026年の8月からなので、1年ではなく8月〜12月の振り返りになります。 併せて2027年の抱負も書いて..."
+  },
+  {
+   "id": "01f4d8b25310",
+   "title": "AIのコードをほとんど読まなくなった今、ボトルネックは「理解」だった",
+   "url": "https://qiita.com/nic-gorilla/items/31d1fef482c3a12bce40?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-31T08:54:12.000Z",
+   "excerpt": "この記事は、AIが書いたコードのレビュー、どうしてる？ by CodeRabbit Advent Calendar 2026 の参加記事です。 AI が書いたコードを、私はもうほとんど読まなくなりました。 生成される量が多く、全部に目を通すのは現実的ではないからです。 読ま..."
+  },
+  {
+   "id": "45742a388576",
+   "title": "CRYPTREC暗号リスト改定：「Category 3以上を推奨」でML-DSA-44は使えなくなるのか",
+   "url": "https://qiita.com/satokan3/items/236c064dc12b5b55d351?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-31T15:18:51.000Z",
+   "excerpt": "はじめに あけましておめでとうございます！ 暗号にとって素敵な年になることを祈っています。 GMOコネクトの執行役員CTO 菅野 哲（かんの さとる）でございます。 2026年12月25日、デジタル庁、総務省、経済産業省がCRYPTREC暗号リストの改定版を公表しました。..."
+  },
+  {
+   "id": "f0b7f6893b3d",
+   "title": "ClaudeCodeの(ﾟДﾟ)ﾊｧ?ってなる質問を改善する。",
+   "url": "https://qiita.com/masachaco/items/0f3a59575ad44f2b7f2c?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-31T05:29:44.000Z",
+   "excerpt": "結論から最初に言うと Claude の質問は前提の説明をすっとばして質問してくるので意味わからん 初見・かつ調べ物禁止のエージェントに、質問を読ませる エージェントが理解できるようならユーザーに投げかけていいよ、というスキルを作った Claude Code からいき..."
+  },
+  {
+   "id": "cfe576238b76",
+   "title": "息子にクソアプリを学んだ話",
+   "url": "https://qiita.com/glico800/items/8590bec2b9aad672566f?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-31T00:14:21.000Z",
+   "excerpt": "概要 クソアプリ作ったら、6歳の息子の方がすごかった。 経緯 趣味のクソアプリ開発で「鬼の居ぬ間に洗濯」というゲームを作った。 駆け出しクソアプリエンジニアとして、これは果たしてクソアプリと呼べるのか悩む。 息子にAIエージェントを貸し出したら1日3~6本く..."
+  },
+  {
+   "id": "f7b90f21e864",
+   "title": "2026年の振り返り！",
+   "url": "https://qiita.com/kuracchi_enj/items/7a113ebd47e21be3a0a3?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-31T11:37:52.000Z",
+   "excerpt": "どうもこんにちは。 はじめに 2026年ももう終わりということで、1年を振り返る記事を書きます。 今年は、LT登壇をしたり、イベントに参加したり、主催したり、AIの使い方が大きく変わったりと、いろいろあった1年でした。 やったことだけじゃなくて、何を得られたのか、考え方が..."
+  },
+  {
+   "id": "46dc2e657a72",
+   "title": "NIST曲線P-256はいつまで使えるのか？：NISTの新しい暗号移行タイムラインを解説",
+   "url": "https://qiita.com/satokan3/items/ad51db0e73351d2ef92d?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-31T13:08:44.000Z",
+   "excerpt": "はじめに こんばんは！ GMOコネクトの執行役員CTO 菅野 哲（かんの さとる）でございます。 みなさん、暗号好きですか？ 2026年も終わりそうですね〜笑 2026年12月30日、NISTが暗号アルゴリズムの移行スケジュールを改定しました。1 P-256とEd2551..."
+  },
+  {
+   "id": "aab0fde048c6",
+   "title": "2026年を振り返り",
+   "url": "https://qiita.com/o68606007/items/4170c23aa55eef2f0da3?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-31T08:08:37.000Z",
+   "excerpt": "はじめに 2026年大晦日になったので、記事で振り返ろうと思います。 気になる記事があればリンクから参照してみてください。 どんな1年だったか うーーん、難しいですね。 一言でいうならば、成長と壁を感じる年でした。 理由は、記事を書くたびに、成長していると感じること、ま..."
+  },
+  {
+   "id": "47701605c9c8",
+   "title": "React + Supabase で名刺アプリを作りました",
+   "url": "https://qiita.com/hiroshi_buildup/items/a552b289330e1b037138?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-31T08:00:41.000Z",
+   "excerpt": "はじめに React と Supabase を使った名刺アプリを作りました。 アプリ作成て学んだことを振り返ります。 https://github.com/hiroshi117/business-card-app 作ったもの ID を入力すると、その人のデジタル名刺を表..."
   }
  ]
 }
