@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T12:14:28.634Z",
+ "updated_at": "2026-12-31T12:42:27.579Z",
  "note": "counts per day: fields[id] = [arXiv listings, news articles]",
  "days": {
   "2026-12-12": {
@@ -866,7 +866,7 @@
   },
   "2026-12-30": {
    "paper": 713,
-   "news": 192,
+   "news": 265,
    "fields": {
     "robotics": [
      75,
@@ -874,11 +874,11 @@
     ],
     "ai": [
      64,
-     28
+     44
     ],
     "gen_ai": [
      160,
-     9
+     12
     ],
     "autonomous_driving": [
      7,
@@ -890,7 +890,7 @@
     ],
     "additive": [
      1,
-     8
+     14
     ],
     "quantum": [
      1,
@@ -906,7 +906,7 @@
     ],
     "drone": [
      7,
-     0
+     5
     ],
     "iot": [
      3,
@@ -918,15 +918,77 @@
     ],
     "graphene": [
      1,
-     0
+     1
     ],
     "li_battery": [
      1,
+     1
+    ],
+    "xr": [
+     4,
+     0
+    ],
+    "perovskite": [
+     0,
+     1
+    ]
+   }
+  },
+  "2026-12-31": {
+   "paper": 658,
+   "news": 92,
+   "fields": {
+    "gen_ai": [
+     167,
+     2
+    ],
+    "ai": [
+     59,
+     21
+    ],
+    "hydrogen": [
+     0,
+     11
+    ],
+    "drone": [
+     10,
+     1
+    ],
+    "robotics": [
+     68,
+     1
+    ],
+    "autonomous_driving": [
+     5,
      0
     ],
     "xr": [
      4,
      0
+    ],
+    "comm_5g": [
+     1,
+     0
+    ],
+    "deep_learning": [
+     5,
+     0
+    ],
+    "digital_twin": [
+     1,
+     0
+    ],
+    "quantum": [
+     2,
+     0
+    ],
+    "iot": [
+     1,
+     0
+    ],
+    "additive": [
+     1,
+     3
     ]
    },
    "partial": true
@@ -935,78 +997,78 @@
  "headlines": {
   "ai": [
    {
-    "date": "2026-12-30",
-    "title": "Claude Code を社員に配るときの managed settings 実践 — webFetchAllowRulesSkipAsk と allowManagedExcludedCommandsOnly で「取得許可」と「サンドボックス除外」を管理者が握る",
-    "url": "https://qiita.com/joinclass/items/07c6d82b259fc03cf935?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "date": "2026-12-31",
+    "title": "AIエージェントに「返金は3件まで」と上限を付けるときの注意点。AWS Greenlightで試すと、同時に実行したとき上限を超えた",
+    "url": "https://qiita.com/Haradasn/items/6e66e8268a4ecb0dc060?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
     "source": "qiita-popular"
    },
    {
-    "date": "2026-12-30",
-    "title": "デジタル庁のAI駆動開発実践ガイドブックを読んでみた：現場SEの本音",
-    "url": "https://qiita.com/kkwork/items/b8e6b1df0d4696f10f49?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "date": "2026-12-31",
+    "title": "M5 Max 128GBでローカルLLM 3種にPythonを修正させたら、AIが書いたテストのほうにバグがあった",
+    "url": "https://qiita.com/jiro227097/items/7b24c5aac87aa47e1c5d?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
     "source": "qiita-popular"
    },
    {
-    "date": "2026-12-30",
-    "title": "PRの93%をClaudeが書いている会社の、人とAIの分担の決まり",
-    "url": "https://qiita.com/Northern_learner/items/80036b0c346e8c652c0a?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "date": "2026-12-31",
+    "title": "LLMにタブIDを500個書き写させるのをやめたら、分類の待ち時間が約45秒から約4秒になった",
+    "url": "https://qiita.com/tabzipsa/items/0bcb114b2ca9e1afe7d3?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
     "source": "qiita-popular"
    },
    {
-    "date": "2026-12-30",
-    "title": "人からもらったAIスキル・プロンプトを、使う前に機械チェックする仕組みを作った",
-    "url": "https://qiita.com/pizza_cheesecake/items/a1221735bed0fae260e0?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "date": "2026-12-31",
+    "title": "AIがテストを量産する時代に、どこからテストを書かせるか",
+    "url": "https://qiita.com/ito_kohhh/items/4dc248498671314e5277?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
     "source": "qiita-popular"
    },
    {
-    "date": "2026-12-30",
-    "title": "正月はMuse Gadgetsで遊ぼう！インストールがすごく簡単になってるよ！",
-    "url": "https://qiita.com/moritalous/items/a7f55bef430f38bafc63?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "date": "2026-12-31",
+    "title": "ループエンジニアリングのコツ。AIに点数で選ばせると、良くなった版を捨ててしまう場合がある",
+    "url": "https://qiita.com/Haradasn/items/7d912498b69c6a7b345c?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
     "source": "qiita-popular"
    },
    {
-    "date": "2026-12-30",
-    "title": "Europe’s solar sector faces tougher cyber rules and faster AI attacks",
-    "url": "https://www.pv-magazine.com/2026/12/30/europes-solar-sector-faces-tougher-cyber-rules-and-faster-ai-attacks/",
-    "source": "pv-magazine"
+    "date": "2026-12-31",
+    "title": "Lambda MicroVMsの自動再開を使うときの注意点。止めたあと最初につなぐと、12台すべてでエラーになった",
+    "url": "https://qiita.com/Haradasn/items/890fbdfaca196db9a73c?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
    }
   ],
   "gen_ai": [
+   {
+    "date": "2026-12-31",
+    "title": "M5 Max 128GBでローカルLLM 3種にPythonを修正させたら、AIが書いたテストのほうにバグがあった",
+    "url": "https://qiita.com/jiro227097/items/7b24c5aac87aa47e1c5d?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
+   },
+   {
+    "date": "2026-12-31",
+    "title": "LLMにタブIDを500個書き写させるのをやめたら、分類の待ち時間が約45秒から約4秒になった",
+    "url": "https://qiita.com/tabzipsa/items/0bcb114b2ca9e1afe7d3?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
+   },
+   {
+    "date": "2026-12-30",
+    "title": "2026年の振り返り。AIへの指示3,344件の4件に1件は、何度も出てくる型だった",
+    "url": "https://qiita.com/kai_kou/items/d419df026c4136c330a6?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
+   },
+   {
+    "date": "2026-12-30",
+    "title": "既存システムに仕様駆動開発を適用するなら、Markdown化から始めるな――LLMに渡すべきは文書ではなく影響関係",
+    "url": "https://qiita.com/kkwork/items/4a8f26c3de2f4a93eff4?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
+   },
+   {
+    "date": "2026-12-30",
+    "title": "How LLMs work, an intuitive and visual guide",
+    "url": "https://www.jonathanlhuang.com/llms/",
+    "source": "hacker-news"
+   },
    {
     "date": "2026-12-30",
     "title": "Local LLMに夢を見たい――クラウドLLMとの現実的な使い分け",
     "url": "https://qiita.com/kkwork/items/4d4398076e65a12e05e4?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
     "source": "qiita-popular"
-   },
-   {
-    "date": "2026-12-30",
-    "title": "LLMの確率論に決定論で挑む：コード品質の守り方",
-    "url": "https://qiita.com/kkwork/items/f9267a4a62a8fb8f98c1?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
-    "source": "qiita-popular"
-   },
-   {
-    "date": "2026-12-30",
-    "title": "国産の学術特化モデルsci-llm-jp-4-8b-thinkingをDatabricksで動かし、科学の問題を解かせた",
-    "url": "https://zenn.dev/hiouchiy/articles/5f70c2f32b4614",
-    "source": "zenn"
-   },
-   {
-    "date": "2026-12-30",
-    "title": "ChatGPT Is Not Your Friend",
-    "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
-    "source": "hacker-news"
-   },
-   {
-    "date": "2026-12-30",
-    "title": "Granite 4.2 LLMs: How They're Built",
-    "url": "https://huggingface.co/blog/ibm-granite/granite-4-2",
-    "source": "hf-blog"
-   },
-   {
-    "date": "2026-12-30",
-    "title": "BenchMIRT: What are LLM benchmarks actually measuring?",
-    "url": "https://huggingface.co/blog/allenai/benchmirt",
-    "source": "hf-blog"
    }
   ],
   "deep_learning": [
@@ -1138,6 +1200,12 @@
   ],
   "robotics": [
    {
+    "date": "2026-12-31",
+    "title": "Frog Robot Swims Without Motor or Batteries Using 3D Printed Light-Activated Muscles",
+    "url": "https://3dprintingindustry.com/news/frog-robot-swims-without-motor-or-batteries-using-3d-printed-light-activated-muscles-290848/",
+    "source": "3dprinting-industry"
+   },
+   {
     "date": "2026-12-30",
     "title": "フィジカルAI、企業はどう備える AI白書が1月12日に会員セミナー",
     "url": "https://www.technologyreview.jp/s/397005/ai-white-paper-seminar-vol-1/",
@@ -1166,50 +1234,44 @@
     "title": "Ondas Secures $15 Million Follow-On Order for IRONWAVE Robotic System",
     "url": "https://dronelife.com/2026/12/29/ondas-secures-15-million-follow-on-order-for-ironwave-robotic-system/",
     "source": "dronelife"
-   },
-   {
-    "date": "2026-12-29",
-    "title": "EU Defense Project Cuts Part Repair Time by 64% With Robotic Metal 3D Printing",
-    "url": "https://3dprintingindustry.com/news/eu-defense-project-cuts-part-repair-time-by-64-with-robotic-metal-3d-printing-290814/",
-    "source": "3dprinting-industry"
    }
   ],
   "drone": [
    {
-    "date": "2026-12-29",
-    "title": "Drone Attack Kills Indian Seafarer in Strait of Hormuz",
-    "url": "https://gcaptain.com/drone-attack-kills-indian-seafarer-in-strait-of-hormuz/",
-    "source": "gcaptain"
+    "date": "2026-12-31",
+    "title": "Spanish Consortium Develops Hydrogen-Powered Drone for Electricity Infrastructure Inspections",
+    "url": "https://fuelcellsworks.com/2026/12/30/fuel-cells/spanish-consortium-develops-hydrogen-powered-drone-for-electricity-infrastructure-inspections",
+    "source": "fuelcellsworks"
    },
    {
-    "date": "2026-12-29",
-    "title": "1414 Degrees advances silicon anode material toward battery cell production",
-    "url": "https://www.pv-magazine.com/2026/12/29/1414-degrees-advances-silicon-anode-material-toward-battery-cell-production/",
-    "source": "pv-magazine"
+    "date": "2026-12-30",
+    "title": "SES Signs Letter of Intent for the Supply of up to 250,000 NDAA-Compliant Drone Battery Cells with a Leading U.S. Pack Manufacturer",
+    "url": "https://fuelcellsworks.com/2026/12/29/battery/ses-signs-letter-of-intent-for-the-supply-of-up-to-250-000-ndaa-compliant-drone-battery-cells-with-a-leading-u-s-pack-manufacturer",
+    "source": "fuelcellsworks"
    },
    {
-    "date": "2026-12-29",
-    "title": "The Developments That Changed the Drone Industry in 2026",
-    "url": "https://dronelife.com/2026/12/29/2026-drone-industry-developments/",
+    "date": "2026-12-30",
+    "title": "SkyfireAI’s Annual Drone Industry Predictions: What’s Ahead for 2027?",
+    "url": "https://dronelife.com/2026/12/30/2027-drone-industry-predictions-skyfireai/",
     "source": "dronelife"
    },
    {
-    "date": "2026-12-29",
-    "title": "Hong Kong Tests Heavy-Lift Drone and Two-Ton Cargo eVTOL",
-    "url": "https://dronelife.com/2026/12/29/hong-kong-tests-heavy-lift-drone-and-two-ton-cargo-evtol/",
+    "date": "2026-12-30",
+    "title": "Drone Industry Predictions for 2027: What Industry Leaders Are Watching",
+    "url": "https://dronelife.com/2026/12/30/drone-industry-predictions-2027/",
     "source": "dronelife"
    },
    {
-    "date": "2026-12-29",
-    "title": "The Changing Rules of Drone Warfare: Why Where Drones Are Made Matters",
-    "url": "https://dronelife.com/2026/12/29/distributed-drone-manufacturing-firestorm-labs/",
+    "date": "2026-12-30",
+    "title": "Cuba’s Drone Program: What We Know About the Threat Cited by the US",
+    "url": "https://dronelife.com/2026/12/30/cuba-drone-program-us-security-threat/",
     "source": "dronelife"
    },
    {
-    "date": "2026-12-29",
-    "title": "U.S. Destroys Another Iranian Mine-Laying Drone Days After Trump Administration Dismisses Hormuz Mine Threat",
-    "url": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/",
-    "source": "gcaptain"
+    "date": "2026-12-30",
+    "title": "Firestorm Labs 3D Prints and Flies Two Unfamiliar Drones at Edwards Air Force Base",
+    "url": "https://3dprintingindustry.com/news/firestorm-labs-3d-prints-and-flies-two-unfamiliar-drones-at-edwards-air-force-base-290804/",
+    "source": "3dprinting-industry"
    }
   ],
   "autonomous_driving": [
@@ -1252,39 +1314,39 @@
   ],
   "additive": [
    {
-    "date": "2026-12-30",
-    "title": "EPFL researchers use self-healing polymers to reconfigure 3D printed structures",
-    "url": "https://3dprintingindustry.com/news/epfl-researchers-use-self-healing-polymers-to-reconfigure-3d-printed-structures-290884/",
+    "date": "2026-12-31",
+    "title": "Snapmaker Orca 2.5.0 Beta Converts Textured Models into Multicolor 3D Prints",
+    "url": "https://3dprintingindustry.com/news/snapmaker-orca-2-5-0-beta-converts-textured-models-into-multicolor-3d-prints-290852/",
+    "source": "3dprinting-industry"
+   },
+   {
+    "date": "2026-12-31",
+    "title": "Frog Robot Swims Without Motor or Batteries Using 3D Printed Light-Activated Muscles",
+    "url": "https://3dprintingindustry.com/news/frog-robot-swims-without-motor-or-batteries-using-3d-printed-light-activated-muscles-290848/",
+    "source": "3dprinting-industry"
+   },
+   {
+    "date": "2026-12-31",
+    "title": "3D Printed Replica Keeps Transplanted Wisdom Tooth Out of the Mouth for Under 10 Seconds",
+    "url": "https://3dprintingindustry.com/news/3d-printed-replica-keeps-transplanted-wisdom-tooth-out-of-the-mouth-for-under-10-seconds-290844/",
     "source": "3dprinting-industry"
    },
    {
     "date": "2026-12-30",
-    "title": "LEAP 3D prints Serrano rocket engine thrust chamber with Nikon SLM Solutions",
-    "url": "https://3dprintingindustry.com/news/leap-3d-prints-serrano-rocket-engine-thrust-chamber-with-nikon-slm-solutions-290881/",
+    "title": "3D Printing Industry review of the year: August 2026",
+    "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-august-2026-290795/",
     "source": "3dprinting-industry"
    },
    {
     "date": "2026-12-30",
-    "title": "Mitsubishi Materials and Nippon Sanso to validate binder jetting through sintering workflow",
-    "url": "https://3dprintingindustry.com/news/mitsubishi-materials-and-nippon-sanso-to-validate-binder-jetting-through-sintering-workflow-290878/",
+    "title": "3D Printing Industry review of the year: September 2026",
+    "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-september-2026-290908/",
     "source": "3dprinting-industry"
    },
    {
     "date": "2026-12-30",
-    "title": "WashU to study metal 3D printing physics aboard ISS",
-    "url": "https://3dprintingindustry.com/news/washu-to-study-metal-3d-printing-physics-aboard-iss-290875/",
-    "source": "3dprinting-industry"
-   },
-   {
-    "date": "2026-12-30",
-    "title": "Penn State model predicts metal 3D printed part failure",
-    "url": "https://3dprintingindustry.com/news/penn-state-model-predicts-metal-3d-printed-part-failure-290871/",
-    "source": "3dprinting-industry"
-   },
-   {
-    "date": "2026-12-30",
-    "title": "ThinkMetal secures $723,000 to advance metal 3D printing",
-    "url": "https://3dprintingindustry.com/news/thinkmetal-secures-723000-to-advance-metal-3d-printing-290865/",
+    "title": "Firestorm Labs 3D Prints and Flies Two Unfamiliar Drones at Edwards Air Force Base",
+    "url": "https://3dprintingindustry.com/news/firestorm-labs-3d-prints-and-flies-two-unfamiliar-drones-at-edwards-air-force-base-290804/",
     "source": "3dprinting-industry"
    }
   ],
@@ -1316,6 +1378,12 @@
   ],
   "li_battery": [
    {
+    "date": "2026-12-30",
+    "title": "Toyota Eyes Solid-State Batteries for Sports Cars and Trucks Ahead of 2027–28 Launch",
+    "url": "https://fuelcellsworks.com/2026/12/29/news/toyota-eyes-solid-state-batteries-for-sports-cars-and-trucks-ahead-of-2027-28-launch",
+    "source": "fuelcellsworks"
+   },
+   {
     "date": "2026-12-29",
     "title": "1414 Degrees advances silicon anode material toward battery cell production",
     "url": "https://www.pv-magazine.com/2026/12/29/1414-degrees-advances-silicon-anode-material-toward-battery-cell-production/",
@@ -1330,43 +1398,49 @@
   ],
   "hydrogen": [
    {
-    "date": "2026-12-30",
-    "title": "Korea Petroleum Management Agency Trains Hydrogen Tube Trailer Operators in Wanju",
-    "url": "https://fuelcellsworks.com/2026/09/15/education/korea-petroleum-management-agency-trains-hydrogen-tube-trailer-operators-in-wanju",
+    "date": "2026-12-31",
+    "title": "Taiwan’s First Homegrown Hydrogen Bus Passes European Tests",
+    "url": "https://fuelcellsworks.com/2026/12/29/fuel-cells/taiwan-s-first-homegrown-hydrogen-bus-passes-european-tests",
     "source": "fuelcellsworks"
    },
    {
-    "date": "2026-12-30",
-    "title": "University of Malaga Launches First Hydrogen Technologies Microcredential",
-    "url": "https://fuelcellsworks.com/2026/10/06/education/university-of-malaga-launches-first-hydrogen-technologies-microcredential",
+    "date": "2026-12-31",
+    "title": "Gas Pipeline for Oracle’s 2.45GW Bloom Energy Fuel Cell Project Delayed by Another Three Months",
+    "url": "https://fuelcellsworks.com/2026/12/28/clean-energy/gas-pipeline-for-oracle-s-2-45gw-bloom-energy-fuel-cell-project-delayed-by-another-three-months",
     "source": "fuelcellsworks"
    },
    {
-    "date": "2026-12-30",
-    "title": "Cefmof Introduces Hydrogen Technologies to Schoolchildren Through a New Hands-On Learning Environment",
-    "url": "https://fuelcellsworks.com/2026/11/11/clean-technology/cefmof-introduces-hydrogen-technologies-to-schoolchildren-through-a-new-hands-on-learning-environment",
+    "date": "2026-12-31",
+    "title": "Korea's Chonnam National University Opens a Hydrogen Institute",
+    "url": "https://fuelcellsworks.com/2026/12/29/h2/chonnam-national-university-opens-a-hydrogen-institute",
     "source": "fuelcellsworks"
    },
    {
-    "date": "2026-12-30",
-    "title": "Swiss Hydrogen Truck Prototype Gets Second Life as Training Vehicle for Future Technicians",
-    "url": "https://fuelcellsworks.com/2026/12/01/education/swiss-hydrogen-truck-prototype-gets-second-life-as-training-vehicle-for-future-technicians",
+    "date": "2026-12-31",
+    "title": "India’s Northern Railway Plans to Extend Hydrogen Train Service to Delhi",
+    "url": "https://fuelcellsworks.com/2026/12/30/electrolyzer/india-s-northern-railway-plans-to-extend-hydrogen-train-service-to-delhi",
     "source": "fuelcellsworks"
    },
    {
-    "date": "2026-12-30",
-    "title": "Indian Startup Develops Hydrogen Cooker that Runs on 100Ml of Water and 1kWh for up to 6 Hours",
-    "url": "https://fuelcellsworks.com/2026/04/20/energy-innovation/indian-startup-develops-hydrogen-cooker-that-runs-on-100ml-of-water-and-1kwh-for-up-to-6-hours",
+    "date": "2026-12-31",
+    "title": "Spanish Consortium Develops Hydrogen-Powered Drone for Electricity Infrastructure Inspections",
+    "url": "https://fuelcellsworks.com/2026/12/30/fuel-cells/spanish-consortium-develops-hydrogen-powered-drone-for-electricity-infrastructure-inspections",
     "source": "fuelcellsworks"
    },
    {
-    "date": "2026-12-30",
-    "title": "Ekinetix Shortlisted for Award Recognising Hydrogen Projects at Schiphol",
-    "url": "https://fuelcellsworks.com/2026/05/01/clean-energy/ekinetix-shortlisted-for-award-recognising-hydrogen-projects-at-schiphol",
+    "date": "2026-12-31",
+    "title": "PetroChina Scales up Green Hydrogen Trial Using Wastewater From China’s Sulige Gas Field",
+    "url": "https://fuelcellsworks.com/2026/12/30/h2/petrochina-scales-up-green-hydrogen-trial-using-wastewater-from-china-s-sulige-gas-field",
     "source": "fuelcellsworks"
    }
   ],
   "perovskite": [
+   {
+    "date": "2026-12-30",
+    "title": "Energy Shifts 2026: Perovskite-silicon tandems hit 35.5% efficiency",
+    "url": "https://www.pv-magazine.com/2026/12/30/energy-shifts-2026-perovskite-silicon-tandems-hit-35-5-efficiency/",
+    "source": "pv-magazine"
+   },
    {
     "date": "2026-12-29",
     "title": "Hitachi, Kyoto University build AI platform for lead-free perovskites",
@@ -1396,16 +1470,16 @@
     "title": "EPFL researchers push perovskite solar cell stability to new heights",
     "url": "https://www.pv-magazine.com/2026/12/17/epfl-researchers-push-perovskite-solar-cell-stability-to-new-heights/",
     "source": "pv-magazine"
-   },
-   {
-    "date": "2026-12-16",
-    "title": "First international round-robin test validates wafer-scale perovskite-silicon tandem efficiency measurements",
-    "url": "https://www.pv-magazine.com/2026/12/16/first-international-round-robin-test-validates-wafer-scale-perovskite-silicon-tandem-efficiency-measurements/",
-    "source": "pv-magazine"
    }
   ],
   "ccs": [],
   "graphene": [
+   {
+    "date": "2026-12-30",
+    "title": "Withings' reverses banning GrapheneOS after pressure",
+    "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+    "source": "hacker-news"
+   },
    {
     "date": "2026-12-26",
     "title": "A Year of GrapheneOS",
