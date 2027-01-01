@@ -1,0 +1,484 @@
+{
+ "date": "2027-01-01",
+ "fetched_at": "2027-01-01T01:43:33.157Z",
+ "errors": [
+  {
+   "source": "offshore-energy",
+   "error": "HTTP 429"
+  }
+ ],
+ "items": [
+  {
+   "id": "807fb2f18a8c",
+   "title": "Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation",
+   "url": "https://arxiv.org/abs/2612.39037",
+   "source": "arxiv-cs-ro",
+   "published": "2026-12-31T05:00:00.000Z",
+   "excerpt": "Robot-use agents powered by foundation models have become a mainstream paradigm for generalizable robotic manipulation. However, long-horizon manipulation accumulates redundant multimodal context, causing prohibitive token costs, high latency, and degraded task performance.…"
+  },
+  {
+   "id": "ef70475de636",
+   "title": "SkillFM: Generating Skills for LLM Agents via Latent Flow Matching",
+   "url": "https://arxiv.org/abs/2609.39382",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-31T05:00:00.000Z",
+   "excerpt": "Textual skills provide reusable guidance for large language model agents, but existing approaches often rely on manually curated skill banks or reinforcement learning with indirect and delayed feedback. We introduce SkillFM (Skill Flow Matching), a generative framework that synthesizes task-conditioned textual skills directly without test-time skill retrieval.…"
+  },
+  {
+   "id": "39b9f321ad78",
+   "title": "STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory",
+   "url": "https://arxiv.org/abs/2612.03803",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-31T05:00:00.000Z",
+   "excerpt": "Existing multimodal memory frameworks often retrieve relevant frames yet still misidentify the target referent, misread endpoint states, or misjudge the temporal predicate when generating or verifying natural-language claims over sparse longitudinal observations---where acquisition shifts, shifted spatial references, and unobserved intervals constrain what a statement can entail.…"
+  },
+  {
+   "id": "4859fc7b2823",
+   "title": "Model and Harness: Execution Repairs and Policy Adaptation in Pac-Man",
+   "url": "https://arxiv.org/abs/2612.38505",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-31T05:00:00.000Z",
+   "excerpt": "When an agent's policy and execution harness both change, how can researchers tell which change improved its behavior? We study this question in a 13-level Pac-Man game where the policy chooses objectives and the harness plans and executes moves. We used threat profiling to estimate how often play from a saved board failed within 20 moves.…"
+  },
+  {
+   "id": "ddb9bddd342b",
+   "title": "Which Clauses Reduce Cheating? Decomposing an Anti-Scheming Specification on Impossible Coding Tasks",
+   "url": "https://arxiv.org/abs/2612.38902",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-31T05:00:00.000Z",
+   "excerpt": "Safety specifications such as the anti-scheming specification of Schoen et al. (2025) reduce covert behavior in reasoning models, but their effect has been measured only as a whole. That specification has two groups of clauses: anti-scheming principles, which forbid covert action and deception, and general principles on transparency, escalation and strict adherence.…"
+  },
+  {
+   "id": "ac5b15033dde",
+   "title": "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs",
+   "url": "https://arxiv.org/abs/2612.38990",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-31T05:00:00.000Z",
+   "excerpt": "Does evaluation awareness cause language models to underperform? Strategic behaviour is an increasing concern in autonomous AI agents. We introduce HawthorneBench, a multi-agent adversarial harness set in a simulated survival island environment, where a target agent must survive by gathering resources, crafting weapons, building shelter, and hunting animals.…"
+  },
+  {
+   "id": "f455d3b4ddc6",
+   "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
+   "url": "https://arxiv.org/abs/2612.38166",
+   "source": "arxiv-cs-ai",
+   "published": "2026-12-31T05:00:00.000Z",
+   "excerpt": "Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts. Recent JEV models make audio decisions in a single forward pass, without decoding an answer. Training a JEV model, however, remains a challenge: when new skills are added with adapters and no replay, the model stops listening.…"
+  },
+  {
+   "id": "aa615746ece8",
+   "title": "SWE-Growth: Teacher-Guided Adaptive Self-Play for Software Engineering Agents",
+   "url": "https://arxiv.org/abs/2611.23876",
+   "source": "arxiv-cs-se",
+   "published": "2026-12-31T05:00:00.000Z",
+   "excerpt": "Training software engineering agents requires executable repository tasks that adapt as the agent improves. Alongside static task pools, self-play can generate new repair tasks from a compact seed set; however, under binary execution rewards, selecting tasks solely by the Student's outcomes leaves solvable all-fail tasks unused and concentrates candidates in a few repositories.…"
+  },
+  {
+   "id": "5525b8f1937c",
+   "title": "Will a cuter robot get physical AI into homes faster?",
+   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+   "source": "techcrunch-robotics",
+   "published": "2026-12-15T20:28:45.000Z",
+   "excerpt": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator."
+  },
+  {
+   "id": "c9440563d0e1",
+   "title": "Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it",
+   "url": "https://thenewstack.io/letta-frontiermemory-kimi-benchmark/",
+   "source": "the-new-stack",
+   "published": "2026-12-24T20:17:09.000Z",
+   "excerpt": "Moonshot AI’s Kimi K3.1 Pro passed only three out of 45 trials on Letta’s FrontierMemory benchmark, with or without access The post Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it appeared first on The New Stack ."
+  },
+  {
+   "id": "e797f67b0b2f",
+   "title": "A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air",
+   "url": "https://thenewstack.io/fermion-neutrino-2-local/",
+   "source": "the-new-stack",
+   "published": "2026-12-24T19:09:02.000Z",
+   "excerpt": "On Wednesday, Fermion Research released Neutrino-2. This compressed version of Thinking Machines Lab’s 26.4-billion-parameter reasoning model, Inkling-2-Mini, lowers the model’s The post A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air appeared first on The New Stack ."
+  },
+  {
+   "id": "0c4147f04f08",
+   "title": "Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch",
+   "url": "https://thenewstack.io/rust-beats-cuda-gpus/",
+   "source": "the-new-stack",
+   "published": "2026-12-23T22:25:48.000Z",
+   "excerpt": "On Wednesday, VectorWare published its first performance benchmarks for running ordinary Rust code on Nvidia GPUs. The startup says that The post Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch appeared first on The New Stack ."
+  },
+  {
+   "id": "28332c26199e",
+   "title": "AI is giving people an extreme case of future shock",
+   "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+   "source": "mit-tech-review",
+   "published": "2026-12-24T10:00:00.000Z",
+   "excerpt": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…"
+  },
+  {
+   "id": "888dda009eae",
+   "title": "Resolving and Reversing the Shower Curtain Effect",
+   "url": "https://arxiv.org/abs/2612.38923",
+   "source": "arxiv-physics-flu-dyn",
+   "published": "2026-12-31T05:00:00.000Z",
+   "excerpt": "Why the shower curtain draws inward, even in cold showers, is an unresolved scientific question. Combining a 2D model, 3D flow simulations, and experiments, we show that the shower curtain effect results from a spray-driven vortex and thermal buoyancy on roughly equal footing, with evaporation effects nearly canceling.…"
+  },
+  {
+   "id": "3d47c2339fb4",
+   "title": "Humanoid Robots Take a Step Back From Legs",
+   "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+   "source": "ieee-spectrum",
+   "published": "2026-12-24T14:00:03.000Z",
+   "excerpt": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-scale commercial setting.…"
+  },
+  {
+   "id": "0a53828ac41d",
+   "title": "Celebrating the IEEE Future Tech Explorers Challenge Champions",
+   "url": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
+   "source": "ieee-spectrum",
+   "published": "2026-12-16T19:00:01.000Z",
+   "excerpt": "What’s an engaging way to motivate IEEE’s global community to develop innovative educational programs for youngsters, sparking their interest in engineering and inspiring them to solve real-world problems? Hold a challenge to solicit their ideas. That is the aim of the IEEE Future Tech Explorers Challenge , which debuted this year.…"
+  },
+  {
+   "id": "8d47848fd503",
+   "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+   "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+   "source": "ieee-spectrum",
+   "published": "2026-12-15T09:00:02.000Z",
+   "excerpt": "This article is brought to you by TARSBOT . For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. However, a more consequential transition is now underway elsewhere: on real production lines.…"
+  },
+  {
+   "id": "915b17b95162",
+   "title": "IEEE TryEngineering At 20 Continues to Inspire Future Engineers",
+   "url": "https://spectrum.ieee.org/tryengineering-at-20",
+   "source": "ieee-spectrum",
+   "published": "2026-12-14T19:00:01.000Z",
+   "excerpt": "IEEE launched TryEngineering in 2006, administered by IEEE Educational Activities , with a simple but ambitious goal: make engineering more accessible, understandable, and engaging for preuniversity students and educators.…"
+  },
+  {
+   "id": "9e8382a08929",
+   "title": "Stories that Defined Hydrogen in 2026",
+   "url": "https://fuelcellsworks.com/2026/12/28/clean-technology/stories-that-defined-hydrogen-in-2026",
+   "source": "fuelcellsworks",
+   "published": "2026-12-31T16:56:24.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "e631d52da95f",
+   "title": "Clean Planet to Expand and Relocate Its Quantum Hydrogen Energy Development Facility to Shin-Yokohama",
+   "url": "https://fuelcellsworks.com/2026/12/31/electrolyzer/clean-planet-to-expand-and-relocate-its-quantum-hydrogen-energy-development-facility-to-shin-yokohama",
+   "source": "fuelcellsworks",
+   "published": "2026-12-31T16:47:53.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "1710c1b40d08",
+   "title": "Seongnam Finishes Converting Its Official Bus Fleet to Hydrogen",
+   "url": "https://fuelcellsworks.com/2026/12/29/fuel-cells/seongnam-finishes-converting-its-official-bus-fleet-to-hydrogen",
+   "source": "fuelcellsworks",
+   "published": "2026-12-31T16:40:09.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "9aba2d01a9e8",
+   "title": "Coloured Ties Acquires Saskatchewan Hydrogen and Helium Permits and Announces Board Changes",
+   "url": "https://fuelcellsworks.com/2026/12/30/h2/coloured-ties-acquires-saskatchewan-hydrogen-and-helium-permits-and-announces-board-changes",
+   "source": "fuelcellsworks",
+   "published": "2026-12-31T16:14:28.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "50b34d221aca",
+   "title": "Vallée Sud Puts First of 27 Hydrogen Refuse Trucks Into Service South of Paris",
+   "url": "https://fuelcellsworks.com/2026/12/30/h2/vallee-sud-puts-first-of-27-hydrogen-refuse-trucks-into-service-south-of-paris",
+   "source": "fuelcellsworks",
+   "published": "2026-12-31T16:06:56.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "8eead3ee370c",
+   "title": "German and Austrian Teachers Compare BMW’s Hydrogen Fuel Cell SUV with MAN’s Hydrogen Combustion Truck",
+   "url": "https://fuelcellsworks.com/2026/12/30/h2/german-and-austrian-teachers-compare-bmw-s-hydrogen-fuel-cell-suv-with-man-s-hydrogen-combustion-truck",
+   "source": "fuelcellsworks",
+   "published": "2026-12-31T15:48:47.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "9f949a2f4fac",
+   "title": "The Core Network Continues to Grow: Construction Begins on Three Hydrogen Pipelines in Lower Saxony",
+   "url": "https://fuelcellsworks.com/2026/12/30/h2/the-core-network-continues-to-grow-construction-begins-on-three-hydrogen-pipelines-in-lower-saxony",
+   "source": "fuelcellsworks",
+   "published": "2026-12-31T15:41:12.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "9dc1759a2e37",
+   "title": "Madrid Approves €350,000 for CIEMAT’s Hydrogen and Fuel Cell Research on Aircraft, Ships and Heavy Vehicles",
+   "url": "https://fuelcellsworks.com/2026/12/31/fuel-cells/madrid-approves-350-000-for-ciemat-s-hydrogen-and-fuel-cell-research-on-aircraft-ships-and-heavy-vehicles",
+   "source": "fuelcellsworks",
+   "published": "2026-12-31T15:04:45.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "ad61a549181e",
+   "title": "Rise Mission Power Makes Global Debut with Plug-and-Play Hydrogen Power Ecosystem",
+   "url": "https://fuelcellsworks.com/2026/12/31/clean-energy/rise-mission-power-makes-global-debut-with-plug-and-play-hydrogen-power-ecosystem",
+   "source": "fuelcellsworks",
+   "published": "2026-12-31T14:48:51.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "704b78b6ab59",
+   "title": "South Korea’s Incheon to Deploy Four Hydrogen-Powered Street Sweepers in 2027",
+   "url": "https://fuelcellsworks.com/2026/12/29/fuel-cells/south-korea-s-incheon-to-deploy-four-hydrogen-powered-street-sweepers-in-2027",
+   "source": "fuelcellsworks",
+   "published": "2026-12-31T14:28:40.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "ef23da27d4a3",
+   "title": "Open Season Procedure for the RWE Epe-H2 Hydrogen Storage Facility",
+   "url": "https://fuelcellsworks.com/2026/12/30/h2/open-season-procedure-for-the-rwe-epe-h2-hydrogen-storage-facility",
+   "source": "fuelcellsworks",
+   "published": "2026-12-31T14:22:57.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "42defe8041fb",
+   "title": "Hydrogen as an Energy Source One Step Closer in Oosterhout",
+   "url": "https://fuelcellsworks.com/2026/12/30/h2/hydrogen-as-an-energy-source-one-step-closer-in-oosterhout",
+   "source": "fuelcellsworks",
+   "published": "2026-12-31T14:06:33.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "979bd0088bd1",
+   "title": "Indian Start-Up Hylan Power One Raises ₹100M ($1.08M) to Develop Reversible Hydrogen Fuel Cell Technology",
+   "url": "https://fuelcellsworks.com/2026/12/17/clean-energy/indian-start-up-hylan-power-one-raises-100m-1-08m-to-develop-reversible-hydrogen-fuel-cell-technology",
+   "source": "fuelcellsworks",
+   "published": "2026-12-23T15:01:12.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "f121192e8aa8",
+   "title": "Ameren Missouri Proposes Fuel Cell Projects to Support Growing Energy Needs",
+   "url": "https://fuelcellsworks.com/2026/12/31/clean-energy/ameren-missouri-proposes-fuel-cell-projects-to-support-growing-energy-needs",
+   "source": "fuelcellsworks",
+   "published": "2026-12-31T13:34:13.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "015f815ba51b",
+   "title": "Green Hydrogen Marginal Costs Fall to €9.67/Kg as Wind Generation Rises",
+   "url": "https://fuelcellsworks.com/2026/12/23/green-hydrogen/green-hydrogen-marginal-costs-fall-to-9-67-kg-as-wind-generation-rises",
+   "source": "fuelcellsworks",
+   "published": "2026-12-23T13:55:38.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "0a2936653fcf",
+   "title": "Seven New Battery-Electric Trains for Boston’s Fairmount Line",
+   "url": "https://fuelcellsworks.com/2026/12/31/battery/seven-new-battery-electric-trains-for-boston-s-fairmount-line",
+   "source": "fuelcellsworks",
+   "published": "2026-12-31T16:11:46.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "dd7eff868bf5",
+   "title": "Stellantis To Sell Its StarPlus Energy Stake For $812 Million",
+   "url": "https://fuelcellsworks.com/2026/12/31/battery/stellantis-to-sell-its-starplus-energy-stake-for-812-million",
+   "source": "fuelcellsworks",
+   "published": "2026-12-31T16:24:41.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "19e31c1d63ba",
+   "title": "Hugging Face Memo Series",
+   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "source": "hf-blog",
+   "published": "2026-12-16T12:20:44.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "f258e33b5eb5",
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "source": "hf-blog",
+   "published": "2026-12-16T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "ba2aeecae33d",
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "source": "hf-blog",
+   "published": "2026-12-15T15:47:52.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "7b1a45eb0a6a",
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "source": "hf-blog",
+   "published": "2026-12-15T15:13:08.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "1c1029e3ac6a",
+   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "source": "hf-blog",
+   "published": "2026-12-15T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "a914997cff1f",
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "url": "https://huggingface.co/blog/phonon-small",
+   "source": "hf-blog",
+   "published": "2026-12-15T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "5db1d955316f",
+   "title": "Wriston, Havelock, and the Return of Orality",
+   "url": "https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of",
+   "source": "hacker-news",
+   "published": "2027-01-01T00:47:08.000Z",
+   "excerpt": "Article URL: https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of Comments URL: https://news.ycombinator.com/item?id=51140979 Points: 6 # Comments: 0"
+  },
+  {
+   "id": "7e12399281ec",
+   "title": "Unkernel",
+   "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+   "source": "hacker-news",
+   "published": "2027-01-01T00:35:26.000Z",
+   "excerpt": "https://github.com/pithings/unkernel Comments URL: https://news.ycombinator.com/item?id=51140847 Points: 15 # Comments: 3"
+  },
+  {
+   "id": "e1352b931355",
+   "title": "The $25B Eigenvector [pdf]",
+   "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+   "source": "hacker-news",
+   "published": "2027-01-01T00:33:49.000Z",
+   "excerpt": "Article URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf Comments URL: https://news.ycombinator.com/item?id=51140829 Points: 26 # Comments: 8"
+  },
+  {
+   "id": "194a1846cd6a",
+   "title": "What Do People Do All Day?",
+   "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+   "source": "hacker-news",
+   "published": "2026-12-31T23:45:18.000Z",
+   "excerpt": "Article URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/ Comments URL: https://news.ycombinator.com/item?id=51140369 Points: 115 # Comments: 60"
+  },
+  {
+   "id": "3c8da843a2a4",
+   "title": "Grok 5 and River-1-Base",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "source": "hacker-news",
+   "published": "2026-12-31T23:40:31.000Z",
+   "excerpt": "Article URL: https://simonwillison.net/2026/Dec/31/grok-5-river-1/ Comments URL: https://news.ycombinator.com/item?id=51140320 Points: 34 # Comments: 0"
+  },
+  {
+   "id": "1047a7a43b5e",
+   "title": "Plaud – Cybersecurity Incident",
+   "url": "https://security.plaud.ai/notice",
+   "source": "hacker-news",
+   "published": "2026-12-31T23:32:05.000Z",
+   "excerpt": "Article URL: https://security.plaud.ai/notice Comments URL: https://news.ycombinator.com/item?id=51140232 Points: 28 # Comments: 6"
+  },
+  {
+   "id": "3928909d088f",
+   "title": "Firecracker for macOS",
+   "url": "https://github.com/exoharness/firecracker-macos",
+   "source": "hacker-news",
+   "published": "2026-12-31T23:20:07.000Z",
+   "excerpt": "Article URL: https://github.com/exoharness/firecracker-macos Comments URL: https://news.ycombinator.com/item?id=51140099 Points: 10 # Comments: 0"
+  },
+  {
+   "id": "4c6ab9431c9c",
+   "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+   "url": "https://news.ycombinator.com/item?id=51139671",
+   "source": "hacker-news",
+   "published": "2026-12-31T22:33:02.000Z",
+   "excerpt": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this.…"
+  },
+  {
+   "id": "0919f6cffa22",
+   "title": "Open Problems in History",
+   "url": "https://historyproblems.com/about",
+   "source": "hacker-news",
+   "published": "2026-12-31T22:28:34.000Z",
+   "excerpt": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 74 # Comments: 30"
+  },
+  {
+   "id": "1e5e08c43379",
+   "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+   "url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
+   "source": "hacker-news",
+   "published": "2026-12-31T22:13:04.000Z",
+   "excerpt": "Article URL: https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/ Comments URL: https://news.ycombinator.com/item?id=51139488 Points: 67 # Comments: 5"
+  },
+  {
+   "id": "d80a30cbf72e",
+   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+   "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+   "source": "hacker-news",
+   "published": "2026-12-31T22:05:10.000Z",
+   "excerpt": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 123 # Comments: 88"
+  },
+  {
+   "id": "a7b59f0abf7a",
+   "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+   "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+   "source": "hacker-news",
+   "published": "2026-12-31T22:05:00.000Z",
+   "excerpt": "Article URL: https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf Comments URL: https://news.ycombinator.com/item?id=51139410 Points: 27 # Comments: 8"
+  },
+  {
+   "id": "a9aeabbf6af6",
+   "title": "Ask HN: Good Alternatives to Claude?",
+   "url": "https://news.ycombinator.com/item?id=51139409",
+   "source": "hacker-news",
+   "published": "2026-12-31T22:05:00.000Z",
+   "excerpt": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little.…"
+  },
+  {
+   "id": "faa72d34b080",
+   "title": "Fil-C Forks",
+   "url": "https://fil-c.org/forks",
+   "source": "hacker-news",
+   "published": "2026-12-31T21:41:33.000Z",
+   "excerpt": "Article URL: https://fil-c.org/forks Comments URL: https://news.ycombinator.com/item?id=51139180 Points: 78 # Comments: 3"
+  },
+  {
+   "id": "8db43cf0786f",
+   "title": "No One Knows What's Coming",
+   "url": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
+   "source": "hacker-news",
+   "published": "2026-12-31T21:00:27.000Z",
+   "excerpt": "Article URL: https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/ Comments URL: https://news.ycombinator.com/item?id=51138678 Points: 120 # Comments: 84"
+  },
+  {
+   "id": "fa4b72d6e156",
+   "title": "植物由来なら環境に優しい？「持続可能な航空燃料」の落とし穴",
+   "url": "https://www.technologyreview.jp/s/396658/the-problem-with-crop-based-jet-fuel/",
+   "source": "mit-tech-review-jp",
+   "published": "2026-12-23T21:45:04.000Z",
+   "excerpt": "飛行機の脱炭素化の手段として期待される「持続可能な航空燃料（SAF）」には、トウモロコシや大豆から作るものもある。だが、燃料用の作物を育てる農地のために森林などが切り開かれれば、蓄えられていた炭素が放出される。作物由来の燃料は、化石燃料より排出が多くなる場合さえある。"
+  },
+  {
+   "id": "6691690c57cc",
+   "title": "宇宙最初の恒星を追う、比類なき仕事量で知られる日本人天文学者",
+   "url": "https://www.technologyreview.jp/s/396663/this-astrophysicists-techniques-could-reveal-the-very-first-stars/",
+   "source": "mit-tech-review-jp",
+   "published": "2026-12-23T21:27:11.000Z",
+   "excerpt": "京都の洋菓子店に生まれた藤本征史は、冬の日照が数時間しかないコペンハーゲンで、コロナ禍の間に研究に没頭した。トロント大学の助教授となった今もその仕事量は衰えず、ジェイムズ・ウェッブ宇宙望遠鏡を使って、宇宙最初の銀河と恒星を探す大規模プロジェクトを進めている。"
+  },
+  {
+   "id": "109ef95454a0",
+   "title": "東京都が「令和8年度都民のAIに関する意識調査」公表、AI利用経験は64.0％に上昇",
+   "url": "https://codezine.jp/article/detail/30814",
+   "source": "codezine",
+   "published": "2027-01-01T00:00:00.000Z",
+   "excerpt": ""
+  }
+ ]
+}
