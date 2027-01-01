@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "fetched_at": "2027-01-01T11:24:41.763Z",
+ "fetched_at": "2027-01-01T17:46:00.023Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -6223,6 +6223,270 @@
    "source": "codezine",
    "published": "2027-01-01T04:00:00.000Z",
    "excerpt": ""
+  },
+  {
+   "id": "5090f6b18d17",
+   "title": "SPACs are back, and robot makers are lining up to use them",
+   "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+   "source": "techcrunch-robotics",
+   "published": "2027-01-01T17:00:00.000Z",
+   "excerpt": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026."
+  },
+  {
+   "id": "13c3185b938c",
+   "title": "Titomic to Supply 20 More Cold Spray Systems for Repairs in Ukraine",
+   "url": "https://3dprintingindustry.com/news/titomic-to-supply-20-more-cold-spray-systems-for-repairs-in-ukraine-290700/",
+   "source": "3dprinting-industry",
+   "published": "2027-01-01T13:56:47.000Z",
+   "excerpt": "Australia-based provider of technology solutions for industrial-scale metal additive manufacturing Titomic will send another 20 cold spray systems to Ukraine in 2027 under a $2.2 million (AUD 3.35 million) order, nearly tripling the number it has supplied to the country. Its Dutch subsidiary, Titomic Europe, received the contract from a major U.S. aerospace and defense […]"
+  },
+  {
+   "id": "fa4736938e78",
+   "title": "Northwestern Engineers 3D Print Self-Sensing Artificial Muscles in One Step",
+   "url": "https://3dprintingindustry.com/news/northwestern-engineers-3d-print-self-sensing-artificial-muscles-in-one-step-290758/",
+   "source": "3dprinting-industry",
+   "published": "2027-01-01T13:50:00.000Z",
+   "excerpt": "Northwestern University engineers have developed a 3D printing method for artificial muscles that produces the soft shell and liquid electrode of each fiber in a single extrusion step. The study was published in the journal Device on December 15, 2026. The transparent, spaghetti-shaped fibers bend, stretch and contract when voltage is applied, and they can […]"
+  },
+  {
+   "id": "058c5f579e0b",
+   "title": "Anthropic Launches Claude 3D Builds to Turn Text Prompts into 3D Printable Models",
+   "url": "https://3dprintingindustry.com/news/anthropic-launches-claude-3d-builds-to-turn-text-prompts-into-3d-printable-models-290761/",
+   "source": "3dprinting-industry",
+   "published": "2027-01-01T13:40:00.000Z",
+   "excerpt": "AI research company Anthropic launched Claude 3D Builds, a beta tool that turns a written description, photo, sketch or CAD file into a 3D model ready for printing. It is open to subscribers on the company’s Claude Pro, Max and Ultra plans, and no CAD experience is required. The tool runs inside the Claude app […]"
+  },
+  {
+   "id": "19e5b40afc26",
+   "title": "RIT researchers map hydrogel performance to pave the way for 3D bioprinted skin, prosthetics and organs",
+   "url": "https://3dprintingindustry.com/news/rit-researchers-map-bioink-performance-to-pave-the-way-for-3d-bioprinted-skin-prosthetics-and-organs-290522/",
+   "source": "3dprinting-industry",
+   "published": "2027-01-01T13:30:00.000Z",
+   "excerpt": "Researchers at the Rochester Institute of Technology (RIT) are testing how different hydrogel-based materials behave in 3D bioprinting. They want to build a reference dataset that future work on printed skin grafts, prosthetics and eventually human organ tissue can draw on. The team is led by Professor Ahasan Habib and includes graduate student Schuyler Mann. […]"
+  },
+  {
+   "id": "caba8b06faef",
+   "title": "3D Printing Industry review of the year: November 2026",
+   "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-november-2026-290913/",
+   "source": "3dprinting-industry",
+   "published": "2027-01-01T11:30:00.000Z",
+   "excerpt": "VulcanForms already ran 35 EOS M4 ONYX metal printers in Devens, Massachusetts, when it ordered another 200, together with ancillary equipment. Announced on 17 November, it was the largest single order in EOS’s history, according to the German manufacturer. Delivery would take the customer’s fleet of this model to 235. For a company that developed […]"
+  },
+  {
+   "id": "6b6fab63319a",
+   "title": "Solar Yearbook 2026: Japan bets on perovskites to reshape its solar industry",
+   "url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-japan-bets-on-perovskites-to-reshape-its-solar-industry/",
+   "source": "pv-magazine",
+   "published": "2027-01-01T15:00:00.000Z",
+   "excerpt": "Japan accelerated its push into perovskite solar in 2026, prioritizing next-generation photovoltaics through new subsidies, research funding and a national target of 20 GW by 2040. Panasonic, Sekisui and Ricoh advanced commercialization plans, while demonstrations on rooftops, windows and industrial infrastructure highlighted the technology’s potential beyond conventional solar installations.…"
+  },
+  {
+   "id": "cd57251a40d6",
+   "title": "Energy Shifts 2026: Larger storage cells reach volume production as lithium prices swing",
+   "url": "https://www.pv-magazine.com/2027/01/01/energy-shifts-2026-larger-storage-cells-reach-volume-production-as-lithium-prices-swing/",
+   "source": "pv-magazine",
+   "published": "2027-01-01T13:00:00.000Z",
+   "excerpt": "Storage cells rated 500Ah and above passed 10% of utility-scale shipments in the first half of 2026, but the system-level savings the larger format promises remain a forecast. The post Energy Shifts 2026: Larger storage cells reach volume production as lithium prices swing appeared first on pv magazine Global ."
+  },
+  {
+   "id": "a515718b58e5",
+   "title": "Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands",
+   "url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-indias-pv-market-hits-record-installations-as-manufacturing-expands/",
+   "source": "pv-magazine",
+   "published": "2027-01-01T11:45:00.000Z",
+   "excerpt": "India’s solar market surged in 2026, with 35.2 GW installed in the first nine months, driven by utility-scale projects, rooftop PV and rapid domestic manufacturing expansion. However, grid bottlenecks, supply chain constraints and manufacturing overcapacity posed challenges, while energy storage gained momentum.…"
+  },
+  {
+   "id": "a2f4ac2c3c53",
+   "title": "Vessev Secures First Order for 42-Passenger Electric Hydrofoil Ferry, Targets 2029 Deliveries",
+   "url": "https://fuelcellsworks.com/2026/12/31/battery/vessev-secures-first-order-for-42-passenger-electric-hydrofoil-ferry-targets-2029-deliveries",
+   "source": "fuelcellsworks",
+   "published": "2026-12-31T16:01:28.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "63ec8bcc8502",
+   "title": "Co-Op Takes Delivery of Bespoke New Zero Emission Truck From DAF to Trial Electric Multi-Drop Convenience Distribution",
+   "url": "https://fuelcellsworks.com/2026/12/31/battery/co-op-takes-delivery-of-bespoke-new-zero-emission-truck-from-daf-to-trial-electric-multi-drop-convenience-distribution",
+   "source": "fuelcellsworks",
+   "published": "2026-12-31T15:41:29.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "d7b5ac3c5971",
+   "title": "I Built an Image Forensics Tool. Then It Lost a Boat",
+   "url": "https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/",
+   "source": "hacker-news",
+   "published": "2027-01-01T17:17:01.000Z",
+   "excerpt": "Article URL: https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/ Comments URL: https://news.ycombinator.com/item?id=51149053 Points: 3 # Comments: 1"
+  },
+  {
+   "id": "2d6c79949b34",
+   "title": "TRELLIS.3",
+   "url": "https://microsoft.github.io/TRELLIS.3/",
+   "source": "hacker-news",
+   "published": "2027-01-01T17:06:58.000Z",
+   "excerpt": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 25 # Comments: 7"
+  },
+  {
+   "id": "403b9436eb8c",
+   "title": "A list of disposable email domains",
+   "url": "https://github.com/disposable-email-domains/disposable-email-domains",
+   "source": "hacker-news",
+   "published": "2027-01-01T17:06:39.000Z",
+   "excerpt": "Article URL: https://github.com/disposable-email-domains/disposable-email-domains Comments URL: https://news.ycombinator.com/item?id=51148908 Points: 8 # Comments: 4"
+  },
+  {
+   "id": "61dd7c092648",
+   "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
+   "url": "https://www.workatastartup.com/jobs/130666",
+   "source": "hacker-news",
+   "published": "2027-01-01T17:00:54.000Z",
+   "excerpt": "Article URL: https://www.workatastartup.com/jobs/130666 Comments URL: https://news.ycombinator.com/item?id=51148842 Points: 0 # Comments: 0"
+  },
+  {
+   "id": "daf83a7cf28f",
+   "title": "Rambling About Solar Flux Cycles",
+   "url": "https://doctorsensei.com/rambling-about-solar-flux-cycles.html",
+   "source": "hacker-news",
+   "published": "2027-01-01T16:41:43.000Z",
+   "excerpt": "Article URL: https://doctorsensei.com/rambling-about-solar-flux-cycles.html Comments URL: https://news.ycombinator.com/item?id=51148597 Points: 3 # Comments: 0"
+  },
+  {
+   "id": "511a81fa11bc",
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "source": "hacker-news",
+   "published": "2027-01-01T16:38:30.000Z",
+   "excerpt": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 9 # Comments: 4"
+  },
+  {
+   "id": "ae1f821a8a66",
+   "title": "Chongqing on Cyberpunk 35mm",
+   "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+   "source": "hacker-news",
+   "published": "2027-01-01T16:32:13.000Z",
+   "excerpt": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 40 # Comments: 11"
+  },
+  {
+   "id": "03cbff67b851",
+   "title": "Crusader Kings III and AI Use",
+   "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+   "source": "hacker-news",
+   "published": "2027-01-01T16:24:32.000Z",
+   "excerpt": "Article URL: https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/ Comments URL: https://news.ycombinator.com/item?id=51148392 Points: 32 # Comments: 7"
+  },
+  {
+   "id": "8988798a00d9",
+   "title": "Functor, Applicative, Monad",
+   "url": "https://vitez.me/functor-applicative-monad",
+   "source": "hacker-news",
+   "published": "2027-01-01T16:00:09.000Z",
+   "excerpt": "Article URL: https://vitez.me/functor-applicative-monad Comments URL: https://news.ycombinator.com/item?id=51148099 Points: 37 # Comments: 16"
+  },
+  {
+   "id": "8c0e3b703d0a",
+   "title": "Alternative Firmware for Oasis Mini Sand Tables",
+   "url": "https://thrl.ing/",
+   "source": "hacker-news",
+   "published": "2027-01-01T15:43:45.000Z",
+   "excerpt": "Article URL: https://thrl.ing/ Comments URL: https://news.ycombinator.com/item?id=51147927 Points: 18 # Comments: 1"
+  },
+  {
+   "id": "09e6e4c93d57",
+   "title": "What if the bottleneck is software demand, not supply?",
+   "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+   "source": "hacker-news",
+   "published": "2027-01-01T15:43:02.000Z",
+   "excerpt": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 51 # Comments: 36"
+  },
+  {
+   "id": "0d418c92aa20",
+   "title": "The frustrations of Show HN in the AI age",
+   "url": "https://timjansen.id/p/feed/post/21",
+   "source": "hacker-news",
+   "published": "2027-01-01T15:42:20.000Z",
+   "excerpt": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 135 # Comments: 89"
+  },
+  {
+   "id": "685864ff4a58",
+   "title": "DINO.mp4: A tiny vision model compiled to H.264",
+   "url": "https://github.com/dimentary/dino-mp4",
+   "source": "hacker-news",
+   "published": "2027-01-01T15:29:57.000Z",
+   "excerpt": "Article URL: https://github.com/dimentary/dino-mp4 Comments URL: https://news.ycombinator.com/item?id=51147777 Points: 18 # Comments: 2"
+  },
+  {
+   "id": "f992ad5734a2",
+   "title": "We exposed customer account details on December 30",
+   "url": "https://37signals.com/notice/2026-12-30/post-mortem",
+   "source": "hacker-news",
+   "published": "2027-01-01T15:11:12.000Z",
+   "excerpt": "Article URL: https://37signals.com/notice/2026-12-30/post-mortem Comments URL: https://news.ycombinator.com/item?id=51147603 Points: 81 # Comments: 25"
+  },
+  {
+   "id": "5ffcdbc4e948",
+   "title": "Public Domain Day 2027 in Literature",
+   "url": "https://standardebooks.org/blog/public-domain-day-2027",
+   "source": "hacker-news",
+   "published": "2027-01-01T15:09:29.000Z",
+   "excerpt": "Article URL: https://standardebooks.org/blog/public-domain-day-2027 Comments URL: https://news.ycombinator.com/item?id=51147592 Points: 82 # Comments: 13"
+  },
+  {
+   "id": "6f442c8be207",
+   "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+   "source": "hacker-news",
+   "published": "2027-01-01T15:04:49.000Z",
+   "excerpt": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 262 # Comments: 175"
+  },
+  {
+   "id": "a6a0e07060c5",
+   "title": "localhost has automatic subdomains",
+   "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+   "source": "hacker-news",
+   "published": "2027-01-01T12:46:10.000Z",
+   "excerpt": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 527 # Comments: 116"
+  },
+  {
+   "id": "2241c6cf04b2",
+   "title": "How not to release historic source code (2024)",
+   "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+   "source": "hacker-news",
+   "published": "2027-01-01T12:23:28.000Z",
+   "excerpt": "Article URL: https://www.os2museum.com/wp/how-not-to-release-historic-source-code/ Comments URL: https://news.ycombinator.com/item?id=51146010 Points: 88 # Comments: 18"
+  },
+  {
+   "id": "21f74f94fecf",
+   "title": "Tell HN: You can't ever change your Anthropic email",
+   "url": "https://news.ycombinator.com/item?id=51145835",
+   "source": "hacker-news",
+   "published": "2027-01-01T12:02:37.000Z",
+   "excerpt": "I am sure this \"isn't news\" to many of you, but until my partner's mail provider locked her out of her account this morning I didn't realise that you cannot ever change your email associated with your Anthropic personal account. She has an active subscription with Claude and downloading / exporting information sends it to the (now inaccessible) email account.…"
+  },
+  {
+   "id": "249e559107cd",
+   "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+   "url": "https://github.com/ianchitdas/Cadence",
+   "source": "hacker-news",
+   "published": "2027-01-01T10:46:35.000Z",
+   "excerpt": "Article URL: https://github.com/ianchitdas/Cadence Comments URL: https://news.ycombinator.com/item?id=51145206 Points: 75 # Comments: 26"
+  },
+  {
+   "id": "9652bec4956d",
+   "title": "今年の生成AIのテーマは「局所と大域」である",
+   "url": "https://zenn.dev/tesla/articles/574a35a0f75b0e",
+   "source": "zenn",
+   "published": "2027-01-01T01:38:39.000Z",
+   "excerpt": "2026年、AIエージェントは「幅（並列化）」と「深さ（長時間の自律実行）」を手に入れ、1つのコンテキストに収まる仕事、すなわち「局所」を解く能力が大きく向上した。 しかし、局所の合理性を積み上げても、大域の望ましさは保証されない。一方、大域についての知識を持つことで、同じ局所の観測から引き出せる情報量が変わる。 世界モデルをもとに何を試すかを決め、試した結果からその前提を見直す。2027年は、局所と大域を往復しながら、自己やプロダクトの世界モデルそのものを更新していく年になる。 ※ この記事での「世界モデル」は人間の世界認識を含めた広義の意味で使っています 2025年の「環境構築」は、..."
+  },
+  {
+   "id": "1536be84af7a",
+   "title": "サーバが侵害されても「誰が何を承認したか」を偽れない記録は作れるか",
+   "url": "https://zenn.dev/task4233/articles/approval-record-tamper-resistance",
+   "source": "zenn",
+   "published": "2026-12-31T22:05:06.000Z",
+   "excerpt": "こんばんは。@task4233です。 突然ですが、送金の承認、権限の付与、契約の締結のような重要な操作では、後から「誰が何を承認したか」を説明できる必要があります。そのために使われるのが監査ログです。しかし、サーバ自体が攻撃者に侵害された場合、その記録は信じて良いのでしょうか？ このトピックについて今考えたい理由は、サーバの侵害という脅威が、攻撃者の AI 活用によって、さらに現実的になりつつあるためです。一例として、Anthropic は 2025 年 11 月に、約 30 の組織を狙った攻撃の 80〜90% を AI が実行し、少数では侵入に成功したと報告しています。侵害を防ぐ対策は..."
   }
  ]
 }
