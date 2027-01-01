@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "fetched_at": "2027-01-01T17:46:00.023Z",
+ "fetched_at": "2027-01-01T21:43:59.392Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -6487,6 +6487,222 @@
    "source": "zenn",
    "published": "2026-12-31T22:05:06.000Z",
    "excerpt": "こんばんは。@task4233です。 突然ですが、送金の承認、権限の付与、契約の締結のような重要な操作では、後から「誰が何を承認したか」を説明できる必要があります。そのために使われるのが監査ログです。しかし、サーバ自体が攻撃者に侵害された場合、その記録は信じて良いのでしょうか？ このトピックについて今考えたい理由は、サーバの侵害という脅威が、攻撃者の AI 活用によって、さらに現実的になりつつあるためです。一例として、Anthropic は 2025 年 11 月に、約 30 の組織を狙った攻撃の 80〜90% を AI が実行し、少数では侵入に成功したと報告しています。侵害を防ぐ対策は..."
+  },
+  {
+   "id": "368a4050709b",
+   "title": "A researcher typed “hi” into OpenAI’s Codex — and seven private credentials left his computer",
+   "url": "https://thenewstack.io/openai-codex-analytics-bug/",
+   "source": "the-new-stack",
+   "published": "2027-01-01T18:18:05.000Z",
+   "excerpt": "OpenAI has started to delete over six months’ worth of local code changes that its Codex desktop application mistakenly collected The post A researcher typed “hi” into OpenAI’s Codex — and seven private credentials left his computer appeared first on The New Stack ."
+  },
+  {
+   "id": "42bdcfd11a33",
+   "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+   "url": "https://www.heliosinc.ai/engineer",
+   "source": "hacker-news",
+   "published": "2027-01-01T21:00:50.000Z",
+   "excerpt": "Article URL: https://www.heliosinc.ai/engineer Comments URL: https://news.ycombinator.com/item?id=51152127 Points: 0 # Comments: 0"
+  },
+  {
+   "id": "16424d3f7c68",
+   "title": "Detecting speech without AI in just 18 KiB of C",
+   "url": "https://arxiv.org/abs/2612.49265",
+   "source": "hacker-news",
+   "published": "2027-01-01T20:54:03.000Z",
+   "excerpt": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 17 # Comments: 3"
+  },
+  {
+   "id": "fc8b7ec607a9",
+   "title": "Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking",
+   "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+   "source": "hacker-news",
+   "published": "2027-01-01T20:14:16.000Z",
+   "excerpt": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 25 # Comments: 6"
+  },
+  {
+   "id": "62847ff438bd",
+   "title": "Fil-C's Legacy Capability Models",
+   "url": "https://fil-c.org/legacy_capability_models",
+   "source": "hacker-news",
+   "published": "2027-01-01T20:03:12.000Z",
+   "excerpt": "Article URL: https://fil-c.org/legacy_capability_models Comments URL: https://news.ycombinator.com/item?id=51151467 Points: 30 # Comments: 1"
+  },
+  {
+   "id": "82a327b1eb42",
+   "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
+   "url": "https://news.ycombinator.com/item?id=51150910",
+   "source": "hacker-news",
+   "published": "2027-01-01T19:22:16.000Z",
+   "excerpt": "I run a small checkout platform. Businesses use it to sell tickets, memberships and products. Every store on our platform has their own subdomain. On January 1 at 16:58 UTC, Cloudflare, our registrar, put our domain on clientHold, removing it from DNS. This caused every store, every embedded checkout, our dashboard and our API to go offline.…"
+  },
+  {
+   "id": "cf0de158900a",
+   "title": "Tell HN: Travis CI shutting down by July 2027",
+   "url": "https://news.ycombinator.com/item?id=51150413",
+   "source": "hacker-news",
+   "published": "2027-01-01T18:48:35.000Z",
+   "excerpt": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions.…"
+  },
+  {
+   "id": "f86a6e97c1d1",
+   "title": "Ask HN: Print Magazines Worth Supporting?",
+   "url": "https://news.ycombinator.com/item?id=51149801",
+   "source": "hacker-news",
+   "published": "2027-01-01T18:06:48.000Z",
+   "excerpt": "In an effort to reduce screen time, I’d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterly subscriptions you all find interesting. Comments URL: https://news.ycombinator.com/item?id=51149801 Points: 24 # Comments: 46"
+  },
+  {
+   "id": "a3ddbb634769",
+   "title": "SpaceX takes ownership of all inputs to Grok",
+   "url": "https://twitter.com/Senerman/status/2138786177440219534",
+   "source": "hacker-news",
+   "published": "2027-01-01T17:37:41.000Z",
+   "excerpt": "Article URL: https://twitter.com/Senerman/status/2138786177440219534 Comments URL: https://news.ycombinator.com/item?id=51149357 Points: 189 # Comments: 55"
+  },
+  {
+   "id": "fd7000602dea",
+   "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+   "url": "https://ooopsie.dev/",
+   "source": "hacker-news",
+   "published": "2027-01-01T13:29:19.000Z",
+   "excerpt": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired...…"
+  },
+  {
+   "id": "a4b09ac8ea2b",
+   "title": "Ask HN: What career will you switch to when AI replaces developers?",
+   "url": "https://news.ycombinator.com/item?id=51146328",
+   "source": "hacker-news",
+   "published": "2027-01-01T13:04:49.000Z",
+   "excerpt": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 277 # Comments: 593"
+  },
+  {
+   "id": "0d3e2781d8e8",
+   "title": "2027 年は Applied AI と Anything Factory の元年になる",
+   "url": "https://zenn.dev/riita10069/articles/applied-ai-anything-factory-2027",
+   "source": "zenn",
+   "published": "2027-01-01T16:42:30.000Z",
+   "excerpt": "記事の内容は個人の見解であり、所属組織を代表するものではありません。 あけましておめでとうございます。 2027 年もよろしくお願いします。 2026 年のうちに、Software Factory は実際の仕事で使える水準に達しましたね。 もちろん完全無人とはいきませんが、自律的にかなり高いクオリティで業務がこなせるようになっています。 私自身、日々の仕事の多くを、クラウド上で動く AI Agent に任せています。 私は EKS の上に Software Factory を作って使っています。 この仕組みは、Slack、Outlook、Issue、Sentry、CloudWatch な..."
+  },
+  {
+   "id": "9df0ab2ef550",
+   "title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
+   "url": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
+   "source": "zenn",
+   "published": "2027-01-01T14:43:55.000Z",
+   "excerpt": "この関数型ドメインモデリングを教わって約 2 年 いろんなプロジェクトで採用したけど、今の AI 駆動の時代でさらに良いというか流れが来ているなと感じている 1 年半前くらいに社内で「CLINE と関数型ドメインモデリングはたぶん相性がいい」という LT をしたが、それが今確信に変わりつつあるのでゆるく布教していきたい。 最近「ドキュメントはすぐ腐るから、コードベースを唯一の正（Single Source of Truth）にしよう」という話をよく見かけるが、普通のコードは業務仕様を読み取りづらい。 コードそのものに仕様を語らせるなら関数型ドメインモデリングが有力なのでは？思っている み..."
+  },
+  {
+   "id": "006139f18f2b",
+   "title": "【個人開発】毎朝LINEに英語のニュースが届くアプリ「DailyEnglish」を作りました！【Hono/Cloudflare Workers/D1/Workers AI/Drizzle/LINE Messaging API】",
+   "url": "https://qiita.com/keikeigo/items/3fb9cf2fc4bdb851b4ff?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2027-01-01T08:01:25.000Z",
+   "excerpt": "はじめに こんにちは！27卒でエンジニアになる大学生です！ 普段はReact, Honoを中心にWeb開発の勉強をしています。 英語を勉強する時間がなかなか取れないので、毎朝LINEに英語のニュースが届くアプリを作ってみました！ ↓リポジトリ 英語を勉強したいけど..."
+  },
+  {
+   "id": "f35258f3bfd8",
+   "title": "年間100万PV読まれた年に、480時間かけた個人開発はユーザー0人で終わった",
+   "url": "https://qiita.com/teppei19980914/items/7ac4981ac31b5d3124d0?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2027-01-01T12:48:33.000Z",
+   "excerpt": "2026年、Qiitaは年間100万PVを超えました。同じ年に、約480時間かけた個人開発サービスはユーザー0人のまま終了しています。個人開発の継続に迷う方、AIにどこまで任せるか悩む方に向けた、1年の振り返りです。 この記事は約12分で読めます。 私のプロフィール: ..."
+  },
+  {
+   "id": "af8cffc6484b",
+   "title": "セキュリティ系AIスキルの一覧本2冊をリンク先まで読んで、5本のスキルに作り直した",
+   "url": "https://qiita.com/01rabbit/items/7c7e48b517f43945182a?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2027-01-01T04:51:12.000Z",
+   "excerpt": "Xのタイムラインを眺めていると、セキュリティ向けのAIスキルを大量にまとめた無料の本を紹介する投稿を、ちらほら見かけるようになりました。気になって調べてみると、同じ著者（ecapridev氏）の一覧本が2冊ありました。1冊目のThe Hacking Skills Book..."
+  },
+  {
+   "id": "34624cbafef1",
+   "title": "AIエージェントに行列積のバイナリを最適化させたら、最大3.4倍速くなった: NoCompiler と Lean 4 による等価性証明付き",
+   "url": "https://qiita.com/Koukyosyumei/items/74a6b19e0e87fa54a268?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2027-01-01T06:34:32.000Z",
+   "excerpt": "既存のコンパイラが生成したバイナリをAIエージェントに直接編集させると、どこまで高速化できるのでしょうか。 今回は、C++の線形代数ライブラリ MTL5（Matrix Template Library 5）の行列積を、Clangの -O3 でコンパイルした後、Codex (..."
+  },
+  {
+   "id": "726d6d002ecc",
+   "title": "【謹賀新年】去年INSERTして今年COMMITしたデータは、いつのデータ？ Oracle Databaseで年越ししてみてみた",
+   "url": "https://qiita.com/shirok/items/650fba26e825581c4e0a?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-31T23:46:29.000Z",
+   "excerpt": "あけましておめでとうございます。 昨年は、世界各地から私の Blog を読んでいただき、ありがとうございました。 今年は、皆さんに年賀状を1枚送ってみたいと思います。 2027-01-01 00:00:03.877 | 1 | あけましておめでとうございます | INSE..."
+  },
+  {
+   "id": "45f9314047c1",
+   "title": "Windows PC のデスクトップマスコットに話しかけて Muse との音声対話を始める — Muse Gadget SDK × 専用 WSL 構成の実装記録",
+   "url": "https://qiita.com/yuji-arakawa/items/84496c12f7109da7649e?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2027-01-01T06:16:22.000Z",
+   "excerpt": "目の前に相棒がいるかのように Muse と会話したい！ Muse 人気ですね。人気の理由は上手く説明できませんが、Muse は体験を提供しているというかユーザー自身が体験を創造することを刺激している点で〇×表で表せない魅力があるんだと思います。雑務を片付けてくれるエージェ..."
+  },
+  {
+   "id": "3b79c08cb016",
+   "title": "error 172/369を分母から消さない。定期ジョブの『完了』を4段階に分けて読み戻す設計【AIエージェント運用】",
+   "url": "https://qiita.com/kizashilab/items/3779ae2d72e8c9e7b353?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2027-01-01T10:00:02.000Z",
+   "excerpt": "369店中172件がエラーでした。それでも「更新完了」と言っていいのでしょうか。 2027年1月1日朝、私たちが運用している価格データの定期更新で、こんな結果が出ました。公開そのものは成功し、公開ページも実取得して確認できました。ところが、その手前の「店舗ページを読めたか」..."
+  },
+  {
+   "id": "92421ece300f",
+   "title": "Pythonで自動売買ルールを10年分バックテストしたら「ずっと持つ」に勝てなかった｜売買コストとデータ誤りの落とし穴",
+   "url": "https://qiita.com/engineer_sei2220/items/20b3ae9665795d5489c6?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-31T13:34:46.000Z",
+   "excerpt": "はじめに 「AI や自動売買で、寝ている間に稼げるのでは？」と思い、Python で売買ルールを作って過去データで検証（バックテスト）してみました。 結論から言うと、試したどのルールも「何もせずずっと持つ（バイ・アンド・ホールド）」に安定して勝てませんでした。 この記事で..."
+  },
+  {
+   "id": "8ecd0f3cf0af",
+   "title": "【Vitest】vi.mockでデータ取得関数をモックしてテストする",
+   "url": "https://qiita.com/hiroshi_buildup/items/c9dd0f6e93bca321282d?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2027-01-01T08:53:25.000Z",
+   "excerpt": "はじめに React で作った名刺アプリで、Supabase からデータを取得して表示する画面のテストを書きました。 そのときに使った Vitest のモックについて、基本的な使い方をまとめます。 問題 名刺ページ（Cards.tsx）では、URL の ID をもとに ..."
+  },
+  {
+   "id": "1edf6db5bd0a",
+   "title": "【テスト】TypeScriptの環境にJest + React Testing Libraryをインストールする",
+   "url": "https://qiita.com/ryu0947/items/83ea22a34b6a456d823e?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2027-01-01T08:22:38.000Z",
+   "excerpt": "はじめに TypeScriptの環境にテストツールのJestとReact Testing Libraryをインストールし、環境構築する方法をまとめます。 動作環境 React ^19.3.1 TypeScript ~6.0.3 Jest ^30.5.2 ts-jest..."
+  },
+  {
+   "id": "e7119abad464",
+   "title": "Databricks の Unity Catalog とは (2027年版): 2022年の記事から変わったもの、変わっていないもの",
+   "url": "https://qiita.com/taka_yayoi/items/968e66da95880c07903d?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2027-01-01T06:05:41.000Z",
+   "excerpt": "はじめに 2022年3月に「DatabricksのUnity Catalogとは？」という記事を書きました。当時の公式ドキュメントを翻訳したものです。 DatabricksのUnity Catalogとは？ 最後に更新したのは2022年12月ですが、この1年でも約7,..."
+  },
+  {
+   "id": "acf4e856b8d5",
+   "title": "Amazon Bedrock AgentCore harness で構造化出力を使い JSON スキーマどおりに出力させる",
+   "url": "https://qiita.com/hayao_k/items/3350a2c073a56d72910c?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-31T17:14:14.000Z",
+   "excerpt": "はじめに Amazon Bedrock AgentCore harness は、モデル、システムプロンプト、ツールを設定するだけでエージェントのループを実行してくれるマネージドな仕組みです。harness の結果を後続の処理で使う場合、出力を決まった形式の JSON にし..."
+  },
+  {
+   "id": "3c699ef6159c",
+   "title": "電脳空間にダイブするターミナル「HolonTerm」を作った",
+   "url": "https://qiita.com/nakaken0629/items/3edebcd01b4518f8bcd5?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2026-12-31T13:06:21.000Z",
+   "excerpt": "HolonTermの概要 電脳空間に入り込んだかのような、サイバーパンク風の見た目のターミナル「HolonTerm」を作りました。 サーバーに接続するたびに新たなノードにつながる様子が、視覚的に演出されます。ssh を実行すると、接続先が電脳空間の奥の球体の中に新しいウィ..."
+  },
+  {
+   "id": "47014389aa75",
+   "title": "【Java初心者】Javaの仕組みと基本文法を学ぶ",
+   "url": "https://qiita.com/chihineko/items/d3fab427f4be3a377c38?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+   "source": "qiita-popular",
+   "published": "2027-01-01T09:53:47.000Z",
+   "excerpt": "はじめに 今回は、Javaの基本的な仕組みから、開発環境、変数、データ型、型変換についてまとめます。 Javaは、Webアプリケーションや業務システム、Androidアプリケーションなど、幅広い分野で利用されているプログラミング言語です。 Javaを学習するうえで、まずは..."
   }
  ]
 }
