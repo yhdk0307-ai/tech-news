@@ -1,0 +1,292 @@
+{
+ "date": "2027-01-02",
+ "fetched_at": "2027-01-02T01:44:08.279Z",
+ "errors": [
+  {
+   "source": "offshore-energy",
+   "error": "HTTP 429"
+  }
+ ],
+ "items": [
+  {
+   "id": "ef382c9c387a",
+   "title": "A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing",
+   "url": "https://arxiv.org/abs/2612.40755",
+   "source": "arxiv-cs-ro",
+   "published": "2027-01-01T05:00:00.000Z",
+   "excerpt": "This work presents a 28nm tactile-to-control processor for low-latency reaction with scalable dexterous-hand sensing, supporting vision-based and taxel-array inputs. It features morphology-aware pruning for 1kHz contact monitoring, reconfigurable streaming-to-sparse dataflow reducing on-chip buffering by 3.3$\\times$, and QP-based force control with linear-scale latency.…"
+  },
+  {
+   "id": "001c127622b2",
+   "title": "The Xu-TGR Criteria for Artificial General Intelligence: Stages of Industrial Development and a Minimal Benchmark Design",
+   "url": "https://arxiv.org/abs/2612.40545",
+   "source": "arxiv-cs-ai",
+   "published": "2027-01-01T05:00:00.000Z",
+   "excerpt": "What evidence would justify recognizing an AI system as meeting industry requirements for artificial general intelligence (AGI)? Using conceptual engineering, we compare accounts of intelligence and definitions of AGI. We evaluate the complete engineered system entrusted with the work. It must handle varied work independently, adapt to change, and learn and reuse new methods when necessary.…"
+  },
+  {
+   "id": "017abd1a82c6",
+   "title": "Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations",
+   "url": "https://arxiv.org/abs/2612.40894",
+   "source": "arxiv-cs-ai",
+   "published": "2027-01-01T05:00:00.000Z",
+   "excerpt": "Many AI approaches to force-law discovery begin with prepared trajectory data, leaving the preceding observations outside the task. Digital Tycho tests whether AI can gather evidence for force-law inference through active telescope observations.…"
+  },
+  {
+   "id": "9e60431359e0",
+   "title": "Domo: Scaffolding Routine Management for Children with ADHD through AI-mediated Child-Parent Collaboration on Planning, Tracking, and Reflection",
+   "url": "https://arxiv.org/abs/2612.40436",
+   "source": "arxiv-cs-ai",
+   "published": "2027-01-01T05:00:00.000Z",
+   "excerpt": "Developing and maintaining routines can be challenging for children with ADHD and their parents because of difficulties organizing and keeping track of tasks. However, routine-tracking apps offer limited support for children and parents to jointly identify challenges and revise routines and parental support.…"
+  },
+  {
+   "id": "37ee59171c04",
+   "title": "Deslopper",
+   "url": "https://arxiv.org/abs/2612.41139",
+   "source": "arxiv-cs-ai",
+   "published": "2027-01-01T05:00:00.000Z",
+   "excerpt": "AI-generated text, even when it carries the same meaning as a human-written one, often exhibits an uncanny divergence from it, which manifests as incongruous shorthand, peculiar framing, formulaic sentence structures, sycophantic hedging, gratuitous details, etc. Such stylistically distinct text can overload a cold reader trying to decipher its meaning (if any).…"
+  },
+  {
+   "id": "15820bef467e",
+   "title": "A Negative Answer to the Carrasco Conjecture in Continuous Time",
+   "url": "https://arxiv.org/abs/2612.40107",
+   "source": "arxiv-eess-sy",
+   "published": "2027-01-01T05:00:00.000Z",
+   "excerpt": "We disprove the Carrasco conjecture on the necessity of O'Shea-Zames-Falb multipliers for the absolute stability of continuous-time Lur'e systems. Moreover, we show that the conservatism of this criterion is unbounded, even for strictly proper plants."
+  },
+  {
+   "id": "4dbfecb42e16",
+   "title": "Small pipes could be a big business — if Autofac can automate it",
+   "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+   "source": "techcrunch-robotics",
+   "published": "2026-12-17T19:30:32.000Z",
+   "excerpt": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries critical […]"
+  },
+  {
+   "id": "88bc7e15a17b",
+   "title": "An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead",
+   "url": "https://thenewstack.io/ruby-ai-agent-debugger/",
+   "source": "the-new-stack",
+   "published": "2026-12-25T20:09:27.000Z",
+   "excerpt": "AI coding agents can run into a peculiar problem when debugging Ruby applications. If the agent’s shell tool waits for The post An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead appeared first on The New Stack ."
+  },
+  {
+   "id": "4fec30262268",
+   "title": "Earendil, the team behind Pi, thinks coding agents are too lonely",
+   "url": "https://thenewstack.io/pi-roam-agent-multiplayer/",
+   "source": "the-new-stack",
+   "published": "2026-12-25T16:16:42.000Z",
+   "excerpt": "Earendil’s Pi Roam moves the Pi coding agent into a shared workspace with roles for each person. But the public alpha ships without sandboxing. The post Earendil, the team behind Pi, thinks coding agents are too lonely appeared first on The New Stack ."
+  },
+  {
+   "id": "2c42585982cc",
+   "title": "Tiny trackers are unlocking the lives of insects",
+   "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+   "source": "mit-tech-review",
+   "published": "2026-12-25T10:00:00.000Z",
+   "excerpt": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…"
+  },
+  {
+   "id": "333ac5b4c804",
+   "title": "Who Promised What? Role Binding in Three-Bit Messages",
+   "url": "https://arxiv.org/abs/2612.41211",
+   "source": "arxiv-cs-cl",
+   "published": "2027-01-01T05:00:00.000Z",
+   "excerpt": "Binding roles and attributes to entities is central to language understanding. A natural way to test whether a representation preserves these relations is to ask who did what.…"
+  },
+  {
+   "id": "730f3a6c2671",
+   "title": "LaMP-Val: Large Language Models Empower Personalized Valuation in Auction",
+   "url": "https://arxiv.org/abs/2410.15817",
+   "source": "arxiv-cs-ce",
+   "published": "2027-01-01T05:00:00.000Z",
+   "excerpt": "Auctions are a vital economic mechanism used to determine the market value of goods or services through competitive bidding within a specific framework. However, much of the current research primarily focuses on the bidding algorithms used within auction mechanisms. This often neglects the potential benefits of incorporating individual users' unique preferences into the valuation process.…"
+  },
+  {
+   "id": "fc5263fc1b10",
+   "title": "Genetic Risk and Threshold-Crossing Times in a Model of Alzheimer's Disease Progression",
+   "url": "https://arxiv.org/abs/2612.40180",
+   "source": "arxiv-cs-ce",
+   "published": "2027-01-01T05:00:00.000Z",
+   "excerpt": "We study when a dimensionless burden index first reaches a prescribed threshold in a three-level ordinary differential equation model of Alzheimer's disease progression. The model incorporates a normalized genetic-risk parameter and time-dependent vascular and lifestyle protection.…"
+  },
+  {
+   "id": "20284d8449cc",
+   "title": "The drag on a circular disk at small Reynolds numbers. Part 1. Broadside motion",
+   "url": "https://arxiv.org/abs/2612.39873",
+   "source": "arxiv-physics-flu-dyn",
+   "published": "2027-01-01T05:00:00.000Z",
+   "excerpt": "We determine the drag on an infinitely thin circular disk normal to a steady uniform flow up to and including the term of third order in the Reynolds number $R$ based on the radius. In units of the Stokes drag the terms following those obtained by Breach (1961) are $c_2R^2+(32/5\\pi^3)R^3\\ln R+c_3R^3$, where $c_2$ and $c_3$ are found analytically in the present work.…"
+  },
+  {
+   "id": "1f76b7fe38f6",
+   "title": "IEEE Commemorates 150 Years of the Telephone",
+   "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+   "source": "ieee-spectrum",
+   "published": "2026-12-24T19:00:03.000Z",
+   "excerpt": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might have taken weeks or months to be delivered. It wasn’t until 1876 that Alexander Graham Bell made the first phone call using his harmonic telegraph.…"
+  },
+  {
+   "id": "4317581f5a22",
+   "title": "Daewoo E&C Targets Hydrogen Fuel Cell Power Expansion in South Korea Under Boryeong Agreement",
+   "url": "https://fuelcellsworks.com/2026/12/24/electrolyzer/daewoo-e-and-c-targets-hydrogen-fuel-cell-power-expansion-in-south-korea-under-boryeong-agreement",
+   "source": "fuelcellsworks",
+   "published": "2026-12-24T13:37:15.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "3ad96fd77e96",
+   "title": "Namibia Opens First Green Ammonia Plant at Dâures",
+   "url": "https://fuelcellsworks.com/2026/12/24/clean-energy/namibia-opens-first-green-ammonia-plant-at-daures",
+   "source": "fuelcellsworks",
+   "published": "2026-12-24T13:57:35.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "8e9e6b74af80",
+   "title": "Spain Opens New Consultation on 130MW Jaulón Green Hydrogen Project",
+   "url": "https://fuelcellsworks.com/2026/12/24/green-hydrogen/spain-opens-new-consultation-on-130mw-jaulon-green-hydrogen-project",
+   "source": "fuelcellsworks",
+   "published": "2026-12-24T15:41:17.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "68f814f430ab",
+   "title": "FDE Moves 49.6%-Hydrogen Discovery in Lorraine Into Make-or-Break Production Tests",
+   "url": "https://fuelcellsworks.com/2026/12/22/green-hydrogen/fde-moves-49-6-percent-hydrogen-discovery-in-lorraine-into-make-or-break-production-tests",
+   "source": "fuelcellsworks",
+   "published": "2026-12-24T15:19:31.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "826ff95d406e",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "source": "hf-blog",
+   "published": "2026-12-17T19:24:18.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "f4110be563fa",
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "source": "hf-blog",
+   "published": "2026-12-17T17:52:43.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "2521eacaea28",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "source": "hf-blog",
+   "published": "2026-12-17T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "824bc9422260",
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "url": "https://huggingface.co/blog/smolswarm",
+   "source": "hf-blog",
+   "published": "2026-12-17T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "id": "58313cad2827",
+   "title": "OpenAudible Has Been Discontinued",
+   "url": "https://openaudible.org/",
+   "source": "hacker-news",
+   "published": "2027-01-02T00:52:42.000Z",
+   "excerpt": "Article URL: https://openaudible.org/ Comments URL: https://news.ycombinator.com/item?id=51154626 Points: 10 # Comments: 4"
+  },
+  {
+   "id": "da83616f6699",
+   "title": "Outperforming Rust's HashMap with 300 Lines of C",
+   "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+   "source": "hacker-news",
+   "published": "2027-01-01T23:40:58.000Z",
+   "excerpt": "Article URL: https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/ Comments URL: https://news.ycombinator.com/item?id=51153896 Points: 25 # Comments: 20"
+  },
+  {
+   "id": "b18fd62b6771",
+   "title": "Is there anything left in the dream of cold fusion?",
+   "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+   "source": "hacker-news",
+   "published": "2027-01-01T22:25:11.000Z",
+   "excerpt": "Article URL: https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/ Comments URL: https://news.ycombinator.com/item?id=51153027 Points: 58 # Comments: 84"
+  },
+  {
+   "id": "451502b9fd8f",
+   "title": "Weirdstuff Warehouse Reopens",
+   "url": "https://weirdstuff.com/",
+   "source": "hacker-news",
+   "published": "2027-01-01T22:17:40.000Z",
+   "excerpt": "Article URL: https://weirdstuff.com/ Comments URL: https://news.ycombinator.com/item?id=51152947 Points: 46 # Comments: 9"
+  },
+  {
+   "id": "6026a48455d9",
+   "title": "2026 Letter",
+   "url": "https://danwang.co/2026-letter/",
+   "source": "hacker-news",
+   "published": "2027-01-01T18:57:19.000Z",
+   "excerpt": "Article URL: https://danwang.co/2026-letter/ Comments URL: https://news.ycombinator.com/item?id=51150548 Points: 53 # Comments: 7"
+  },
+  {
+   "id": "d40d7167de36",
+   "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+   "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+   "source": "hacker-news",
+   "published": "2027-01-01T16:58:18.000Z",
+   "excerpt": "Article URL: https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace Comments URL: https://news.ycombinator.com/item?id=51148809 Points: 52 # Comments: 4"
+  },
+  {
+   "id": "c1ccf36b2316",
+   "title": "6K Monitors",
+   "url": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+   "source": "hacker-news",
+   "published": "2027-01-01T16:26:24.000Z",
+   "excerpt": "Article URL: https://etbe.coker.com.au/2027/01/01/6k-monitors/ Comments URL: https://news.ycombinator.com/item?id=51148415 Points: 48 # Comments: 62"
+  },
+  {
+   "id": "a3d24fec4840",
+   "title": "They got hooked on farming in videogames. Now they're trying to do it for real",
+   "url": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474",
+   "source": "hacker-news",
+   "published": "2027-01-01T16:00:15.000Z",
+   "excerpt": "https://unwall.app/www.wsj.com/business/they-got-hooked-on-f... https://archive.is/msGf6 Comments URL: https://news.ycombinator.com/item?id=51148101 Points: 34 # Comments: 15"
+  },
+  {
+   "id": "33db9921cac9",
+   "title": "Italian Radio 1983: A technical discussion",
+   "url": "https://nihilarity.com/reconstructing-rock-time/",
+   "source": "hacker-news",
+   "published": "2027-01-01T15:42:15.000Z",
+   "excerpt": "Article URL: https://nihilarity.com/reconstructing-rock-time/ Comments URL: https://news.ycombinator.com/item?id=51147904 Points: 31 # Comments: 5"
+  },
+  {
+   "id": "0cd76b46ab14",
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "url": "https://news.ycombinator.com/item?id=51147014",
+   "source": "hacker-news",
+   "published": "2027-01-01T14:12:19.000Z",
+   "excerpt": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster.…"
+  },
+  {
+   "id": "30060c764298",
+   "title": "山本憲二郎：耐震をコストから価値へ、研究者から転じた起業家の現在",
+   "url": "https://www.technologyreview.jp/s/395463/trajectory-of-u35-innovators-kenjiro-yamamoto/",
+   "source": "mit-tech-review-jp",
+   "published": "2026-12-24T21:58:34.000Z",
+   "excerpt": "AsterのCOO（最高執行責任者）山本憲二郎は、地震に弱い組積造の建物に塗る耐震塗料を手がける。寝室1室だけを補強する「シェルタールーム」の提案で、フィリピンなどの新興国に導入が広がり始めた。"
+  },
+  {
+   "id": "c14340f4fc5e",
+   "title": "AIの変化に社会は追いつけるか、新著から読むテクノロジー史の教訓",
+   "url": "https://www.technologyreview.jp/s/396715/ai-is-giving-people-an-extreme-case-of-future-shock/",
+   "source": "mit-tech-review-jp",
+   "published": "2026-12-24T21:51:13.000Z",
+   "excerpt": "T型フォードの発売から、米国で連邦自動車基準ができるまでに58年かかった。規制は後手に回りがちだが、それでも改革の波は繰り返し訪れてきた。AIへの不安が広がるいま、ドクトロウらの新著からテクノロジーと社会の関係を読み解く。"
+  }
+ ]
+}
