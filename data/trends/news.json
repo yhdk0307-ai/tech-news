@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T13:10:24.576Z",
+ "updated_at": "2027-01-02T11:44:29.440Z",
  "note": "counts per day: fields[id] = [arXiv listings, news articles]",
  "days": {
   "2026-12-12": {
@@ -994,19 +994,19 @@
   },
   "2027-01-01": {
    "paper": 694,
-   "news": 83,
+   "news": 143,
    "fields": {
     "robotics": [
      76,
-     4
+     5
     ],
     "gen_ai": [
      164,
-     0
+     1
     ],
     "ai": [
      68,
-     12
+     29
     ],
     "hydrogen": [
      0,
@@ -1046,6 +1046,36 @@
     ],
     "additive": [
      0,
+     5
+    ],
+    "perovskite": [
+     0,
+     1
+    ]
+   }
+  },
+  "2027-01-02": {
+   "paper": 10,
+   "news": 53,
+   "fields": {
+    "ai": [
+     4,
+     10
+    ],
+    "gen_ai": [
+     1,
+     2
+    ],
+    "hydrogen": [
+     0,
+     3
+    ],
+    "additive": [
+     0,
+     1
+    ],
+    "quantum": [
+     0,
      1
     ]
    },
@@ -1055,43 +1085,61 @@
  "headlines": {
   "ai": [
    {
-    "date": "2027-01-01",
-    "title": "AI専門部署への依頼書を書き終えたら、プロンプトができていた",
-    "url": "https://qiita.com/kkwork/items/3fc6c609c520daa91050?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "date": "2027-01-02",
+    "title": "ビジネスホテルヒアリングから学ぶ「DDDの境界づけられたコンテキスト」",
+    "url": "https://qiita.com/gensan64311466/items/bd9f0e002d76ad3c030a?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
     "source": "qiita-popular"
    },
    {
-    "date": "2027-01-01",
-    "title": "データエンジニアが年末年始に読みたい、2026年発売のオライリー本10冊",
-    "url": "https://qiita.com/y-tsuritani/items/161758998a8330edf3ba?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "date": "2027-01-02",
+    "title": "AIが書いた「OK」は、本人のOKか？",
+    "url": "https://qiita.com/orca-forge/items/b7df26b90567dbf1a3e7?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
     "source": "qiita-popular"
    },
    {
-    "date": "2027-01-01",
-    "title": "学習におけるアウトプットについてのメモ",
-    "url": "https://qiita.com/J-T_ky2g/items/1c1887f90c89eb537f0b?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "date": "2027-01-02",
+    "title": "AIの中華料理店の店主にヒアリングして、業務モデルを描き直した",
+    "url": "https://qiita.com/amano05/items/94bc1845796665246aaf?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
     "source": "qiita-popular"
    },
    {
-    "date": "2027-01-01",
-    "title": "2027年のエンジニアの生き残り戦略を考えてみた",
-    "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
+    "date": "2027-01-02",
+    "title": "たった1つのWebページでAIエージェントが乗っ取られる仕組みと、本当に効く対策",
+    "url": "https://qiita.com/vasreno/items/a364ca0e9b1f4eaa2efb?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
+    "source": "qiita-popular"
+   },
+   {
+    "date": "2027-01-02",
+    "title": "データアナリストの仕事と生成AI時代の立ち回り方",
+    "url": "https://zenn.dev/hawkymisc/articles/data-analyst-genai-era",
     "source": "zenn"
    },
    {
-    "date": "2027-01-01",
-    "title": "開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境",
-    "url": "https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace",
+    "date": "2027-01-02",
+    "title": "RTX 3060 12GB の Nemotron Cascade-3：Q3は15問中8問で答えが出ず, Q4は1問だけ",
+    "url": "https://zenn.dev/bpf/articles/e8ffddc9bd0ac6",
     "source": "zenn"
-   },
-   {
-    "date": "2027-01-01",
-    "title": "東京都が「令和8年度都民のAIに関する意識調査」公表、AI利用経験は64.0％に上昇",
-    "url": "https://codezine.jp/article/detail/30814",
-    "source": "codezine"
    }
   ],
   "gen_ai": [
+   {
+    "date": "2027-01-02",
+    "title": "データアナリストの仕事と生成AI時代の立ち回り方",
+    "url": "https://zenn.dev/hawkymisc/articles/data-analyst-genai-era",
+    "source": "zenn"
+   },
+   {
+    "date": "2027-01-02",
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "source": "hacker-news"
+   },
+   {
+    "date": "2027-01-01",
+    "title": "今年の生成AIのテーマは「局所と大域」である",
+    "url": "https://zenn.dev/tesla/articles/574a35a0f75b0e",
+    "source": "zenn"
+   },
    {
     "date": "2026-12-31",
     "title": "Claude Codeがあるのに、Dotsも使うの？ みのるん式の使い分け術",
@@ -1109,24 +1157,6 @@
     "title": "レジデンシー要件にあわせたBedrock ガードレールの方式案",
     "url": "https://zenn.dev/heiyo/articles/da244835c4753d",
     "source": "zenn"
-   },
-   {
-    "date": "2026-12-31",
-    "title": "ChatGPT Desktop uploads local code with training and analytics off",
-    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-    "source": "hacker-news"
-   },
-   {
-    "date": "2026-12-31",
-    "title": "M5 Max 128GBでローカルLLM 3種にPythonを修正させたら、AIが書いたテストのほうにバグがあった",
-    "url": "https://qiita.com/jiro227097/items/7b24c5aac87aa47e1c5d?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
-    "source": "qiita-popular"
-   },
-   {
-    "date": "2026-12-31",
-    "title": "LLMにタブIDを500個書き写させるのをやめたら、分類の待ち時間が約45秒から約4秒になった",
-    "url": "https://qiita.com/tabzipsa/items/0bcb114b2ca9e1afe7d3?amp%3Butm_medium=feed&amp%3Butm_source=popular_items",
-    "source": "qiita-popular"
    }
   ],
   "deep_learning": [
@@ -1185,6 +1215,12 @@
   ],
   "blockchain": [],
   "quantum": [
+   {
+    "date": "2027-01-02",
+    "title": "2027年のAndroidのTLS変更で、自分のアプリは何をいつまでに確認すべきか",
+    "url": "https://zenn.dev/syarihu/articles/63cfb2f68c764f",
+    "source": "zenn"
+   },
    {
     "date": "2026-12-30",
     "title": "Atomically Thin Materials Significantly Shrink Qubits",
@@ -1259,6 +1295,12 @@
   "robotics": [
    {
     "date": "2027-01-01",
+    "title": "SPACs are back, and robot makers are lining up to use them",
+    "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+    "source": "techcrunch-robotics"
+   },
+   {
+    "date": "2027-01-01",
     "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
     "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
     "source": "hf-blog"
@@ -1286,12 +1328,6 @@
     "title": "Frog Robot Swims Without Motor or Batteries Using 3D Printed Light-Activated Muscles",
     "url": "https://3dprintingindustry.com/news/frog-robot-swims-without-motor-or-batteries-using-3d-printed-light-activated-muscles-290848/",
     "source": "3dprinting-industry"
-   },
-   {
-    "date": "2026-12-30",
-    "title": "フィジカルAI、企業はどう備える AI白書が1月12日に会員セミナー",
-    "url": "https://www.technologyreview.jp/s/397005/ai-white-paper-seminar-vol-1/",
-    "source": "mit-tech-review-jp"
    }
   ],
   "drone": [
@@ -1372,39 +1408,39 @@
   ],
   "additive": [
    {
+    "date": "2027-01-02",
+    "title": "Airbus Atlantic Puts First 3D Printed PA 2241 FR Part on the A320",
+    "url": "https://3dprintingindustry.com/news/airbus-atlantic-puts-first-3d-printed-pa-2241-fr-part-on-the-a320-290690/",
+    "source": "3dprinting-industry"
+   },
+   {
+    "date": "2027-01-01",
+    "title": "3D Printing Industry review of the year: November 2026",
+    "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-november-2026-290913/",
+    "source": "3dprinting-industry"
+   },
+   {
+    "date": "2027-01-01",
+    "title": "Anthropic Launches Claude 3D Builds to Turn Text Prompts into 3D Printable Models",
+    "url": "https://3dprintingindustry.com/news/anthropic-launches-claude-3d-builds-to-turn-text-prompts-into-3d-printable-models-290761/",
+    "source": "3dprinting-industry"
+   },
+   {
+    "date": "2027-01-01",
+    "title": "Northwestern Engineers 3D Print Self-Sensing Artificial Muscles in One Step",
+    "url": "https://3dprintingindustry.com/news/northwestern-engineers-3d-print-self-sensing-artificial-muscles-in-one-step-290758/",
+    "source": "3dprinting-industry"
+   },
+   {
+    "date": "2027-01-01",
+    "title": "Titomic to Supply 20 More Cold Spray Systems for Repairs in Ukraine",
+    "url": "https://3dprintingindustry.com/news/titomic-to-supply-20-more-cold-spray-systems-for-repairs-in-ukraine-290700/",
+    "source": "3dprinting-industry"
+   },
+   {
     "date": "2027-01-01",
     "title": "ELEGOO to Launch Saturn 5 Ultra Resin 3D Printer at CES 2027",
     "url": "https://3dprintingindustry.com/news/elegoo-to-launch-saturn-5-ultra-resin-3d-printer-at-ces-2027-290696/",
-    "source": "3dprinting-industry"
-   },
-   {
-    "date": "2026-12-31",
-    "title": "3D Printing Industry review of the year: October 2026",
-    "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-october-2026-290910/",
-    "source": "3dprinting-industry"
-   },
-   {
-    "date": "2026-12-31",
-    "title": "U.S. Navy 3D Prints Copper-Nickel Fittings Within 48 Hours for USS Gerald R. Ford Repair",
-    "url": "https://3dprintingindustry.com/news/u-s-navy-3d-prints-copper-nickel-fittings-within-48-hours-for-uss-gerald-r-ford-repair-290787/",
-    "source": "3dprinting-industry"
-   },
-   {
-    "date": "2026-12-31",
-    "title": "German Researchers Cut Concrete Use by More Than 25% With Powder Bed 3D Printing",
-    "url": "https://3dprintingindustry.com/news/german-researchers-cut-concrete-use-by-more-than-25-with-powder-bed-3d-printing-290776/",
-    "source": "3dprinting-industry"
-   },
-   {
-    "date": "2026-12-31",
-    "title": "Texas A&M Turns Nickel Loss into a Tool for 3D Printing Nitinol",
-    "url": "https://3dprintingindustry.com/news/texas-am-turns-nickel-loss-into-a-tool-for-3d-printing-nitinol-290779/",
-    "source": "3dprinting-industry"
-   },
-   {
-    "date": "2026-12-31",
-    "title": "3D printing resellers: the 2026 3DPI Awards shortlist",
-    "url": "https://3dprintingindustry.com/news/3d-printing-resellers-the-2026-3dpi-awards-shortlist-290923/",
     "source": "3dprinting-industry"
    }
   ],
@@ -1456,6 +1492,24 @@
   ],
   "hydrogen": [
    {
+    "date": "2027-01-02",
+    "title": "FDE Moves 49.6%-Hydrogen Discovery in Lorraine Into Make-or-Break Production Tests",
+    "url": "https://fuelcellsworks.com/2026/12/22/green-hydrogen/fde-moves-49-6-percent-hydrogen-discovery-in-lorraine-into-make-or-break-production-tests",
+    "source": "fuelcellsworks"
+   },
+   {
+    "date": "2027-01-02",
+    "title": "Spain Opens New Consultation on 130MW Jaulón Green Hydrogen Project",
+    "url": "https://fuelcellsworks.com/2026/12/24/green-hydrogen/spain-opens-new-consultation-on-130mw-jaulon-green-hydrogen-project",
+    "source": "fuelcellsworks"
+   },
+   {
+    "date": "2027-01-02",
+    "title": "Daewoo E&C Targets Hydrogen Fuel Cell Power Expansion in South Korea Under Boryeong Agreement",
+    "url": "https://fuelcellsworks.com/2026/12/24/electrolyzer/daewoo-e-and-c-targets-hydrogen-fuel-cell-power-expansion-in-south-korea-under-boryeong-agreement",
+    "source": "fuelcellsworks"
+   },
+   {
     "date": "2027-01-01",
     "title": "Green Hydrogen Marginal Costs Fall to €9.67/Kg as Wind Generation Rises",
     "url": "https://fuelcellsworks.com/2026/12/23/green-hydrogen/green-hydrogen-marginal-costs-fall-to-9-67-kg-as-wind-generation-rises",
@@ -1472,27 +1526,15 @@
     "title": "Indian Start-Up Hylan Power One Raises ₹100M ($1.08M) to Develop Reversible Hydrogen Fuel Cell Technology",
     "url": "https://fuelcellsworks.com/2026/12/17/clean-energy/indian-start-up-hylan-power-one-raises-100m-1-08m-to-develop-reversible-hydrogen-fuel-cell-technology",
     "source": "fuelcellsworks"
-   },
-   {
-    "date": "2027-01-01",
-    "title": "Hydrogen as an Energy Source One Step Closer in Oosterhout",
-    "url": "https://fuelcellsworks.com/2026/12/30/h2/hydrogen-as-an-energy-source-one-step-closer-in-oosterhout",
-    "source": "fuelcellsworks"
-   },
-   {
-    "date": "2027-01-01",
-    "title": "Open Season Procedure for the RWE Epe-H2 Hydrogen Storage Facility",
-    "url": "https://fuelcellsworks.com/2026/12/30/h2/open-season-procedure-for-the-rwe-epe-h2-hydrogen-storage-facility",
-    "source": "fuelcellsworks"
-   },
-   {
-    "date": "2027-01-01",
-    "title": "South Korea’s Incheon to Deploy Four Hydrogen-Powered Street Sweepers in 2027",
-    "url": "https://fuelcellsworks.com/2026/12/29/fuel-cells/south-korea-s-incheon-to-deploy-four-hydrogen-powered-street-sweepers-in-2027",
-    "source": "fuelcellsworks"
    }
   ],
   "perovskite": [
+   {
+    "date": "2027-01-01",
+    "title": "Solar Yearbook 2026: Japan bets on perovskites to reshape its solar industry",
+    "url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-japan-bets-on-perovskites-to-reshape-its-solar-industry/",
+    "source": "pv-magazine"
+   },
    {
     "date": "2026-12-30",
     "title": "Energy Shifts 2026: Perovskite-silicon tandems hit 35.5% efficiency",
@@ -1521,12 +1563,6 @@
     "date": "2026-12-18",
     "title": "Japan funds perovskite control and battery inspection startup studies",
     "url": "https://www.pv-magazine.com/2026/12/18/japan-funds-perovskite-control-and-battery-inspection-startup-studies/",
-    "source": "pv-magazine"
-   },
-   {
-    "date": "2026-12-17",
-    "title": "EPFL researchers push perovskite solar cell stability to new heights",
-    "url": "https://www.pv-magazine.com/2026/12/17/epfl-researchers-push-perovskite-solar-cell-stability-to-new-heights/",
     "source": "pv-magazine"
    }
   ],
