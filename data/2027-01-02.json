@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "fetched_at": "2027-01-02T10:43:09.794Z",
+ "fetched_at": "2027-01-02T16:44:45.111Z",
  "errors": [
   {
    "source": "offshore-energy",
@@ -511,6 +511,182 @@
    "source": "codezine",
    "published": "2027-01-02T04:00:00.000Z",
    "excerpt": ""
+  },
+  {
+   "id": "62151d14dbfc",
+   "title": "Gulf Shipping Crisis Enters Dangerous New Phase as U.S. Resumes Iran Offensive",
+   "url": "https://gcaptain.com/gulf-shipping-crisis-enters-dangerous-new-phase-as-u-s-resumes-iran-offensive/",
+   "source": "gcaptain",
+   "published": "2027-01-02T14:34:33.000Z",
+   "excerpt": "The maritime security crisis in the Middle East escalated dramatically Saturday as Iran threatened oil export terminals across the Persian Gulf and Gulf of Oman, the U.S. military reportedly suspended..."
+  },
+  {
+   "id": "928a171b8f1d",
+   "title": "Anthropic’s privacy blunder leaves developers questioning trust",
+   "url": "https://thenewstack.io/anthropic-claude-developer-trust/",
+   "source": "the-new-stack",
+   "published": "2027-01-02T16:30:29.000Z",
+   "excerpt": "Anthropic’s recent admission over the device-fingerprinting mechanism in Claude Desktop for Windows and macOS has brought the organization under scrutiny The post Anthropic’s privacy blunder leaves developers questioning trust appeared first on The New Stack ."
+  },
+  {
+   "id": "8e5c956aa4a3",
+   "title": "River says its new AI model beats DeepSeek at coding — but you’ll need nearly 2 TB of GPU memory to run it",
+   "url": "https://thenewstack.io/river-ai-beats-deepseek/",
+   "source": "the-new-stack",
+   "published": "2027-01-02T15:30:00.000Z",
+   "excerpt": "A U.S. startup founded by xAI co-founder Igor Babuschkin called River AI had four engineers that spent about two months The post River says its new AI model beats DeepSeek at coding — but you’ll need nearly 2 TB of GPU memory to run it appeared first on The New Stack ."
+  },
+  {
+   "id": "a33ab9016383",
+   "title": "Poetry for Engineers: Uncle Jack’s Last Invention",
+   "url": "https://spectrum.ieee.org/poetry-for-engineers-uncle-jacks-last-invention",
+   "source": "ieee-spectrum",
+   "published": "2027-01-02T13:00:02.000Z",
+   "excerpt": "The week of his 96th birthday he fell in the unfamiliar hallway of his new wife’s home. From his sunlit bed, he told me about the Able Mouse he was developing for arthritic hands, how it could register a single pixel, how slowly the patent process went. He explained how his new software responded to the user’s movement, the way a leg lifts and a foot sets down.…"
+  },
+  {
+   "id": "f99fc966ca6f",
+   "title": "Divergent Wins $20.6M Army Contract for Missile Airframe Development",
+   "url": "https://3dprintingindustry.com/news/divergent-wins-20-6m-army-contract-for-missile-airframe-development-290562/",
+   "source": "3dprinting-industry",
+   "published": "2027-01-02T13:40:03.000Z",
+   "excerpt": "The U.S. Army has awarded Divergent Technologies a $20,599,963 firm-fixed-price contract for advanced manufacturing development, structural prototypes and optimized materials for missile airframe and munitions campaigns. The Department of War announced the award on 10 December 2026. Divergent will carry out the work at Redstone Arsenal, Alabama, with completion expected by 9 December 2028. The […]"
+  },
+  {
+   "id": "e5048d7ca3bb",
+   "title": "Seco Launches Updated Capto Turning System with 3D Printed Cassettes",
+   "url": "https://3dprintingindustry.com/news/seco-launches-updated-capto-turning-system-with-3d-printed-cassettes-290687/",
+   "source": "3dprinting-industry",
+   "published": "2027-01-02T13:13:35.000Z",
+   "excerpt": "Swedish cutting tool manufacturer Seco has introduced an updated Seco Capto cassette system for turning, built around additively manufactured cassettes that swap in and out of a shared base toolholder. The system lets a machine shop replace only the cassette after a crash, instead of the entire toolholder. The Seco Capto cassette holders are available […]"
+  },
+  {
+   "id": "a09ff4ca2190",
+   "title": "Edge Defence and Hyperion Systems Plan Regional Supply Chain for 3D Printed USVs",
+   "url": "https://3dprintingindustry.com/news/edge-defence-and-hyperion-systems-plan-regional-supply-chain-for-3d-printed-usvs-290645/",
+   "source": "3dprinting-industry",
+   "published": "2027-01-02T12:31:08.000Z",
+   "excerpt": "Australian large-format 3D printing company Hyperion Systems plans to print a hull for the Whai, an uncrewed surface vessel (USV) from New Zealand’s Edge Defence, in early 2027. The pilot is the first project under a memorandum of understanding (MoU) between the two companies. They ultimately want a regional supply chain for uncrewed maritime systems, […]"
+  },
+  {
+   "id": "50bc306f4b2c",
+   "title": "Solar Yearbook 2026: Germany’s solar growth stabilizes as battery storage gains momentum",
+   "url": "https://www.pv-magazine.com/2027/01/02/solar-yearbook-2026-germanys-solar-growth-stabilizes-as-battery-storage-gains-momentum/",
+   "source": "pv-magazine",
+   "published": "2027-01-02T15:00:00.000Z",
+   "excerpt": "Germany’s solar market continued to grow at a modest pace in 2026, with installations forecast to reach 18.5 GW and photovoltaic electricity generation exceeding 100 TWh for the first time. Utility-scale projects remained competitive and battery storage gained momentum, while rooftop demand softened and renewable energy reforms provided a clearer framework for future investment.…"
+  },
+  {
+   "id": "eac1226a4c38",
+   "title": "How to Turn Off Smart TV Snooping Features",
+   "url": "https://www.consumerreports.org/electronics/privacy/how-to-turn-off-smart-tv-snooping-features-a4840102036/",
+   "source": "hacker-news",
+   "published": "2027-01-02T15:54:16.000Z",
+   "excerpt": "Article URL: https://www.consumerreports.org/electronics/privacy/how-to-turn-off-smart-tv-snooping-features-a4840102036/ Comments URL: https://news.ycombinator.com/item?id=51161290 Points: 12 # Comments: 2"
+  },
+  {
+   "id": "f247011b80db",
+   "title": "France Wants More ID Checks. Its ID Agency Just Got Hacked. Again",
+   "url": "https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks",
+   "source": "hacker-news",
+   "published": "2027-01-02T15:42:35.000Z",
+   "excerpt": "Article URL: https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks Comments URL: https://news.ycombinator.com/item?id=51161166 Points: 106 # Comments: 22"
+  },
+  {
+   "id": "9ecd87c61efe",
+   "title": "Old Dell Optiplex running 27B model at 15 tps",
+   "url": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/",
+   "source": "hacker-news",
+   "published": "2027-01-02T15:19:13.000Z",
+   "excerpt": "Article URL: https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/ Comments URL: https://news.ycombinator.com/item?id=51160922 Points: 51 # Comments: 40"
+  },
+  {
+   "id": "8e82b1e5067f",
+   "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+   "source": "hacker-news",
+   "published": "2027-01-02T15:07:19.000Z",
+   "excerpt": "Article URL: https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data Comments URL: https://news.ycombinator.com/item?id=51160796 Points: 33 # Comments: 10"
+  },
+  {
+   "id": "2dd131289c37",
+   "title": "I don't get the 'Weight-Space Programming' hype",
+   "url": "https://char.lt/blog/2027/01/on-weight-space-programming/",
+   "source": "hacker-news",
+   "published": "2027-01-02T14:31:53.000Z",
+   "excerpt": "Article URL: https://char.lt/blog/2027/01/on-weight-space-programming/ Comments URL: https://news.ycombinator.com/item?id=51160450 Points: 60 # Comments: 37"
+  },
+  {
+   "id": "58e2f1d931cb",
+   "title": "The Death of the Screen, for the Better",
+   "url": "https://vedtam.go.ro/blog/the-death-of-the-screen/",
+   "source": "hacker-news",
+   "published": "2027-01-02T14:11:25.000Z",
+   "excerpt": "Article URL: https://vedtam.go.ro/blog/the-death-of-the-screen/ Comments URL: https://news.ycombinator.com/item?id=51160209 Points: 25 # Comments: 29"
+  },
+  {
+   "id": "e5c7192ed1c8",
+   "title": "CP/M 2.2 on Physical Hardware",
+   "url": "https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html",
+   "source": "hacker-news",
+   "published": "2027-01-02T14:10:34.000Z",
+   "excerpt": "Article URL: https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html Comments URL: https://news.ycombinator.com/item?id=51160202 Points: 17 # Comments: 2"
+  },
+  {
+   "id": "b0435c4e735a",
+   "title": "CoMaps release 2026.12.27 – Indoor maps",
+   "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+   "source": "hacker-news",
+   "published": "2027-01-02T13:29:44.000Z",
+   "excerpt": "Article URL: https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/ Comments URL: https://news.ycombinator.com/item?id=51159838 Points: 201 # Comments: 53"
+  },
+  {
+   "id": "99c2c3feead6",
+   "title": "Greece becomes first EU country to ban social media for children under 15",
+   "url": "https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15",
+   "source": "hacker-news",
+   "published": "2027-01-02T13:19:07.000Z",
+   "excerpt": "Article URL: https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15 Comments URL: https://news.ycombinator.com/item?id=51159760 Points: 165 # Comments: 167"
+  },
+  {
+   "id": "0646df5656e0",
+   "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+   "url": "https://42-decks.vercel.app/",
+   "source": "hacker-news",
+   "published": "2027-01-02T12:08:03.000Z",
+   "excerpt": "Article URL: https://42-decks.vercel.app/ Comments URL: https://news.ycombinator.com/item?id=51159201 Points: 273 # Comments: 97"
+  },
+  {
+   "id": "801642025b24",
+   "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+   "url": "https://data.pewdiepie.com/",
+   "source": "hacker-news",
+   "published": "2027-01-02T11:58:16.000Z",
+   "excerpt": "Article URL: https://data.pewdiepie.com/ Comments URL: https://news.ycombinator.com/item?id=51159124 Points: 174 # Comments: 151"
+  },
+  {
+   "id": "3b75f0ab96bf",
+   "title": "submitイベントのハンドラはsubmitの前に実行される",
+   "url": "https://zenn.dev/syakushinineko/articles/ceaa7f6d2a2371",
+   "source": "zenn",
+   "published": "2027-01-02T09:55:40.000Z",
+   "excerpt": "タイトルの通りです。ありがとうございました。 初めまして。手書きプログラマーのsyakushinineko（杓子に猫）と申します。 Webフロントエンドの話ですが、先日、なぜかformをsubmitできなくなって困りました。 私は宗教上の理由から、fetchを濫用せずformタグを積極的に使うのですが、あるformがどうにもsubmitできません。画面遷移や入力のresetが起こらず、そもそもサーバーにリクエストが飛んでいないようでした。 コンソールを開くと、以下のようなメッセージが確認できました。 formが繋がってない…からsubmitされなかった…？みたいな感じ？ 書いてある英語は..."
+  },
+  {
+   "id": "aaf157b5c07d",
+   "title": "細くて掴みづらいスクロールバーを改善する（WinUI 3）",
+   "url": "https://zenn.dev/shinta0806/articles/scrollbar-width",
+   "source": "zenn",
+   "published": "2027-01-02T03:26:22.000Z",
+   "excerpt": "WinUI 3（Windows App SDK）のスクロールバーの幅が小さく、マウスで掴みづらくて使い勝手が悪いため、改善方法を調査しました。 ListView のスクロールバーで調査しています。 サンプルプログラムのソースコードは GitHub に上げてあります。 調査を進めるうちに、使いづらいのは複数の原因が重なっていることが判明しました。 一番目立つ原因はやはり、スクロールバーの幅が細いことです。 スクロールバーにマウスオーバーするしないで細さが変わりますが、マウスオーバーしていない状態ではわずか 2 ピクセルしかありません。マウスオーバーしても 6 ピクセルです。 一方で、Win..."
+  },
+  {
+   "id": "00a98c5410a9",
+   "title": "2027年、新言語Bloodで変わるAI駆動開発",
+   "url": "https://zenn.dev/karamage/articles/49662933e2b0ae",
+   "source": "zenn",
+   "published": "2027-01-01T02:40:31.000Z",
+   "excerpt": "AIが人間より速くコードを書く時代になって開発のボトルネックは完全に移りました。 2027年はもう 生成されたコードの正しさを人間の目視に頼らずどれだけ速く機械的に検証できるか が勝負の分かれ目 そこに綺羅星のごとく現れたのが、新言語Bloodです。 BloodがAI駆動開発のやり方をガラッと変えてしまいそうな感じがしています。 BloodはAI駆動開発の人間の目視と待ち時間を消します ・勝手なI/O呼び出し禁止 ・モック地獄消滅 ・AIの自作自演テストを内蔵PBTが瞬時に潰す ・変更検証0.2秒、40秒でAIが200回試せる 従来のAI駆動開発の問題点については、以下の記事で語っていま..."
   }
  ]
 }
